@@ -1,0 +1,1518 @@
+{
+  "category": "categories/messaging",
+  "slug": "messaging",
+  "name": "Messaging",
+  "stringKey": "cat_name_messaging",
+  "platform": "android",
+  "lastUpdated": "2026-12-17T08:24:20Z",
+  "totalCount": 28,
+  "repositories": [
+    {
+      "id": 2990192,
+      "name": "Signal-Android",
+      "fullName": "signalapp/Signal-Android",
+      "owner": {
+        "login": "signalapp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/702459?v=4"
+      },
+      "description": "A private messenger for Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/signalapp/Signal-Android",
+      "stargazersCount": 29809,
+      "forksCount": 6980,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/signalapp/Signal-Android/releases{/id}",
+      "updatedAt": "2026-12-17T03:53:34Z",
+      "createdAt": "2011-12-15T20:01:12Z",
+      "pushedAt": "2026-12-16T21:45:22Z",
+      "downloadCount": 1326819,
+      "openIssuesCount": 485,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v8.39.5",
+          "publishedAt": "2026-12-16T22:09:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v8.39.5",
+        "fileName": "Signal-Android-github-prod-universal-release-8.39.5.apk",
+        "apkUrl": "https://github.com/signalapp/Signal-Android/releases/download/v8.39.5/Signal-Android-github-prod-universal-release-8.39.5.apk",
+        "size": 118624991,
+        "publishedAt": "2026-12-16T22:09:04Z"
+      },
+      "latestReleaseDate": "2026-12-16T22:09:04Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 128.79,
+      "categories": [
+        "messaging",
+        "trending"
+      ]
+    },
+    {
+      "id": 337594329,
+      "name": "SmsForwarder",
+      "fullName": "pppscn/SmsForwarder",
+      "owner": {
+        "login": "pppscn",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5105854?v=4"
+      },
+      "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/pppscn/SmsForwarder",
+      "stargazersCount": 29645,
+      "forksCount": 3616,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "api",
+        "app",
+        "bark",
+        "call",
+        "chatgpt",
+        "dingding",
+        "forward",
+        "mqtt",
+        "pushdear",
+        "pushplus",
+        "serverchan",
+        "sms",
+        "smtp",
+        "telegram",
+        "webhook",
+        "wechatapp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/pppscn/SmsForwarder/releases{/id}",
+      "updatedAt": "2026-12-17T07:56:58Z",
+      "createdAt": "2021-02-10T02:23:07Z",
+      "pushedAt": "2026-12-17T01:18:08Z",
+      "downloadCount": 317529,
+      "openIssuesCount": 30,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.5.0",
+          "publishedAt": "2026-02-14T01:03:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.5.0",
+        "fileName": "SmsF_3.5.0.260224_100055_universal_release.apk",
+        "apkUrl": "https://github.com/pppscn/SmsForwarder/releases/download/v3.5.0/SmsF_3.5.0.260224_100055_universal_release.apk",
+        "size": 19431539,
+        "publishedAt": "2026-02-14T01:03:00Z"
+      },
+      "latestReleaseDate": "2026-02-14T01:03:00Z",
+      "releaseRecency": 306,
+      "releaseRecencyText": "Released 306 days ago",
+      "trendingScore": 309.57,
+      "categories": [
+        "ai-chat",
+        "email",
+        "messaging",
+        "phone-sms",
+        "remote-controller",
+        "trending"
+      ]
+    },
+    {
+      "id": 73614722,
+      "name": "GSYVideoPlayer",
+      "fullName": "CarGuo/GSYVideoPlayer",
+      "owner": {
+        "login": "CarGuo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/10770362?v=4"
+      },
+      "description": "Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, and GIF screenshots, pre-roll and mid-roll ads, multiple simultaneous playback, basic seeking/dragging, volume and brightness adjustment, play-while-cache support",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/CarGuo/GSYVideoPlayer",
+      "stargazersCount": 21531,
+      "forksCount": 4310,
+      "language": "Java",
+      "topics": [
+        "16k",
+        "android",
+        "exoplayer",
+        "ffmpeg",
+        "gsy",
+        "ijkplayer",
+        "player",
+        "ssl",
+        "video",
+        "videocache"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CarGuo/GSYVideoPlayer/releases{/id}",
+      "updatedAt": "2026-12-16T22:04:59Z",
+      "createdAt": "2016-11-13T12:34:31Z",
+      "pushedAt": "2026-12-16T09:44:14Z",
+      "downloadCount": 75351,
+      "openIssuesCount": 17,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v15.0.0",
+          "publishedAt": "2026-12-16T06:46:52Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v15.0.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/CarGuo/GSYVideoPlayer/releases/download/v15.0.0/app-release.apk",
+        "size": 93447518,
+        "publishedAt": "2026-12-16T06:46:52Z"
+      },
+      "latestReleaseDate": "2026-12-16T06:46:52Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 144.86,
+      "categories": [
+        "local-media-player",
+        "messaging",
+        "multimedia",
+        "video-players",
+        "trending"
+      ]
+    },
+    {
+      "id": 948839453,
+      "name": "Operit",
+      "fullName": "AAswordman/Operit",
+      "owner": {
+        "login": "AAswordman",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/66207760?v=4"
+      },
+      "description": "The most powerful AI agent and AI chat software on Android/Operit是一款Android上能力最为强大、发展最久的AI Agent",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AAswordman/Operit",
+      "stargazersCount": 10241,
+      "forksCount": 914,
+      "language": "Kotlin",
+      "topics": [
+        "agent",
+        "ai",
+        "android",
+        "compose",
+        "kotlin",
+        "llama",
+        "llm",
+        "mnn",
+        "terminal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AAswordman/Operit/releases{/id}",
+      "updatedAt": "2026-12-17T07:59:15Z",
+      "createdAt": "2025-03-15T04:24:12Z",
+      "pushedAt": "2026-12-10T10:34:33Z",
+      "downloadCount": 2759414,
+      "openIssuesCount": 223,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.12.2",
+          "publishedAt": "2026-09-18T04:20:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.12.2",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/AAswordman/Operit/releases/download/v1.12.2/app-release.apk",
+        "size": 404265417,
+        "publishedAt": "2026-09-18T04:20:29Z"
+      },
+      "latestReleaseDate": "2026-09-18T04:20:29Z",
+      "releaseRecency": 90,
+      "releaseRecencyText": "Released 90 days ago",
+      "trendingScore": 357.03,
+      "categories": [
+        "ai-chat",
+        "development",
+        "messaging",
+        "trending"
+      ]
+    },
+    {
+      "id": 1379574728,
+      "name": "jev-chat-jarvis",
+      "fullName": "jev-chat/jev-chat-jarvis",
+      "owner": {
+        "login": "jev-chat",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/332283779?v=4"
+      },
+      "description": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android · Windows · macOS · iOS | 聊天辅助决策工具：先看懂对方再回复，发不发由你。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jev-chat/jev-chat-jarvis",
+      "stargazersCount": 8673,
+      "forksCount": 1362,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility-service",
+        "ai-assistant",
+        "android",
+        "chat-assistant",
+        "chat-copilot",
+        "llm",
+        "ocr",
+        "qq",
+        "whatsapp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jev-chat/jev-chat-jarvis/releases{/id}",
+      "updatedAt": "2026-12-17T03:44:13Z",
+      "createdAt": "2026-09-21T11:12:53Z",
+      "pushedAt": "2026-11-05T17:34:41Z",
+      "downloadCount": 5566,
+      "openIssuesCount": 34,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7",
+          "publishedAt": "2026-10-05T16:12:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7",
+        "fileName": "jev-assistant-v1.7-release.apk",
+        "apkUrl": "https://github.com/jev-chat/jev-chat-jarvis/releases/download/v1.7/jev-assistant-v1.7-release.apk",
+        "size": 25830985,
+        "publishedAt": "2026-10-05T16:12:03Z"
+      },
+      "latestReleaseDate": "2026-10-05T16:12:03Z",
+      "releaseRecency": 72,
+      "releaseRecencyText": "Released 72 days ago",
+      "trendingScore": 2048.98,
+      "categories": [
+        "ai-chat",
+        "messaging",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 1016267036,
+      "name": "bitchat-android",
+      "fullName": "permissionlesstech/bitchat-android",
+      "owner": {
+        "login": "permissionlesstech",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/220183803?v=4"
+      },
+      "description": "decentralized mesh chat",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/permissionlesstech/bitchat-android",
+      "stargazersCount": 8061,
+      "forksCount": 1993,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/permissionlesstech/bitchat-android/releases{/id}",
+      "updatedAt": "2026-12-17T03:07:48Z",
+      "createdAt": "2025-07-08T18:36:23Z",
+      "pushedAt": "2026-12-15T10:17:44Z",
+      "downloadCount": 371151,
+      "openIssuesCount": 452,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.0",
+          "publishedAt": "2026-10-28T00:15:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.0",
+        "fileName": "bitchat-android-universal.apk",
+        "apkUrl": "https://github.com/permissionlesstech/bitchat-android/releases/download/v2.2.0/bitchat-android-universal.apk",
+        "size": 52013804,
+        "publishedAt": "2026-10-28T00:15:57Z"
+      },
+      "latestReleaseDate": "2026-10-28T00:15:57Z",
+      "releaseRecency": 50,
+      "releaseRecencyText": "Released 50 days ago",
+      "trendingScore": 322.5,
+      "categories": [
+        "messaging",
+        "trending"
+      ]
+    },
+    {
+      "id": 397334149,
+      "name": "Telegram-X",
+      "fullName": "TGX-Android/Telegram-X",
+      "owner": {
+        "login": "TGX-Android",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/77549562?v=4"
+      },
+      "description": "The main repository of Telegram X — official alternative Telegram client for Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TGX-Android/Telegram-X",
+      "stargazersCount": 6350,
+      "forksCount": 1265,
+      "language": "Java",
+      "topics": [
+        "android",
+        "telegram",
+        "telegram-x"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TGX-Android/Telegram-X/releases{/id}",
+      "updatedAt": "2026-12-17T01:34:48Z",
+      "createdAt": "2021-08-17T17:09:25Z",
+      "pushedAt": "2026-12-08T13:57:52Z",
+      "downloadCount": 453030,
+      "openIssuesCount": 223,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.29.1.1817",
+          "publishedAt": "2026-10-11T12:53:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.29.1.1817",
+        "fileName": "Telegram-X-0.29.1.1817-legacy.apk",
+        "apkUrl": "https://github.com/TGX-Android/Telegram-X/releases/download/v0.29.1.1817/Telegram-X-0.29.1.1817-legacy.apk",
+        "size": 30033919,
+        "publishedAt": "2026-10-11T12:53:43Z"
+      },
+      "latestReleaseDate": "2026-10-11T12:53:43Z",
+      "releaseRecency": 66,
+      "releaseRecencyText": "Released 66 days ago",
+      "trendingScore": 97.23,
+      "categories": [
+        "messaging",
+        "trending"
+      ]
+    },
+    {
+      "id": 1046807713,
+      "name": "kelivo",
+      "fullName": "Chevey339/kelivo",
+      "owner": {
+        "login": "Chevey339",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/49580479?v=4"
+      },
+      "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Chevey339/kelivo",
+      "stargazersCount": 5038,
+      "forksCount": 584,
+      "language": "Dart",
+      "topics": [
+        "ai",
+        "android",
+        "chatbot",
+        "chatbox",
+        "flutter",
+        "flutter-apps",
+        "harmony",
+        "harmonyos",
+        "ios",
+        "llm",
+        "openharmony"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Chevey339/kelivo/releases{/id}",
+      "updatedAt": "2026-12-17T07:46:11Z",
+      "createdAt": "2025-08-29T08:57:55Z",
+      "pushedAt": "2026-12-15T08:51:42Z",
+      "downloadCount": 202954,
+      "openIssuesCount": 733,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.10",
+          "publishedAt": "2026-12-14T04:08:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.10",
+        "fileName": "Kelivo_android_1.3.10+95_arm64-v8a.apk",
+        "apkUrl": "https://github.com/Chevey339/kelivo/releases/download/v1.3.10/Kelivo_android_1.3.10%2B95_arm64-v8a.apk",
+        "size": 49870706,
+        "publishedAt": "2026-12-14T04:08:41Z"
+      },
+      "latestReleaseDate": "2026-12-14T04:08:41Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "popularityScore": 6206,
+      "categories": [
+        "ai-chat",
+        "messaging"
+      ]
+    },
+    {
+      "id": 342909700,
+      "name": "Aliucord",
+      "fullName": "Aliucord/Aliucord",
+      "owner": {
+        "login": "Aliucord",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/78881422?v=4"
+      },
+      "description": "A mod for the Discord Android App",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Aliucord/Aliucord",
+      "stargazersCount": 4957,
+      "forksCount": 236,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "discord",
+        "java",
+        "kotlin"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Aliucord/Aliucord/releases{/id}",
+      "updatedAt": "2026-12-17T00:03:02Z",
+      "createdAt": "2021-02-27T16:59:06Z",
+      "pushedAt": "2026-12-15T19:44:55Z",
+      "downloadCount": 1328314,
+      "openIssuesCount": 105,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.2.0",
+          "publishedAt": "2024-08-16T18:17:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.2.0",
+        "fileName": "Installer-release.apk",
+        "apkUrl": "https://github.com/Aliucord/Aliucord/releases/download/1.2.0/Installer-release.apk",
+        "size": 27211322,
+        "publishedAt": "2024-08-16T18:17:35Z"
+      },
+      "latestReleaseDate": "2024-08-16T18:17:35Z",
+      "releaseRecency": 852,
+      "releaseRecencyText": "Released 852 days ago",
+      "trendingScore": 86.81,
+      "categories": [
+        "messaging",
+        "trending"
+      ]
+    },
+    {
+      "id": 689552706,
+      "name": "Nekogram",
+      "fullName": "Nekogram/Nekogram",
+      "owner": {
+        "login": "Nekogram",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/72212132?v=4"
+      },
+      "description": "Open-source third-party Telegram client with not many but useful modifications.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Nekogram/Nekogram",
+      "stargazersCount": 4133,
+      "forksCount": 352,
+      "language": "Java",
+      "topics": [
+        "nekogram",
+        "telegram"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Nekogram/Nekogram/releases{/id}",
+      "updatedAt": "2026-12-17T07:04:19Z",
+      "createdAt": "2023-09-10T07:07:51Z",
+      "pushedAt": "2026-12-12T07:24:29Z",
+      "downloadCount": 563790,
+      "openIssuesCount": 35,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v13.4.6",
+          "publishedAt": "2026-12-09T02:32:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v13.4.6",
+        "fileName": "Nekogram-13.4.6-7421-universal.apk",
+        "apkUrl": "https://github.com/Nekogram/Nekogram/releases/download/v13.4.6/Nekogram-13.4.6-7421-universal.apk",
+        "size": 102297567,
+        "publishedAt": "2026-12-09T02:32:41Z"
+      },
+      "latestReleaseDate": "2026-12-09T02:32:41Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 85.23,
+      "categories": [
+        "messaging",
+        "trending"
+      ]
+    },
+    {
+      "id": 230609507,
+      "name": "mollyim-android",
+      "fullName": "mollyim/mollyim-android",
+      "owner": {
+        "login": "mollyim",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/58849401?v=4"
+      },
+      "description": "Enhanced and security-focused fork of Signal.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mollyim/mollyim-android",
+      "stargazersCount": 3902,
+      "forksCount": 235,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/mollyim/mollyim-android/releases{/id}",
+      "updatedAt": "2026-12-17T03:52:05Z",
+      "createdAt": "2019-12-28T12:50:31Z",
+      "pushedAt": "2026-12-16T22:10:31Z",
+      "downloadCount": 479428,
+      "openIssuesCount": 369,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v8.37.3-2",
+          "publishedAt": "2026-12-04T12:13:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v8.37.3-2",
+        "fileName": "Molly-v8.37.3-2.apk",
+        "apkUrl": "https://github.com/mollyim/mollyim-android/releases/download/v8.37.3-2/Molly-v8.37.3-2.apk",
+        "size": 96694278,
+        "publishedAt": "2026-12-04T12:13:41Z"
+      },
+      "latestReleaseDate": "2026-12-04T12:13:41Z",
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "trendingScore": 46.66,
+      "categories": [
+        "messaging",
+        "security",
+        "trending"
+      ]
+    },
+    {
+      "id": 576254831,
+      "name": "chatgpt-android",
+      "fullName": "skydoves/chatgpt-android",
+      "owner": {
+        "login": "skydoves",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/24237865?v=4"
+      },
+      "description": "📲 ChatGPT Android demonstrates a Chatbot application using OpenAI's chat API on Android with Stream Chat SDK for Compose.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/skydoves/chatgpt-android",
+      "stargazersCount": 3872,
+      "forksCount": 444,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "chat",
+        "chat-gpt",
+        "chatbot",
+        "chatbots",
+        "chatgpt",
+        "chatgpt-android",
+        "compose",
+        "jetpack",
+        "jetpackcompose",
+        "kotlin",
+        "openai-chatgpt",
+        "skydoves"
+      ],
+      "releasesUrl": "https://api.github.com/repos/skydoves/chatgpt-android/releases{/id}",
+      "updatedAt": "2026-12-16T04:35:08Z",
+      "createdAt": "2022-12-09T11:34:39Z",
+      "pushedAt": "2026-01-03T01:54:02Z",
+      "downloadCount": 92995,
+      "openIssuesCount": 26,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.0.11",
+          "publishedAt": "2023-08-23T06:21:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.0.11",
+        "fileName": "chatgpt-android.apk",
+        "apkUrl": "https://github.com/skydoves/chatgpt-android/releases/download/1.0.11/chatgpt-android.apk",
+        "size": 8401602,
+        "publishedAt": "2023-08-23T06:21:57Z"
+      },
+      "latestReleaseDate": "2023-08-23T06:21:57Z",
+      "releaseRecency": 1212,
+      "releaseRecencyText": "Released 1212 days ago",
+      "trendingScore": 90.75,
+      "categories": [
+        "ai-chat",
+        "development",
+        "messaging",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 56722299,
+      "name": "mpv-android",
+      "fullName": "mpv-android/mpv-android",
+      "owner": {
+        "login": "mpv-android",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/18583292?v=4"
+      },
+      "description": "Video player for Android based on libmpv ↦ #mpv-android @ irc.libera.chat",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/mpv-android/mpv-android",
+      "stargazersCount": 3783,
+      "forksCount": 587,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "audio",
+        "mpv",
+        "multimedia",
+        "video",
+        "video-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mpv-android/mpv-android/releases{/id}",
+      "updatedAt": "2026-12-16T23:49:12Z",
+      "createdAt": "2016-04-20T21:29:44Z",
+      "pushedAt": "2026-12-06T21:53:14Z",
+      "downloadCount": 396286,
+      "openIssuesCount": 170,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2026-09-17",
+          "publishedAt": "2026-09-17T15:33:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2026-09-17",
+        "fileName": "app-allstorage-universal-release.apk",
+        "apkUrl": "https://github.com/mpv-android/mpv-android/releases/download/2026-09-17/app-allstorage-universal-release.apk",
+        "size": 135938493,
+        "publishedAt": "2026-09-17T15:33:45Z"
+      },
+      "latestReleaseDate": "2026-09-17T15:33:45Z",
+      "releaseRecency": 90,
+      "releaseRecencyText": "Released 90 days ago",
+      "trendingScore": 39.44,
+      "categories": [
+        "local-media-player",
+        "messaging",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "trending"
+      ]
+    },
+    {
+      "id": 151282063,
+      "name": "element-android",
+      "fullName": "element-hq/element-android",
+      "owner": {
+        "login": "element-hq",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/13446337?v=4"
+      },
+      "description": "A Matrix collaboration client for Android.",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/element-hq/element-android",
+      "stargazersCount": 3740,
+      "forksCount": 926,
+      "language": "Kotlin",
+      "topics": [
+        "element-android",
+        "hacktoberfest",
+        "matrix"
+      ],
+      "releasesUrl": "https://api.github.com/repos/element-hq/element-android/releases{/id}",
+      "updatedAt": "2026-12-16T22:07:55Z",
+      "createdAt": "2018-10-02T15:56:15Z",
+      "pushedAt": "2026-12-02T16:20:14Z",
+      "downloadCount": 549125,
+      "openIssuesCount": 2212,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.66",
+          "publishedAt": "2026-09-25T12:39:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6.66",
+        "fileName": "vector-gplay-arm64-v8a-release-signed.apk",
+        "apkUrl": "https://github.com/element-hq/element-android/releases/download/v1.6.66/vector-gplay-arm64-v8a-release-signed.apk",
+        "size": 73983375,
+        "publishedAt": "2026-09-25T12:39:09Z"
+      },
+      "latestReleaseDate": "2026-09-25T12:39:09Z",
+      "releaseRecency": 82,
+      "releaseRecencyText": "Released 82 days ago",
+      "trendingScore": 44.96,
+      "categories": [
+        "messaging",
+        "trending"
+      ]
+    },
+    {
+      "id": 546522002,
+      "name": "element-x-android",
+      "fullName": "element-hq/element-x-android",
+      "owner": {
+        "login": "element-hq",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/13446337?v=4"
+      },
+      "description": "Android Matrix messenger application using the Matrix Rust Sdk and Jetpack Compose",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/element-hq/element-x-android",
+      "stargazersCount": 2564,
+      "forksCount": 759,
+      "language": "Kotlin",
+      "topics": [
+        "hacktoberfest",
+        "matrix"
+      ],
+      "releasesUrl": "https://api.github.com/repos/element-hq/element-x-android/releases{/id}",
+      "updatedAt": "2026-12-17T01:42:48Z",
+      "createdAt": "2022-10-06T07:59:24Z",
+      "pushedAt": "2026-12-17T07:58:02Z",
+      "downloadCount": 431109,
+      "openIssuesCount": 655,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v26.12.0",
+          "publishedAt": "2026-12-03T20:31:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v26.12.0",
+        "fileName": "app-fdroid-arm64-v8a-release-signed.apk",
+        "apkUrl": "https://github.com/element-hq/element-x-android/releases/download/v26.12.0/app-fdroid-arm64-v8a-release-signed.apk",
+        "size": 126028443,
+        "publishedAt": "2026-12-03T20:31:55Z"
+      },
+      "latestReleaseDate": "2026-12-03T20:31:55Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 53.45,
+      "categories": [
+        "development",
+        "messaging",
+        "trending"
+      ]
+    },
+    {
+      "id": 96250678,
+      "name": "pano-scrobbler",
+      "fullName": "kawaiiDango/pano-scrobbler",
+      "owner": {
+        "login": "kawaiiDango",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1066519?v=4"
+      },
+      "description": "Feature rich scrobbler for Windows, Linux & Android. Supports Last.fm, ListenBrainz, Libre.fm, Teal.fm & Pleroma. With regex edits, charts & Discord Rich Presence.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kawaiiDango/pano-scrobbler",
+      "stargazersCount": 2429,
+      "forksCount": 87,
+      "language": "Kotlin",
+      "topics": [
+        "discord-rich-presence",
+        "lastfm",
+        "librefm",
+        "listenbrainz",
+        "music",
+        "scrobbler"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kawaiiDango/pano-scrobbler/releases{/id}",
+      "updatedAt": "2026-12-16T18:26:51Z",
+      "createdAt": "2017-07-04T20:21:51Z",
+      "pushedAt": "2026-12-15T23:02:37Z",
+      "downloadCount": 271978,
+      "openIssuesCount": 68,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "448",
+          "publishedAt": "2026-12-02T15:04:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "448",
+        "fileName": "pano-scrobbler-android-universal.apk",
+        "apkUrl": "https://github.com/kawaiiDango/pano-scrobbler/releases/download/448/pano-scrobbler-android-universal.apk",
+        "size": 9379501,
+        "publishedAt": "2026-12-02T15:04:46Z"
+      },
+      "latestReleaseDate": "2026-12-02T15:04:46Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 34.07,
+      "categories": [
+        "development",
+        "messaging",
+        "music-audio",
+        "trending"
+      ]
+    },
+    {
+      "id": 794342072,
+      "name": "WaEnhancer",
+      "fullName": "Waenhancer-Dev/WaEnhancer",
+      "owner": {
+        "login": "Waenhancer-Dev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/361554264?v=4"
+      },
+      "description": "WhatsApp tools for Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Waenhancer-Dev/WaEnhancer",
+      "stargazersCount": 1981,
+      "forksCount": 289,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "lsposed",
+        "module-xposed",
+        "whatsapp",
+        "xposed-module"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Waenhancer-Dev/WaEnhancer/releases{/id}",
+      "updatedAt": "2026-12-17T02:39:33Z",
+      "createdAt": "2024-04-30T23:56:59Z",
+      "pushedAt": "2026-12-14T09:40:14Z",
+      "downloadCount": 1141594,
+      "openIssuesCount": 153,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.7.0-88f9e7dc",
+          "publishedAt": "2026-12-10T01:20:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.7.0-88f9e7dc",
+        "fileName": "WaEnhancer-1.7.0.88F9E7DC.apk",
+        "apkUrl": "https://github.com/Waenhancer-Dev/WaEnhancer/releases/download/1.7.0-88f9e7dc/WaEnhancer-1.7.0.88F9E7DC.apk",
+        "size": 8705651,
+        "publishedAt": "2026-12-10T01:20:07Z"
+      },
+      "latestReleaseDate": "2026-12-10T01:20:07Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 73.27,
+      "categories": [
+        "app-manager",
+        "messaging",
+        "system",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 151525919,
+      "name": "telegram-sms",
+      "fullName": "telegram-sms/telegram-sms",
+      "owner": {
+        "login": "telegram-sms",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50076056?v=4"
+      },
+      "description": "An SMS-forwarding Robot Running on Your Android Device.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/telegram-sms/telegram-sms",
+      "stargazersCount": 1974,
+      "forksCount": 209,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "phone",
+        "sms",
+        "telegram",
+        "telegram-bot"
+      ],
+      "releasesUrl": "https://api.github.com/repos/telegram-sms/telegram-sms/releases{/id}",
+      "updatedAt": "2026-12-14T03:45:27Z",
+      "createdAt": "2018-10-04T06:05:28Z",
+      "pushedAt": "2026-08-26T06:17:39Z",
+      "downloadCount": 12693,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "master-44d30487-202101171529",
+          "publishedAt": "2021-01-17T15:30:05Z"
+        }
+      },
+      "androidApk": {
+        "tag": "master-44d30487-202101171529",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/telegram-sms/telegram-sms/releases/download/master-44d30487-202101171529/app-release.apk",
+        "size": 7958276,
+        "publishedAt": "2021-01-17T15:30:05Z"
+      },
+      "latestReleaseDate": "2021-01-17T15:30:05Z",
+      "releaseRecency": 2159,
+      "releaseRecencyText": "Released 2159 days ago",
+      "trendingScore": 45.18,
+      "categories": [
+        "messaging",
+        "phone-sms",
+        "workout",
+        "trending"
+      ]
+    },
+    {
+      "id": 877708884,
+      "name": "session-android",
+      "fullName": "session-foundation/session-android",
+      "owner": {
+        "login": "session-foundation",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/180616503?v=4"
+      },
+      "description": "Session Android - A Decentralized, Onion Routed, Private Messenger",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/session-foundation/session-android",
+      "stargazersCount": 981,
+      "forksCount": 129,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/session-foundation/session-android/releases{/id}",
+      "updatedAt": "2026-12-17T06:41:23Z",
+      "createdAt": "2024-10-24T05:34:28Z",
+      "pushedAt": "2026-12-17T06:06:07Z",
+      "downloadCount": 512111,
+      "openIssuesCount": 224,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.33.11",
+          "publishedAt": "2026-12-14T21:45:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.33.11",
+        "fileName": "session-1.33.11-universal-huawei-release.apk",
+        "apkUrl": "https://github.com/session-foundation/session-android/releases/download/1.33.11/session-1.33.11-universal-huawei-release.apk",
+        "size": 126398365,
+        "publishedAt": "2026-12-14T21:45:24Z"
+      },
+      "latestReleaseDate": "2026-12-14T21:45:24Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "categories": [
+        "messaging"
+      ]
+    },
+    {
+      "id": 1313293961,
+      "name": "Mirrly-TG-Proxy",
+      "fullName": "joycecurcirt539-dot/Mirrly-TG-Proxy",
+      "owner": {
+        "login": "joycecurcirt539-dot",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/261274831?v=4"
+      },
+      "description": "Нативный высокопроизводительный MTProto & Cloudflare WebSocket прокси-сервер для локального проксирования трафика Telegram через CloudFlare",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/joycecurcirt539-dot/Mirrly-TG-Proxy",
+      "stargazersCount": 473,
+      "forksCount": 12,
+      "language": "Kotlin",
+      "topics": [
+        "amneziawg",
+        "android",
+        "anti-censorship",
+        "bypass-censorship",
+        "cloudflare",
+        "cloudflare-workers",
+        "dpi-bypass",
+        "foss",
+        "kotlin",
+        "masque",
+        "mtproto",
+        "proxy",
+        "rust",
+        "socks5",
+        "telegram",
+        "telegram-proxy",
+        "warp",
+        "websocket",
+        "wireguard"
+      ],
+      "releasesUrl": "https://api.github.com/repos/joycecurcirt539-dot/Mirrly-TG-Proxy/releases{/id}",
+      "updatedAt": "2026-12-17T07:30:10Z",
+      "createdAt": "2026-07-27T01:14:34Z",
+      "pushedAt": "2026-12-17T04:17:37Z",
+      "downloadCount": 76346,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.4",
+          "publishedAt": "2026-12-10T14:10:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.4",
+        "fileName": "MTGP-2.1.4+34-universal.apk",
+        "apkUrl": "https://github.com/joycecurcirt539-dot/Mirrly-TG-Proxy/releases/download/v2.1.4/MTGP-2.1.4%2B34-universal.apk",
+        "size": 68247912,
+        "publishedAt": "2026-12-10T14:10:50Z"
+      },
+      "latestReleaseDate": "2026-12-10T14:10:50Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "categories": [
+        "messaging",
+        "vpn"
+      ]
+    },
+    {
+      "id": 1326314334,
+      "name": "TMPlayer",
+      "fullName": "dracu-lah/TMPlayer",
+      "owner": {
+        "login": "dracu-lah",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/110589548?v=4"
+      },
+      "description": "TMPlayer is a free, open source, unofficial Telegram media player that plays the videos in your own Telegram chats on Android TV, Fire TV, Android phones, Windows, macOS and Linux, while they are still downloading.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dracu-lah/TMPlayer",
+      "stargazersCount": 296,
+      "forksCount": 46,
+      "language": "Kotlin",
+      "topics": [
+        "android-tv",
+        "compose-multiplatform",
+        "exoplayer",
+        "fire-tv",
+        "google-tv",
+        "gpl3",
+        "jetpack-compose",
+        "kotlin",
+        "linux",
+        "media-player",
+        "media3",
+        "mpv",
+        "open-source",
+        "streaming",
+        "tdlib",
+        "telegram",
+        "telegram-client",
+        "telegram-video-player",
+        "video-player",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dracu-lah/TMPlayer/releases{/id}",
+      "updatedAt": "2026-12-16T07:04:15Z",
+      "createdAt": "2026-08-07T06:53:04Z",
+      "pushedAt": "2026-12-17T03:18:50Z",
+      "downloadCount": 27909,
+      "openIssuesCount": 14,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.29.4",
+          "publishedAt": "2026-12-17T03:18:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.29.4",
+        "fileName": "TMPlayer-1.29.4-universal.apk",
+        "apkUrl": "https://github.com/dracu-lah/TMPlayer/releases/download/v1.29.4/TMPlayer-1.29.4-universal.apk",
+        "size": 38763449,
+        "publishedAt": "2026-12-17T03:18:32Z"
+      },
+      "latestReleaseDate": "2026-12-17T03:18:32Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "categories": [
+        "local-media-player",
+        "messaging",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app"
+      ]
+    },
+    {
+      "id": 982221847,
+      "name": "AetherLink",
+      "fullName": "1600822305/AetherLink",
+      "owner": {
+        "login": "1600822305",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/161661698?v=4"
+      },
+      "description": "AetherLink is a cross-platform AI assistant application that supports multiple mainstream AI models (OpenAI, Google Gemini, Anthropic Claude, Grok, etc.). Built with React, TypeScript, and Capacitor, it delivers a seamless conversational experience. Key features include customizable model configurations, multi-topic chat management, AI reasoning vi",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/1600822305/AetherLink",
+      "stargazersCount": 290,
+      "forksCount": 36,
+      "language": "TypeScript",
+      "topics": [
+        "android-app",
+        "capacitor",
+        "chatbot",
+        "ios-app",
+        "llm",
+        "mcp-client",
+        "openai",
+        "tauri"
+      ],
+      "releasesUrl": "https://api.github.com/repos/1600822305/AetherLink/releases{/id}",
+      "updatedAt": "2026-12-17T04:37:31Z",
+      "createdAt": "2025-05-12T14:52:39Z",
+      "pushedAt": "2026-07-01T08:13:59Z",
+      "downloadCount": 3740,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.6.3",
+          "publishedAt": "2026-03-01T16:44:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.6.3",
+        "fileName": "Aetherlink-android-v0.6.3.apk",
+        "apkUrl": "https://github.com/1600822305/AetherLink/releases/download/v0.6.3/Aetherlink-android-v0.6.3.apk",
+        "size": 26426779,
+        "publishedAt": "2026-03-01T16:44:25Z"
+      },
+      "latestReleaseDate": "2026-03-01T16:44:25Z",
+      "releaseRecency": 290,
+      "releaseRecencyText": "Released 290 days ago",
+      "trendingScore": 19.95,
+      "categories": [
+        "ai-chat",
+        "messaging",
+        "trending"
+      ]
+    },
+    {
+      "id": 1457758888,
+      "name": "Wupp",
+      "fullName": "hanzalaramz/Wupp",
+      "owner": {
+        "login": "hanzalaramz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/290024815?v=4"
+      },
+      "description": "A Client based on whatsapp-rust ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/hanzalaramz/Wupp",
+      "stargazersCount": 280,
+      "forksCount": 20,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/hanzalaramz/Wupp/releases{/id}",
+      "updatedAt": "2026-12-16T22:18:11Z",
+      "createdAt": "2026-11-14T13:03:06Z",
+      "pushedAt": "2026-12-17T07:08:36Z",
+      "downloadCount": 20497,
+      "openIssuesCount": 81,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.3",
+          "publishedAt": "2026-12-09T20:02:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.3",
+        "fileName": "Wupp-1.1.3-universal.apk",
+        "apkUrl": "https://github.com/hanzalaramz/Wupp/releases/download/v1.1.3/Wupp-1.1.3-universal.apk",
+        "size": 32272577,
+        "publishedAt": "2026-12-09T20:02:39Z"
+      },
+      "latestReleaseDate": "2026-12-09T20:02:39Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "categories": [
+        "messaging"
+      ]
+    },
+    {
+      "id": 1063703913,
+      "name": "Mages",
+      "fullName": "mlm-games/Mages",
+      "owner": {
+        "login": "mlm-games",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/125530737?v=4"
+      },
+      "description": "Multiplatform Matrix chat client",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mlm-games/Mages",
+      "stargazersCount": 191,
+      "forksCount": 18,
+      "language": "Kotlin",
+      "topics": [
+        "chat-application",
+        "chatting-app",
+        "compose-multiplatform",
+        "decentralized-applications",
+        "jni",
+        "kotlin-multiplatform",
+        "matrix",
+        "rust"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mlm-games/Mages/releases{/id}",
+      "updatedAt": "2026-12-14T17:39:35Z",
+      "createdAt": "2025-09-25T02:18:40Z",
+      "pushedAt": "2026-12-17T06:44:57Z",
+      "downloadCount": 20514,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "5.5.8",
+          "publishedAt": "2026-12-17T06:23:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "5.5.8",
+        "fileName": "mages-5.5.8-universal.apk",
+        "apkUrl": "https://github.com/mlm-games/Mages/releases/download/5.5.8/mages-5.5.8-universal.apk",
+        "size": 485142654,
+        "publishedAt": "2026-12-17T06:23:17Z"
+      },
+      "latestReleaseDate": "2026-12-17T06:23:17Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "categories": [
+        "messaging"
+      ]
+    },
+    {
+      "id": 838072610,
+      "name": "RaccoonForFriendica",
+      "fullName": "LiveFastEatTrashRaccoon/RaccoonForFriendica",
+      "owner": {
+        "login": "LiveFastEatTrashRaccoon",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/177485257?v=4"
+      },
+      "description": "A Kotlin Multiplatform client for Mastodon and Friendica",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica",
+      "stargazersCount": 102,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "compose-multiplatform",
+        "compose-ui",
+        "coroutines",
+        "fediverse-client",
+        "friendica",
+        "jetbrains-compose",
+        "kotlin",
+        "kotlin-multiplatform",
+        "mastodon",
+        "mastodon-app",
+        "mastodon-client",
+        "mvi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/LiveFastEatTrashRaccoon/RaccoonForFriendica/releases{/id}",
+      "updatedAt": "2026-12-13T17:48:07Z",
+      "createdAt": "2024-08-04T21:23:55Z",
+      "pushedAt": "2026-12-16T22:03:23Z",
+      "downloadCount": 5354,
+      "openIssuesCount": 32,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.2.3",
+          "publishedAt": "2026-12-16T22:20:15Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.2.3",
+        "fileName": "RaccoonForFriendica-universal-release.apk",
+        "apkUrl": "https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica/releases/download/1.2.3/RaccoonForFriendica-universal-release.apk",
+        "size": 21450313,
+        "publishedAt": "2026-12-16T22:20:15Z"
+      },
+      "latestReleaseDate": "2026-12-16T22:20:15Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "categories": [
+        "messaging",
+        "social-network"
+      ]
+    },
+    {
+      "id": 1440578979,
+      "name": "bako",
+      "fullName": "Tiggy-Chan/bako",
+      "owner": {
+        "login": "Tiggy-Chan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/79960316?v=4"
+      },
+      "description": "Agent-First, 8-modality on-device AI workbench for Android — one local Agent orchestrating Chat, Decision, Image, Music, Video, TTS, ASR & OCR offline with Hexagon NPU, MCP & Bako-chan.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Tiggy-Chan/bako",
+      "stargazersCount": 80,
+      "forksCount": 13,
+      "language": "Kotlin",
+      "topics": [
+        "agent-first",
+        "ai-agent",
+        "android",
+        "hexagon-npu",
+        "llama-cpp",
+        "local-ai",
+        "mcp",
+        "multimodal",
+        "offline-ai",
+        "on-device-ai"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Tiggy-Chan/bako/releases{/id}",
+      "updatedAt": "2026-12-16T18:53:57Z",
+      "createdAt": "2026-10-31T06:32:01Z",
+      "pushedAt": "2026-12-17T02:22:35Z",
+      "downloadCount": 3844,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.9",
+          "publishedAt": "2026-12-16T18:44:52Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.9",
+        "fileName": "bako-v0.2.9-arm64-v8a.apk",
+        "apkUrl": "https://github.com/Tiggy-Chan/bako/releases/download/v0.2.9/bako-v0.2.9-arm64-v8a.apk",
+        "size": 77784823,
+        "publishedAt": "2026-12-16T18:44:52Z"
+      },
+      "latestReleaseDate": "2026-12-16T18:44:52Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "categories": [
+        "ai-chat",
+        "messaging",
+        "music-audio",
+        "video-players",
+        "tools"
+      ]
+    },
+    {
+      "id": 1423598924,
+      "name": "pingogram-android",
+      "fullName": "kyra-labs/pingogram-android",
+      "owner": {
+        "login": "kyra-labs",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/301483299?v=4"
+      },
+      "description": "Pingogram: a fast, private client for your Telegram account in Material 3 Expressive design. Kotlin, Jetpack Compose and TDLib. No ads, no analytics. Unofficial, not affiliated with Telegram. GPL-3.0.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kyra-labs/pingogram-android",
+      "stargazersCount": 62,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-application",
+        "fdroid",
+        "foss",
+        "gplv3",
+        "jetpack-compose",
+        "kotlin",
+        "kyralabs",
+        "material-design",
+        "material-you",
+        "material3",
+        "material3-expressive",
+        "messaging-app",
+        "messenger",
+        "open-source",
+        "tdlib",
+        "telegram",
+        "telegram-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kyra-labs/pingogram-android/releases{/id}",
+      "updatedAt": "2026-12-16T11:58:30Z",
+      "createdAt": "2026-10-17T17:56:04Z",
+      "pushedAt": "2026-12-16T21:50:56Z",
+      "downloadCount": 40313,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.7.0",
+          "publishedAt": "2026-12-09T16:20:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.7.0",
+        "fileName": "pingogram-2.7.0-universal-gms.apk",
+        "apkUrl": "https://github.com/kyra-labs/pingogram-android/releases/download/v2.7.0/pingogram-2.7.0-universal-gms.apk",
+        "size": 127507055,
+        "publishedAt": "2026-12-09T16:20:34Z"
+      },
+      "latestReleaseDate": "2026-12-09T16:20:34Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "categories": [
+        "app-store-updater",
+        "messaging",
+        "theming"
+      ]
+    },
+    {
+      "id": 1253701802,
+      "name": "EchoFlow",
+      "fullName": "adityavardhansharma/EchoFlow",
+      "owner": {
+        "login": "adityavardhansharma",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/89000612?v=4"
+      },
+      "description": "Android Native AI Chat App",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/adityavardhansharma/EchoFlow",
+      "stargazersCount": 52,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/adityavardhansharma/EchoFlow/releases{/id}",
+      "updatedAt": "2026-12-07T12:32:32Z",
+      "createdAt": "2026-05-29T18:21:05Z",
+      "pushedAt": "2026-12-16T23:15:15Z",
+      "downloadCount": 1939,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.0",
+          "publishedAt": "2026-12-07T01:06:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.0",
+        "fileName": "EchoFlow-6.0.apk",
+        "apkUrl": "https://github.com/adityavardhansharma/EchoFlow/releases/download/v6.0/EchoFlow-6.0.apk",
+        "size": 140850633,
+        "publishedAt": "2026-12-07T01:06:07Z"
+      },
+      "latestReleaseDate": "2026-12-07T01:06:07Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "categories": [
+        "ai-chat",
+        "messaging"
+      ]
+    }
+  ]
+}

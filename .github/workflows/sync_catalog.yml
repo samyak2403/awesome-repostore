@@ -1,0 +1,184 @@
+name: Sync Android Catalog
+
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+    inputs:
+      force_refresh:
+        description: 'Force refresh all Android catalog files (ignore cache)'
+        required: false
+        default: 'false'
+        type: boolean
+
+jobs:
+  check-rate-limit:
+    runs-on: ubuntu-latest
+    outputs:
+      can_proceed: ${{ steps.check.outputs.can_proceed }}
+      remaining: ${{ steps.check.outputs.remaining }}
+    steps:
+      - name: Check GitHub API Rate Limit
+        id: check
+        env:
+          GH_TOKEN_TRENDING: ${{ secrets.GH_TOKEN_TRENDING }}
+          GH_TOKEN_NEW_RELEASES: ${{ secrets.GH_TOKEN_NEW_RELEASES }}
+          GH_TOKEN_MOST_POPULAR: ${{ secrets.GH_TOKEN_MOST_POPULAR }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          MIN_REMAINING=99999
+          for label in TRENDING NEW_RELEASES MOST_POPULAR; do
+            VAR="GH_TOKEN_${label}"
+            TOKEN="${!VAR}"
+            SRC="dedicated"
+            if [ -z "$TOKEN" ]; then
+              TOKEN="$GITHUB_TOKEN"
+              SRC="fallback"
+            fi
+            RATE_LIMIT=$(curl -s -H "Authorization: token $TOKEN" https://api.github.com/rate_limit)
+            REMAINING=$(echo "$RATE_LIMIT" | jq -r '.resources.core.remaining')
+            LIMIT=$(echo "$RATE_LIMIT" | jq -r '.resources.core.limit')
+            echo "$label: $REMAINING/$LIMIT remaining ($SRC)"
+            if [ "$REMAINING" -lt "$MIN_REMAINING" ]; then
+              MIN_REMAINING=$REMAINING
+            fi
+          done
+          echo "remaining=$MIN_REMAINING" >> "$GITHUB_OUTPUT"
+          if [ "$MIN_REMAINING" -gt 1000 ]; then
+            echo "can_proceed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "can_proceed=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::Low rate limit ($MIN_REMAINING remaining)"
+          fi
+
+  sync-catalog:
+    needs: check-rate-limit
+    if: needs.check-rate-limit.outputs.can_proceed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Prepare catalog directories
+        run: mkdir -p catalog/categories
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: pip install -r pipelines/requirements.txt
+
+      - name: Run Android catalog sync
+        id: sync
+        env:
+          GH_TOKEN_TRENDING: ${{ secrets.GH_TOKEN_TRENDING }}
+          GH_TOKEN_NEW_RELEASES: ${{ secrets.GH_TOKEN_NEW_RELEASES }}
+          GH_TOKEN_MOST_POPULAR: ${{ secrets.GH_TOKEN_MOST_POPULAR }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FORCE_REFRESH: ${{ inputs.force_refresh || 'false' }}
+        run: |
+          python pipelines/sync_catalog.py
+
+          if git status --porcelain catalog/ | grep -q '\.json'; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No catalog changes — caches still valid"
+          fi
+
+      - name: Validate JSON outputs
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          errors=0
+          for f in $(find catalog -name "*.json"); do
+            if ! jq empty "$f" 2>/dev/null; then
+              echo "::error::Invalid JSON: $f"
+              errors=$((errors + 1))
+            else
+              echo "OK $f ($(jq .totalCount "$f") repos)"
+            fi
+          done
+          [ "$errors" -eq 0 ] || exit 1
+
+      - name: Generate summary
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          {
+            echo "## Android Catalog Update"
+            echo "**$(date -u +'%Y-%m-%d %H:%M UTC')**"
+            echo ""
+            echo "| Category | Repos |"
+            echo "|----------|-------|"
+            for cat in trending new-releases most-popular; do
+              f="catalog/$cat.json"
+              if [ -f "$f" ]; then
+                echo "| $cat | $(jq .totalCount "$f") |"
+              fi
+            done
+            echo ""
+            echo "### Categories"
+            echo "| Category | Repos |"
+            echo "|----------|-------|"
+            for f in catalog/categories/*.json; do
+              if [ -f "$f" ]; then
+                slug=$(basename "$f" .json)
+                echo "| $slug | $(jq .totalCount "$f") |"
+              fi
+            done
+            echo ""
+            echo "API remaining: ${{ needs.check-rate-limit.outputs.remaining }}"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit and push
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          find catalog -name "*.json" -exec git add {} +
+          if git diff --cached --quiet; then
+            echo "No JSON files changed — skipping commit"
+          else
+            git commit -m "Update Android catalog — $(date -u +'%Y-%m-%d %H:%M UTC')"
+            for i in 1 2 3; do
+              git push origin main && break
+              sleep 5 && git pull --rebase origin main
+            done
+          fi
+
+  notify-on-failure:
+    needs: [check-rate-limit, sync-catalog]
+    if: failure()
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Create failure issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const title = `Android catalog sync failed — ${new Date().toISOString().split('T')[0]}`;
+            const issues = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              labels: 'automation,catalog-sync',
+            });
+            if (!issues.data.find(i => i.title === title)) {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title,
+                labels: ['automation', 'catalog-sync', 'bug'],
+                body: `Workflow run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}\nRate limit: ${{ needs.check-rate-limit.outputs.remaining || 'N/A' }}`,
+              });
+            }

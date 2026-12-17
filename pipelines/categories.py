@@ -1,0 +1,398 @@
+"""
+Local Android category classification for RepoStore.
+
+Classifies verified Android repositories from `catalog/trending.json`,
+`catalog/new-releases.json`, and `catalog/most-popular.json` into the 79
+Android app store categories under `catalog/categories/<slug>.json`, without
+making any additional GitHub API requests.
+"""
+
+import json
+import os
+import re
+from datetime import datetime, timezone
+from typing import Optional
+
+# (slug, display_name, android_string_key, keywords)
+ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
+    ("all", "All", "cat_name_all", ()),
+    ("ai-chat", "AI Chat", "cat_name_ai_chat", (
+        "ai", "llm", "chatgpt", "openai", "claude", "gemini", "ollama", "copilot",
+        "chatbot", "ai-chat", "ai-assistant", "artificial-intelligence", "local-llm",
+    )),
+    ("app-manager", "App Manager", "cat_name_app_manager", (
+        "app-manager", "package-manager", "apk-installer", "split-apk", "shizuku",
+        "debloater", "app-ops", "root-manager", "magisk", "kernelsu", "lsposed",
+    )),
+    ("app-store-updater", "App Store & Updater", "cat_name_app_store_updater", (
+        "app-store", "appstore", "fdroid", "f-droid", "obtainium", "updater",
+        "apk-downloader", "play-store", "aurora-store", "repo-client", "izzyondroid",
+    )),
+    ("battery", "Battery", "cat_name_battery", (
+        "battery", "power-saver", "doze", "charging", "battery-monitor", "wakelock",
+    )),
+    ("bookmark", "Bookmark", "cat_name_bookmark", (
+        "bookmark", "bookmarks", "read-later", "linkding", "wallabag", "pinboard", "raindrop",
+    )),
+    ("browser", "Browser", "cat_name_browser", (
+        "browser", "web-browser", "webview", "chromium", "gecko", "firefox", "adblock-browser",
+    )),
+    ("calculator", "Calculator", "cat_name_calculator", (
+        "calculator", "scientific-calculator", "graphing-calculator", "math-solver",
+    )),
+    ("calendar-agenda", "Calendar & Agenda", "cat_name_calendar_agenda", (
+        "calendar", "agenda", "caldav", "schedule", "events", "timetable",
+    )),
+    ("clock", "Clock", "cat_name_clock", (
+        "clock", "alarm", "timer", "stopwatch", "pomodoro", "world-clock", "chronometer",
+    )),
+    ("cloud-storage", "Cloud Storage & File Sync", "cat_name_cloud_storage", (
+        "cloud-storage", "file-sync", "nextcloud", "owncloud", "syncthing", "webdav",
+        "s3", "google-drive", "dropbox", "rclone", "backup",
+    )),
+    ("connectivity", "Connectivity", "cat_name_connectivity", (
+        "bluetooth", "wifi", "wi-fi", "nfc", "usb", "otg", "hotspot", "tethering",
+        "miracast", "chromecast", "dlna", "kdeconnect", "connectivity",
+    )),
+    ("contact", "Contact", "cat_name_contact", (
+        "contact", "contacts", "address-book", "carddav", "vcard",
+    )),
+    ("development", "Development", "cat_name_development", (
+        "developer-tools", "devtools", "terminal", "terminal-emulator", "git", "git-client",
+        "ide", "adb", "shell", "ssh", "compiler", "programming", "code", "sdk", "api-client",
+        "debugger", "json", "regex", "termux",
+    )),
+    ("dns-hosts", "DNS & Hosts", "cat_name_dns_hosts", (
+        "dns", "doh", "dot", "dns-over-https", "hosts", "adblock", "ad-blocker",
+        "pihole", "nextdns", "adguard", "tracker-blocker",
+    )),
+    ("draw", "Draw", "cat_name_draw", (
+        "draw", "drawing", "sketch", "paint", "canvas", "whiteboard", "stylus", "illustration",
+    )),
+    ("ebook-reader", "eBook Reader", "cat_name_ebook_reader", (
+        "ebook", "ebook-reader", "epub", "pdf-reader", "cbz", "cbr", "comic-reader",
+        "manga-reader", "manga", "kindle", "fb2", "koreader", "opds",
+    )),
+    ("email", "Email", "cat_name_email", (
+        "email", "e-mail", "mail", "imap", "smtp", "pgp-mail", "webmail", "thunderbird",
+    )),
+    ("file-encryption", "File Encryption & Vault", "cat_name_file_encryption", (
+        "encryption", "encrypt", "vault", "cryptomator", "gocryptfs", "pgp", "gpg",
+        "file-encryption", "secret-vault", "cipher",
+    )),
+    ("file-transfer", "File Transfer", "cat_name_file_transfer", (
+        "file-transfer", "file-sharing", "localsend", "nearby-share", "airdrop",
+        "ftp", "sftp", "smb", "file-manager", "explorer", "torrent", "downloader",
+    )),
+    ("firewall", "Firewall", "cat_name_firewall", (
+        "firewall", "netguard", "iptables", "nftables", "packet-filter",
+    )),
+    ("finance-manager", "Finance Manager", "cat_name_finance_manager", (
+        "finance", "budget", "expense", "expense-tracker", "accounting", "bookkeeping",
+        "personal-finance", "firefly", "actual-budget", "ledger",
+    )),
+    ("flashlight", "Flashlight", "cat_name_flashlight", (
+        "flashlight", "torch", "led-light", "strobe",
+    )),
+    ("forum", "Forum", "cat_name_forum", (
+        "forum", "reddit", "lemmy", "hackernews", "hacker-news", "discourse", "4chan",
+    )),
+    ("gallery", "Gallery", "cat_name_gallery", (
+        "gallery", "photo-gallery", "photos", "image-viewer", "immich", "photoprism",
+        "exif", "album",
+    )),
+    ("games", "Games", "cat_name_games", (
+        "game", "games", "gaming", "emulator", "retroarch", "puzzle", "chess", "rpg",
+        "minecraft", "2048", "sudoku", "arcade", "godot", "libgdx",
+    )),
+    ("graphics", "Graphics", "cat_name_graphics", (
+        "graphics", "image-editor", "photo-editor", "svg", "vector", "pixel-art",
+        "shader", "3d", "blender",
+    )),
+    ("habit-tracker", "Habit Tracker", "cat_name_habit_tracker", (
+        "habit", "habit-tracker", "habits", "streak", "routine", "journal", "mood-tracker",
+    )),
+    ("icon-pack", "Icon Pack", "cat_name_icon_pack", (
+        "icon-pack", "icons", "lawnicons", "adaptive-icons", "monochrome-icons",
+    )),
+    ("internet", "Internet", "cat_name_internet", (
+        "internet", "web", "http", "rss", "feed-reader", "crawler", "scraper", "yt-dlp",
+    )),
+    ("inventory", "Inventory", "cat_name_inventory", (
+        "inventory", "stock", "warehouse", "barcode", "homebox", "grocy", "pantry",
+    )),
+    ("keyboard-ime", "Keyboard & IME", "cat_name_keyboard_ime", (
+        "keyboard", "ime", "input-method", "florisboard", "helioboard", "spellcheck",
+    )),
+    ("launcher", "Launcher", "cat_name_launcher", (
+        "launcher", "home-screen", "homescreen", "android-launcher", "minimal-launcher",
+    )),
+    ("local-media-player", "Local Media Player", "cat_name_local_media_player", (
+        "local-player", "offline-player", "music-player", "video-player", "audio-player",
+        "mpv", "vlc", "exoplayer", "media3", "flac", "mp3",
+    )),
+    ("location-tracker", "Location Tracker & Sharing", "cat_name_location_tracker", (
+        "location", "gps", "owntracks", "geotracker", "gpx", "geocaching", "location-sharing",
+    )),
+    ("messaging", "Messaging", "cat_name_messaging", (
+        "messaging", "chat", "messenger", "matrix", "xmpp", "telegram", "signal",
+        "irc", "mastodon", "zulip", "discord", "whatsapp",
+    )),
+    ("money", "Money", "cat_name_money", (
+        "money", "currency", "currency-converter", "splitwise", "bill-split", "crypto",
+        "bitcoin", "monero", "stocks", "portfolio",
+    )),
+    ("multimedia", "Multimedia", "cat_name_multimedia", (
+        "multimedia", "media", "ffmpeg", "screen-recorder", "camera", "gcam",
+        "media-server", "jellyfin", "plex", "kodi",
+    )),
+    ("music-audio", "Music & Audio", "cat_name_music_audio", (
+        "music", "audio", "equalizer", "recorder", "voice-recorder", "soundcloud",
+        "spotify", "youtube-music", "subsonic", "navidrome", "lyrics", "tagger",
+    )),
+    ("video-players", "Video Players", "cat_name_video_players", (
+        "video", "video-player", "mpv", "vlc", "iptv", "m3u", "hls", "youtube",
+        "piped", "invidious", "newpipe", "aniyomi",
+    )),
+    ("music-practice", "Music Practice Tool", "cat_name_music_practice", (
+        "metronome", "tuner", "guitar-tuner", "piano", "synth", "synthesizer",
+        "chords", "sheet-music", "daw", "music-practice",
+    )),
+    ("navigation", "Navigation", "cat_name_navigation", (
+        "navigation", "maps", "openstreetmap", "osm", "osmand", "organic-maps",
+        "compass", "routing", "offline-maps",
+    )),
+    ("network-analyzer", "Network Analyzer", "cat_name_network_analyzer", (
+        "network", "network-analyzer", "packet-capture", "pcap", "ping", "traceroute",
+        "port-scanner", "nmap", "speedtest", "wifi-analyzer", "sniffer", "mitm",
+    )),
+    ("news", "News", "cat_name_news", (
+        "news", "rss", "rss-reader", "feed", "atom", "freshrss", "miniflux", "newspaper",
+    )),
+    ("note", "Note", "cat_name_note", (
+        "note", "notes", "note-taking", "notebook", "joplin", "obsidian", "logseq",
+        "org-mode", "flashcards", "anki", "memo",
+    )),
+    ("online-media-player", "Online Media Player", "cat_name_online_media_player", (
+        "streaming", "youtube", "twitch", "spotify", "piped", "invidious", "jellyfin",
+        "subsonic", "navidrome", "iptv", "dlna", "soundcloud",
+    )),
+    ("pass-wallet", "Pass Wallet", "cat_name_pass_wallet", (
+        "pass-wallet", "pkpass", "boarding-pass", "loyalty-card", "catima", "qr-card",
+    )),
+    ("password-2fa", "Password & 2FA", "cat_name_fa", (
+        "password", "password-manager", "keepass", "bitwarden", "vaultwarden", "2fa",
+        "totp", "hotp", "otp", "authenticator", "passkey", "mfa",
+    )),
+    ("phone-sms", "Phone & SMS", "cat_name_phone_sms", (
+        "phone", "dialer", "sms", "mms", "call-recorder", "caller-id", "spam-blocker",
+    )),
+    ("podcast", "Podcast", "cat_name_podcast", (
+        "podcast", "podcasts", "podcast-player", "antennapod", "rss-podcast",
+    )),
+    ("public-transport", "Public Transport", "cat_name_public_transport", (
+        "public-transport", "transit", "gtfs", "bus", "train", "metro", "subway", "railway",
+    )),
+    ("radio", "Radio", "cat_name_radio", (
+        "radio", "fm-radio", "internet-radio", "webradio", "sdr", "dab",
+    )),
+    ("reading", "Reading", "cat_name_reading", (
+        "reading", "reader", "book", "books", "library", "wikipedia", "kiwix",
+        "manga", "novel", "light-novel", "tachiyomi", "mihon",
+    )),
+    ("recipe-manager", "Recipe Manager", "cat_name_recipe_manager", (
+        "recipe", "recipes", "cooking", "mealie", "tandoor", "cookbook", "meal-planner",
+    )),
+    ("remote-controller", "Remote Controller", "cat_name_remote_controller", (
+        "remote", "remote-control", "ir-remote", "ssh", "vnc", "rdp", "home-assistant",
+        "mqtt", "tv-remote", "kodi-remote",
+    )),
+    ("science-education", "Science & Education", "cat_name_science_education", (
+        "science", "education", "learning", "study", "flashcard", "flashcards", "anki",
+        "math", "physics", "chemistry", "astronomy", "periodic-table", "language-learning",
+    )),
+    ("security", "Security", "cat_name_security", (
+        "security", "privacy", "antivirus", "malware", "yubikey", "fido2", "audit",
+        "cryptography", "zero-trust", "hardening",
+    )),
+    ("shopping-list", "Shopping List", "cat_name_shopping_list", (
+        "shopping", "shopping-list", "grocery", "groceries", "checklist",
+    )),
+    ("social-network", "Social Network", "cat_name_social_network", (
+        "social", "social-network", "mastodon", "fediverse", "activitypub", "bluesky",
+        "nostr", "pixelfed", "misskey",
+    )),
+    ("sports-health", "Sports & Health", "cat_name_sports_health", (
+        "health", "sports", "fitness", "sleep", "pedometer", "step-counter", "heart-rate",
+        "period-tracker", "medical", "nutrition", "calories",
+    )),
+    ("streaming-app", "Streaming App", "cat_name_streaming_app", (
+        "streaming", "stream", "stremio", "torrent-streaming", "cloudstream", "twitch",
+        "iptv", "live-tv", "cast",
+    )),
+    ("system", "System", "cat_name_system", (
+        "system", "root", "magisk", "kernelsu", "xposed", "lsposed", "device-info",
+        "cpu", "logcat", "sysadmin", "automation", "accessibility",
+    )),
+    ("task", "Task", "cat_name_task", (
+        "task", "tasks", "todo", "to-do", "kanban", "vikunja", "caldav-tasks", "reminder",
+    )),
+    ("text-editor", "Text Editor", "cat_name_text_editor", (
+        "text-editor", "code-editor", "markdown-editor", "notepad", "vim", "neovim",
+    )),
+    ("theming", "Theming", "cat_name_theming", (
+        "theme", "theming", "material-you", "monet", "substratum", "live-wallpaper",
+        "widget", "widgets", "kwgt", "klwp",
+    )),
+    ("time", "Time", "cat_name_time", (
+        "time", "time-tracker", "timesheet", "stopwatch", "countdown", "timezone",
+    )),
+    ("tools", "Tools", "cat_name_tools", (
+        "tool", "tools", "utility", "utilities", "qr", "qr-code", "scanner", "ocr",
+        "clipboard", "automation", "file-converter", "helper",
+    )),
+    ("translation-dictionary", "Translation & Dictionary", "cat_name_translation_dictionary", (
+        "translate", "translation", "translator", "dictionary", "deepl", "libretranslate",
+        "offline-dictionary", "thesaurus",
+    )),
+    ("unit-converter", "Unit Converter", "cat_name_unit_convertor", (
+        "unit-converter", "converter", "conversion", "units", "measurement",
+    )),
+    ("voice-video-chat", "Voice & Video Chat", "cat_name_voice_video_chat", (
+        "video-call", "voice-call", "webrtc", "jitsi", "voip", "sip", "mumble",
+        "voice-chat", "video-chat", "conference",
+    )),
+    ("vpn", "VPN & Proxy", "cat_name_vpn", (
+        "vpn", "proxy", "wireguard", "openvpn", "xray", "v2ray", "sing-box", "clash",
+        "shadowsocks", "tor", "orbot", "socks5", "tailscale", "amnezia",
+    )),
+    ("wallet", "Wallet", "cat_name_wallet", (
+        "wallet", "crypto-wallet", "bitcoin-wallet", "ethereum", "monero", "nfc-wallet",
+        "lightning", "web3",
+    )),
+    ("wallpaper", "Wallpaper", "cat_name_wallpaper", (
+        "wallpaper", "wallpapers", "backgrounds", "unsplash", "muzei", "live-wallpaper",
+    )),
+    ("weather", "Weather", "cat_name_weather", (
+        "weather", "forecast", "meteorology", "openweather", "radar", "air-quality",
+    )),
+    ("workout", "Workout", "cat_name_workout", (
+        "workout", "exercise", "gym", "running", "cycling", "strava", "training",
+        "calisthenics", "yoga", "hiit",
+    )),
+    ("writing", "Writing", "cat_name_writing", (
+        "writing", "markdown", "writer", "blog", "story", "novel-writing", "journal",
+    )),
+    ("productivity", "Productivity", "cat_name_productivity", (
+        "productivity", "workflow", "kanban", "pomodoro", "todo", "notes", "calendar",
+        "file-manager", "launcher", "task-manager", "bookmarks",
+    )),
+    ("open-source", "Open Source", "cat_name_open_source", ()),
+    ("trending", "Trending", "cat_name_trending", ()),
+)
+
+_KEYWORD_PATTERNS: dict[str, re.Pattern] = {
+    kw: re.compile(rf"(?<![a-z0-9]){re.escape(kw)}(?![a-z0-9])")
+    for _, _, _, keywords in ANDROID_CATEGORIES
+    for kw in keywords
+}
+
+
+def classify_repo(repo: dict, is_trending: bool = False) -> list[str]:
+    """Return matching functional category slugs for a repository."""
+    topic_set = {t.lower() for t in (repo.get("topics") or [])}
+    text = f"{repo.get('name') or ''} {repo.get('description') or ''}".lower()
+
+    matched: list[str] = []
+    for slug, _, _, keywords in ANDROID_CATEGORIES:
+        if not keywords:
+            continue
+        if topic_set.intersection(keywords) or any(_KEYWORD_PATTERNS[kw].search(text) for kw in keywords):
+            matched.append(slug)
+
+    if is_trending and "trending" not in matched:
+        matched.append("trending")
+    return matched
+
+
+def _write_json(path: str, payload: dict):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2, ensure_ascii=False)
+
+
+def _read_catalog_repos(path: str) -> Optional[dict]:
+    if not os.path.exists(path):
+        return None
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def build_categories_catalog(catalog_dir: str, timestamp: Optional[str] = None) -> dict[str, int]:
+    """
+    Tag repos in `trending.json`, `new-releases.json`, and `most-popular.json`
+    with `categories` and write all 79 `catalog/categories/<slug>.json` files.
+    """
+    ts = timestamp or datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+    categories_dir = os.path.join(catalog_dir, "categories")
+    os.makedirs(categories_dir, exist_ok=True)
+
+    trending_data = _read_catalog_repos(os.path.join(catalog_dir, "trending.json"))
+    trending_names = {
+        r["fullName"] for r in (trending_data or {}).get("repositories", []) if "fullName" in r
+    }
+
+    # Tag main catalog files and collect deduplicated repo pool (preserving highest star count)
+    pool: dict[str, dict] = {}
+    trending_repos: list[dict] = []
+    for filename in ("trending.json", "new-releases.json", "most-popular.json"):
+        file_path = os.path.join(catalog_dir, filename)
+        data = _read_catalog_repos(file_path)
+        if not data:
+            continue
+        is_trending_file = filename == "trending.json"
+        for repo in data.get("repositories", []):
+            full_name = repo.get("fullName")
+            cats = classify_repo(repo, is_trending=is_trending_file or (full_name in trending_names))
+            repo["categories"] = cats
+            if full_name and (
+                full_name not in pool
+                or repo.get("stargazersCount", 0) > pool[full_name].get("stargazersCount", 0)
+            ):
+                pool[full_name] = repo
+        if is_trending_file:
+            trending_repos = list(data.get("repositories", []))
+        _write_json(file_path, data)
+
+    all_repos_sorted = sorted(pool.values(), key=lambda r: r.get("stargazersCount", 0), reverse=True)
+
+    counts: dict[str, int] = {}
+    for slug, display_name, string_key, _ in ANDROID_CATEGORIES:
+        if slug in ("all", "open-source"):
+            repos = list(all_repos_sorted)
+        elif slug == "trending":
+            repos = list(trending_repos)
+        else:
+            repos = [r for r in all_repos_sorted if slug in r.get("categories", [])]
+
+        payload = {
+            "category": f"categories/{slug}",
+            "slug": slug,
+            "name": display_name,
+            "stringKey": string_key,
+            "platform": "android",
+            "lastUpdated": ts,
+            "totalCount": len(repos),
+            "repositories": repos,
+        }
+        _write_json(os.path.join(categories_dir, f"{slug}.json"), payload)
+        counts[slug] = len(repos)
+
+    return counts
+
+
+if __name__ == "__main__":
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    counts = build_categories_catalog(os.path.join(root, "catalog"))
+    non_empty = sum(1 for c in counts.values() if c > 0)
+    print(f"Generated {len(counts)} category files ({non_empty} non-empty, total pool: {counts.get('all', 0)} repos)")

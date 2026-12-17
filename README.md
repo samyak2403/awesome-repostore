@@ -41,6 +41,7 @@ Each file uses a `komi-store`-compatible envelope plus `androidApk` asset metada
       "name": "example-app",
       "fullName": "owner/example-app",
       "hasInstallersAndroid": true,
+      "iconUrl": "https://raw.githubusercontent.com/owner/example-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": ["browser", "internet", "trending"],
       "platformReleases": {
         "android": {
@@ -83,6 +84,9 @@ FORCE_REFRESH=true GITHUB_TOKEN=ghp_xxx python pipelines/sync_catalog.py
 
 # Re-classify existing catalog/*.json into catalog/categories/*.json (0 GitHub API calls)
 python pipelines/categories.py
+
+# Resolve iconUrl across existing catalog/*.json via raw.githubusercontent.com HEAD checks
+python pipelines/icon_resolver.py
 
 # Verify release dates & APKs in catalog/new-releases.json
 GITHUB_TOKEN=ghp_xxx python pipelines/verify_releases.py

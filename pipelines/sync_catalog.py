@@ -22,6 +22,7 @@ from typing import Optional
 
 import aiohttp
 from categories import build_categories_catalog
+from icon_resolver import enrich_catalog_icons
 
 _LINK_NEXT_RE = re.compile(r'<([^>]+)>;\s*rel="next"')
 
@@ -843,6 +844,9 @@ async def main():
             repos = await fetch_fn(client, budget=budget)
             _save_with_guard(cat_name, repos, timestamp)
             total_requests += client._request_count
+
+    found_icons, total_icons = await enrich_catalog_icons(CATALOG_DIR)
+    print(f"Resolved app icons for {found_icons}/{total_icons} unique repos")
 
     counts = build_categories_catalog(CATALOG_DIR, timestamp=timestamp)
     non_empty = sum(1 for c in counts.values() if c > 0)

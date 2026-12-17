@@ -14,6 +14,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "pipelines"))
 
 import categories  # noqa: E402
+import icon_resolver  # noqa: E402
 import sync_catalog  # noqa: E402
 import verify_releases  # noqa: E402
 
@@ -205,6 +206,17 @@ class _FakeRequestsResponse:
         ]
 
 
+class _FakeHeadResponse:
+    def __init__(self, status: int):
+        self.status = status
+
+    async def __aenter__(self):
+        return self
+
+    async def __aexit__(self, *exc):
+        return False
+
+
 def test_offline_end_to_end_pipeline_and_verify(tmp_path, monkeypatch):
     catalog_dir = tmp_path / "catalog"
     monkeypatch.setattr(sync_catalog, "CATALOG_DIR", str(catalog_dir))
@@ -212,10 +224,18 @@ def test_offline_end_to_end_pipeline_and_verify(tmp_path, monkeypatch):
     monkeypatch.setenv("GITHUB_TOKEN", "dummy-token")
     monkeypatch.setenv("FORCE_REFRESH", "true")
 
+    expected_icon = "https://raw.githubusercontent.com/octo/droid/main/fastlane/metadata/android/en-US/images/icon.png"
+
     def fake_session_get(self, url, params=None):
         return _FakeAiohttpResponse(url)
 
-    with mock.patch.object(aiohttp.ClientSession, "get", fake_session_get):
+    def fake_session_head(self, url, allow_redirects=True):
+        return _FakeHeadResponse(200 if url == expected_icon else 404)
+
+    with (
+        mock.patch.object(aiohttp.ClientSession, "get", fake_session_get),
+        mock.patch.object(aiohttp.ClientSession, "head", fake_session_head),
+    ):
         asyncio.run(sync_catalog.main())
 
     expected_files = [
@@ -233,6 +253,7 @@ def test_offline_end_to_end_pipeline_and_verify(tmp_path, monkeypatch):
     assert trending["totalCount"] == 1
     repo = trending["repositories"][0]
     assert "trending" in repo["categories"]
+    assert repo["iconUrl"] == expected_icon
     all_cat = json.loads((catalog_dir / "categories" / "all.json").read_text(encoding="utf-8"))
     assert all_cat["totalCount"] == 1
     assert all_cat["stringKey"] == "cat_name_all"
@@ -265,3 +286,25 @@ def test_classify_repo_respects_word_boundaries():
     vpn_cats = categories.classify_repo(vpn_repo, is_trending=True)
     assert "vpn" in vpn_cats
     assert "trending" in vpn_cats
+
+
+def test_icon_resolver_ecosystem_priority_and_paths():
+    flutter_urls = icon_resolver.build_candidate_urls("octo", "my-app", "main", "Dart")
+    android_urls = icon_resolver.build_candidate_urls("octo", "my-app", "main", "Kotlin")
+    dotnet_urls = icon_resolver.build_candidate_urls("octo", "my-app", "main", "C#")
+
+    # Store metadata always comes first
+    assert flutter_urls[0].endswith("/fastlane/metadata/android/en-US/images/icon.png")
+    assert android_urls[0] == flutter_urls[0]
+    assert dotnet_urls[0] == flutter_urls[0]
+
+    # Ecosystem-specific ordering after metadataPaths
+    first_cross = "https://raw.githubusercontent.com/octo/my-app/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
+    first_native = "https://raw.githubusercontent.com/octo/my-app/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
+    first_dotnet = "https://raw.githubusercontent.com/octo/my-app/main/Platforms/Android/Resources/mipmap-xxxhdpi/appicon.png"
+    assert flutter_urls.index(first_cross) < flutter_urls.index(first_native)
+    assert android_urls.index(first_native) < android_urls.index(first_cross)
+    assert dotnet_urls.index(first_dotnet) < dotnet_urls.index(first_native)
+
+    # Dynamic paths use clean repo name
+    assert any(u.endswith("/my-app-android/src/main/res/mipmap-xxxhdpi/ic_launcher.png") for u in android_urls)

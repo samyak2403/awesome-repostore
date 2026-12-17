@@ -1,10 +1,16 @@
-# Awesome RepoStore (Android Catalog)
+<p align="center">
+  <img src="assets/logo.jpg" alt="Awesome RepoStore Logo" width="140" />
+</p>
 
-[![Platform: Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://github.com/samyak2403/awesome-repostore)
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://github.com/samyak2403/awesome-repostore)
-[![Sync Android Catalog](https://github.com/samyak2403/awesome-repostore/actions/workflows/sync_catalog.yml/badge.svg)](https://github.com/samyak2403/awesome-repostore/actions/workflows/sync_catalog.yml)
-[![CI](https://github.com/samyak2403/awesome-repostore/actions/workflows/ci.yml/badge.svg)](https://github.com/samyak2403/awesome-repostore/actions/workflows/ci.yml)
-[![Categories: 79](https://img.shields.io/badge/Categories-79-blue)](#catalog-layout)
+<h1 align="center">Awesome RepoStore (Android Catalog)</h1>
+
+<p align="center">
+  <a href="https://github.com/samyak2403/awesome-repostore"><img src="https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white" alt="Platform: Android" /></a>
+  <a href="https://github.com/samyak2403/awesome-repostore"><img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white" alt="Python 3.9+" /></a>
+  <a href="https://github.com/samyak2403/awesome-repostore/actions/workflows/sync_catalog.yml"><img src="https://github.com/samyak2403/awesome-repostore/actions/workflows/sync_catalog.yml/badge.svg" alt="Sync Android Catalog" /></a>
+  <a href="https://github.com/samyak2403/awesome-repostore/actions/workflows/ci.yml"><img src="https://github.com/samyak2403/awesome-repostore/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="#catalog-layout"><img src="https://img.shields.io/badge/Categories-79-blue" alt="Categories: 79" /></a>
+</p>
 
 Automated GitHub repository discovery pipeline for **RepoStore**, focused exclusively on open-source **Android** applications that ship installable `.apk` releases.
 

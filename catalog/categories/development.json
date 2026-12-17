@@ -4,8 +4,8 @@
   "name": "Development",
   "stringKey": "cat_name_development",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 67,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 70,
   "repositories": [
     {
       "id": 15634981,
@@ -2946,6 +2946,73 @@
       ]
     },
     {
+      "id": 1432923860,
+      "name": "MineApp",
+      "fullName": "henry-97/MineApp",
+      "owner": {
+        "login": "henry-97",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/48850635?v=4"
+      },
+      "description": "Root-free, Shizuku-free lightweight Android app manager (<1MB APK, <10MB storage). Boost laggy & legacy devices with app freezing, background restriction, AOT compilation, and sustained performance mode—slashing battery drain while locking in peak smoothness. Free, open source. 免 Root、免 Shizuku 的超轻量 Android 应用管理器（APK <1MB，总占用 <10MB），唤醒卡顿安卓机型的原生流畅度!",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/henry-97/MineApp",
+      "stargazersCount": 299,
+      "forksCount": 8,
+      "language": "Java",
+      "topics": [
+        "adb",
+        "android",
+        "aot",
+        "aot-compilation",
+        "app-manager",
+        "debloat",
+        "dexopt",
+        "freeze-apps",
+        "hyperos",
+        "hyperos-3",
+        "java",
+        "lightweight",
+        "miui",
+        "no-root",
+        "performance",
+        "performance-optimization",
+        "shizuku-free"
+      ],
+      "releasesUrl": "https://api.github.com/repos/henry-97/MineApp/releases{/id}",
+      "updatedAt": "2026-12-17T14:19:29Z",
+      "createdAt": "2026-10-25T07:07:50Z",
+      "pushedAt": "2026-12-14T04:18:30Z",
+      "downloadCount": 10049,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.6.1",
+          "publishedAt": "2026-12-14T04:18:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.6.1",
+        "fileName": "MineApp-6.6.1-multi.apk",
+        "apkUrl": "https://github.com/henry-97/MineApp/releases/download/v6.6.1/MineApp-6.6.1-multi.apk",
+        "size": 230335,
+        "publishedAt": "2026-12-14T04:18:39Z"
+      },
+      "latestReleaseDate": "2026-12-14T04:18:39Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 155.83,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "development",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1422363644,
       "name": "opencode-mobile",
       "fullName": "beppe2880/opencode-mobile",
@@ -3903,6 +3970,69 @@
       ]
     },
     {
+      "id": 1472380680,
+      "name": "BatteryWatch",
+      "fullName": "FoxSoftware-code/BatteryWatch",
+      "owner": {
+        "login": "FoxSoftware-code",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/197886072?v=4"
+      },
+      "description": "Android app that shows what drains your battery (batterystats diagnosis, charging monitor, reversible fixes). No internet permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/FoxSoftware-code/BatteryWatch",
+      "stargazersCount": 71,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "adb",
+        "android",
+        "android-app",
+        "battery",
+        "battery-life",
+        "battery-monitor",
+        "battery-saver",
+        "batterystats",
+        "jetpack-compose",
+        "kotlin",
+        "oneplus",
+        "shizuku"
+      ],
+      "releasesUrl": "https://api.github.com/repos/FoxSoftware-code/BatteryWatch/releases{/id}",
+      "updatedAt": "2026-12-17T14:42:35Z",
+      "createdAt": "2026-11-25T21:56:16Z",
+      "pushedAt": "2026-12-16T19:11:16Z",
+      "downloadCount": 2697,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.2",
+          "publishedAt": "2026-12-15T08:04:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.2",
+        "fileName": "BatteryWatch-1.4.2.apk",
+        "apkUrl": "https://github.com/FoxSoftware-code/BatteryWatch/releases/download/v1.4.2/BatteryWatch-1.4.2.apk",
+        "size": 2754417,
+        "publishedAt": "2026-12-15T08:04:47Z"
+      },
+      "latestReleaseDate": "2026-12-15T08:04:47Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 133.62,
+      "iconUrl": "https://raw.githubusercontent.com/FoxSoftware-code/BatteryWatch/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "development",
+        "internet",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1259336125,
       "name": "Lyra-Code",
       "fullName": "lyracode-app/Lyra-Code",
@@ -4006,6 +4136,76 @@
       "iconUrl": "https://raw.githubusercontent.com/zanjie1999/workdayAlarmClockAndroid/master/app/src/main/res/mipmap-xhdpi/ic_launcher.webp",
       "categories": [
         "development",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1385967867,
+      "name": "SysReadout-Launcher",
+      "fullName": "AndSni/SysReadout-Launcher",
+      "owner": {
+        "login": "AndSni",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/76739213?v=4"
+      },
+      "description": "Minimal Android launcher that turns your home screen into a live, terminal-style system monitor: status rows, processes, connections, DNS, battery drain, CRT effects. SRL for short.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AndSni/SysReadout-Launcher",
+      "stargazersCount": 42,
+      "forksCount": 14,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-launcher",
+        "crt",
+        "f-droid",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "launcher",
+        "minimalist",
+        "network-monitor",
+        "privacy",
+        "retro",
+        "shizuku",
+        "system-monitor",
+        "terminal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AndSni/SysReadout-Launcher/releases{/id}",
+      "updatedAt": "2026-12-17T13:25:47Z",
+      "createdAt": "2026-09-24T16:50:54Z",
+      "pushedAt": "2026-12-17T08:50:35Z",
+      "downloadCount": 2103,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.3",
+          "publishedAt": "2026-12-17T08:47:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.3",
+        "fileName": "SysReadout-Launcher.apk",
+        "apkUrl": "https://github.com/AndSni/SysReadout-Launcher/releases/download/v0.3.3/SysReadout-Launcher.apk",
+        "size": 2308020,
+        "publishedAt": "2026-12-17T08:47:02Z"
+      },
+      "latestReleaseDate": "2026-12-17T08:47:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 76.12,
+      "iconUrl": "https://raw.githubusercontent.com/AndSni/SysReadout-Launcher/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "development",
+        "dns-hosts",
+        "launcher",
+        "security",
+        "system",
+        "productivity",
         "trending",
         "new-releases"
       ]

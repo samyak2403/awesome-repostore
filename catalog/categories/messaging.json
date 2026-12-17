@@ -4,8 +4,8 @@
   "name": "Messaging",
   "stringKey": "cat_name_messaging",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 35,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 38,
   "repositories": [
     {
       "id": 2990192,
@@ -1388,6 +1388,63 @@
       ]
     },
     {
+      "id": 442319182,
+      "name": "battarang-notifier-android",
+      "fullName": "ni554n/battarang-notifier-android",
+      "owner": {
+        "login": "ni554n",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2310552?v=4"
+      },
+      "description": "Get notified on another device when your android's battery is low or full",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ni554n/battarang-notifier-android",
+      "stargazersCount": 203,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "battery",
+        "battery-alert",
+        "battery-monitor",
+        "battery-notification",
+        "material-you",
+        "push-notification",
+        "telegram"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ni554n/battarang-notifier-android/releases{/id}",
+      "updatedAt": "2026-12-12T10:18:24Z",
+      "createdAt": "2021-12-28T01:45:02Z",
+      "pushedAt": "2026-04-20T22:17:35Z",
+      "downloadCount": 9625,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.8.2(7)",
+          "publishedAt": "2025-11-08T18:16:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.8.2(7)",
+        "fileName": "battarang-release.apk",
+        "apkUrl": "https://github.com/ni554n/battarang-notifier-android/releases/download/v1.8.2%287%29/battarang-release.apk",
+        "size": 13787491,
+        "publishedAt": "2025-11-08T18:16:47Z"
+      },
+      "latestReleaseDate": "2025-11-08T18:16:47Z",
+      "releaseRecency": 403,
+      "releaseRecencyText": "Released 403 days ago",
+      "trendingScore": 27.24,
+      "iconUrl": "https://raw.githubusercontent.com/ni554n/battarang-notifier-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "messaging",
+        "theming",
+        "trending"
+      ]
+    },
+    {
       "id": 1477781781,
       "name": "dsh-android",
       "fullName": "bekov001/dsh-android",
@@ -1797,6 +1854,113 @@
         "multimedia",
         "theming",
         "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 988986109,
+      "name": "sms-telebot",
+      "fullName": "teslor/sms-telebot",
+      "owner": {
+        "login": "teslor",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/12593431?v=4"
+      },
+      "description": "Android app to automatically forward SMS, calls, pushes, battery and charger alerts to Telegram, ntfy, email or SMS",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/teslor/sms-telebot",
+      "stargazersCount": 87,
+      "forksCount": 24,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "forwarder",
+        "notifications",
+        "ntfy",
+        "sms",
+        "smtp",
+        "telegram"
+      ],
+      "releasesUrl": "https://api.github.com/repos/teslor/sms-telebot/releases{/id}",
+      "updatedAt": "2026-12-16T17:45:54Z",
+      "createdAt": "2025-05-23T11:32:58Z",
+      "pushedAt": "2026-10-26T11:51:29Z",
+      "downloadCount": 2822,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.4",
+          "publishedAt": "2026-10-26T11:51:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.8.4",
+        "fileName": "sms-telebot-0.8.4-arm64.apk",
+        "apkUrl": "https://github.com/teslor/sms-telebot/releases/download/v0.8.4/sms-telebot-0.8.4-arm64.apk",
+        "size": 19855769,
+        "publishedAt": "2026-10-26T11:51:29Z"
+      },
+      "latestReleaseDate": "2026-10-26T11:51:29Z",
+      "releaseRecency": 52,
+      "releaseRecencyText": "Released 52 days ago",
+      "trendingScore": 33.04,
+      "iconUrl": "https://raw.githubusercontent.com/teslor/sms-telebot/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "battery",
+        "email",
+        "messaging",
+        "phone-sms",
+        "trending"
+      ]
+    },
+    {
+      "id": 1475314299,
+      "name": "CapsuleBar",
+      "fullName": "MOUAJMD/CapsuleBar",
+      "owner": {
+        "login": "MOUAJMD",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/197081545?v=4"
+      },
+      "description": "适用于各大主流系统（Android 13–16）的 Xposed 状态栏三合一胶囊聚合图标模块，集成电量、Wi-Fi 与单/双卡信号显示。| An Xposed module for Evolution X & AOSP (Android 13–16) that merges battery, Wi-Fi, and cellular signal into a single capsule status bar indicator.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MOUAJMD/CapsuleBar",
+      "stargazersCount": 76,
+      "forksCount": 2,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/MOUAJMD/CapsuleBar/releases{/id}",
+      "updatedAt": "2026-12-17T09:53:56Z",
+      "createdAt": "2026-11-28T07:18:18Z",
+      "pushedAt": "2026-12-15T12:58:10Z",
+      "downloadCount": 1611,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.1",
+          "publishedAt": "2026-12-15T02:43:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.1",
+        "fileName": "CapsuleBar-v6.1.apk",
+        "apkUrl": "https://github.com/MOUAJMD/CapsuleBar/releases/download/v6.1/CapsuleBar-v6.1.apk",
+        "size": 123504,
+        "publishedAt": "2026-12-15T02:43:24Z"
+      },
+      "latestReleaseDate": "2026-12-15T02:43:24Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 105.0,
+      "iconUrl": null,
+      "categories": [
+        "battery",
+        "connectivity",
+        "messaging",
+        "system",
+        "trending",
         "new-releases"
       ]
     },

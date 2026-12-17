@@ -701,6 +701,8 @@ async def fetch_trending(client: GitHubClient, budget: Optional[int] = None) -> 
         ("habit tracker android", 20, 1),
         ("podcast android", 20, 1),
         ("wallpaper android", 30, 1),
+        ("battery monitor android", 10, 1),
+        ("charging limit battery android", 10, 1),
     ):
         specs.append({"query": f"{kw_query} stars:>{min_stars} archived:false pushed:>={past}", "sort": "stars", "pages": pages, "weight": 1.0})
 

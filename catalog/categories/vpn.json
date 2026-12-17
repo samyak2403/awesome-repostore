@@ -4,8 +4,8 @@
   "name": "VPN & Proxy",
   "stringKey": "cat_name_vpn",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 41,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 42,
   "repositories": [
     {
       "id": 678716433,
@@ -1789,6 +1789,71 @@
       "categories": [
         "vpn",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1375109435,
+      "name": "SleepManager",
+      "fullName": "Baggio94/SleepManager",
+      "owner": {
+        "login": "Baggio94",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/191334239?v=4"
+      },
+      "description": "Android sleep/wake manager for handhelds — reduce standby battery drain by managing Wi-Fi, Bluetooth, Syncthing-Fork, BasicSync, Tailscale, JamesDSP, and more.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Baggio94/SleepManager",
+      "stargazersCount": 249,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-handheld-systems",
+        "ayn-thor",
+        "battery-saver",
+        "gaming-handheld",
+        "kotlin",
+        "kotlin-android",
+        "odin",
+        "power-management",
+        "retroid",
+        "sleep",
+        "syncthing",
+        "tailscale"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Baggio94/SleepManager/releases{/id}",
+      "updatedAt": "2026-12-17T13:41:38Z",
+      "createdAt": "2026-09-17T21:45:59Z",
+      "pushedAt": "2026-12-17T14:23:37Z",
+      "downloadCount": 402367,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.1",
+          "publishedAt": "2026-11-27T10:21:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.8.1",
+        "fileName": "SleepManager-0.8.1.apk",
+        "apkUrl": "https://github.com/Baggio94/SleepManager/releases/download/v0.8.1/SleepManager-0.8.1.apk",
+        "size": 24539142,
+        "publishedAt": "2026-11-27T10:21:07Z"
+      },
+      "latestReleaseDate": "2026-11-27T10:21:07Z",
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 118.33,
+      "iconUrl": "https://raw.githubusercontent.com/Baggio94/SleepManager/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "cloud-storage",
+        "connectivity",
+        "sports-health",
+        "vpn",
+        "trending"
       ]
     },
     {

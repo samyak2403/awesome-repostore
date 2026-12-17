@@ -4,8 +4,8 @@
   "name": "Productivity",
   "stringKey": "cat_name_productivity",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 62,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 65,
   "repositories": [
     {
       "id": 1206390571,
@@ -2912,6 +2912,69 @@
       ]
     },
     {
+      "id": 1001636100,
+      "name": "KillMyApps",
+      "fullName": "dedeadend/KillMyApps",
+      "owner": {
+        "login": "dedeadend",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/107865626?v=4"
+      },
+      "description": "Android app killer using Root & Shizuku to save battery, boost performance and enhance privacy.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/dedeadend/KillMyApps",
+      "stargazersCount": 155,
+      "forksCount": 8,
+      "language": "Java",
+      "topics": [
+        "android",
+        "app-killer",
+        "auto-killer",
+        "battery-saver",
+        "java",
+        "optimization",
+        "performance-booster",
+        "privacy-enhancer",
+        "ram-cleaner",
+        "root",
+        "shizuku",
+        "system-utility",
+        "task-manager"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dedeadend/KillMyApps/releases{/id}",
+      "updatedAt": "2026-12-17T13:57:44Z",
+      "createdAt": "2025-06-13T18:16:15Z",
+      "pushedAt": "2026-11-21T18:26:19Z",
+      "downloadCount": 19609,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7",
+          "publishedAt": "2026-11-21T18:26:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7",
+        "fileName": "KillMyApps-v1.7.apk",
+        "apkUrl": "https://github.com/dedeadend/KillMyApps/releases/download/v1.7/KillMyApps-v1.7.apk",
+        "size": 2302517,
+        "publishedAt": "2026-11-21T18:26:19Z"
+      },
+      "latestReleaseDate": "2026-11-21T18:26:19Z",
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago",
+      "trendingScore": 48.63,
+      "iconUrl": "https://raw.githubusercontent.com/dedeadend/KillMyApps/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "security",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
       "id": 1440291719,
       "name": "NuvioTVLauncher",
       "fullName": "Br0ck25/NuvioTVLauncher",
@@ -3619,6 +3682,76 @@
       ]
     },
     {
+      "id": 1385967867,
+      "name": "SysReadout-Launcher",
+      "fullName": "AndSni/SysReadout-Launcher",
+      "owner": {
+        "login": "AndSni",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/76739213?v=4"
+      },
+      "description": "Minimal Android launcher that turns your home screen into a live, terminal-style system monitor: status rows, processes, connections, DNS, battery drain, CRT effects. SRL for short.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AndSni/SysReadout-Launcher",
+      "stargazersCount": 42,
+      "forksCount": 14,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-launcher",
+        "crt",
+        "f-droid",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "launcher",
+        "minimalist",
+        "network-monitor",
+        "privacy",
+        "retro",
+        "shizuku",
+        "system-monitor",
+        "terminal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AndSni/SysReadout-Launcher/releases{/id}",
+      "updatedAt": "2026-12-17T13:25:47Z",
+      "createdAt": "2026-09-24T16:50:54Z",
+      "pushedAt": "2026-12-17T08:50:35Z",
+      "downloadCount": 2103,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.3",
+          "publishedAt": "2026-12-17T08:47:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.3",
+        "fileName": "SysReadout-Launcher.apk",
+        "apkUrl": "https://github.com/AndSni/SysReadout-Launcher/releases/download/v0.3.3/SysReadout-Launcher.apk",
+        "size": 2308020,
+        "publishedAt": "2026-12-17T08:47:02Z"
+      },
+      "latestReleaseDate": "2026-12-17T08:47:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 76.12,
+      "iconUrl": "https://raw.githubusercontent.com/AndSni/SysReadout-Launcher/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "development",
+        "dns-hosts",
+        "launcher",
+        "security",
+        "system",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1428275979,
       "name": "Spider-Tv-Launcher",
       "fullName": "SrkianFardin25/Spider-Tv-Launcher",
@@ -3673,6 +3806,80 @@
         "launcher",
         "productivity",
         "trending"
+      ]
+    },
+    {
+      "id": 1442305472,
+      "name": "monitor-root",
+      "fullName": "kevxngg/monitor-root",
+      "owner": {
+        "login": "kevxngg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/260490808?v=4"
+      },
+      "description": "📊 System monitor for Android with root or Shizuku, styled like the Windows 11 Task Manager or macOS Activity Monitor: processes, CPU, GPU, RAM, disk, network, battery, temperatures, floating monitor and game mode.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kevxngg/monitor-root",
+      "stargazersCount": 27,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "activity-monitor",
+        "android",
+        "cpu-monitor",
+        "floating-window",
+        "fps-counter",
+        "game-mode",
+        "gpu-monitor",
+        "hyperos",
+        "jetpack-compose",
+        "kernelsu",
+        "kotlin",
+        "magisk",
+        "performance",
+        "process-manager",
+        "root",
+        "shizuku",
+        "system-monitor",
+        "task-manager",
+        "windows-11",
+        "xiaomi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kevxngg/monitor-root/releases{/id}",
+      "updatedAt": "2026-12-16T16:26:24Z",
+      "createdAt": "2026-11-01T23:06:35Z",
+      "pushedAt": "2026-12-16T16:26:40Z",
+      "downloadCount": 156674,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "build-135",
+          "publishedAt": "2026-12-16T16:26:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "build-135",
+        "fileName": "MonitorRoot.apk",
+        "apkUrl": "https://github.com/kevxngg/monitor-root/releases/download/build-135/MonitorRoot.apk",
+        "size": 2198957,
+        "publishedAt": "2026-12-16T16:26:41Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:26:41Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 78.0,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "games",
+        "network-analyzer",
+        "system",
+        "task",
+        "productivity",
+        "trending",
+        "new-releases"
       ]
     },
     {

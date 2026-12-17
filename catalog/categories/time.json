@@ -4,8 +4,8 @@
   "name": "Time",
   "stringKey": "cat_name_time",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 16,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 20,
   "repositories": [
     {
       "id": 251396732,
@@ -565,6 +565,69 @@
       ]
     },
     {
+      "id": 1220042892,
+      "name": "beam",
+      "fullName": "montafra/beam",
+      "owner": {
+        "login": "montafra",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/20113532?v=4"
+      },
+      "description": "Beam is an Android app that displays real-time battery metrics as a persistent notification",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/montafra/beam",
+      "stargazersCount": 192,
+      "forksCount": 10,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "material-design",
+        "material-you",
+        "material3",
+        "no-ads",
+        "notracking",
+        "open-source",
+        "power-management",
+        "privacy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/montafra/beam/releases{/id}",
+      "updatedAt": "2026-12-11T20:04:38Z",
+      "createdAt": "2026-04-24T13:38:28Z",
+      "pushedAt": "2026-12-11T15:25:29Z",
+      "downloadCount": 16616,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.6",
+          "publishedAt": "2026-12-11T14:32:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.6",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/montafra/beam/releases/download/v2.6/app-release.apk",
+        "size": 7041508,
+        "publishedAt": "2026-12-11T14:32:46Z"
+      },
+      "latestReleaseDate": "2026-12-11T14:32:46Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 82.2,
+      "iconUrl": "https://raw.githubusercontent.com/montafra/beam/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "battery",
+        "security",
+        "theming",
+        "time",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1414845281,
       "name": "expressive-clock",
       "fullName": "samuelbeckman/expressive-clock",
@@ -961,6 +1024,171 @@
         "video-players",
         "online-media-player",
         "streaming-app",
+        "time",
+        "trending"
+      ]
+    },
+    {
+      "id": 1472734444,
+      "name": "Charge-X",
+      "fullName": "xiaoeyv/Charge-X",
+      "owner": {
+        "login": "xiaoeyv",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/82286900?v=4"
+      },
+      "description": "A lightweight native Android battery monitor. Track real-time charging power, voltage, current, temperature, estimate battery health, and export CSV. No ads, no analytics, no internet permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/xiaoeyv/Charge-X",
+      "stargazersCount": 19,
+      "forksCount": 3,
+      "language": "Java",
+      "topics": [
+        "android",
+        "battery-health",
+        "battery-monitor",
+        "charging",
+        "java",
+        "open-source",
+        "privacy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xiaoeyv/Charge-X/releases{/id}",
+      "updatedAt": "2026-12-14T09:07:56Z",
+      "createdAt": "2026-11-26T06:00:33Z",
+      "pushedAt": "2026-12-15T18:21:49Z",
+      "downloadCount": 122,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.9",
+          "publishedAt": "2026-12-15T18:23:15Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.9",
+        "fileName": "Charge-X-v1.1.9.apk",
+        "apkUrl": "https://github.com/xiaoeyv/Charge-X/releases/download/v1.1.9/Charge-X-v1.1.9.apk",
+        "size": 60268,
+        "publishedAt": "2026-12-15T18:23:15Z"
+      },
+      "latestReleaseDate": "2026-12-15T18:23:15Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 61.1,
+      "iconUrl": null,
+      "categories": [
+        "battery",
+        "internet",
+        "security",
+        "sports-health",
+        "time",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1074392932,
+      "name": "RTMON",
+      "fullName": "n1th1n-19/RTMON",
+      "owner": {
+        "login": "n1th1n-19",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/181839976?v=4"
+      },
+      "description": " Real-time Android system monitor widget with CPU, RAM, battery & network tracking. Features retro LED aesthetic, color-coded graphs, and automatic dark/light theme support. Battery           optimized with 3s refresh rate. Native Kotlin implementation. MIT licensed.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/n1th1n-19/RTMON",
+      "stargazersCount": 18,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "kotlin",
+        "nothing-phone",
+        "performance-monitoring",
+        "system-monitor",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/n1th1n-19/RTMON/releases{/id}",
+      "updatedAt": "2026-12-12T19:35:51Z",
+      "createdAt": "2025-10-11T17:45:00Z",
+      "pushedAt": "2026-10-20T19:36:58Z",
+      "downloadCount": 2053,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.0",
+          "publishedAt": "2026-10-20T19:36:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/n1th1n-19/RTMON/releases/download/v1.1.0/app-release.apk",
+        "size": 796711,
+        "publishedAt": "2026-10-20T19:36:59Z"
+      },
+      "latestReleaseDate": "2026-10-20T19:36:59Z",
+      "releaseRecency": 57,
+      "releaseRecencyText": "Released 57 days ago",
+      "trendingScore": 51.84,
+      "iconUrl": "https://raw.githubusercontent.com/n1th1n-19/RTMON/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "network-analyzer",
+        "system",
+        "theming",
+        "time",
+        "trending"
+      ]
+    },
+    {
+      "id": 1122719046,
+      "name": "DeviceInsight",
+      "fullName": "zenithblue-oss/DeviceInsight",
+      "owner": {
+        "login": "zenithblue-oss",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/322256068?v=4"
+      },
+      "description": "DeviceInsight is a premium, high-performance system monitoring application for Android. It provides real-time analytics for CPU, RAM, Storage, Network, and Battery usage, presented in a stunning, futuristic \"Glassmorphism\" interface.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/zenithblue-oss/DeviceInsight",
+      "stargazersCount": 16,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/zenithblue-oss/DeviceInsight/releases{/id}",
+      "updatedAt": "2026-11-16T23:08:19Z",
+      "createdAt": "2025-12-25T11:01:57Z",
+      "pushedAt": "2026-08-29T10:30:48Z",
+      "downloadCount": 236,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.1",
+          "publishedAt": "2026-08-18T09:45:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/zenithblue-oss/DeviceInsight/releases/download/v1.0.1/app-release.apk",
+        "size": 8605022,
+        "publishedAt": "2026-08-18T09:45:01Z"
+      },
+      "latestReleaseDate": "2026-08-18T09:45:01Z",
+      "releaseRecency": 121,
+      "releaseRecencyText": "Released 121 days ago",
+      "trendingScore": 25.67,
+      "iconUrl": "https://raw.githubusercontent.com/zenithblue-oss/DeviceInsight/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "network-analyzer",
+        "system",
         "time",
         "trending"
       ]

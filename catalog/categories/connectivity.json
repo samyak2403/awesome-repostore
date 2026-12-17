@@ -4,8 +4,8 @@
   "name": "Connectivity",
   "stringKey": "cat_name_connectivity",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 37,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 40,
   "repositories": [
     {
       "id": 863717537,
@@ -60,7 +60,6 @@
       "trendingScore": 799.94,
       "iconUrl": null,
       "categories": [
-        "battery",
         "connectivity",
         "trending"
       ]
@@ -794,7 +793,6 @@
       "releaseRecencyText": "Released 5 days ago",
       "iconUrl": "https://raw.githubusercontent.com/d4rken-org/capod/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
-        "battery",
         "connectivity",
         "new-releases"
       ]
@@ -1127,6 +1125,62 @@
       ]
     },
     {
+      "id": 1365227404,
+      "name": "O.status",
+      "fullName": "CATCHINGL/O.status",
+      "owner": {
+        "login": "CATCHINGL",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/130918513?v=4"
+      },
+      "description": "A clean and minimal Android status indicator for cellular, Wi-Fi and battery status.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CATCHINGL/O.status",
+      "stargazersCount": 272,
+      "forksCount": 15,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "apk",
+        "customization",
+        "customizations",
+        "status-bar",
+        "statusbar"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CATCHINGL/O.status/releases{/id}",
+      "updatedAt": "2026-12-15T12:41:49Z",
+      "createdAt": "2026-09-11T02:49:27Z",
+      "pushedAt": "2026-09-15T11:00:38Z",
+      "downloadCount": 38160,
+      "openIssuesCount": 30,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.0.0",
+          "publishedAt": "2026-09-15T10:09:21Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.0.0",
+        "fileName": "O.status-3.0.0.apk",
+        "apkUrl": "https://github.com/CATCHINGL/O.status/releases/download/v3.0.0/O.status-3.0.0.apk",
+        "size": 7102547,
+        "publishedAt": "2026-09-15T10:09:21Z"
+      },
+      "latestReleaseDate": "2026-09-15T10:09:21Z",
+      "releaseRecency": 93,
+      "releaseRecencyText": "Released 93 days ago",
+      "trendingScore": 99.08,
+      "iconUrl": null,
+      "categories": [
+        "battery",
+        "connectivity",
+        "trending"
+      ]
+    },
+    {
       "id": 1343236442,
       "name": "InterTune",
       "fullName": "ItzSkyeYT/InterTune",
@@ -1195,6 +1249,71 @@
         "online-media-player",
         "theming",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1375109435,
+      "name": "SleepManager",
+      "fullName": "Baggio94/SleepManager",
+      "owner": {
+        "login": "Baggio94",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/191334239?v=4"
+      },
+      "description": "Android sleep/wake manager for handhelds — reduce standby battery drain by managing Wi-Fi, Bluetooth, Syncthing-Fork, BasicSync, Tailscale, JamesDSP, and more.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Baggio94/SleepManager",
+      "stargazersCount": 249,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-handheld-systems",
+        "ayn-thor",
+        "battery-saver",
+        "gaming-handheld",
+        "kotlin",
+        "kotlin-android",
+        "odin",
+        "power-management",
+        "retroid",
+        "sleep",
+        "syncthing",
+        "tailscale"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Baggio94/SleepManager/releases{/id}",
+      "updatedAt": "2026-12-17T13:41:38Z",
+      "createdAt": "2026-09-17T21:45:59Z",
+      "pushedAt": "2026-12-17T14:23:37Z",
+      "downloadCount": 402367,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.1",
+          "publishedAt": "2026-11-27T10:21:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.8.1",
+        "fileName": "SleepManager-0.8.1.apk",
+        "apkUrl": "https://github.com/Baggio94/SleepManager/releases/download/v0.8.1/SleepManager-0.8.1.apk",
+        "size": 24539142,
+        "publishedAt": "2026-11-27T10:21:07Z"
+      },
+      "latestReleaseDate": "2026-11-27T10:21:07Z",
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 118.33,
+      "iconUrl": "https://raw.githubusercontent.com/Baggio94/SleepManager/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "cloud-storage",
+        "connectivity",
+        "sports-health",
+        "vpn",
+        "trending"
       ]
     },
     {
@@ -1682,6 +1801,56 @@
       "iconUrl": "https://raw.githubusercontent.com/htechno/WiProber/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "connectivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1475314299,
+      "name": "CapsuleBar",
+      "fullName": "MOUAJMD/CapsuleBar",
+      "owner": {
+        "login": "MOUAJMD",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/197081545?v=4"
+      },
+      "description": "适用于各大主流系统（Android 13–16）的 Xposed 状态栏三合一胶囊聚合图标模块，集成电量、Wi-Fi 与单/双卡信号显示。| An Xposed module for Evolution X & AOSP (Android 13–16) that merges battery, Wi-Fi, and cellular signal into a single capsule status bar indicator.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MOUAJMD/CapsuleBar",
+      "stargazersCount": 76,
+      "forksCount": 2,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/MOUAJMD/CapsuleBar/releases{/id}",
+      "updatedAt": "2026-12-17T09:53:56Z",
+      "createdAt": "2026-11-28T07:18:18Z",
+      "pushedAt": "2026-12-15T12:58:10Z",
+      "downloadCount": 1611,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.1",
+          "publishedAt": "2026-12-15T02:43:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.1",
+        "fileName": "CapsuleBar-v6.1.apk",
+        "apkUrl": "https://github.com/MOUAJMD/CapsuleBar/releases/download/v6.1/CapsuleBar-v6.1.apk",
+        "size": 123504,
+        "publishedAt": "2026-12-15T02:43:24Z"
+      },
+      "latestReleaseDate": "2026-12-15T02:43:24Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 105.0,
+      "iconUrl": null,
+      "categories": [
+        "battery",
+        "connectivity",
+        "messaging",
+        "system",
+        "trending",
         "new-releases"
       ]
     },

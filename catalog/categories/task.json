@@ -4,8 +4,8 @@
   "name": "Task",
   "stringKey": "cat_name_task",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 15,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 16,
   "repositories": [
     {
       "id": 101451042,
@@ -913,6 +913,80 @@
       "iconUrl": "https://raw.githubusercontent.com/Benji377/Timety/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "habit-tracker",
+        "task",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1442305472,
+      "name": "monitor-root",
+      "fullName": "kevxngg/monitor-root",
+      "owner": {
+        "login": "kevxngg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/260490808?v=4"
+      },
+      "description": "📊 System monitor for Android with root or Shizuku, styled like the Windows 11 Task Manager or macOS Activity Monitor: processes, CPU, GPU, RAM, disk, network, battery, temperatures, floating monitor and game mode.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kevxngg/monitor-root",
+      "stargazersCount": 27,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "activity-monitor",
+        "android",
+        "cpu-monitor",
+        "floating-window",
+        "fps-counter",
+        "game-mode",
+        "gpu-monitor",
+        "hyperos",
+        "jetpack-compose",
+        "kernelsu",
+        "kotlin",
+        "magisk",
+        "performance",
+        "process-manager",
+        "root",
+        "shizuku",
+        "system-monitor",
+        "task-manager",
+        "windows-11",
+        "xiaomi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kevxngg/monitor-root/releases{/id}",
+      "updatedAt": "2026-12-16T16:26:24Z",
+      "createdAt": "2026-11-01T23:06:35Z",
+      "pushedAt": "2026-12-16T16:26:40Z",
+      "downloadCount": 156674,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "build-135",
+          "publishedAt": "2026-12-16T16:26:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "build-135",
+        "fileName": "MonitorRoot.apk",
+        "apkUrl": "https://github.com/kevxngg/monitor-root/releases/download/build-135/MonitorRoot.apk",
+        "size": 2198957,
+        "publishedAt": "2026-12-16T16:26:41Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:26:41Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 78.0,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "games",
+        "network-analyzer",
+        "system",
         "task",
         "productivity",
         "trending",

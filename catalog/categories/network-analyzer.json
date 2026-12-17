@@ -4,8 +4,8 @@
   "name": "Network Analyzer",
   "stringKey": "cat_name_network_analyzer",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 7,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 10,
   "repositories": [
     {
       "id": 1088809592,
@@ -329,6 +329,186 @@
       "categories": [
         "network-analyzer",
         "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 1442305472,
+      "name": "monitor-root",
+      "fullName": "kevxngg/monitor-root",
+      "owner": {
+        "login": "kevxngg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/260490808?v=4"
+      },
+      "description": "📊 System monitor for Android with root or Shizuku, styled like the Windows 11 Task Manager or macOS Activity Monitor: processes, CPU, GPU, RAM, disk, network, battery, temperatures, floating monitor and game mode.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kevxngg/monitor-root",
+      "stargazersCount": 27,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "activity-monitor",
+        "android",
+        "cpu-monitor",
+        "floating-window",
+        "fps-counter",
+        "game-mode",
+        "gpu-monitor",
+        "hyperos",
+        "jetpack-compose",
+        "kernelsu",
+        "kotlin",
+        "magisk",
+        "performance",
+        "process-manager",
+        "root",
+        "shizuku",
+        "system-monitor",
+        "task-manager",
+        "windows-11",
+        "xiaomi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kevxngg/monitor-root/releases{/id}",
+      "updatedAt": "2026-12-16T16:26:24Z",
+      "createdAt": "2026-11-01T23:06:35Z",
+      "pushedAt": "2026-12-16T16:26:40Z",
+      "downloadCount": 156674,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "build-135",
+          "publishedAt": "2026-12-16T16:26:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "build-135",
+        "fileName": "MonitorRoot.apk",
+        "apkUrl": "https://github.com/kevxngg/monitor-root/releases/download/build-135/MonitorRoot.apk",
+        "size": 2198957,
+        "publishedAt": "2026-12-16T16:26:41Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:26:41Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 78.0,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "games",
+        "network-analyzer",
+        "system",
+        "task",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1074392932,
+      "name": "RTMON",
+      "fullName": "n1th1n-19/RTMON",
+      "owner": {
+        "login": "n1th1n-19",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/181839976?v=4"
+      },
+      "description": " Real-time Android system monitor widget with CPU, RAM, battery & network tracking. Features retro LED aesthetic, color-coded graphs, and automatic dark/light theme support. Battery           optimized with 3s refresh rate. Native Kotlin implementation. MIT licensed.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/n1th1n-19/RTMON",
+      "stargazersCount": 18,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "kotlin",
+        "nothing-phone",
+        "performance-monitoring",
+        "system-monitor",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/n1th1n-19/RTMON/releases{/id}",
+      "updatedAt": "2026-12-12T19:35:51Z",
+      "createdAt": "2025-10-11T17:45:00Z",
+      "pushedAt": "2026-10-20T19:36:58Z",
+      "downloadCount": 2053,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.0",
+          "publishedAt": "2026-10-20T19:36:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/n1th1n-19/RTMON/releases/download/v1.1.0/app-release.apk",
+        "size": 796711,
+        "publishedAt": "2026-10-20T19:36:59Z"
+      },
+      "latestReleaseDate": "2026-10-20T19:36:59Z",
+      "releaseRecency": 57,
+      "releaseRecencyText": "Released 57 days ago",
+      "trendingScore": 51.84,
+      "iconUrl": "https://raw.githubusercontent.com/n1th1n-19/RTMON/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "network-analyzer",
+        "system",
+        "theming",
+        "time",
+        "trending"
+      ]
+    },
+    {
+      "id": 1122719046,
+      "name": "DeviceInsight",
+      "fullName": "zenithblue-oss/DeviceInsight",
+      "owner": {
+        "login": "zenithblue-oss",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/322256068?v=4"
+      },
+      "description": "DeviceInsight is a premium, high-performance system monitoring application for Android. It provides real-time analytics for CPU, RAM, Storage, Network, and Battery usage, presented in a stunning, futuristic \"Glassmorphism\" interface.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/zenithblue-oss/DeviceInsight",
+      "stargazersCount": 16,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/zenithblue-oss/DeviceInsight/releases{/id}",
+      "updatedAt": "2026-11-16T23:08:19Z",
+      "createdAt": "2025-12-25T11:01:57Z",
+      "pushedAt": "2026-08-29T10:30:48Z",
+      "downloadCount": 236,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.1",
+          "publishedAt": "2026-08-18T09:45:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/zenithblue-oss/DeviceInsight/releases/download/v1.0.1/app-release.apk",
+        "size": 8605022,
+        "publishedAt": "2026-08-18T09:45:01Z"
+      },
+      "latestReleaseDate": "2026-08-18T09:45:01Z",
+      "releaseRecency": 121,
+      "releaseRecencyText": "Released 121 days ago",
+      "trendingScore": 25.67,
+      "iconUrl": "https://raw.githubusercontent.com/zenithblue-oss/DeviceInsight/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "network-analyzer",
+        "system",
+        "time",
         "trending"
       ]
     },

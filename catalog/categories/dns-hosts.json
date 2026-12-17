@@ -4,8 +4,8 @@
   "name": "DNS & Hosts",
   "stringKey": "cat_name_dns_hosts",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 12,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 13,
   "repositories": [
     {
       "id": 270683546,
@@ -759,6 +759,76 @@
         "games",
         "online-media-player",
         "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1385967867,
+      "name": "SysReadout-Launcher",
+      "fullName": "AndSni/SysReadout-Launcher",
+      "owner": {
+        "login": "AndSni",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/76739213?v=4"
+      },
+      "description": "Minimal Android launcher that turns your home screen into a live, terminal-style system monitor: status rows, processes, connections, DNS, battery drain, CRT effects. SRL for short.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AndSni/SysReadout-Launcher",
+      "stargazersCount": 42,
+      "forksCount": 14,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-launcher",
+        "crt",
+        "f-droid",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "launcher",
+        "minimalist",
+        "network-monitor",
+        "privacy",
+        "retro",
+        "shizuku",
+        "system-monitor",
+        "terminal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AndSni/SysReadout-Launcher/releases{/id}",
+      "updatedAt": "2026-12-17T13:25:47Z",
+      "createdAt": "2026-09-24T16:50:54Z",
+      "pushedAt": "2026-12-17T08:50:35Z",
+      "downloadCount": 2103,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.3",
+          "publishedAt": "2026-12-17T08:47:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.3",
+        "fileName": "SysReadout-Launcher.apk",
+        "apkUrl": "https://github.com/AndSni/SysReadout-Launcher/releases/download/v0.3.3/SysReadout-Launcher.apk",
+        "size": 2308020,
+        "publishedAt": "2026-12-17T08:47:02Z"
+      },
+      "latestReleaseDate": "2026-12-17T08:47:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 76.12,
+      "iconUrl": "https://raw.githubusercontent.com/AndSni/SysReadout-Launcher/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "development",
+        "dns-hosts",
+        "launcher",
+        "security",
+        "system",
+        "productivity",
+        "trending",
         "new-releases"
       ]
     }

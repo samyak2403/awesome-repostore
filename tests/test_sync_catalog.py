@@ -375,3 +375,5 @@ def test_niche_categories_match_flashlight_habit_podcast_wallpaper():
     assert "habit-tracker" in categories.classify_repo({"name": "Grit", "description": "Tracker", "topics": ["habit-tracking"]})
     assert "podcast" in categories.classify_repo({"name": "AntennaPod", "description": "Manager", "topics": ["podcast-manager"]})
     assert "wallpaper" in categories.classify_repo({"name": "Doodle", "description": "App", "topics": ["livewallpaper"]})
+    assert "battery" not in categories.classify_repo({"name": "LibrePods", "description": "AirPods", "topics": ["airpods", "battery-monitor"]})
+    assert "battery" in categories.classify_repo({"name": "Amply", "description": "Control charging limits", "topics": ["battery"]})

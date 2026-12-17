@@ -4,8 +4,8 @@
   "name": "Trending",
   "stringKey": "cat_name_trending",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 558,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 591,
   "repositories": [
     {
       "id": 1432967563,
@@ -1888,7 +1888,6 @@
       "trendingScore": 799.94,
       "iconUrl": null,
       "categories": [
-        "battery",
         "connectivity",
         "trending"
       ]
@@ -6925,6 +6924,73 @@
       ]
     },
     {
+      "id": 1432923860,
+      "name": "MineApp",
+      "fullName": "henry-97/MineApp",
+      "owner": {
+        "login": "henry-97",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/48850635?v=4"
+      },
+      "description": "Root-free, Shizuku-free lightweight Android app manager (<1MB APK, <10MB storage). Boost laggy & legacy devices with app freezing, background restriction, AOT compilation, and sustained performance mode—slashing battery drain while locking in peak smoothness. Free, open source. 免 Root、免 Shizuku 的超轻量 Android 应用管理器（APK <1MB，总占用 <10MB），唤醒卡顿安卓机型的原生流畅度!",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/henry-97/MineApp",
+      "stargazersCount": 299,
+      "forksCount": 8,
+      "language": "Java",
+      "topics": [
+        "adb",
+        "android",
+        "aot",
+        "aot-compilation",
+        "app-manager",
+        "debloat",
+        "dexopt",
+        "freeze-apps",
+        "hyperos",
+        "hyperos-3",
+        "java",
+        "lightweight",
+        "miui",
+        "no-root",
+        "performance",
+        "performance-optimization",
+        "shizuku-free"
+      ],
+      "releasesUrl": "https://api.github.com/repos/henry-97/MineApp/releases{/id}",
+      "updatedAt": "2026-12-17T14:19:29Z",
+      "createdAt": "2026-10-25T07:07:50Z",
+      "pushedAt": "2026-12-14T04:18:30Z",
+      "downloadCount": 10049,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.6.1",
+          "publishedAt": "2026-12-14T04:18:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.6.1",
+        "fileName": "MineApp-6.6.1-multi.apk",
+        "apkUrl": "https://github.com/henry-97/MineApp/releases/download/v6.6.1/MineApp-6.6.1-multi.apk",
+        "size": 230335,
+        "publishedAt": "2026-12-14T04:18:39Z"
+      },
+      "latestReleaseDate": "2026-12-14T04:18:39Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 155.83,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "development",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 979081678,
       "name": "newBV",
       "fullName": "Frost819/newBV",
@@ -7903,6 +7969,69 @@
         "multimedia",
         "video-players",
         "trending"
+      ]
+    },
+    {
+      "id": 1472380680,
+      "name": "BatteryWatch",
+      "fullName": "FoxSoftware-code/BatteryWatch",
+      "owner": {
+        "login": "FoxSoftware-code",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/197886072?v=4"
+      },
+      "description": "Android app that shows what drains your battery (batterystats diagnosis, charging monitor, reversible fixes). No internet permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/FoxSoftware-code/BatteryWatch",
+      "stargazersCount": 71,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "adb",
+        "android",
+        "android-app",
+        "battery",
+        "battery-life",
+        "battery-monitor",
+        "battery-saver",
+        "batterystats",
+        "jetpack-compose",
+        "kotlin",
+        "oneplus",
+        "shizuku"
+      ],
+      "releasesUrl": "https://api.github.com/repos/FoxSoftware-code/BatteryWatch/releases{/id}",
+      "updatedAt": "2026-12-17T14:42:35Z",
+      "createdAt": "2026-11-25T21:56:16Z",
+      "pushedAt": "2026-12-16T19:11:16Z",
+      "downloadCount": 2697,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.2",
+          "publishedAt": "2026-12-15T08:04:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.2",
+        "fileName": "BatteryWatch-1.4.2.apk",
+        "apkUrl": "https://github.com/FoxSoftware-code/BatteryWatch/releases/download/v1.4.2/BatteryWatch-1.4.2.apk",
+        "size": 2754417,
+        "publishedAt": "2026-12-15T08:04:47Z"
+      },
+      "latestReleaseDate": "2026-12-15T08:04:47Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 133.62,
+      "iconUrl": "https://raw.githubusercontent.com/FoxSoftware-code/BatteryWatch/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "development",
+        "internet",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -9106,6 +9235,71 @@
       ]
     },
     {
+      "id": 1375109435,
+      "name": "SleepManager",
+      "fullName": "Baggio94/SleepManager",
+      "owner": {
+        "login": "Baggio94",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/191334239?v=4"
+      },
+      "description": "Android sleep/wake manager for handhelds — reduce standby battery drain by managing Wi-Fi, Bluetooth, Syncthing-Fork, BasicSync, Tailscale, JamesDSP, and more.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Baggio94/SleepManager",
+      "stargazersCount": 249,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-handheld-systems",
+        "ayn-thor",
+        "battery-saver",
+        "gaming-handheld",
+        "kotlin",
+        "kotlin-android",
+        "odin",
+        "power-management",
+        "retroid",
+        "sleep",
+        "syncthing",
+        "tailscale"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Baggio94/SleepManager/releases{/id}",
+      "updatedAt": "2026-12-17T13:41:38Z",
+      "createdAt": "2026-09-17T21:45:59Z",
+      "pushedAt": "2026-12-17T14:23:37Z",
+      "downloadCount": 402367,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.1",
+          "publishedAt": "2026-11-27T10:21:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.8.1",
+        "fileName": "SleepManager-0.8.1.apk",
+        "apkUrl": "https://github.com/Baggio94/SleepManager/releases/download/v0.8.1/SleepManager-0.8.1.apk",
+        "size": 24539142,
+        "publishedAt": "2026-11-27T10:21:07Z"
+      },
+      "latestReleaseDate": "2026-11-27T10:21:07Z",
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 118.33,
+      "iconUrl": "https://raw.githubusercontent.com/Baggio94/SleepManager/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "cloud-storage",
+        "connectivity",
+        "sports-health",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
       "id": 826620662,
       "name": "moonlight-android",
       "fullName": "ClassicOldSong/moonlight-android",
@@ -10146,6 +10340,56 @@
       ]
     },
     {
+      "id": 1475314299,
+      "name": "CapsuleBar",
+      "fullName": "MOUAJMD/CapsuleBar",
+      "owner": {
+        "login": "MOUAJMD",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/197081545?v=4"
+      },
+      "description": "适用于各大主流系统（Android 13–16）的 Xposed 状态栏三合一胶囊聚合图标模块，集成电量、Wi-Fi 与单/双卡信号显示。| An Xposed module for Evolution X & AOSP (Android 13–16) that merges battery, Wi-Fi, and cellular signal into a single capsule status bar indicator.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MOUAJMD/CapsuleBar",
+      "stargazersCount": 76,
+      "forksCount": 2,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/MOUAJMD/CapsuleBar/releases{/id}",
+      "updatedAt": "2026-12-17T09:53:56Z",
+      "createdAt": "2026-11-28T07:18:18Z",
+      "pushedAt": "2026-12-15T12:58:10Z",
+      "downloadCount": 1611,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.1",
+          "publishedAt": "2026-12-15T02:43:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.1",
+        "fileName": "CapsuleBar-v6.1.apk",
+        "apkUrl": "https://github.com/MOUAJMD/CapsuleBar/releases/download/v6.1/CapsuleBar-v6.1.apk",
+        "size": 123504,
+        "publishedAt": "2026-12-15T02:43:24Z"
+      },
+      "latestReleaseDate": "2026-12-15T02:43:24Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 105.0,
+      "iconUrl": null,
+      "categories": [
+        "battery",
+        "connectivity",
+        "messaging",
+        "system",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1265787707,
       "name": "IPTVMine-Pro",
       "fullName": "samyak2403/IPTVMine-Pro",
@@ -10861,6 +11105,62 @@
         "system",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1365227404,
+      "name": "O.status",
+      "fullName": "CATCHINGL/O.status",
+      "owner": {
+        "login": "CATCHINGL",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/130918513?v=4"
+      },
+      "description": "A clean and minimal Android status indicator for cellular, Wi-Fi and battery status.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CATCHINGL/O.status",
+      "stargazersCount": 272,
+      "forksCount": 15,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "apk",
+        "customization",
+        "customizations",
+        "status-bar",
+        "statusbar"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CATCHINGL/O.status/releases{/id}",
+      "updatedAt": "2026-12-15T12:41:49Z",
+      "createdAt": "2026-09-11T02:49:27Z",
+      "pushedAt": "2026-09-15T11:00:38Z",
+      "downloadCount": 38160,
+      "openIssuesCount": 30,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.0.0",
+          "publishedAt": "2026-09-15T10:09:21Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.0.0",
+        "fileName": "O.status-3.0.0.apk",
+        "apkUrl": "https://github.com/CATCHINGL/O.status/releases/download/v3.0.0/O.status-3.0.0.apk",
+        "size": 7102547,
+        "publishedAt": "2026-09-15T10:09:21Z"
+      },
+      "latestReleaseDate": "2026-09-15T10:09:21Z",
+      "releaseRecency": 93,
+      "releaseRecencyText": "Released 93 days ago",
+      "trendingScore": 99.08,
+      "iconUrl": null,
+      "categories": [
+        "battery",
+        "connectivity",
+        "trending"
       ]
     },
     {
@@ -13504,6 +13804,69 @@
       ]
     },
     {
+      "id": 1220042892,
+      "name": "beam",
+      "fullName": "montafra/beam",
+      "owner": {
+        "login": "montafra",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/20113532?v=4"
+      },
+      "description": "Beam is an Android app that displays real-time battery metrics as a persistent notification",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/montafra/beam",
+      "stargazersCount": 192,
+      "forksCount": 10,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "material-design",
+        "material-you",
+        "material3",
+        "no-ads",
+        "notracking",
+        "open-source",
+        "power-management",
+        "privacy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/montafra/beam/releases{/id}",
+      "updatedAt": "2026-12-11T20:04:38Z",
+      "createdAt": "2026-04-24T13:38:28Z",
+      "pushedAt": "2026-12-11T15:25:29Z",
+      "downloadCount": 16616,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.6",
+          "publishedAt": "2026-12-11T14:32:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.6",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/montafra/beam/releases/download/v2.6/app-release.apk",
+        "size": 7041508,
+        "publishedAt": "2026-12-11T14:32:46Z"
+      },
+      "latestReleaseDate": "2026-12-11T14:32:46Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 82.2,
+      "iconUrl": "https://raw.githubusercontent.com/montafra/beam/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "battery",
+        "security",
+        "theming",
+        "time",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1326671,
       "name": "thunderbird-android",
       "fullName": "thunderbird/thunderbird-android",
@@ -14507,6 +14870,80 @@
       ]
     },
     {
+      "id": 1442305472,
+      "name": "monitor-root",
+      "fullName": "kevxngg/monitor-root",
+      "owner": {
+        "login": "kevxngg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/260490808?v=4"
+      },
+      "description": "📊 System monitor for Android with root or Shizuku, styled like the Windows 11 Task Manager or macOS Activity Monitor: processes, CPU, GPU, RAM, disk, network, battery, temperatures, floating monitor and game mode.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kevxngg/monitor-root",
+      "stargazersCount": 27,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "activity-monitor",
+        "android",
+        "cpu-monitor",
+        "floating-window",
+        "fps-counter",
+        "game-mode",
+        "gpu-monitor",
+        "hyperos",
+        "jetpack-compose",
+        "kernelsu",
+        "kotlin",
+        "magisk",
+        "performance",
+        "process-manager",
+        "root",
+        "shizuku",
+        "system-monitor",
+        "task-manager",
+        "windows-11",
+        "xiaomi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kevxngg/monitor-root/releases{/id}",
+      "updatedAt": "2026-12-16T16:26:24Z",
+      "createdAt": "2026-11-01T23:06:35Z",
+      "pushedAt": "2026-12-16T16:26:40Z",
+      "downloadCount": 156674,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "build-135",
+          "publishedAt": "2026-12-16T16:26:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "build-135",
+        "fileName": "MonitorRoot.apk",
+        "apkUrl": "https://github.com/kevxngg/monitor-root/releases/download/build-135/MonitorRoot.apk",
+        "size": 2198957,
+        "publishedAt": "2026-12-16T16:26:41Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:26:41Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 78.0,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "games",
+        "network-analyzer",
+        "system",
+        "task",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 288218307,
       "name": "Auxio",
       "fullName": "OxygenCobalt/Auxio",
@@ -14812,6 +15249,76 @@
       ]
     },
     {
+      "id": 1385967867,
+      "name": "SysReadout-Launcher",
+      "fullName": "AndSni/SysReadout-Launcher",
+      "owner": {
+        "login": "AndSni",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/76739213?v=4"
+      },
+      "description": "Minimal Android launcher that turns your home screen into a live, terminal-style system monitor: status rows, processes, connections, DNS, battery drain, CRT effects. SRL for short.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AndSni/SysReadout-Launcher",
+      "stargazersCount": 42,
+      "forksCount": 14,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-launcher",
+        "crt",
+        "f-droid",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "launcher",
+        "minimalist",
+        "network-monitor",
+        "privacy",
+        "retro",
+        "shizuku",
+        "system-monitor",
+        "terminal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AndSni/SysReadout-Launcher/releases{/id}",
+      "updatedAt": "2026-12-17T13:25:47Z",
+      "createdAt": "2026-09-24T16:50:54Z",
+      "pushedAt": "2026-12-17T08:50:35Z",
+      "downloadCount": 2103,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.3",
+          "publishedAt": "2026-12-17T08:47:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.3",
+        "fileName": "SysReadout-Launcher.apk",
+        "apkUrl": "https://github.com/AndSni/SysReadout-Launcher/releases/download/v0.3.3/SysReadout-Launcher.apk",
+        "size": 2308020,
+        "publishedAt": "2026-12-17T08:47:02Z"
+      },
+      "latestReleaseDate": "2026-12-17T08:47:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 76.12,
+      "iconUrl": "https://raw.githubusercontent.com/AndSni/SysReadout-Launcher/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "development",
+        "dns-hosts",
+        "launcher",
+        "security",
+        "system",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 661933631,
       "name": "workdayAlarmClockAndroid",
       "fullName": "zanjie1999/workdayAlarmClockAndroid",
@@ -14919,6 +15426,61 @@
       "iconUrl": "https://raw.githubusercontent.com/getActivity/XXPermissions/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "trending"
+      ]
+    },
+    {
+      "id": 1226277564,
+      "name": "Battery-Monitor",
+      "fullName": "tswistak/Battery-Monitor",
+      "owner": {
+        "login": "tswistak",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9076255?v=4"
+      },
+      "description": "Battery Monitor for Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/tswistak/Battery-Monitor",
+      "stargazersCount": 147,
+      "forksCount": 13,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "battery",
+        "battery-health",
+        "battery-monitor",
+        "battery-status",
+        "kotlin",
+        "kotlin-android"
+      ],
+      "releasesUrl": "https://api.github.com/repos/tswistak/Battery-Monitor/releases{/id}",
+      "updatedAt": "2026-12-16T07:05:05Z",
+      "createdAt": "2026-05-01T07:28:33Z",
+      "pushedAt": "2026-12-17T06:23:58Z",
+      "downloadCount": 10083,
+      "openIssuesCount": 48,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.2.0",
+          "publishedAt": "2026-12-11T17:41:05Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.2.0",
+        "fileName": "battery-monitor-2.2.0.apk",
+        "apkUrl": "https://github.com/tswistak/Battery-Monitor/releases/download/2.2.0/battery-monitor-2.2.0.apk",
+        "size": 8873234,
+        "publishedAt": "2026-12-11T17:41:05Z"
+      },
+      "latestReleaseDate": "2026-12-11T17:41:05Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 75.78,
+      "iconUrl": "https://raw.githubusercontent.com/tswistak/Battery-Monitor/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "battery",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -15342,6 +15904,73 @@
         "task",
         "productivity",
         "trending"
+      ]
+    },
+    {
+      "id": 1369692082,
+      "name": "Fern",
+      "fullName": "wized2/Fern",
+      "owner": {
+        "login": "wized2",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/245696177?v=4"
+      },
+      "description": "Offline Material You system monitor for Android — CPU, RAM, battery, thermals, per-app stats via Shizuku/root. No ads, no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/wized2/Fern",
+      "stargazersCount": 42,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "battery",
+        "cpu-monitor",
+        "device-info",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "material-you",
+        "material3",
+        "no-tracking",
+        "open-source",
+        "privacy",
+        "shizuku",
+        "system-monitor"
+      ],
+      "releasesUrl": "https://api.github.com/repos/wized2/Fern/releases{/id}",
+      "updatedAt": "2026-12-17T14:16:43Z",
+      "createdAt": "2026-09-14T09:56:24Z",
+      "pushedAt": "2026-12-17T02:35:54Z",
+      "downloadCount": 1698,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.18.0",
+          "publishedAt": "2026-12-15T02:34:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.18.0",
+        "fileName": "Fern-release.apk",
+        "apkUrl": "https://github.com/wized2/Fern/releases/download/v1.18.0/Fern-release.apk",
+        "size": 1524719,
+        "publishedAt": "2026-12-15T02:34:03Z"
+      },
+      "latestReleaseDate": "2026-12-15T02:34:03Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 74.94,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "security",
+        "system",
+        "theming",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -16019,6 +16648,68 @@
       ]
     },
     {
+      "id": 1283752568,
+      "name": "Device-Watch",
+      "fullName": "jrs8205/Device-Watch",
+      "owner": {
+        "login": "jrs8205",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/213915353?v=4"
+      },
+      "description": "Android device monitor with a home-screen widget, per-app usage insights and a charging screensaver. Fully offline - no internet permission. GPL-3.0-or-later.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jrs8205/Device-Watch",
+      "stargazersCount": 57,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "arkstore",
+        "battery",
+        "foss",
+        "hilt",
+        "jetpack-compose",
+        "jetpack-glance",
+        "kotlin",
+        "material3",
+        "screen-time",
+        "screensaver",
+        "system-monitor",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jrs8205/Device-Watch/releases{/id}",
+      "updatedAt": "2026-12-14T17:03:24Z",
+      "createdAt": "2026-06-29T07:52:56Z",
+      "pushedAt": "2026-11-22T13:02:31Z",
+      "downloadCount": 4583,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.14.0",
+          "publishedAt": "2026-11-22T13:06:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.14.0",
+        "fileName": "Device-Watch-v1.14.0-release-signed.apk",
+        "apkUrl": "https://github.com/jrs8205/Device-Watch/releases/download/v1.14.0/Device-Watch-v1.14.0-release-signed.apk",
+        "size": 4606116,
+        "publishedAt": "2026-11-22T13:06:26Z"
+      },
+      "latestReleaseDate": "2026-11-22T13:06:26Z",
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago",
+      "trendingScore": 72.67,
+      "iconUrl": "https://raw.githubusercontent.com/jrs8205/Device-Watch/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "internet",
+        "launcher",
+        "trending"
+      ]
+    },
+    {
       "id": 291472317,
       "name": "Smart-AutoClicker",
       "fullName": "Nain57/Smart-AutoClicker",
@@ -16667,6 +17358,121 @@
         "network-analyzer",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1422945762,
+      "name": "ACol-Battery",
+      "fullName": "AstriaFR/ACol-Battery",
+      "owner": {
+        "login": "AstriaFR",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/334191955?v=4"
+      },
+      "description": "面向已 Root Android 设备的电池与性能监测工具：提供充放电记录、耗电与使用时间分析、电池健康趋势、游戏性能统计与顶部悬浮监视，并为兼容的 OPLUS（OPPO / 一加 / 真我）设备提供电池与充电参数控制。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AstriaFR/ACol-Battery",
+      "stargazersCount": 91,
+      "forksCount": 7,
+      "language": "Java",
+      "topics": [
+        "android",
+        "battery",
+        "battery-monitor",
+        "coloros",
+        "kernelsu",
+        "performance-monitoring",
+        "realme-ui",
+        "root"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AstriaFR/ACol-Battery/releases{/id}",
+      "updatedAt": "2026-12-17T13:58:52Z",
+      "createdAt": "2026-10-17T04:32:43Z",
+      "pushedAt": "2026-12-17T14:11:55Z",
+      "downloadCount": 4833,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.2.1",
+          "publishedAt": "2026-12-17T14:21:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.2.1",
+        "fileName": "ACol-Battery-v3.2.1.apk",
+        "apkUrl": "https://github.com/AstriaFR/ACol-Battery/releases/download/v3.2.1/ACol-Battery-v3.2.1.apk",
+        "size": 805089,
+        "publishedAt": "2026-12-17T14:21:04Z"
+      },
+      "latestReleaseDate": "2026-12-17T14:21:04Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 69.84,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "system",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1211466655,
+      "name": "abCheck",
+      "fullName": "abanana84/abCheck",
+      "owner": {
+        "login": "abanana84",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/130541235?v=4"
+      },
+      "description": "Open-source Android device and system diagnostics: hardware info, tests, live monitors and battery tools. No ads or analytics. Formerly ABattery.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/abanana84/abCheck",
+      "stargazersCount": 46,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "battery",
+        "device-info",
+        "diagnostics",
+        "jetpack-compose",
+        "kotlin",
+        "open-source",
+        "system-information"
+      ],
+      "releasesUrl": "https://api.github.com/repos/abanana84/abCheck/releases{/id}",
+      "updatedAt": "2026-12-17T05:57:05Z",
+      "createdAt": "2026-04-15T12:25:52Z",
+      "pushedAt": "2026-11-01T23:15:35Z",
+      "downloadCount": 6665,
+      "openIssuesCount": 11,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.0",
+          "publishedAt": "2026-10-22T14:46:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.0",
+        "fileName": "abCheck-1.3.0.apk",
+        "apkUrl": "https://github.com/abanana84/abCheck/releases/download/v1.3.0/abCheck-1.3.0.apk",
+        "size": 3058597,
+        "publishedAt": "2026-10-22T14:46:35Z"
+      },
+      "latestReleaseDate": "2026-10-22T14:46:35Z",
+      "releaseRecency": 56,
+      "releaseRecencyText": "Released 56 days ago",
+      "trendingScore": 69.74,
+      "iconUrl": "https://raw.githubusercontent.com/abanana84/abCheck/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "battery",
+        "system",
+        "tools",
+        "trending"
       ]
     },
     {
@@ -19544,6 +20350,65 @@
       ]
     },
     {
+      "id": 1472734444,
+      "name": "Charge-X",
+      "fullName": "xiaoeyv/Charge-X",
+      "owner": {
+        "login": "xiaoeyv",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/82286900?v=4"
+      },
+      "description": "A lightweight native Android battery monitor. Track real-time charging power, voltage, current, temperature, estimate battery health, and export CSV. No ads, no analytics, no internet permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/xiaoeyv/Charge-X",
+      "stargazersCount": 19,
+      "forksCount": 3,
+      "language": "Java",
+      "topics": [
+        "android",
+        "battery-health",
+        "battery-monitor",
+        "charging",
+        "java",
+        "open-source",
+        "privacy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xiaoeyv/Charge-X/releases{/id}",
+      "updatedAt": "2026-12-14T09:07:56Z",
+      "createdAt": "2026-11-26T06:00:33Z",
+      "pushedAt": "2026-12-15T18:21:49Z",
+      "downloadCount": 122,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.9",
+          "publishedAt": "2026-12-15T18:23:15Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.9",
+        "fileName": "Charge-X-v1.1.9.apk",
+        "apkUrl": "https://github.com/xiaoeyv/Charge-X/releases/download/v1.1.9/Charge-X-v1.1.9.apk",
+        "size": 60268,
+        "publishedAt": "2026-12-15T18:23:15Z"
+      },
+      "latestReleaseDate": "2026-12-15T18:23:15Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 61.1,
+      "iconUrl": null,
+      "categories": [
+        "battery",
+        "internet",
+        "security",
+        "sports-health",
+        "time",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 597829630,
       "name": "pixel-volte-patch",
       "fullName": "kyujin-cho/pixel-volte-patch",
@@ -20093,6 +20958,63 @@
         "clock",
         "security",
         "time",
+        "trending"
+      ]
+    },
+    {
+      "id": 737351743,
+      "name": "SmartspacerPlugins",
+      "fullName": "pacjo/SmartspacerPlugins",
+      "owner": {
+        "login": "pacjo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/56438628?v=4"
+      },
+      "description": "Home of Generic Weather, Local Battery, Sleep as Android and more",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/pacjo/SmartspacerPlugins",
+      "stargazersCount": 67,
+      "forksCount": 9,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "jetpack-compose",
+        "material3",
+        "plugin",
+        "smartspace",
+        "smartspacer",
+        "smartspacer-plugin",
+        "smartspacer-plugins"
+      ],
+      "releasesUrl": "https://api.github.com/repos/pacjo/SmartspacerPlugins/releases{/id}",
+      "updatedAt": "2026-11-29T03:44:21Z",
+      "createdAt": "2023-12-30T18:06:29Z",
+      "pushedAt": "2026-04-22T19:40:25Z",
+      "downloadCount": 3211,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6",
+          "publishedAt": "2025-05-03T18:52:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6",
+        "fileName": "app-anki-release.apk",
+        "apkUrl": "https://github.com/pacjo/SmartspacerPlugins/releases/download/v1.6/app-anki-release.apk",
+        "size": 5490267,
+        "publishedAt": "2025-05-03T18:52:03Z"
+      },
+      "latestReleaseDate": "2025-05-03T18:52:03Z",
+      "releaseRecency": 592,
+      "releaseRecencyText": "Released 592 days ago",
+      "trendingScore": 58.93,
+      "iconUrl": null,
+      "categories": [
+        "battery",
+        "sports-health",
+        "weather",
         "trending"
       ]
     },
@@ -20816,6 +21738,66 @@
       ]
     },
     {
+      "id": 1196375268,
+      "name": "ReAppzuku",
+      "fullName": "gree1d/ReAppzuku",
+      "owner": {
+        "login": "gree1d",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/161749879?v=4"
+      },
+      "description": "Simple tool to improve your phone's performance by managing background and foreground apps. Make your phone great again 🚀",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/gree1d/ReAppzuku",
+      "stargazersCount": 245,
+      "forksCount": 16,
+      "language": "Java",
+      "topics": [
+        "android",
+        "appmanager",
+        "appops",
+        "automation",
+        "battery",
+        "force-stop",
+        "java",
+        "performance",
+        "root",
+        "shizuku"
+      ],
+      "releasesUrl": "https://api.github.com/repos/gree1d/ReAppzuku/releases{/id}",
+      "updatedAt": "2026-12-17T00:50:42Z",
+      "createdAt": "2026-03-30T16:31:06Z",
+      "pushedAt": "2026-09-20T17:34:06Z",
+      "downloadCount": 16136,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.8.7",
+          "publishedAt": "2026-08-03T10:00:52Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.8.7",
+        "fileName": "ReAppzuku_1.8.7.apk",
+        "apkUrl": "https://github.com/gree1d/ReAppzuku/releases/download/1.8.7/ReAppzuku_1.8.7.apk",
+        "size": 11876038,
+        "publishedAt": "2026-08-03T10:00:52Z"
+      },
+      "latestReleaseDate": "2026-08-03T10:00:52Z",
+      "releaseRecency": 136,
+      "releaseRecencyText": "Released 136 days ago",
+      "trendingScore": 56.77,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "system",
+        "tools",
+        "trending"
+      ]
+    },
+    {
       "id": 796128796,
       "name": "HTV",
       "fullName": "HTWMedia/HTV",
@@ -21322,6 +22304,76 @@
       "categories": [
         "keyboard-ime",
         "trending"
+      ]
+    },
+    {
+      "id": 1390950051,
+      "name": "MaxManager",
+      "fullName": "nader295/MaxManager",
+      "owner": {
+        "login": "nader295",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/217500298?v=4"
+      },
+      "description": "MaxManager — a system control plane for rooted Android: one audited write path, read-back verification, per-app and game profiles, thermal and battery control, and status_unknown instead of a plausible zero. Magisk/KernelSU module plus app.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nader295/MaxManager",
+      "stargazersCount": 110,
+      "forksCount": 3,
+      "language": null,
+      "topics": [
+        "all-devices",
+        "android",
+        "android-performance",
+        "battery",
+        "device-control",
+        "gaming",
+        "kernelsu",
+        "kotlin",
+        "magisk-module",
+        "mediatek",
+        "optimization",
+        "performance",
+        "root",
+        "rust",
+        "snapdragon",
+        "systemless",
+        "thermal",
+        "tools"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nader295/MaxManager/releases{/id}",
+      "updatedAt": "2026-12-17T10:49:32Z",
+      "createdAt": "2026-09-27T14:20:32Z",
+      "pushedAt": "2026-12-13T04:33:23Z",
+      "downloadCount": 14569,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.3",
+          "publishedAt": "2026-12-13T04:36:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.3",
+        "fileName": "MaxManager.apk",
+        "apkUrl": "https://github.com/nader295/MaxManager/releases/download/v5.3/MaxManager.apk",
+        "size": 68716594,
+        "publishedAt": "2026-12-13T04:36:04Z"
+      },
+      "latestReleaseDate": "2026-12-13T04:36:04Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 55.16,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "games",
+        "system",
+        "tools",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -22176,6 +23228,120 @@
       "categories": [
         "task",
         "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1391286367,
+      "name": "droidtop",
+      "fullName": "Xtratter/droidtop",
+      "owner": {
+        "login": "Xtratter",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1359019?v=4"
+      },
+      "description": "htop-like process & resource monitor for Android: CPU, GPU, memory, battery, process tree, root/Shizuku modes and a floating overlay",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Xtratter/droidtop",
+      "stargazersCount": 16,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "gpu",
+        "htop",
+        "kotlin",
+        "process-monitor",
+        "root",
+        "shizuku",
+        "system-monitor"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Xtratter/droidtop/releases{/id}",
+      "updatedAt": "2026-12-12T03:49:02Z",
+      "createdAt": "2026-09-27T18:40:34Z",
+      "pushedAt": "2026-10-10T08:22:00Z",
+      "downloadCount": 945,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.12.1",
+          "publishedAt": "2026-10-01T14:00:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.12.1",
+        "fileName": "DroidTop-v1.12.1.apk",
+        "apkUrl": "https://github.com/Xtratter/droidtop/releases/download/v1.12.1/DroidTop-v1.12.1.apk",
+        "size": 198600,
+        "publishedAt": "2026-10-01T14:00:20Z"
+      },
+      "latestReleaseDate": "2026-10-01T14:00:20Z",
+      "releaseRecency": 77,
+      "releaseRecencyText": "Released 77 days ago",
+      "trendingScore": 52.0,
+      "iconUrl": "https://raw.githubusercontent.com/Xtratter/droidtop/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "system",
+        "trending"
+      ]
+    },
+    {
+      "id": 1074392932,
+      "name": "RTMON",
+      "fullName": "n1th1n-19/RTMON",
+      "owner": {
+        "login": "n1th1n-19",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/181839976?v=4"
+      },
+      "description": " Real-time Android system monitor widget with CPU, RAM, battery & network tracking. Features retro LED aesthetic, color-coded graphs, and automatic dark/light theme support. Battery           optimized with 3s refresh rate. Native Kotlin implementation. MIT licensed.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/n1th1n-19/RTMON",
+      "stargazersCount": 18,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "kotlin",
+        "nothing-phone",
+        "performance-monitoring",
+        "system-monitor",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/n1th1n-19/RTMON/releases{/id}",
+      "updatedAt": "2026-12-12T19:35:51Z",
+      "createdAt": "2025-10-11T17:45:00Z",
+      "pushedAt": "2026-10-20T19:36:58Z",
+      "downloadCount": 2053,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.0",
+          "publishedAt": "2026-10-20T19:36:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/n1th1n-19/RTMON/releases/download/v1.1.0/app-release.apk",
+        "size": 796711,
+        "publishedAt": "2026-10-20T19:36:59Z"
+      },
+      "latestReleaseDate": "2026-10-20T19:36:59Z",
+      "releaseRecency": 57,
+      "releaseRecencyText": "Released 57 days ago",
+      "trendingScore": 51.84,
+      "iconUrl": "https://raw.githubusercontent.com/n1th1n-19/RTMON/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "network-analyzer",
+        "system",
+        "theming",
+        "time",
         "trending"
       ]
     },
@@ -23229,6 +24395,69 @@
       ]
     },
     {
+      "id": 1001636100,
+      "name": "KillMyApps",
+      "fullName": "dedeadend/KillMyApps",
+      "owner": {
+        "login": "dedeadend",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/107865626?v=4"
+      },
+      "description": "Android app killer using Root & Shizuku to save battery, boost performance and enhance privacy.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/dedeadend/KillMyApps",
+      "stargazersCount": 155,
+      "forksCount": 8,
+      "language": "Java",
+      "topics": [
+        "android",
+        "app-killer",
+        "auto-killer",
+        "battery-saver",
+        "java",
+        "optimization",
+        "performance-booster",
+        "privacy-enhancer",
+        "ram-cleaner",
+        "root",
+        "shizuku",
+        "system-utility",
+        "task-manager"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dedeadend/KillMyApps/releases{/id}",
+      "updatedAt": "2026-12-17T13:57:44Z",
+      "createdAt": "2025-06-13T18:16:15Z",
+      "pushedAt": "2026-11-21T18:26:19Z",
+      "downloadCount": 19609,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7",
+          "publishedAt": "2026-11-21T18:26:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7",
+        "fileName": "KillMyApps-v1.7.apk",
+        "apkUrl": "https://github.com/dedeadend/KillMyApps/releases/download/v1.7/KillMyApps-v1.7.apk",
+        "size": 2302517,
+        "publishedAt": "2026-11-21T18:26:19Z"
+      },
+      "latestReleaseDate": "2026-11-21T18:26:19Z",
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago",
+      "trendingScore": 48.63,
+      "iconUrl": "https://raw.githubusercontent.com/dedeadend/KillMyApps/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "security",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
       "id": 1003830852,
       "name": "again",
       "fullName": "Arihant25/again",
@@ -23328,6 +24557,60 @@
       "iconUrl": "https://raw.githubusercontent.com/WrichikBasu/ShakeAlarmClock/master/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "clock",
+        "trending"
+      ]
+    },
+    {
+      "id": 402889948,
+      "name": "TSBattery",
+      "fullName": "fankes/TSBattery",
+      "owner": {
+        "login": "fankes",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/37344460?v=4"
+      },
+      "description": "A new way to save your battery avoid cancer apps hacker it.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/fankes/TSBattery",
+      "stargazersCount": 1236,
+      "forksCount": 29,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "libxposed",
+        "lsposed",
+        "xposed",
+        "xposedmodule"
+      ],
+      "releasesUrl": "https://api.github.com/repos/fankes/TSBattery/releases{/id}",
+      "updatedAt": "2026-12-16T21:30:38Z",
+      "createdAt": "2021-09-03T20:26:03Z",
+      "pushedAt": "2026-12-15T04:57:41Z",
+      "downloadCount": 99838,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "5.0.2",
+          "publishedAt": "2026-11-20T15:52:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "5.0.2",
+        "fileName": "TSBattery-v5.0.2.37.-legacy-release.apk",
+        "apkUrl": "https://github.com/fankes/TSBattery/releases/download/5.0.2/TSBattery-v5.0.2.37.-legacy-release.apk",
+        "size": 4166532,
+        "publishedAt": "2026-11-20T15:52:49Z"
+      },
+      "latestReleaseDate": "2026-11-20T15:52:49Z",
+      "releaseRecency": 26,
+      "releaseRecencyText": "Released 26 days ago",
+      "trendingScore": 47.81,
+      "iconUrl": "https://raw.githubusercontent.com/fankes/TSBattery/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "system",
         "trending"
       ]
     },
@@ -23539,6 +24822,69 @@
         "messaging",
         "security",
         "trending"
+      ]
+    },
+    {
+      "id": 772908628,
+      "name": "HealthyBatteryCharging",
+      "fullName": "vbresan/HealthyBatteryCharging",
+      "owner": {
+        "login": "vbresan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/288855?v=4"
+      },
+      "description": "Prolong the battery life of your android phone by keeping it charged between 40% and 80%",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/vbresan/HealthyBatteryCharging",
+      "stargazersCount": 164,
+      "forksCount": 11,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "battery",
+        "battery-charger",
+        "battery-info",
+        "battery-information",
+        "battery-level",
+        "battery-life",
+        "battery-monitor",
+        "battery-percentage",
+        "battery-status",
+        "f-droid",
+        "fdroid",
+        "java"
+      ],
+      "releasesUrl": "https://api.github.com/repos/vbresan/HealthyBatteryCharging/releases{/id}",
+      "updatedAt": "2026-12-14T16:38:36Z",
+      "createdAt": "2024-03-16T07:53:09Z",
+      "pushedAt": "2026-12-08T07:40:44Z",
+      "downloadCount": 8055,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "25",
+          "publishedAt": "2026-12-07T18:39:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "25",
+        "fileName": "biz.binarysolutions.healthybatterycharging-2.2-release.apk",
+        "apkUrl": "https://github.com/vbresan/HealthyBatteryCharging/releases/download/25/biz.binarysolutions.healthybatterycharging-2.2-release.apk",
+        "size": 2385872,
+        "publishedAt": "2026-12-07T18:39:11Z"
+      },
+      "latestReleaseDate": "2026-12-07T18:39:11Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 46.26,
+      "iconUrl": "https://raw.githubusercontent.com/vbresan/HealthyBatteryCharging/master/metadata/en-US/images/icon.png",
+      "categories": [
+        "battery",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -24663,6 +26009,61 @@
         "theming",
         "wallpaper",
         "trending"
+      ]
+    },
+    {
+      "id": 1452395089,
+      "name": "CatfishBattery",
+      "fullName": "Antony-12s/CatfishBattery",
+      "owner": {
+        "login": "Antony-12s",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/319545435?v=4"
+      },
+      "description": "Standalone read-only battery monitor for the Geely EX5 — original 3D pack, charging, history and settings",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Antony-12s/CatfishBattery",
+      "stargazersCount": 17,
+      "forksCount": 6,
+      "language": "Java",
+      "topics": [
+        "android",
+        "automotive",
+        "battery-monitor",
+        "ev",
+        "geely-ex5",
+        "head-unit"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Antony-12s/CatfishBattery/releases{/id}",
+      "updatedAt": "2026-12-17T10:07:36Z",
+      "createdAt": "2026-11-10T08:28:31Z",
+      "pushedAt": "2026-12-03T12:06:10Z",
+      "downloadCount": 323,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.9",
+          "publishedAt": "2026-12-03T12:06:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6.9",
+        "fileName": "catfish_battery_1.6.9_release.apk",
+        "apkUrl": "https://github.com/Antony-12s/CatfishBattery/releases/download/v1.6.9/catfish_battery_1.6.9_release.apk",
+        "size": 6362667,
+        "publishedAt": "2026-12-03T12:06:29Z"
+      },
+      "latestReleaseDate": "2026-12-03T12:06:29Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 44.19,
+      "iconUrl": null,
+      "categories": [
+        "battery",
+        "graphics",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -25837,6 +27238,69 @@
       ]
     },
     {
+      "id": 780964013,
+      "name": "AndroidTweaker",
+      "fullName": "c0d3h01/AndroidTweaker",
+      "owner": {
+        "login": "c0d3h01",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/109863197?v=4"
+      },
+      "description": "Know your Android battery's real health and get smart alerts; with root, tune performance and charging your way",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/c0d3h01/AndroidTweaker",
+      "stargazersCount": 79,
+      "forksCount": 27,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "battery",
+        "battery-health",
+        "battery-monitor",
+        "charge-limit",
+        "cpu-governor",
+        "kernel-manager",
+        "magisk",
+        "performance",
+        "root",
+        "shizuku",
+        "thermal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/c0d3h01/AndroidTweaker/releases{/id}",
+      "updatedAt": "2026-12-17T01:23:56Z",
+      "createdAt": "2024-04-02T13:50:23Z",
+      "pushedAt": "2026-12-08T18:13:10Z",
+      "downloadCount": 1335,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.4.3",
+          "publishedAt": "2026-12-08T18:07:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.4.3",
+        "fileName": "androidtweaker-3.4.3-build.344.apk",
+        "apkUrl": "https://github.com/c0d3h01/AndroidTweaker/releases/download/v3.4.3/androidtweaker-3.4.3-build.344.apk",
+        "size": 4178255,
+        "publishedAt": "2026-12-08T18:07:47Z"
+      },
+      "latestReleaseDate": "2026-12-08T18:07:47Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 41.6,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "sports-health",
+        "system",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 49649355,
       "name": "APlayer",
       "fullName": "rRemix/APlayer",
@@ -26046,6 +27510,57 @@
       "trendingScore": 40.9,
       "iconUrl": "https://raw.githubusercontent.com/Waboodoo/HTTP-Shortcuts/develop/metadata/en-US/images/icon.png",
       "categories": [
+        "trending"
+      ]
+    },
+    {
+      "id": 502799896,
+      "name": "BatteryTile",
+      "fullName": "Solarphlare/BatteryTile",
+      "owner": {
+        "login": "Solarphlare",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/35669235?v=4"
+      },
+      "description": "An Android Quick Settings tile that displays the current battery state and percentage, and a long-press action to open the battery settings.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Solarphlare/BatteryTile",
+      "stargazersCount": 92,
+      "forksCount": 7,
+      "language": "Java",
+      "topics": [
+        "android",
+        "battery",
+        "quicksettings",
+        "tile"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Solarphlare/BatteryTile/releases{/id}",
+      "updatedAt": "2026-11-25T04:02:15Z",
+      "createdAt": "2022-06-13T04:02:59Z",
+      "pushedAt": "2026-04-01T03:24:19Z",
+      "downloadCount": 4022,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.1",
+          "publishedAt": "2026-02-05T03:38:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.1",
+        "fileName": "BatteryTile-2.0.1.apk",
+        "apkUrl": "https://github.com/Solarphlare/BatteryTile/releases/download/v2.0.1/BatteryTile-2.0.1.apk",
+        "size": 5822768,
+        "publishedAt": "2026-02-05T03:38:47Z"
+      },
+      "latestReleaseDate": "2026-02-05T03:38:47Z",
+      "releaseRecency": 315,
+      "releaseRecencyText": "Released 315 days ago",
+      "trendingScore": 40.84,
+      "iconUrl": "https://raw.githubusercontent.com/Solarphlare/BatteryTile/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "battery",
         "trending"
       ]
     },
@@ -27678,6 +29193,63 @@
       ]
     },
     {
+      "id": 988986109,
+      "name": "sms-telebot",
+      "fullName": "teslor/sms-telebot",
+      "owner": {
+        "login": "teslor",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/12593431?v=4"
+      },
+      "description": "Android app to automatically forward SMS, calls, pushes, battery and charger alerts to Telegram, ntfy, email or SMS",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/teslor/sms-telebot",
+      "stargazersCount": 87,
+      "forksCount": 24,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "forwarder",
+        "notifications",
+        "ntfy",
+        "sms",
+        "smtp",
+        "telegram"
+      ],
+      "releasesUrl": "https://api.github.com/repos/teslor/sms-telebot/releases{/id}",
+      "updatedAt": "2026-12-16T17:45:54Z",
+      "createdAt": "2025-05-23T11:32:58Z",
+      "pushedAt": "2026-10-26T11:51:29Z",
+      "downloadCount": 2822,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.4",
+          "publishedAt": "2026-10-26T11:51:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.8.4",
+        "fileName": "sms-telebot-0.8.4-arm64.apk",
+        "apkUrl": "https://github.com/teslor/sms-telebot/releases/download/v0.8.4/sms-telebot-0.8.4-arm64.apk",
+        "size": 19855769,
+        "publishedAt": "2026-10-26T11:51:29Z"
+      },
+      "latestReleaseDate": "2026-10-26T11:51:29Z",
+      "releaseRecency": 52,
+      "releaseRecencyText": "Released 52 days ago",
+      "trendingScore": 33.04,
+      "iconUrl": "https://raw.githubusercontent.com/teslor/sms-telebot/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "battery",
+        "email",
+        "messaging",
+        "phone-sms",
+        "trending"
+      ]
+    },
+    {
       "id": 1035033739,
       "name": "sound_center",
       "fullName": "Azare77/sound_center",
@@ -28383,6 +29955,52 @@
       ]
     },
     {
+      "id": 529307026,
+      "name": "wattz",
+      "fullName": "dubrowgn/wattz",
+      "owner": {
+        "login": "dubrowgn",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1294253?v=4"
+      },
+      "description": "An Android battery power status bar indicator",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/dubrowgn/wattz",
+      "stargazersCount": 355,
+      "forksCount": 34,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/dubrowgn/wattz/releases{/id}",
+      "updatedAt": "2026-12-12T20:03:32Z",
+      "createdAt": "2022-08-26T15:17:15Z",
+      "pushedAt": "2026-10-08T20:25:20Z",
+      "downloadCount": 19582,
+      "openIssuesCount": 44,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.20",
+          "publishedAt": "2025-08-06T19:37:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.20",
+        "fileName": "wattz-1.20.apk",
+        "apkUrl": "https://github.com/dubrowgn/wattz/releases/download/v1.20/wattz-1.20.apk",
+        "size": 678828,
+        "publishedAt": "2025-08-06T19:37:00Z"
+      },
+      "latestReleaseDate": "2025-08-06T19:37:00Z",
+      "releaseRecency": 497,
+      "releaseRecencyText": "Released 497 days ago",
+      "trendingScore": 29.51,
+      "iconUrl": "https://raw.githubusercontent.com/dubrowgn/wattz/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "battery",
+        "trending"
+      ]
+    },
+    {
       "id": 3280827,
       "name": "proxydroid",
       "fullName": "madeye/proxydroid",
@@ -28678,6 +30296,53 @@
       ]
     },
     {
+      "id": 1157808053,
+      "name": "MyBattery",
+      "fullName": "Alyaqdhans/MyBattery",
+      "owner": {
+        "login": "Alyaqdhans",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/58079015?v=4"
+      },
+      "description": "MyBattery is a simple Android app for Samsung users to check battery health information. The app helps you easily view the log data from SysDump menu.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Alyaqdhans/MyBattery",
+      "stargazersCount": 60,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Alyaqdhans/MyBattery/releases{/id}",
+      "updatedAt": "2026-12-13T03:40:23Z",
+      "createdAt": "2026-02-14T10:28:55Z",
+      "pushedAt": "2026-11-07T21:31:19Z",
+      "downloadCount": 7472,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.1",
+          "publishedAt": "2026-11-07T21:28:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.1",
+        "fileName": "mybatteryV2.1.1.apk",
+        "apkUrl": "https://github.com/Alyaqdhans/MyBattery/releases/download/v2.1.1/mybatteryV2.1.1.apk",
+        "size": 1406450,
+        "publishedAt": "2026-11-07T21:28:19Z"
+      },
+      "latestReleaseDate": "2026-11-07T21:28:19Z",
+      "releaseRecency": 39,
+      "releaseRecencyText": "Released 39 days ago",
+      "trendingScore": 28.92,
+      "iconUrl": "https://raw.githubusercontent.com/Alyaqdhans/MyBattery/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "battery",
+        "sports-health",
+        "trending"
+      ]
+    },
+    {
       "id": 457687724,
       "name": "Tiwee",
       "fullName": "neffex97/Tiwee",
@@ -28901,6 +30566,52 @@
       ]
     },
     {
+      "id": 734946205,
+      "name": "Cumulus-APP",
+      "fullName": "chenzyadb/Cumulus-APP",
+      "owner": {
+        "login": "chenzyadb",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/89340470?v=4"
+      },
+      "description": "A Simple Android Battery Monitoring APP",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/chenzyadb/Cumulus-APP",
+      "stargazersCount": 167,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/chenzyadb/Cumulus-APP/releases{/id}",
+      "updatedAt": "2026-12-16T12:05:28Z",
+      "createdAt": "2023-12-23T05:39:29Z",
+      "pushedAt": "2026-09-11T08:22:13Z",
+      "downloadCount": 7195,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "20260911",
+          "publishedAt": "2026-09-11T08:22:14Z"
+        }
+      },
+      "androidApk": {
+        "tag": "20260911",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/chenzyadb/Cumulus-APP/releases/download/20260911/app-release.apk",
+        "size": 3365220,
+        "publishedAt": "2026-09-11T08:22:14Z"
+      },
+      "latestReleaseDate": "2026-09-11T08:22:14Z",
+      "releaseRecency": 97,
+      "releaseRecencyText": "Released 97 days ago",
+      "trendingScore": 28.06,
+      "iconUrl": "https://raw.githubusercontent.com/chenzyadb/Cumulus-APP/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "trending"
+      ]
+    },
+    {
       "id": 1422926854,
       "name": "prism-tv",
       "fullName": "ssuvamm/prism-tv",
@@ -28996,6 +30707,63 @@
       ]
     },
     {
+      "id": 442319182,
+      "name": "battarang-notifier-android",
+      "fullName": "ni554n/battarang-notifier-android",
+      "owner": {
+        "login": "ni554n",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2310552?v=4"
+      },
+      "description": "Get notified on another device when your android's battery is low or full",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ni554n/battarang-notifier-android",
+      "stargazersCount": 203,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "battery",
+        "battery-alert",
+        "battery-monitor",
+        "battery-notification",
+        "material-you",
+        "push-notification",
+        "telegram"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ni554n/battarang-notifier-android/releases{/id}",
+      "updatedAt": "2026-12-12T10:18:24Z",
+      "createdAt": "2021-12-28T01:45:02Z",
+      "pushedAt": "2026-04-20T22:17:35Z",
+      "downloadCount": 9625,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.8.2(7)",
+          "publishedAt": "2025-11-08T18:16:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.8.2(7)",
+        "fileName": "battarang-release.apk",
+        "apkUrl": "https://github.com/ni554n/battarang-notifier-android/releases/download/v1.8.2%287%29/battarang-release.apk",
+        "size": 13787491,
+        "publishedAt": "2025-11-08T18:16:47Z"
+      },
+      "latestReleaseDate": "2025-11-08T18:16:47Z",
+      "releaseRecency": 403,
+      "releaseRecencyText": "Released 403 days ago",
+      "trendingScore": 27.24,
+      "iconUrl": "https://raw.githubusercontent.com/ni554n/battarang-notifier-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "messaging",
+        "theming",
+        "trending"
+      ]
+    },
+    {
       "id": 916240950,
       "name": "Podcini.X",
       "fullName": "XilinJia/Podcini.X",
@@ -29040,6 +30808,55 @@
         "video-players",
         "online-media-player",
         "podcast",
+        "trending"
+      ]
+    },
+    {
+      "id": 1270218608,
+      "name": "BatteryLog",
+      "fullName": "The412Banner/BatteryLog",
+      "owner": {
+        "login": "The412Banner",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/205237651?v=4"
+      },
+      "description": "Android battery logger with interactive charts, battery health, per-app monitoring (root or Shizuku) and a game HUD overlay.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/The412Banner/BatteryLog",
+      "stargazersCount": 17,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/The412Banner/BatteryLog/releases{/id}",
+      "updatedAt": "2026-12-17T12:10:08Z",
+      "createdAt": "2026-06-15T13:54:55Z",
+      "pushedAt": "2026-11-25T21:55:43Z",
+      "downloadCount": 2505,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.3.0",
+          "publishedAt": "2026-11-25T21:53:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.3.0",
+        "fileName": "BatteryLog-v2.3.0-2863f04e.apk",
+        "apkUrl": "https://github.com/The412Banner/BatteryLog/releases/download/v2.3.0/BatteryLog-v2.3.0-2863f04e.apk",
+        "size": 3686268,
+        "publishedAt": "2026-11-25T21:53:47Z"
+      },
+      "latestReleaseDate": "2026-11-25T21:53:47Z",
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 26.84,
+      "iconUrl": "https://raw.githubusercontent.com/The412Banner/BatteryLog/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "games",
+        "sports-health",
         "trending"
       ]
     },
@@ -29188,6 +31005,101 @@
         "video-players",
         "online-media-player",
         "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1122719046,
+      "name": "DeviceInsight",
+      "fullName": "zenithblue-oss/DeviceInsight",
+      "owner": {
+        "login": "zenithblue-oss",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/322256068?v=4"
+      },
+      "description": "DeviceInsight is a premium, high-performance system monitoring application for Android. It provides real-time analytics for CPU, RAM, Storage, Network, and Battery usage, presented in a stunning, futuristic \"Glassmorphism\" interface.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/zenithblue-oss/DeviceInsight",
+      "stargazersCount": 16,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/zenithblue-oss/DeviceInsight/releases{/id}",
+      "updatedAt": "2026-11-16T23:08:19Z",
+      "createdAt": "2025-12-25T11:01:57Z",
+      "pushedAt": "2026-08-29T10:30:48Z",
+      "downloadCount": 236,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.1",
+          "publishedAt": "2026-08-18T09:45:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/zenithblue-oss/DeviceInsight/releases/download/v1.0.1/app-release.apk",
+        "size": 8605022,
+        "publishedAt": "2026-08-18T09:45:01Z"
+      },
+      "latestReleaseDate": "2026-08-18T09:45:01Z",
+      "releaseRecency": 121,
+      "releaseRecencyText": "Released 121 days ago",
+      "trendingScore": 25.67,
+      "iconUrl": "https://raw.githubusercontent.com/zenithblue-oss/DeviceInsight/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "network-analyzer",
+        "system",
+        "time",
+        "trending"
+      ]
+    },
+    {
+      "id": 3151478,
+      "name": "Battery-Indicator-Pro",
+      "fullName": "darshan-/Battery-Indicator-Pro",
+      "owner": {
+        "login": "darshan-",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1059499?v=4"
+      },
+      "description": "BatteryBot Battery Indicator for Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/darshan-/Battery-Indicator-Pro",
+      "stargazersCount": 141,
+      "forksCount": 34,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/darshan-/Battery-Indicator-Pro/releases{/id}",
+      "updatedAt": "2026-12-14T19:51:58Z",
+      "createdAt": "2012-01-11T05:40:59Z",
+      "pushedAt": "2026-09-20T00:52:13Z",
+      "downloadCount": 3529,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "10.0.4",
+          "publishedAt": "2018-11-12T14:19:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "10.0.4",
+        "fileName": "BatteryBotPro-10.0.4.apk",
+        "apkUrl": "https://github.com/darshan-/Battery-Indicator-Pro/releases/download/10.0.4/BatteryBotPro-10.0.4.apk",
+        "size": 2013139,
+        "publishedAt": "2018-11-12T14:19:17Z"
+      },
+      "latestReleaseDate": "2018-11-12T14:19:17Z",
+      "releaseRecency": 2957,
+      "releaseRecencyText": "Released 2957 days ago",
+      "trendingScore": 25.52,
+      "iconUrl": null,
+      "categories": [
+        "battery",
         "trending"
       ]
     },

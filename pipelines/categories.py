@@ -32,8 +32,8 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "repo-client", "module-manager", "github-store", "repostore",
     )),
     ("battery", "Battery", "cat_name_battery", (
-        "battery", "power-saver", "doze", "charging", "battery-monitor", "wakelock",
-        "airpods-battery",
+        "battery", "battery-saver", "battery-health", "battery-monitor", "battery-life",
+        "battery-charger", "battery-alert", "charging-limit", "power-saver", "doze", "wakelock",
     )),
     ("bookmark", "Bookmark", "cat_name_bookmark", (
         "bookmark", "bookmarks", "read-later", "linkding", "wallabag", "pinboard", "raindrop",
@@ -321,6 +321,9 @@ def classify_repo(repo: dict, is_trending: bool = False, is_new_release: bool = 
             continue
         # Game engines (e.g. Godot) mention "game engine", not playable games.
         if slug == "games" and "game engine" in text:
+            continue
+        # Headphone/AirPods companions belong in connectivity, not phone battery tools.
+        if slug == "battery" and "airpods" in topic_set:
             continue
         if topic_set.intersection(keywords) or any(_KEYWORD_PATTERNS[kw].search(text) for kw in keywords):
             matched.append(slug)

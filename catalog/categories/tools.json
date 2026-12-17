@@ -4,8 +4,8 @@
   "name": "Tools",
   "stringKey": "cat_name_tools",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 58,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 61,
   "repositories": [
     {
       "id": 523534328,
@@ -2437,6 +2437,66 @@
       ]
     },
     {
+      "id": 1196375268,
+      "name": "ReAppzuku",
+      "fullName": "gree1d/ReAppzuku",
+      "owner": {
+        "login": "gree1d",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/161749879?v=4"
+      },
+      "description": "Simple tool to improve your phone's performance by managing background and foreground apps. Make your phone great again 🚀",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/gree1d/ReAppzuku",
+      "stargazersCount": 245,
+      "forksCount": 16,
+      "language": "Java",
+      "topics": [
+        "android",
+        "appmanager",
+        "appops",
+        "automation",
+        "battery",
+        "force-stop",
+        "java",
+        "performance",
+        "root",
+        "shizuku"
+      ],
+      "releasesUrl": "https://api.github.com/repos/gree1d/ReAppzuku/releases{/id}",
+      "updatedAt": "2026-12-17T00:50:42Z",
+      "createdAt": "2026-03-30T16:31:06Z",
+      "pushedAt": "2026-09-20T17:34:06Z",
+      "downloadCount": 16136,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.8.7",
+          "publishedAt": "2026-08-03T10:00:52Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.8.7",
+        "fileName": "ReAppzuku_1.8.7.apk",
+        "apkUrl": "https://github.com/gree1d/ReAppzuku/releases/download/1.8.7/ReAppzuku_1.8.7.apk",
+        "size": 11876038,
+        "publishedAt": "2026-08-03T10:00:52Z"
+      },
+      "latestReleaseDate": "2026-08-03T10:00:52Z",
+      "releaseRecency": 136,
+      "releaseRecencyText": "Released 136 days ago",
+      "trendingScore": 56.77,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "system",
+        "tools",
+        "trending"
+      ]
+    },
+    {
       "id": 1354621130,
       "name": "opencode-mobile-next",
       "fullName": "Eslamasabry/opencode-mobile-next",
@@ -2754,6 +2814,76 @@
         "security",
         "tools",
         "trending"
+      ]
+    },
+    {
+      "id": 1390950051,
+      "name": "MaxManager",
+      "fullName": "nader295/MaxManager",
+      "owner": {
+        "login": "nader295",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/217500298?v=4"
+      },
+      "description": "MaxManager — a system control plane for rooted Android: one audited write path, read-back verification, per-app and game profiles, thermal and battery control, and status_unknown instead of a plausible zero. Magisk/KernelSU module plus app.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nader295/MaxManager",
+      "stargazersCount": 110,
+      "forksCount": 3,
+      "language": null,
+      "topics": [
+        "all-devices",
+        "android",
+        "android-performance",
+        "battery",
+        "device-control",
+        "gaming",
+        "kernelsu",
+        "kotlin",
+        "magisk-module",
+        "mediatek",
+        "optimization",
+        "performance",
+        "root",
+        "rust",
+        "snapdragon",
+        "systemless",
+        "thermal",
+        "tools"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nader295/MaxManager/releases{/id}",
+      "updatedAt": "2026-12-17T10:49:32Z",
+      "createdAt": "2026-09-27T14:20:32Z",
+      "pushedAt": "2026-12-13T04:33:23Z",
+      "downloadCount": 14569,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.3",
+          "publishedAt": "2026-12-13T04:36:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.3",
+        "fileName": "MaxManager.apk",
+        "apkUrl": "https://github.com/nader295/MaxManager/releases/download/v5.3/MaxManager.apk",
+        "size": 68716594,
+        "publishedAt": "2026-12-13T04:36:04Z"
+      },
+      "latestReleaseDate": "2026-12-13T04:36:04Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 55.16,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "games",
+        "system",
+        "tools",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -3329,6 +3459,63 @@
         "system",
         "tools",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1211466655,
+      "name": "abCheck",
+      "fullName": "abanana84/abCheck",
+      "owner": {
+        "login": "abanana84",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/130541235?v=4"
+      },
+      "description": "Open-source Android device and system diagnostics: hardware info, tests, live monitors and battery tools. No ads or analytics. Formerly ABattery.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/abanana84/abCheck",
+      "stargazersCount": 46,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "battery",
+        "device-info",
+        "diagnostics",
+        "jetpack-compose",
+        "kotlin",
+        "open-source",
+        "system-information"
+      ],
+      "releasesUrl": "https://api.github.com/repos/abanana84/abCheck/releases{/id}",
+      "updatedAt": "2026-12-17T05:57:05Z",
+      "createdAt": "2026-04-15T12:25:52Z",
+      "pushedAt": "2026-11-01T23:15:35Z",
+      "downloadCount": 6665,
+      "openIssuesCount": 11,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.0",
+          "publishedAt": "2026-10-22T14:46:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.0",
+        "fileName": "abCheck-1.3.0.apk",
+        "apkUrl": "https://github.com/abanana84/abCheck/releases/download/v1.3.0/abCheck-1.3.0.apk",
+        "size": 3058597,
+        "publishedAt": "2026-10-22T14:46:35Z"
+      },
+      "latestReleaseDate": "2026-10-22T14:46:35Z",
+      "releaseRecency": 56,
+      "releaseRecencyText": "Released 56 days ago",
+      "trendingScore": 69.74,
+      "iconUrl": "https://raw.githubusercontent.com/abanana84/abCheck/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "battery",
+        "system",
+        "tools",
+        "trending"
       ]
     },
     {

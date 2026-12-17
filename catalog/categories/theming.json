@@ -4,8 +4,8 @@
   "name": "Theming",
   "stringKey": "cat_name_theming",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 37,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 41,
   "repositories": [
     {
       "id": 478710402,
@@ -1134,6 +1134,126 @@
       ]
     },
     {
+      "id": 442319182,
+      "name": "battarang-notifier-android",
+      "fullName": "ni554n/battarang-notifier-android",
+      "owner": {
+        "login": "ni554n",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2310552?v=4"
+      },
+      "description": "Get notified on another device when your android's battery is low or full",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ni554n/battarang-notifier-android",
+      "stargazersCount": 203,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "battery",
+        "battery-alert",
+        "battery-monitor",
+        "battery-notification",
+        "material-you",
+        "push-notification",
+        "telegram"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ni554n/battarang-notifier-android/releases{/id}",
+      "updatedAt": "2026-12-12T10:18:24Z",
+      "createdAt": "2021-12-28T01:45:02Z",
+      "pushedAt": "2026-04-20T22:17:35Z",
+      "downloadCount": 9625,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.8.2(7)",
+          "publishedAt": "2025-11-08T18:16:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.8.2(7)",
+        "fileName": "battarang-release.apk",
+        "apkUrl": "https://github.com/ni554n/battarang-notifier-android/releases/download/v1.8.2%287%29/battarang-release.apk",
+        "size": 13787491,
+        "publishedAt": "2025-11-08T18:16:47Z"
+      },
+      "latestReleaseDate": "2025-11-08T18:16:47Z",
+      "releaseRecency": 403,
+      "releaseRecencyText": "Released 403 days ago",
+      "trendingScore": 27.24,
+      "iconUrl": "https://raw.githubusercontent.com/ni554n/battarang-notifier-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "messaging",
+        "theming",
+        "trending"
+      ]
+    },
+    {
+      "id": 1220042892,
+      "name": "beam",
+      "fullName": "montafra/beam",
+      "owner": {
+        "login": "montafra",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/20113532?v=4"
+      },
+      "description": "Beam is an Android app that displays real-time battery metrics as a persistent notification",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/montafra/beam",
+      "stargazersCount": 192,
+      "forksCount": 10,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "material-design",
+        "material-you",
+        "material3",
+        "no-ads",
+        "notracking",
+        "open-source",
+        "power-management",
+        "privacy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/montafra/beam/releases{/id}",
+      "updatedAt": "2026-12-11T20:04:38Z",
+      "createdAt": "2026-04-24T13:38:28Z",
+      "pushedAt": "2026-12-11T15:25:29Z",
+      "downloadCount": 16616,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.6",
+          "publishedAt": "2026-12-11T14:32:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.6",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/montafra/beam/releases/download/v2.6/app-release.apk",
+        "size": 7041508,
+        "publishedAt": "2026-12-11T14:32:46Z"
+      },
+      "latestReleaseDate": "2026-12-11T14:32:46Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 82.2,
+      "iconUrl": "https://raw.githubusercontent.com/montafra/beam/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "battery",
+        "security",
+        "theming",
+        "time",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1370804522,
       "name": "Timbre",
       "fullName": "kxdebug/Timbre",
@@ -2120,6 +2240,73 @@
       ]
     },
     {
+      "id": 1369692082,
+      "name": "Fern",
+      "fullName": "wized2/Fern",
+      "owner": {
+        "login": "wized2",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/245696177?v=4"
+      },
+      "description": "Offline Material You system monitor for Android — CPU, RAM, battery, thermals, per-app stats via Shizuku/root. No ads, no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/wized2/Fern",
+      "stargazersCount": 42,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "battery",
+        "cpu-monitor",
+        "device-info",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "material-you",
+        "material3",
+        "no-tracking",
+        "open-source",
+        "privacy",
+        "shizuku",
+        "system-monitor"
+      ],
+      "releasesUrl": "https://api.github.com/repos/wized2/Fern/releases{/id}",
+      "updatedAt": "2026-12-17T14:16:43Z",
+      "createdAt": "2026-09-14T09:56:24Z",
+      "pushedAt": "2026-12-17T02:35:54Z",
+      "downloadCount": 1698,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.18.0",
+          "publishedAt": "2026-12-15T02:34:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.18.0",
+        "fileName": "Fern-release.apk",
+        "apkUrl": "https://github.com/wized2/Fern/releases/download/v1.18.0/Fern-release.apk",
+        "size": 1524719,
+        "publishedAt": "2026-12-15T02:34:03Z"
+      },
+      "latestReleaseDate": "2026-12-15T02:34:03Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 74.94,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "security",
+        "system",
+        "theming",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1196862670,
       "name": "iOSIconPack",
       "fullName": "SysAdminDoc/iOSIconPack",
@@ -2306,6 +2493,63 @@
         "online-media-player",
         "streaming-app",
         "theming",
+        "trending"
+      ]
+    },
+    {
+      "id": 1074392932,
+      "name": "RTMON",
+      "fullName": "n1th1n-19/RTMON",
+      "owner": {
+        "login": "n1th1n-19",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/181839976?v=4"
+      },
+      "description": " Real-time Android system monitor widget with CPU, RAM, battery & network tracking. Features retro LED aesthetic, color-coded graphs, and automatic dark/light theme support. Battery           optimized with 3s refresh rate. Native Kotlin implementation. MIT licensed.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/n1th1n-19/RTMON",
+      "stargazersCount": 18,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "kotlin",
+        "nothing-phone",
+        "performance-monitoring",
+        "system-monitor",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/n1th1n-19/RTMON/releases{/id}",
+      "updatedAt": "2026-12-12T19:35:51Z",
+      "createdAt": "2025-10-11T17:45:00Z",
+      "pushedAt": "2026-10-20T19:36:58Z",
+      "downloadCount": 2053,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.0",
+          "publishedAt": "2026-10-20T19:36:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/n1th1n-19/RTMON/releases/download/v1.1.0/app-release.apk",
+        "size": 796711,
+        "publishedAt": "2026-10-20T19:36:59Z"
+      },
+      "latestReleaseDate": "2026-10-20T19:36:59Z",
+      "releaseRecency": 57,
+      "releaseRecencyText": "Released 57 days ago",
+      "trendingScore": 51.84,
+      "iconUrl": "https://raw.githubusercontent.com/n1th1n-19/RTMON/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "network-analyzer",
+        "system",
+        "theming",
+        "time",
         "trending"
       ]
     }

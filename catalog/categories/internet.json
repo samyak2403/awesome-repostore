@@ -4,8 +4,8 @@
   "name": "Internet",
   "stringKey": "cat_name_internet",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 25,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 28,
   "repositories": [
     {
       "id": 481797111,
@@ -1283,6 +1283,69 @@
       ]
     },
     {
+      "id": 1472380680,
+      "name": "BatteryWatch",
+      "fullName": "FoxSoftware-code/BatteryWatch",
+      "owner": {
+        "login": "FoxSoftware-code",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/197886072?v=4"
+      },
+      "description": "Android app that shows what drains your battery (batterystats diagnosis, charging monitor, reversible fixes). No internet permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/FoxSoftware-code/BatteryWatch",
+      "stargazersCount": 71,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "adb",
+        "android",
+        "android-app",
+        "battery",
+        "battery-life",
+        "battery-monitor",
+        "battery-saver",
+        "batterystats",
+        "jetpack-compose",
+        "kotlin",
+        "oneplus",
+        "shizuku"
+      ],
+      "releasesUrl": "https://api.github.com/repos/FoxSoftware-code/BatteryWatch/releases{/id}",
+      "updatedAt": "2026-12-17T14:42:35Z",
+      "createdAt": "2026-11-25T21:56:16Z",
+      "pushedAt": "2026-12-16T19:11:16Z",
+      "downloadCount": 2697,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.2",
+          "publishedAt": "2026-12-15T08:04:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.2",
+        "fileName": "BatteryWatch-1.4.2.apk",
+        "apkUrl": "https://github.com/FoxSoftware-code/BatteryWatch/releases/download/v1.4.2/BatteryWatch-1.4.2.apk",
+        "size": 2754417,
+        "publishedAt": "2026-12-15T08:04:47Z"
+      },
+      "latestReleaseDate": "2026-12-15T08:04:47Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 133.62,
+      "iconUrl": "https://raw.githubusercontent.com/FoxSoftware-code/BatteryWatch/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "development",
+        "internet",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1334877458,
       "name": "MetroVerse",
       "fullName": "RizkLee/MetroVerse",
@@ -1491,6 +1554,68 @@
       ]
     },
     {
+      "id": 1283752568,
+      "name": "Device-Watch",
+      "fullName": "jrs8205/Device-Watch",
+      "owner": {
+        "login": "jrs8205",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/213915353?v=4"
+      },
+      "description": "Android device monitor with a home-screen widget, per-app usage insights and a charging screensaver. Fully offline - no internet permission. GPL-3.0-or-later.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jrs8205/Device-Watch",
+      "stargazersCount": 57,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "arkstore",
+        "battery",
+        "foss",
+        "hilt",
+        "jetpack-compose",
+        "jetpack-glance",
+        "kotlin",
+        "material3",
+        "screen-time",
+        "screensaver",
+        "system-monitor",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jrs8205/Device-Watch/releases{/id}",
+      "updatedAt": "2026-12-14T17:03:24Z",
+      "createdAt": "2026-06-29T07:52:56Z",
+      "pushedAt": "2026-11-22T13:02:31Z",
+      "downloadCount": 4583,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.14.0",
+          "publishedAt": "2026-11-22T13:06:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.14.0",
+        "fileName": "Device-Watch-v1.14.0-release-signed.apk",
+        "apkUrl": "https://github.com/jrs8205/Device-Watch/releases/download/v1.14.0/Device-Watch-v1.14.0-release-signed.apk",
+        "size": 4606116,
+        "publishedAt": "2026-11-22T13:06:26Z"
+      },
+      "latestReleaseDate": "2026-11-22T13:06:26Z",
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago",
+      "trendingScore": 72.67,
+      "iconUrl": "https://raw.githubusercontent.com/jrs8205/Device-Watch/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "internet",
+        "launcher",
+        "trending"
+      ]
+    },
+    {
       "id": 1234895843,
       "name": "omnibeat",
       "fullName": "Vikindor/omnibeat",
@@ -1620,6 +1745,65 @@
         "online-media-player",
         "radio",
         "streaming-app",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1472734444,
+      "name": "Charge-X",
+      "fullName": "xiaoeyv/Charge-X",
+      "owner": {
+        "login": "xiaoeyv",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/82286900?v=4"
+      },
+      "description": "A lightweight native Android battery monitor. Track real-time charging power, voltage, current, temperature, estimate battery health, and export CSV. No ads, no analytics, no internet permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/xiaoeyv/Charge-X",
+      "stargazersCount": 19,
+      "forksCount": 3,
+      "language": "Java",
+      "topics": [
+        "android",
+        "battery-health",
+        "battery-monitor",
+        "charging",
+        "java",
+        "open-source",
+        "privacy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xiaoeyv/Charge-X/releases{/id}",
+      "updatedAt": "2026-12-14T09:07:56Z",
+      "createdAt": "2026-11-26T06:00:33Z",
+      "pushedAt": "2026-12-15T18:21:49Z",
+      "downloadCount": 122,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.9",
+          "publishedAt": "2026-12-15T18:23:15Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.9",
+        "fileName": "Charge-X-v1.1.9.apk",
+        "apkUrl": "https://github.com/xiaoeyv/Charge-X/releases/download/v1.1.9/Charge-X-v1.1.9.apk",
+        "size": 60268,
+        "publishedAt": "2026-12-15T18:23:15Z"
+      },
+      "latestReleaseDate": "2026-12-15T18:23:15Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 61.1,
+      "iconUrl": null,
+      "categories": [
+        "battery",
+        "internet",
+        "security",
+        "sports-health",
+        "time",
         "trending",
         "new-releases"
       ]

@@ -4,8 +4,8 @@
   "name": "Sports & Health",
   "stringKey": "cat_name_sports_health",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 11,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 17,
   "repositories": [
     {
       "id": 745594494,
@@ -126,6 +126,71 @@
         "sports-health",
         "workout",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1375109435,
+      "name": "SleepManager",
+      "fullName": "Baggio94/SleepManager",
+      "owner": {
+        "login": "Baggio94",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/191334239?v=4"
+      },
+      "description": "Android sleep/wake manager for handhelds — reduce standby battery drain by managing Wi-Fi, Bluetooth, Syncthing-Fork, BasicSync, Tailscale, JamesDSP, and more.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Baggio94/SleepManager",
+      "stargazersCount": 249,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-handheld-systems",
+        "ayn-thor",
+        "battery-saver",
+        "gaming-handheld",
+        "kotlin",
+        "kotlin-android",
+        "odin",
+        "power-management",
+        "retroid",
+        "sleep",
+        "syncthing",
+        "tailscale"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Baggio94/SleepManager/releases{/id}",
+      "updatedAt": "2026-12-17T13:41:38Z",
+      "createdAt": "2026-09-17T21:45:59Z",
+      "pushedAt": "2026-12-17T14:23:37Z",
+      "downloadCount": 402367,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.1",
+          "publishedAt": "2026-11-27T10:21:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.8.1",
+        "fileName": "SleepManager-0.8.1.apk",
+        "apkUrl": "https://github.com/Baggio94/SleepManager/releases/download/v0.8.1/SleepManager-0.8.1.apk",
+        "size": 24539142,
+        "publishedAt": "2026-11-27T10:21:07Z"
+      },
+      "latestReleaseDate": "2026-11-27T10:21:07Z",
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 118.33,
+      "iconUrl": "https://raw.githubusercontent.com/Baggio94/SleepManager/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "cloud-storage",
+        "connectivity",
+        "sports-health",
+        "vpn",
+        "trending"
       ]
     },
     {
@@ -441,6 +506,173 @@
       ]
     },
     {
+      "id": 780964013,
+      "name": "AndroidTweaker",
+      "fullName": "c0d3h01/AndroidTweaker",
+      "owner": {
+        "login": "c0d3h01",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/109863197?v=4"
+      },
+      "description": "Know your Android battery's real health and get smart alerts; with root, tune performance and charging your way",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/c0d3h01/AndroidTweaker",
+      "stargazersCount": 79,
+      "forksCount": 27,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "battery",
+        "battery-health",
+        "battery-monitor",
+        "charge-limit",
+        "cpu-governor",
+        "kernel-manager",
+        "magisk",
+        "performance",
+        "root",
+        "shizuku",
+        "thermal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/c0d3h01/AndroidTweaker/releases{/id}",
+      "updatedAt": "2026-12-17T01:23:56Z",
+      "createdAt": "2024-04-02T13:50:23Z",
+      "pushedAt": "2026-12-08T18:13:10Z",
+      "downloadCount": 1335,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.4.3",
+          "publishedAt": "2026-12-08T18:07:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.4.3",
+        "fileName": "androidtweaker-3.4.3-build.344.apk",
+        "apkUrl": "https://github.com/c0d3h01/AndroidTweaker/releases/download/v3.4.3/androidtweaker-3.4.3-build.344.apk",
+        "size": 4178255,
+        "publishedAt": "2026-12-08T18:07:47Z"
+      },
+      "latestReleaseDate": "2026-12-08T18:07:47Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 41.6,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "sports-health",
+        "system",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 737351743,
+      "name": "SmartspacerPlugins",
+      "fullName": "pacjo/SmartspacerPlugins",
+      "owner": {
+        "login": "pacjo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/56438628?v=4"
+      },
+      "description": "Home of Generic Weather, Local Battery, Sleep as Android and more",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/pacjo/SmartspacerPlugins",
+      "stargazersCount": 67,
+      "forksCount": 9,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "jetpack-compose",
+        "material3",
+        "plugin",
+        "smartspace",
+        "smartspacer",
+        "smartspacer-plugin",
+        "smartspacer-plugins"
+      ],
+      "releasesUrl": "https://api.github.com/repos/pacjo/SmartspacerPlugins/releases{/id}",
+      "updatedAt": "2026-11-29T03:44:21Z",
+      "createdAt": "2023-12-30T18:06:29Z",
+      "pushedAt": "2026-04-22T19:40:25Z",
+      "downloadCount": 3211,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6",
+          "publishedAt": "2025-05-03T18:52:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6",
+        "fileName": "app-anki-release.apk",
+        "apkUrl": "https://github.com/pacjo/SmartspacerPlugins/releases/download/v1.6/app-anki-release.apk",
+        "size": 5490267,
+        "publishedAt": "2025-05-03T18:52:03Z"
+      },
+      "latestReleaseDate": "2025-05-03T18:52:03Z",
+      "releaseRecency": 592,
+      "releaseRecencyText": "Released 592 days ago",
+      "trendingScore": 58.93,
+      "iconUrl": null,
+      "categories": [
+        "battery",
+        "sports-health",
+        "weather",
+        "trending"
+      ]
+    },
+    {
+      "id": 1157808053,
+      "name": "MyBattery",
+      "fullName": "Alyaqdhans/MyBattery",
+      "owner": {
+        "login": "Alyaqdhans",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/58079015?v=4"
+      },
+      "description": "MyBattery is a simple Android app for Samsung users to check battery health information. The app helps you easily view the log data from SysDump menu.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Alyaqdhans/MyBattery",
+      "stargazersCount": 60,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Alyaqdhans/MyBattery/releases{/id}",
+      "updatedAt": "2026-12-13T03:40:23Z",
+      "createdAt": "2026-02-14T10:28:55Z",
+      "pushedAt": "2026-11-07T21:31:19Z",
+      "downloadCount": 7472,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.1",
+          "publishedAt": "2026-11-07T21:28:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.1",
+        "fileName": "mybatteryV2.1.1.apk",
+        "apkUrl": "https://github.com/Alyaqdhans/MyBattery/releases/download/v2.1.1/mybatteryV2.1.1.apk",
+        "size": 1406450,
+        "publishedAt": "2026-11-07T21:28:19Z"
+      },
+      "latestReleaseDate": "2026-11-07T21:28:19Z",
+      "releaseRecency": 39,
+      "releaseRecencyText": "Released 39 days ago",
+      "trendingScore": 28.92,
+      "iconUrl": "https://raw.githubusercontent.com/Alyaqdhans/MyBattery/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "battery",
+        "sports-health",
+        "trending"
+      ]
+    },
+    {
       "id": 1336796733,
       "name": "CoreBuildsApps",
       "fullName": "brevityA/CoreBuildsApps",
@@ -663,6 +895,114 @@
         "online-media-player",
         "sports-health",
         "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1472734444,
+      "name": "Charge-X",
+      "fullName": "xiaoeyv/Charge-X",
+      "owner": {
+        "login": "xiaoeyv",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/82286900?v=4"
+      },
+      "description": "A lightweight native Android battery monitor. Track real-time charging power, voltage, current, temperature, estimate battery health, and export CSV. No ads, no analytics, no internet permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/xiaoeyv/Charge-X",
+      "stargazersCount": 19,
+      "forksCount": 3,
+      "language": "Java",
+      "topics": [
+        "android",
+        "battery-health",
+        "battery-monitor",
+        "charging",
+        "java",
+        "open-source",
+        "privacy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xiaoeyv/Charge-X/releases{/id}",
+      "updatedAt": "2026-12-14T09:07:56Z",
+      "createdAt": "2026-11-26T06:00:33Z",
+      "pushedAt": "2026-12-15T18:21:49Z",
+      "downloadCount": 122,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.9",
+          "publishedAt": "2026-12-15T18:23:15Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.9",
+        "fileName": "Charge-X-v1.1.9.apk",
+        "apkUrl": "https://github.com/xiaoeyv/Charge-X/releases/download/v1.1.9/Charge-X-v1.1.9.apk",
+        "size": 60268,
+        "publishedAt": "2026-12-15T18:23:15Z"
+      },
+      "latestReleaseDate": "2026-12-15T18:23:15Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 61.1,
+      "iconUrl": null,
+      "categories": [
+        "battery",
+        "internet",
+        "security",
+        "sports-health",
+        "time",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1270218608,
+      "name": "BatteryLog",
+      "fullName": "The412Banner/BatteryLog",
+      "owner": {
+        "login": "The412Banner",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/205237651?v=4"
+      },
+      "description": "Android battery logger with interactive charts, battery health, per-app monitoring (root or Shizuku) and a game HUD overlay.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/The412Banner/BatteryLog",
+      "stargazersCount": 17,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/The412Banner/BatteryLog/releases{/id}",
+      "updatedAt": "2026-12-17T12:10:08Z",
+      "createdAt": "2026-06-15T13:54:55Z",
+      "pushedAt": "2026-11-25T21:55:43Z",
+      "downloadCount": 2505,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.3.0",
+          "publishedAt": "2026-11-25T21:53:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.3.0",
+        "fileName": "BatteryLog-v2.3.0-2863f04e.apk",
+        "apkUrl": "https://github.com/The412Banner/BatteryLog/releases/download/v2.3.0/BatteryLog-v2.3.0-2863f04e.apk",
+        "size": 3686268,
+        "publishedAt": "2026-11-25T21:53:47Z"
+      },
+      "latestReleaseDate": "2026-11-25T21:53:47Z",
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 26.84,
+      "iconUrl": "https://raw.githubusercontent.com/The412Banner/BatteryLog/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "games",
+        "sports-health",
         "trending"
       ]
     }

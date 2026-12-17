@@ -4,8 +4,8 @@
   "name": "Graphics",
   "stringKey": "cat_name_graphics",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 12,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 13,
   "repositories": [
     {
       "id": 15634981,
@@ -727,6 +727,61 @@
         "graphics",
         "theming",
         "wallpaper",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1452395089,
+      "name": "CatfishBattery",
+      "fullName": "Antony-12s/CatfishBattery",
+      "owner": {
+        "login": "Antony-12s",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/319545435?v=4"
+      },
+      "description": "Standalone read-only battery monitor for the Geely EX5 — original 3D pack, charging, history and settings",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Antony-12s/CatfishBattery",
+      "stargazersCount": 17,
+      "forksCount": 6,
+      "language": "Java",
+      "topics": [
+        "android",
+        "automotive",
+        "battery-monitor",
+        "ev",
+        "geely-ex5",
+        "head-unit"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Antony-12s/CatfishBattery/releases{/id}",
+      "updatedAt": "2026-12-17T10:07:36Z",
+      "createdAt": "2026-11-10T08:28:31Z",
+      "pushedAt": "2026-12-03T12:06:10Z",
+      "downloadCount": 323,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.9",
+          "publishedAt": "2026-12-03T12:06:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6.9",
+        "fileName": "catfish_battery_1.6.9_release.apk",
+        "apkUrl": "https://github.com/Antony-12s/CatfishBattery/releases/download/v1.6.9/catfish_battery_1.6.9_release.apk",
+        "size": 6362667,
+        "publishedAt": "2026-12-03T12:06:29Z"
+      },
+      "latestReleaseDate": "2026-12-03T12:06:29Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 44.19,
+      "iconUrl": null,
+      "categories": [
+        "battery",
+        "graphics",
         "trending",
         "new-releases"
       ]

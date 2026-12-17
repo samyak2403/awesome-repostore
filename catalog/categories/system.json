@@ -4,8 +4,8 @@
   "name": "System",
   "stringKey": "cat_name_system",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 56,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 69,
   "repositories": [
     {
       "id": 67702184,
@@ -1797,6 +1797,60 @@
       ]
     },
     {
+      "id": 402889948,
+      "name": "TSBattery",
+      "fullName": "fankes/TSBattery",
+      "owner": {
+        "login": "fankes",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/37344460?v=4"
+      },
+      "description": "A new way to save your battery avoid cancer apps hacker it.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/fankes/TSBattery",
+      "stargazersCount": 1236,
+      "forksCount": 29,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "libxposed",
+        "lsposed",
+        "xposed",
+        "xposedmodule"
+      ],
+      "releasesUrl": "https://api.github.com/repos/fankes/TSBattery/releases{/id}",
+      "updatedAt": "2026-12-16T21:30:38Z",
+      "createdAt": "2021-09-03T20:26:03Z",
+      "pushedAt": "2026-12-15T04:57:41Z",
+      "downloadCount": 99838,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "5.0.2",
+          "publishedAt": "2026-11-20T15:52:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "5.0.2",
+        "fileName": "TSBattery-v5.0.2.37.-legacy-release.apk",
+        "apkUrl": "https://github.com/fankes/TSBattery/releases/download/5.0.2/TSBattery-v5.0.2.37.-legacy-release.apk",
+        "size": 4166532,
+        "publishedAt": "2026-11-20T15:52:49Z"
+      },
+      "latestReleaseDate": "2026-11-20T15:52:49Z",
+      "releaseRecency": 26,
+      "releaseRecencyText": "Released 26 days ago",
+      "trendingScore": 47.81,
+      "iconUrl": "https://raw.githubusercontent.com/fankes/TSBattery/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "system",
+        "trending"
+      ]
+    },
+    {
       "id": 1493270971,
       "name": "Opusetta",
       "fullName": "ShintoKosei/Opusetta",
@@ -2330,6 +2384,66 @@
       ]
     },
     {
+      "id": 1196375268,
+      "name": "ReAppzuku",
+      "fullName": "gree1d/ReAppzuku",
+      "owner": {
+        "login": "gree1d",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/161749879?v=4"
+      },
+      "description": "Simple tool to improve your phone's performance by managing background and foreground apps. Make your phone great again 🚀",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/gree1d/ReAppzuku",
+      "stargazersCount": 245,
+      "forksCount": 16,
+      "language": "Java",
+      "topics": [
+        "android",
+        "appmanager",
+        "appops",
+        "automation",
+        "battery",
+        "force-stop",
+        "java",
+        "performance",
+        "root",
+        "shizuku"
+      ],
+      "releasesUrl": "https://api.github.com/repos/gree1d/ReAppzuku/releases{/id}",
+      "updatedAt": "2026-12-17T00:50:42Z",
+      "createdAt": "2026-03-30T16:31:06Z",
+      "pushedAt": "2026-09-20T17:34:06Z",
+      "downloadCount": 16136,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.8.7",
+          "publishedAt": "2026-08-03T10:00:52Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.8.7",
+        "fileName": "ReAppzuku_1.8.7.apk",
+        "apkUrl": "https://github.com/gree1d/ReAppzuku/releases/download/1.8.7/ReAppzuku_1.8.7.apk",
+        "size": 11876038,
+        "publishedAt": "2026-08-03T10:00:52Z"
+      },
+      "latestReleaseDate": "2026-08-03T10:00:52Z",
+      "releaseRecency": 136,
+      "releaseRecencyText": "Released 136 days ago",
+      "trendingScore": 56.77,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "system",
+        "tools",
+        "trending"
+      ]
+    },
+    {
       "id": 945556397,
       "name": "karui",
       "fullName": "ronynn/karui",
@@ -2561,6 +2675,134 @@
       ]
     },
     {
+      "id": 1390950051,
+      "name": "MaxManager",
+      "fullName": "nader295/MaxManager",
+      "owner": {
+        "login": "nader295",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/217500298?v=4"
+      },
+      "description": "MaxManager — a system control plane for rooted Android: one audited write path, read-back verification, per-app and game profiles, thermal and battery control, and status_unknown instead of a plausible zero. Magisk/KernelSU module plus app.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nader295/MaxManager",
+      "stargazersCount": 110,
+      "forksCount": 3,
+      "language": null,
+      "topics": [
+        "all-devices",
+        "android",
+        "android-performance",
+        "battery",
+        "device-control",
+        "gaming",
+        "kernelsu",
+        "kotlin",
+        "magisk-module",
+        "mediatek",
+        "optimization",
+        "performance",
+        "root",
+        "rust",
+        "snapdragon",
+        "systemless",
+        "thermal",
+        "tools"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nader295/MaxManager/releases{/id}",
+      "updatedAt": "2026-12-17T10:49:32Z",
+      "createdAt": "2026-09-27T14:20:32Z",
+      "pushedAt": "2026-12-13T04:33:23Z",
+      "downloadCount": 14569,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.3",
+          "publishedAt": "2026-12-13T04:36:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.3",
+        "fileName": "MaxManager.apk",
+        "apkUrl": "https://github.com/nader295/MaxManager/releases/download/v5.3/MaxManager.apk",
+        "size": 68716594,
+        "publishedAt": "2026-12-13T04:36:04Z"
+      },
+      "latestReleaseDate": "2026-12-13T04:36:04Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 55.16,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "games",
+        "system",
+        "tools",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1422945762,
+      "name": "ACol-Battery",
+      "fullName": "AstriaFR/ACol-Battery",
+      "owner": {
+        "login": "AstriaFR",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/334191955?v=4"
+      },
+      "description": "面向已 Root Android 设备的电池与性能监测工具：提供充放电记录、耗电与使用时间分析、电池健康趋势、游戏性能统计与顶部悬浮监视，并为兼容的 OPLUS（OPPO / 一加 / 真我）设备提供电池与充电参数控制。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AstriaFR/ACol-Battery",
+      "stargazersCount": 91,
+      "forksCount": 7,
+      "language": "Java",
+      "topics": [
+        "android",
+        "battery",
+        "battery-monitor",
+        "coloros",
+        "kernelsu",
+        "performance-monitoring",
+        "realme-ui",
+        "root"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AstriaFR/ACol-Battery/releases{/id}",
+      "updatedAt": "2026-12-17T13:58:52Z",
+      "createdAt": "2026-10-17T04:32:43Z",
+      "pushedAt": "2026-12-17T14:11:55Z",
+      "downloadCount": 4833,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.2.1",
+          "publishedAt": "2026-12-17T14:21:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.2.1",
+        "fileName": "ACol-Battery-v3.2.1.apk",
+        "apkUrl": "https://github.com/AstriaFR/ACol-Battery/releases/download/v3.2.1/ACol-Battery-v3.2.1.apk",
+        "size": 805089,
+        "publishedAt": "2026-12-17T14:21:04Z"
+      },
+      "latestReleaseDate": "2026-12-17T14:21:04Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 69.84,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "system",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1443454983,
       "name": "XMorphClock",
       "fullName": "Mahmud0808/XMorphClock",
@@ -2651,6 +2893,119 @@
       "categories": [
         "app-manager",
         "system",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 780964013,
+      "name": "AndroidTweaker",
+      "fullName": "c0d3h01/AndroidTweaker",
+      "owner": {
+        "login": "c0d3h01",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/109863197?v=4"
+      },
+      "description": "Know your Android battery's real health and get smart alerts; with root, tune performance and charging your way",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/c0d3h01/AndroidTweaker",
+      "stargazersCount": 79,
+      "forksCount": 27,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "battery",
+        "battery-health",
+        "battery-monitor",
+        "charge-limit",
+        "cpu-governor",
+        "kernel-manager",
+        "magisk",
+        "performance",
+        "root",
+        "shizuku",
+        "thermal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/c0d3h01/AndroidTweaker/releases{/id}",
+      "updatedAt": "2026-12-17T01:23:56Z",
+      "createdAt": "2024-04-02T13:50:23Z",
+      "pushedAt": "2026-12-08T18:13:10Z",
+      "downloadCount": 1335,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.4.3",
+          "publishedAt": "2026-12-08T18:07:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.4.3",
+        "fileName": "androidtweaker-3.4.3-build.344.apk",
+        "apkUrl": "https://github.com/c0d3h01/AndroidTweaker/releases/download/v3.4.3/androidtweaker-3.4.3-build.344.apk",
+        "size": 4178255,
+        "publishedAt": "2026-12-08T18:07:47Z"
+      },
+      "latestReleaseDate": "2026-12-08T18:07:47Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 41.6,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "sports-health",
+        "system",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1475314299,
+      "name": "CapsuleBar",
+      "fullName": "MOUAJMD/CapsuleBar",
+      "owner": {
+        "login": "MOUAJMD",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/197081545?v=4"
+      },
+      "description": "适用于各大主流系统（Android 13–16）的 Xposed 状态栏三合一胶囊聚合图标模块，集成电量、Wi-Fi 与单/双卡信号显示。| An Xposed module for Evolution X & AOSP (Android 13–16) that merges battery, Wi-Fi, and cellular signal into a single capsule status bar indicator.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MOUAJMD/CapsuleBar",
+      "stargazersCount": 76,
+      "forksCount": 2,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/MOUAJMD/CapsuleBar/releases{/id}",
+      "updatedAt": "2026-12-17T09:53:56Z",
+      "createdAt": "2026-11-28T07:18:18Z",
+      "pushedAt": "2026-12-15T12:58:10Z",
+      "downloadCount": 1611,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.1",
+          "publishedAt": "2026-12-15T02:43:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.1",
+        "fileName": "CapsuleBar-v6.1.apk",
+        "apkUrl": "https://github.com/MOUAJMD/CapsuleBar/releases/download/v6.1/CapsuleBar-v6.1.apk",
+        "size": 123504,
+        "publishedAt": "2026-12-15T02:43:24Z"
+      },
+      "latestReleaseDate": "2026-12-15T02:43:24Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 105.0,
+      "iconUrl": null,
+      "categories": [
+        "battery",
+        "connectivity",
+        "messaging",
+        "system",
+        "trending",
         "new-releases"
       ]
     },
@@ -3074,6 +3429,200 @@
       ]
     },
     {
+      "id": 1211466655,
+      "name": "abCheck",
+      "fullName": "abanana84/abCheck",
+      "owner": {
+        "login": "abanana84",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/130541235?v=4"
+      },
+      "description": "Open-source Android device and system diagnostics: hardware info, tests, live monitors and battery tools. No ads or analytics. Formerly ABattery.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/abanana84/abCheck",
+      "stargazersCount": 46,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "battery",
+        "device-info",
+        "diagnostics",
+        "jetpack-compose",
+        "kotlin",
+        "open-source",
+        "system-information"
+      ],
+      "releasesUrl": "https://api.github.com/repos/abanana84/abCheck/releases{/id}",
+      "updatedAt": "2026-12-17T05:57:05Z",
+      "createdAt": "2026-04-15T12:25:52Z",
+      "pushedAt": "2026-11-01T23:15:35Z",
+      "downloadCount": 6665,
+      "openIssuesCount": 11,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.0",
+          "publishedAt": "2026-10-22T14:46:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.0",
+        "fileName": "abCheck-1.3.0.apk",
+        "apkUrl": "https://github.com/abanana84/abCheck/releases/download/v1.3.0/abCheck-1.3.0.apk",
+        "size": 3058597,
+        "publishedAt": "2026-10-22T14:46:35Z"
+      },
+      "latestReleaseDate": "2026-10-22T14:46:35Z",
+      "releaseRecency": 56,
+      "releaseRecencyText": "Released 56 days ago",
+      "trendingScore": 69.74,
+      "iconUrl": "https://raw.githubusercontent.com/abanana84/abCheck/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "battery",
+        "system",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 1385967867,
+      "name": "SysReadout-Launcher",
+      "fullName": "AndSni/SysReadout-Launcher",
+      "owner": {
+        "login": "AndSni",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/76739213?v=4"
+      },
+      "description": "Minimal Android launcher that turns your home screen into a live, terminal-style system monitor: status rows, processes, connections, DNS, battery drain, CRT effects. SRL for short.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AndSni/SysReadout-Launcher",
+      "stargazersCount": 42,
+      "forksCount": 14,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-launcher",
+        "crt",
+        "f-droid",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "launcher",
+        "minimalist",
+        "network-monitor",
+        "privacy",
+        "retro",
+        "shizuku",
+        "system-monitor",
+        "terminal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AndSni/SysReadout-Launcher/releases{/id}",
+      "updatedAt": "2026-12-17T13:25:47Z",
+      "createdAt": "2026-09-24T16:50:54Z",
+      "pushedAt": "2026-12-17T08:50:35Z",
+      "downloadCount": 2103,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.3",
+          "publishedAt": "2026-12-17T08:47:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.3",
+        "fileName": "SysReadout-Launcher.apk",
+        "apkUrl": "https://github.com/AndSni/SysReadout-Launcher/releases/download/v0.3.3/SysReadout-Launcher.apk",
+        "size": 2308020,
+        "publishedAt": "2026-12-17T08:47:02Z"
+      },
+      "latestReleaseDate": "2026-12-17T08:47:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 76.12,
+      "iconUrl": "https://raw.githubusercontent.com/AndSni/SysReadout-Launcher/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "development",
+        "dns-hosts",
+        "launcher",
+        "security",
+        "system",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1369692082,
+      "name": "Fern",
+      "fullName": "wized2/Fern",
+      "owner": {
+        "login": "wized2",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/245696177?v=4"
+      },
+      "description": "Offline Material You system monitor for Android — CPU, RAM, battery, thermals, per-app stats via Shizuku/root. No ads, no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/wized2/Fern",
+      "stargazersCount": 42,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "battery",
+        "cpu-monitor",
+        "device-info",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "material-you",
+        "material3",
+        "no-tracking",
+        "open-source",
+        "privacy",
+        "shizuku",
+        "system-monitor"
+      ],
+      "releasesUrl": "https://api.github.com/repos/wized2/Fern/releases{/id}",
+      "updatedAt": "2026-12-17T14:16:43Z",
+      "createdAt": "2026-09-14T09:56:24Z",
+      "pushedAt": "2026-12-17T02:35:54Z",
+      "downloadCount": 1698,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.18.0",
+          "publishedAt": "2026-12-15T02:34:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.18.0",
+        "fileName": "Fern-release.apk",
+        "apkUrl": "https://github.com/wized2/Fern/releases/download/v1.18.0/Fern-release.apk",
+        "size": 1524719,
+        "publishedAt": "2026-12-15T02:34:03Z"
+      },
+      "latestReleaseDate": "2026-12-15T02:34:03Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 74.94,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "security",
+        "system",
+        "theming",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1469560330,
       "name": "matchbox-dashboard",
       "fullName": "taxfraud311/matchbox-dashboard",
@@ -3128,6 +3677,243 @@
         "weather",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1442305472,
+      "name": "monitor-root",
+      "fullName": "kevxngg/monitor-root",
+      "owner": {
+        "login": "kevxngg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/260490808?v=4"
+      },
+      "description": "📊 System monitor for Android with root or Shizuku, styled like the Windows 11 Task Manager or macOS Activity Monitor: processes, CPU, GPU, RAM, disk, network, battery, temperatures, floating monitor and game mode.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kevxngg/monitor-root",
+      "stargazersCount": 27,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "activity-monitor",
+        "android",
+        "cpu-monitor",
+        "floating-window",
+        "fps-counter",
+        "game-mode",
+        "gpu-monitor",
+        "hyperos",
+        "jetpack-compose",
+        "kernelsu",
+        "kotlin",
+        "magisk",
+        "performance",
+        "process-manager",
+        "root",
+        "shizuku",
+        "system-monitor",
+        "task-manager",
+        "windows-11",
+        "xiaomi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kevxngg/monitor-root/releases{/id}",
+      "updatedAt": "2026-12-16T16:26:24Z",
+      "createdAt": "2026-11-01T23:06:35Z",
+      "pushedAt": "2026-12-16T16:26:40Z",
+      "downloadCount": 156674,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "build-135",
+          "publishedAt": "2026-12-16T16:26:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "build-135",
+        "fileName": "MonitorRoot.apk",
+        "apkUrl": "https://github.com/kevxngg/monitor-root/releases/download/build-135/MonitorRoot.apk",
+        "size": 2198957,
+        "publishedAt": "2026-12-16T16:26:41Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:26:41Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 78.0,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "games",
+        "network-analyzer",
+        "system",
+        "task",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1074392932,
+      "name": "RTMON",
+      "fullName": "n1th1n-19/RTMON",
+      "owner": {
+        "login": "n1th1n-19",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/181839976?v=4"
+      },
+      "description": " Real-time Android system monitor widget with CPU, RAM, battery & network tracking. Features retro LED aesthetic, color-coded graphs, and automatic dark/light theme support. Battery           optimized with 3s refresh rate. Native Kotlin implementation. MIT licensed.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/n1th1n-19/RTMON",
+      "stargazersCount": 18,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "kotlin",
+        "nothing-phone",
+        "performance-monitoring",
+        "system-monitor",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/n1th1n-19/RTMON/releases{/id}",
+      "updatedAt": "2026-12-12T19:35:51Z",
+      "createdAt": "2025-10-11T17:45:00Z",
+      "pushedAt": "2026-10-20T19:36:58Z",
+      "downloadCount": 2053,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.0",
+          "publishedAt": "2026-10-20T19:36:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/n1th1n-19/RTMON/releases/download/v1.1.0/app-release.apk",
+        "size": 796711,
+        "publishedAt": "2026-10-20T19:36:59Z"
+      },
+      "latestReleaseDate": "2026-10-20T19:36:59Z",
+      "releaseRecency": 57,
+      "releaseRecencyText": "Released 57 days ago",
+      "trendingScore": 51.84,
+      "iconUrl": "https://raw.githubusercontent.com/n1th1n-19/RTMON/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "network-analyzer",
+        "system",
+        "theming",
+        "time",
+        "trending"
+      ]
+    },
+    {
+      "id": 1391286367,
+      "name": "droidtop",
+      "fullName": "Xtratter/droidtop",
+      "owner": {
+        "login": "Xtratter",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1359019?v=4"
+      },
+      "description": "htop-like process & resource monitor for Android: CPU, GPU, memory, battery, process tree, root/Shizuku modes and a floating overlay",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Xtratter/droidtop",
+      "stargazersCount": 16,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "gpu",
+        "htop",
+        "kotlin",
+        "process-monitor",
+        "root",
+        "shizuku",
+        "system-monitor"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Xtratter/droidtop/releases{/id}",
+      "updatedAt": "2026-12-12T03:49:02Z",
+      "createdAt": "2026-09-27T18:40:34Z",
+      "pushedAt": "2026-10-10T08:22:00Z",
+      "downloadCount": 945,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.12.1",
+          "publishedAt": "2026-10-01T14:00:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.12.1",
+        "fileName": "DroidTop-v1.12.1.apk",
+        "apkUrl": "https://github.com/Xtratter/droidtop/releases/download/v1.12.1/DroidTop-v1.12.1.apk",
+        "size": 198600,
+        "publishedAt": "2026-10-01T14:00:20Z"
+      },
+      "latestReleaseDate": "2026-10-01T14:00:20Z",
+      "releaseRecency": 77,
+      "releaseRecencyText": "Released 77 days ago",
+      "trendingScore": 52.0,
+      "iconUrl": "https://raw.githubusercontent.com/Xtratter/droidtop/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "system",
+        "trending"
+      ]
+    },
+    {
+      "id": 1122719046,
+      "name": "DeviceInsight",
+      "fullName": "zenithblue-oss/DeviceInsight",
+      "owner": {
+        "login": "zenithblue-oss",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/322256068?v=4"
+      },
+      "description": "DeviceInsight is a premium, high-performance system monitoring application for Android. It provides real-time analytics for CPU, RAM, Storage, Network, and Battery usage, presented in a stunning, futuristic \"Glassmorphism\" interface.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/zenithblue-oss/DeviceInsight",
+      "stargazersCount": 16,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/zenithblue-oss/DeviceInsight/releases{/id}",
+      "updatedAt": "2026-11-16T23:08:19Z",
+      "createdAt": "2025-12-25T11:01:57Z",
+      "pushedAt": "2026-08-29T10:30:48Z",
+      "downloadCount": 236,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.1",
+          "publishedAt": "2026-08-18T09:45:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/zenithblue-oss/DeviceInsight/releases/download/v1.0.1/app-release.apk",
+        "size": 8605022,
+        "publishedAt": "2026-08-18T09:45:01Z"
+      },
+      "latestReleaseDate": "2026-08-18T09:45:01Z",
+      "releaseRecency": 121,
+      "releaseRecencyText": "Released 121 days ago",
+      "trendingScore": 25.67,
+      "iconUrl": "https://raw.githubusercontent.com/zenithblue-oss/DeviceInsight/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "battery",
+        "network-analyzer",
+        "system",
+        "time",
+        "trending"
       ]
     }
   ]

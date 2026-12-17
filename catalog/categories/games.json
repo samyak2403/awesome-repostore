@@ -4,8 +4,8 @@
   "name": "Games",
   "stringKey": "cat_name_games",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 16,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 19,
   "repositories": [
     {
       "id": 970046788,
@@ -648,6 +648,76 @@
       ]
     },
     {
+      "id": 1390950051,
+      "name": "MaxManager",
+      "fullName": "nader295/MaxManager",
+      "owner": {
+        "login": "nader295",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/217500298?v=4"
+      },
+      "description": "MaxManager — a system control plane for rooted Android: one audited write path, read-back verification, per-app and game profiles, thermal and battery control, and status_unknown instead of a plausible zero. Magisk/KernelSU module plus app.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nader295/MaxManager",
+      "stargazersCount": 110,
+      "forksCount": 3,
+      "language": null,
+      "topics": [
+        "all-devices",
+        "android",
+        "android-performance",
+        "battery",
+        "device-control",
+        "gaming",
+        "kernelsu",
+        "kotlin",
+        "magisk-module",
+        "mediatek",
+        "optimization",
+        "performance",
+        "root",
+        "rust",
+        "snapdragon",
+        "systemless",
+        "thermal",
+        "tools"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nader295/MaxManager/releases{/id}",
+      "updatedAt": "2026-12-17T10:49:32Z",
+      "createdAt": "2026-09-27T14:20:32Z",
+      "pushedAt": "2026-12-13T04:33:23Z",
+      "downloadCount": 14569,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.3",
+          "publishedAt": "2026-12-13T04:36:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.3",
+        "fileName": "MaxManager.apk",
+        "apkUrl": "https://github.com/nader295/MaxManager/releases/download/v5.3/MaxManager.apk",
+        "size": 68716594,
+        "publishedAt": "2026-12-13T04:36:04Z"
+      },
+      "latestReleaseDate": "2026-12-13T04:36:04Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 55.16,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "games",
+        "system",
+        "tools",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1426054045,
       "name": "DELOS-android",
       "fullName": "DELOS-STREAM/DELOS-android",
@@ -800,6 +870,80 @@
       ]
     },
     {
+      "id": 1442305472,
+      "name": "monitor-root",
+      "fullName": "kevxngg/monitor-root",
+      "owner": {
+        "login": "kevxngg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/260490808?v=4"
+      },
+      "description": "📊 System monitor for Android with root or Shizuku, styled like the Windows 11 Task Manager or macOS Activity Monitor: processes, CPU, GPU, RAM, disk, network, battery, temperatures, floating monitor and game mode.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kevxngg/monitor-root",
+      "stargazersCount": 27,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "activity-monitor",
+        "android",
+        "cpu-monitor",
+        "floating-window",
+        "fps-counter",
+        "game-mode",
+        "gpu-monitor",
+        "hyperos",
+        "jetpack-compose",
+        "kernelsu",
+        "kotlin",
+        "magisk",
+        "performance",
+        "process-manager",
+        "root",
+        "shizuku",
+        "system-monitor",
+        "task-manager",
+        "windows-11",
+        "xiaomi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kevxngg/monitor-root/releases{/id}",
+      "updatedAt": "2026-12-16T16:26:24Z",
+      "createdAt": "2026-11-01T23:06:35Z",
+      "pushedAt": "2026-12-16T16:26:40Z",
+      "downloadCount": 156674,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "build-135",
+          "publishedAt": "2026-12-16T16:26:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "build-135",
+        "fileName": "MonitorRoot.apk",
+        "apkUrl": "https://github.com/kevxngg/monitor-root/releases/download/build-135/MonitorRoot.apk",
+        "size": 2198957,
+        "publishedAt": "2026-12-16T16:26:41Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:26:41Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 78.0,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "games",
+        "network-analyzer",
+        "system",
+        "task",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1071825985,
       "name": "airo",
       "fullName": "DevelopersCoffee/airo",
@@ -868,6 +1012,55 @@
         "online-media-player",
         "reading",
         "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1270218608,
+      "name": "BatteryLog",
+      "fullName": "The412Banner/BatteryLog",
+      "owner": {
+        "login": "The412Banner",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/205237651?v=4"
+      },
+      "description": "Android battery logger with interactive charts, battery health, per-app monitoring (root or Shizuku) and a game HUD overlay.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/The412Banner/BatteryLog",
+      "stargazersCount": 17,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/The412Banner/BatteryLog/releases{/id}",
+      "updatedAt": "2026-12-17T12:10:08Z",
+      "createdAt": "2026-06-15T13:54:55Z",
+      "pushedAt": "2026-11-25T21:55:43Z",
+      "downloadCount": 2505,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.3.0",
+          "publishedAt": "2026-11-25T21:53:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.3.0",
+        "fileName": "BatteryLog-v2.3.0-2863f04e.apk",
+        "apkUrl": "https://github.com/The412Banner/BatteryLog/releases/download/v2.3.0/BatteryLog-v2.3.0-2863f04e.apk",
+        "size": 3686268,
+        "publishedAt": "2026-11-25T21:53:47Z"
+      },
+      "latestReleaseDate": "2026-11-25T21:53:47Z",
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 26.84,
+      "iconUrl": "https://raw.githubusercontent.com/The412Banner/BatteryLog/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "battery",
+        "games",
+        "sports-health",
         "trending"
       ]
     }

@@ -4,8 +4,8 @@
   "name": "Phone & SMS",
   "stringKey": "cat_name_phone_sms",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:21:56Z",
-  "totalCount": 13,
+  "lastUpdated": "2026-12-17T15:32:06Z",
+  "totalCount": 14,
   "repositories": [
     {
       "id": 337594329,
@@ -658,6 +658,63 @@
       "categories": [
         "phone-sms",
         "new-releases"
+      ]
+    },
+    {
+      "id": 988986109,
+      "name": "sms-telebot",
+      "fullName": "teslor/sms-telebot",
+      "owner": {
+        "login": "teslor",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/12593431?v=4"
+      },
+      "description": "Android app to automatically forward SMS, calls, pushes, battery and charger alerts to Telegram, ntfy, email or SMS",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/teslor/sms-telebot",
+      "stargazersCount": 87,
+      "forksCount": 24,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "forwarder",
+        "notifications",
+        "ntfy",
+        "sms",
+        "smtp",
+        "telegram"
+      ],
+      "releasesUrl": "https://api.github.com/repos/teslor/sms-telebot/releases{/id}",
+      "updatedAt": "2026-12-16T17:45:54Z",
+      "createdAt": "2025-05-23T11:32:58Z",
+      "pushedAt": "2026-10-26T11:51:29Z",
+      "downloadCount": 2822,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.4",
+          "publishedAt": "2026-10-26T11:51:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.8.4",
+        "fileName": "sms-telebot-0.8.4-arm64.apk",
+        "apkUrl": "https://github.com/teslor/sms-telebot/releases/download/v0.8.4/sms-telebot-0.8.4-arm64.apk",
+        "size": 19855769,
+        "publishedAt": "2026-10-26T11:51:29Z"
+      },
+      "latestReleaseDate": "2026-10-26T11:51:29Z",
+      "releaseRecency": 52,
+      "releaseRecencyText": "Released 52 days ago",
+      "trendingScore": 33.04,
+      "iconUrl": "https://raw.githubusercontent.com/teslor/sms-telebot/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "battery",
+        "email",
+        "messaging",
+        "phone-sms",
+        "trending"
       ]
     },
     {

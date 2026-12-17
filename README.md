@@ -1,10 +1,69 @@
 # Awesome RepoStore (Android Catalog)
 
+[![Platform: Android](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)](https://github.com/samyak2403/awesome-repostore)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)](https://github.com/samyak2403/awesome-repostore)
+[![Sync Android Catalog](https://github.com/samyak2403/awesome-repostore/actions/workflows/sync_catalog.yml/badge.svg)](https://github.com/samyak2403/awesome-repostore/actions/workflows/sync_catalog.yml)
+[![CI](https://github.com/samyak2403/awesome-repostore/actions/workflows/ci.yml/badge.svg)](https://github.com/samyak2403/awesome-repostore/actions/workflows/ci.yml)
+[![Categories: 79](https://img.shields.io/badge/Categories-79-blue)](#catalog-layout)
+
 Automated GitHub repository discovery pipeline for **RepoStore**, focused exclusively on open-source **Android** applications that ship installable `.apk` releases.
 
-## Catalog Layout
+---
 
-Generated JSON files live under `catalog/`:
+## How to Use This Project
+
+### Step 1: Fetch the Catalog JSON in Your Android App
+
+You can consume the static JSON feeds directly from GitHub Raw URLs (no backend server or API key needed):
+
+- **Trending:** `https://raw.githubusercontent.com/samyak2403/awesome-repostore/main/catalog/trending.json`
+- **New Releases (<= 14 days):** `https://raw.githubusercontent.com/samyak2403/awesome-repostore/main/catalog/new-releases.json`
+- **Most Popular (5,000+ stars):** `https://raw.githubusercontent.com/samyak2403/awesome-repostore/main/catalog/most-popular.json`
+- **All Verified Apps:** `https://raw.githubusercontent.com/samyak2403/awesome-repostore/main/catalog/categories/all.json`
+- **By Category Slug:** `https://raw.githubusercontent.com/samyak2403/awesome-repostore/main/catalog/categories/<slug>.json` (e.g. `ai-chat.json`, `browser.json`, `vpn.json`, `music-audio.json`)
+
+### Step 2: Enable Daily Auto-Sync in GitHub Actions
+
+1. Open your repository on GitHub: **Settings > Secrets and variables > Actions**.
+2. Add repository secrets (use tokens from separate GitHub accounts for independent 5,000 req/hr pools):
+   - `GH_TOKEN_TRENDING`
+   - `GH_TOKEN_NEW_RELEASES`
+   - `GH_TOKEN_MOST_POPULAR`
+3. The workflow [`.github/workflows/sync_catalog.yml`](.github/workflows/sync_catalog.yml) runs daily at **02:00 UTC**, or you can trigger it manually via **Actions > Sync Android Catalog > Run workflow** (with optional `force_refresh`).
+
+### Step 3: Run Locally
+
+1. **Install dependencies:**
+   ```bash
+   pip install -r pipelines/requirements.txt
+   ```
+2. **Run the full Android catalog sync** (fetches GitHub repos, resolves `iconUrl`, and generates all 79 category JSONs):
+   ```bash
+   # Single token
+   GITHUB_TOKEN=ghp_xxx python pipelines/sync_catalog.py
+
+   # Separate per-category tokens (recommended)
+   GH_TOKEN_TRENDING=ghp_a GH_TOKEN_NEW_RELEASES=ghp_b GH_TOKEN_MOST_POPULAR=ghp_c \
+     python pipelines/sync_catalog.py
+
+   # Force refresh (ignore 23h cache)
+   FORCE_REFRESH=true GITHUB_TOKEN=ghp_xxx python pipelines/sync_catalog.py
+   ```
+3. **Run standalone enrichment / verification tools (0 GitHub Search quota):**
+   ```bash
+   # Re-resolve app iconUrl via raw.githubusercontent.com HEAD requests
+   python pipelines/icon_resolver.py
+
+   # Re-classify existing catalog/*.json into catalog/categories/*.json
+   python pipelines/categories.py
+
+   # Verify release dates & APKs in catalog/new-releases.json
+   GITHUB_TOKEN=ghp_xxx python pipelines/verify_releases.py
+   ```
+
+---
+
+## Catalog Layout
 
 ```text
 catalog/
@@ -27,7 +86,7 @@ catalog/
 
 ## Output JSON Format
 
-Each file uses a `komi-store`-compatible envelope plus `androidApk` asset metadata and `categories`:
+Each catalog file uses a standard Android catalog envelope with `iconUrl`, `androidApk`, `platformReleases`, and `categories`:
 
 ```json
 {
@@ -66,31 +125,6 @@ Each file uses a `komi-store`-compatible envelope plus `androidApk` asset metada
 - Only stable releases (no drafts or prereleases) with `.apk` assets count.
 - Alpine Linux `.apk` packages (`linux`, `amd64`, `386` name tokens) and `.aab` Play Store bundles are excluded.
 - If a multi-platform repository has not released an Android `.apk` within 365 days of its newest stable release, it is excluded.
-
-## Usage
-
-```bash
-pip install -r pipelines/requirements.txt
-
-# Single token
-GITHUB_TOKEN=ghp_xxx python pipelines/sync_catalog.py
-
-# Dedicated per-category tokens (optional, higher rate limits when from separate accounts)
-GH_TOKEN_TRENDING=ghp_a GH_TOKEN_NEW_RELEASES=ghp_b GH_TOKEN_MOST_POPULAR=ghp_c \
-  python pipelines/sync_catalog.py
-
-# Force refresh (ignore 23h cache)
-FORCE_REFRESH=true GITHUB_TOKEN=ghp_xxx python pipelines/sync_catalog.py
-
-# Re-classify existing catalog/*.json into catalog/categories/*.json (0 GitHub API calls)
-python pipelines/categories.py
-
-# Resolve iconUrl across existing catalog/*.json via raw.githubusercontent.com HEAD checks
-python pipelines/icon_resolver.py
-
-# Verify release dates & APKs in catalog/new-releases.json
-GITHUB_TOKEN=ghp_xxx python pipelines/verify_releases.py
-```
 
 ## Tests
 

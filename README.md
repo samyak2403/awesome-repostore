@@ -9,7 +9,7 @@
   <a href="https://github.com/samyak2403/awesome-repostore"><img src="https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white" alt="Python 3.9+" /></a>
   <a href="https://github.com/samyak2403/awesome-repostore/actions/workflows/sync_catalog.yml"><img src="https://github.com/samyak2403/awesome-repostore/actions/workflows/sync_catalog.yml/badge.svg" alt="Sync Android Catalog" /></a>
   <a href="https://github.com/samyak2403/awesome-repostore/actions/workflows/ci.yml"><img src="https://github.com/samyak2403/awesome-repostore/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-  <a href="#catalog-layout"><img src="https://img.shields.io/badge/Categories-79-blue" alt="Categories: 79" /></a>
+  <a href="#catalog-layout"><img src="https://img.shields.io/badge/Categories-80-blue" alt="Categories: 80" /></a>
 </p>
 
 Automated GitHub repository discovery pipeline for **RepoStore**, focused exclusively on open-source **Android** applications that ship installable `.apk` releases.
@@ -43,7 +43,7 @@ You can consume the static JSON feeds directly from GitHub Raw URLs (no backend 
    ```bash
    pip install -r pipelines/requirements.txt
    ```
-2. **Run the full Android catalog sync** (fetches GitHub repos, resolves `iconUrl`, and generates all 79 category JSONs):
+2. **Run the full Android catalog sync** (fetches GitHub repos, resolves `iconUrl`, and generates all 80 category JSONs):
    ```bash
    # Single token
    GITHUB_TOKEN=ghp_xxx python pipelines/sync_catalog.py
@@ -80,7 +80,7 @@ catalog/
     all.json
     ai-chat.json
     browser.json
-    ... (79 Android categories)
+    ... (80 Android categories)
 ```
 
 | File | Description | Sorting |

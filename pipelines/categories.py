@@ -297,6 +297,7 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
     )),
     ("open-source", "Open Source", "cat_name_open_source", ()),
     ("trending", "Trending", "cat_name_trending", ()),
+    ("new-releases", "New Releases", "cat_name_new_releases", ()),
 )
 
 _KEYWORD_PATTERNS: dict[str, re.Pattern] = {
@@ -306,7 +307,7 @@ _KEYWORD_PATTERNS: dict[str, re.Pattern] = {
 }
 
 
-def classify_repo(repo: dict, is_trending: bool = False) -> list[str]:
+def classify_repo(repo: dict, is_trending: bool = False, is_new_release: bool = False) -> list[str]:
     """Return matching functional category slugs for a repository."""
     topic_set = {t.lower() for t in (repo.get("topics") or [])}
     text = f"{repo.get('name') or ''} {repo.get('description') or ''}".lower()
@@ -320,6 +321,8 @@ def classify_repo(repo: dict, is_trending: bool = False) -> list[str]:
 
     if is_trending and "trending" not in matched:
         matched.append("trending")
+    if is_new_release and "new-releases" not in matched:
+        matched.append("new-releases")
     return matched
 
 
@@ -339,39 +342,40 @@ def _read_catalog_repos(path: str) -> Optional[dict]:
 def build_categories_catalog(catalog_dir: str, timestamp: Optional[str] = None) -> dict[str, int]:
     """
     Tag repos in `trending.json`, `new-releases.json`, and `most-popular.json`
-    with `categories` and write all 79 `catalog/categories/<slug>.json` files.
+    with `categories` and write all `catalog/categories/<slug>.json` files.
     """
     ts = timestamp or datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
     categories_dir = os.path.join(catalog_dir, "categories")
     os.makedirs(categories_dir, exist_ok=True)
 
-    trending_data = _read_catalog_repos(os.path.join(catalog_dir, "trending.json"))
-    trending_names = {
-        r["fullName"] for r in (trending_data or {}).get("repositories", []) if "fullName" in r
-    }
+    loaded: dict[str, dict] = {}
+    for filename in ("trending.json", "new-releases.json", "most-popular.json"):
+        data = _read_catalog_repos(os.path.join(catalog_dir, filename))
+        if data:
+            loaded[filename] = data
+
+    trending_names = {r["fullName"] for r in loaded.get("trending.json", {}).get("repositories", []) if "fullName" in r}
+    new_release_names = {r["fullName"] for r in loaded.get("new-releases.json", {}).get("repositories", []) if "fullName" in r}
 
     # Tag main catalog files and collect deduplicated repo pool (preserving highest star count)
     pool: dict[str, dict] = {}
-    trending_repos: list[dict] = []
-    for filename in ("trending.json", "new-releases.json", "most-popular.json"):
-        file_path = os.path.join(catalog_dir, filename)
-        data = _read_catalog_repos(file_path)
-        if not data:
-            continue
-        is_trending_file = filename == "trending.json"
+    for filename, data in loaded.items():
         for repo in data.get("repositories", []):
             full_name = repo.get("fullName")
-            cats = classify_repo(repo, is_trending=is_trending_file or (full_name in trending_names))
-            repo["categories"] = cats
+            repo["categories"] = classify_repo(
+                repo,
+                is_trending=(filename == "trending.json") or (full_name in trending_names),
+                is_new_release=(filename == "new-releases.json") or (full_name in new_release_names),
+            )
             if full_name and (
                 full_name not in pool
                 or repo.get("stargazersCount", 0) > pool[full_name].get("stargazersCount", 0)
             ):
                 pool[full_name] = repo
-        if is_trending_file:
-            trending_repos = list(data.get("repositories", []))
-        _write_json(file_path, data)
+        _write_json(os.path.join(catalog_dir, filename), data)
 
+    trending_repos = loaded.get("trending.json", {}).get("repositories", [])
+    new_release_repos = loaded.get("new-releases.json", {}).get("repositories", [])
     all_repos_sorted = sorted(pool.values(), key=lambda r: r.get("stargazersCount", 0), reverse=True)
 
     counts: dict[str, int] = {}
@@ -380,6 +384,8 @@ def build_categories_catalog(catalog_dir: str, timestamp: Optional[str] = None) 
             repos = list(all_repos_sorted)
         elif slug == "trending":
             repos = list(trending_repos)
+        elif slug == "new-releases":
+            repos = list(new_release_repos)
         else:
             repos = [r for r in all_repos_sorted if slug in r.get("categories", [])]
 

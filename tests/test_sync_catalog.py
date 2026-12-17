@@ -253,6 +253,8 @@ def test_offline_end_to_end_pipeline_and_verify(tmp_path, monkeypatch):
     assert trending["totalCount"] == 1
     repo = trending["repositories"][0]
     assert "trending" in repo["categories"]
+    assert "new-releases" in repo["categories"]
+    assert (catalog_dir / "categories" / "new-releases.json").exists()
     assert repo["iconUrl"] == expected_icon
     all_cat = json.loads((catalog_dir / "categories" / "all.json").read_text(encoding="utf-8"))
     assert all_cat["totalCount"] == 1

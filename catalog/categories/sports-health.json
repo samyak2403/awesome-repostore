@@ -4,67 +4,59 @@
   "name": "Sports & Health",
   "stringKey": "cat_name_sports_health",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:27:13.511567Z",
+  "lastUpdated": "2026-12-17T12:31:20.743380Z",
   "totalCount": 6,
   "repositories": [
     {
-      "id": 1196502414,
-      "name": "edge",
-      "fullName": "OpenStrap/edge",
+      "id": 745594494,
+      "name": "medTimer",
+      "fullName": "Futsch1/medTimer",
       "owner": {
-        "login": "OpenStrap",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/273198294?v=4"
+        "login": "Futsch1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/63090558?v=4"
       },
-      "description": "App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more.",
+      "description": "MedTimer Android app",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/OpenStrap/edge",
-      "stargazersCount": 1129,
-      "forksCount": 218,
-      "language": "Dart",
+      "htmlUrl": "https://github.com/Futsch1/medTimer",
+      "stargazersCount": 695,
+      "forksCount": 83,
+      "language": "Kotlin",
       "topics": [
-        "ble",
-        "bluetooth-low-energy",
-        "dart",
-        "flutter",
-        "health-tracking",
-        "on-device",
-        "open-source",
-        "quantified-self",
-        "reverse-engineering",
-        "right-to-repair",
-        "wearable",
-        "wearables",
-        "whoop"
+        "android",
+        "android-app",
+        "java",
+        "kotlin",
+        "medical",
+        "reminder-app"
       ],
-      "releasesUrl": "https://api.github.com/repos/OpenStrap/edge/releases{/id}",
-      "updatedAt": "2026-12-17T08:03:32Z",
-      "createdAt": "2026-03-30T19:02:48Z",
-      "pushedAt": "2026-12-17T07:57:35Z",
-      "downloadCount": 9429,
+      "releasesUrl": "https://api.github.com/repos/Futsch1/medTimer/releases{/id}",
+      "updatedAt": "2026-12-17T12:18:19Z",
+      "createdAt": "2024-01-19T17:13:09Z",
+      "pushedAt": "2026-12-17T12:00:01Z",
+      "downloadCount": 50523,
       "openIssuesCount": 76,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.14.0",
-          "publishedAt": "2026-12-13T07:19:04Z"
+          "tag": "v1.26.10",
+          "publishedAt": "2026-12-16T06:30:14Z"
         }
       },
       "androidApk": {
-        "tag": "v0.14.0",
-        "fileName": "openstrap-edge-v0.14.0-arm64-v8a.apk",
-        "apkUrl": "https://github.com/OpenStrap/edge/releases/download/v0.14.0/openstrap-edge-v0.14.0-arm64-v8a.apk",
-        "size": 52716265,
-        "publishedAt": "2026-12-13T07:19:04Z"
+        "tag": "v1.26.10",
+        "fileName": "MedTimer-foss-release-signed.apk",
+        "apkUrl": "https://github.com/Futsch1/medTimer/releases/download/v1.26.10/MedTimer-foss-release-signed.apk",
+        "size": 13851257,
+        "publishedAt": "2026-12-16T06:30:14Z"
       },
-      "latestReleaseDate": "2026-12-13T07:19:04Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
+      "latestReleaseDate": "2026-12-16T06:30:14Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/Futsch1/medTimer/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
-        "sports-health",
-        "workout"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/OpenStrap/edge/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+        "sports-health"
+      ]
     },
     {
       "id": 1150085521,
@@ -77,7 +69,7 @@
       "description": "Fud AI — free & open-source AI calorie & workout tracker for iOS and Android. Privacy-first, local-first, bring your own key.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/apoorvdarshan/fud-ai",
-      "stargazersCount": 603,
+      "stargazersCount": 604,
       "forksCount": 140,
       "language": "Kotlin",
       "topics": [
@@ -103,9 +95,9 @@
         "workout-tracker"
       ],
       "releasesUrl": "https://api.github.com/repos/apoorvdarshan/fud-ai/releases{/id}",
-      "updatedAt": "2026-12-17T04:24:33Z",
+      "updatedAt": "2026-12-17T08:57:06Z",
       "createdAt": "2026-02-04T21:35:30Z",
-      "pushedAt": "2026-12-17T07:09:15Z",
+      "pushedAt": "2026-12-17T08:53:43Z",
       "downloadCount": 2630,
       "openIssuesCount": 4,
       "archived": false,
@@ -124,62 +116,15 @@
         "publishedAt": "2026-12-07T11:13:20Z"
       },
       "latestReleaseDate": "2026-12-07T11:13:20Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/apoorvdarshan/fud-ai/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "ai-chat",
         "security",
         "sports-health",
         "workout"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/apoorvdarshan/fud-ai/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
-    },
-    {
-      "id": 1440404076,
-      "name": "Nuvio-One",
-      "fullName": "zoga2o3-ops/Nuvio-One",
-      "owner": {
-        "login": "zoga2o3-ops",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/341071070?v=4"
-      },
-      "description": "Nuvio One: movies and shows, live TV, sports YouTube and music in one app for Google TV, Android TV and Fire TV",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/zoga2o3-ops/Nuvio-One",
-      "stargazersCount": 237,
-      "forksCount": 14,
-      "language": "Kotlin",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/zoga2o3-ops/Nuvio-One/releases{/id}",
-      "updatedAt": "2026-12-16T23:25:05Z",
-      "createdAt": "2026-10-31T01:44:00Z",
-      "pushedAt": "2026-12-16T22:07:59Z",
-      "downloadCount": 53455,
-      "openIssuesCount": 30,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "1.2.0-beta.5.9",
-          "publishedAt": "2026-12-16T01:03:09Z"
-        }
-      },
-      "androidApk": {
-        "tag": "1.2.0-beta.5.9",
-        "fileName": "NuvioOne-1.2.0-beta.5.9-universal-release.apk",
-        "apkUrl": "https://github.com/zoga2o3-ops/Nuvio-One/releases/download/1.2.0-beta.5.9/NuvioOne-1.2.0-beta.5.9-universal-release.apk",
-        "size": 396926807,
-        "publishedAt": "2026-12-16T01:03:09Z"
-      },
-      "latestReleaseDate": "2026-12-16T01:03:09Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "categories": [
-        "music-audio",
-        "video-players",
-        "online-media-player",
-        "sports-health"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/zoga2o3-ops/Nuvio-One/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+      ]
     },
     {
       "id": 1411376071,
@@ -192,7 +137,7 @@
       "description": "Use Samsung Health Monitor (ECG, blood pressure, IHRN), Samsung Health and the Galaxy Watch Alarm app on a Galaxy Watch paired with a non-Samsung Android phone, plus a bridge for alarms, notifications and calls. Works on One UI 8 Watch. On-device patcher app: no PC, no root, no factory reset.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LibreStatic/LibreWrist",
-      "stargazersCount": 136,
+      "stargazersCount": 135,
       "forksCount": 17,
       "language": "Kotlin",
       "topics": [
@@ -218,11 +163,11 @@
         "wireless-debugging"
       ],
       "releasesUrl": "https://api.github.com/repos/LibreStatic/LibreWrist/releases{/id}",
-      "updatedAt": "2026-12-16T17:39:00Z",
+      "updatedAt": "2026-12-17T10:52:53Z",
       "createdAt": "2026-10-09T06:10:09Z",
-      "pushedAt": "2026-12-17T03:44:42Z",
-      "downloadCount": 51007,
-      "openIssuesCount": 12,
+      "pushedAt": "2026-12-17T12:27:08Z",
+      "downloadCount": 51581,
+      "openIssuesCount": 13,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -241,13 +186,13 @@
       "latestReleaseDate": "2026-12-17T03:44:43Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
+      "iconUrl": null,
       "categories": [
         "clock",
         "phone-sms",
         "sports-health",
         "system"
-      ],
-      "iconUrl": null
+      ]
     },
     {
       "id": 1249523148,
@@ -260,16 +205,16 @@
       "description": "Privacy-first Android dashboard for viewing and adding Health Connect data locally, with no account or cloud required. ",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Hale-MTU/OpenVitals",
-      "stargazersCount": 110,
+      "stargazersCount": 111,
       "forksCount": 17,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/Hale-MTU/OpenVitals/releases{/id}",
-      "updatedAt": "2026-12-16T23:22:44Z",
+      "updatedAt": "2026-12-17T10:15:32Z",
       "createdAt": "2026-05-25T19:44:21Z",
-      "pushedAt": "2026-12-17T05:41:17Z",
-      "downloadCount": 2018,
-      "openIssuesCount": 12,
+      "pushedAt": "2026-12-17T12:25:24Z",
+      "downloadCount": 2020,
+      "openIssuesCount": 10,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -288,11 +233,11 @@
       "latestReleaseDate": "2026-12-13T01:53:26Z",
       "releaseRecency": 4,
       "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Hale-MTU/OpenVitals/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "security",
         "sports-health"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/Hale-MTU/OpenVitals/main/fastlane/metadata/android/en-US/images/icon.png"
+      ]
     },
     {
       "id": 1304176782,
@@ -324,9 +269,9 @@
       "releasesUrl": "https://api.github.com/repos/ilyasaftr/better-mi-fitness-sync/releases{/id}",
       "updatedAt": "2026-12-16T11:07:52Z",
       "createdAt": "2026-07-17T16:18:26Z",
-      "pushedAt": "2026-12-17T08:02:59Z",
-      "downloadCount": 3476,
-      "openIssuesCount": 6,
+      "pushedAt": "2026-12-17T12:23:26Z",
+      "downloadCount": 3494,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -345,11 +290,84 @@
       "latestReleaseDate": "2026-12-17T04:28:06Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/ilyasaftr/better-mi-fitness-sync/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "location-tracker",
         "sports-health"
+      ]
+    },
+    {
+      "id": 1446159586,
+      "name": "TV-Tools",
+      "fullName": "Avithegod2010/TV-Tools",
+      "owner": {
+        "login": "Avithegod2010",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/258314859?v=4"
+      },
+      "description": "Control Android TV, Google TV, Xiaomi TV and Fire TV over Wi-Fi with ADB - no root. Full remote, app manager, debloat with CleanYourTV lists, screen mirroring, file transfer, screenshots, macros and device health. No accounts, ads or telemetry. star and fork the repository if you like.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Avithegod2010/TV-Tools",
+      "stargazersCount": 89,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "adb",
+        "android",
+        "android-tv",
+        "atv-tools",
+        "cleanyourtv",
+        "debloat",
+        "file-transfer",
+        "fire-tv",
+        "google-tv",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "obtainium",
+        "open-source",
+        "privacy",
+        "remote-control",
+        "screen-mirroring",
+        "tv-remote",
+        "wireless-adb",
+        "xiaomi-tv"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/ilyasaftr/better-mi-fitness-sync/main/fastlane/metadata/android/en-US/images/icon.png"
+      "releasesUrl": "https://api.github.com/repos/Avithegod2010/TV-Tools/releases{/id}",
+      "updatedAt": "2026-12-17T02:56:49Z",
+      "createdAt": "2026-11-04T20:22:51Z",
+      "pushedAt": "2026-12-17T08:31:28Z",
+      "downloadCount": 4732,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.3.0",
+          "publishedAt": "2026-12-15T10:57:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.3.0",
+        "fileName": "TV-Tools-v2.3.0-release.apk",
+        "apkUrl": "https://github.com/Avithegod2010/TV-Tools/releases/download/v2.3.0/TV-Tools-v2.3.0-release.apk",
+        "size": 19139752,
+        "publishedAt": "2026-12-15T10:57:37Z"
+      },
+      "latestReleaseDate": "2026-12-15T10:57:37Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-store-updater",
+        "connectivity",
+        "development",
+        "file-transfer",
+        "remote-controller",
+        "security",
+        "sports-health",
+        "system",
+        "tools"
+      ]
     }
   ]
 }

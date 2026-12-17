@@ -4,9 +4,77 @@
   "name": "Voice & Video Chat",
   "stringKey": "cat_name_voice_video_chat",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:27:13.511567Z",
-  "totalCount": 1,
+  "lastUpdated": "2026-12-17T12:31:20.743380Z",
+  "totalCount": 4,
   "repositories": [
+    {
+      "id": 408290342,
+      "name": "selkies",
+      "fullName": "selkies-project/selkies",
+      "owner": {
+        "login": "selkies-project",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/68121597?v=4"
+      },
+      "description": "Low-Latency Accelerated Web Remote Desktop Streaming Platform for Self-Hosting, Containers, Kubernetes, or Cloud/HPC",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/selkies-project/selkies",
+      "stargazersCount": 2792,
+      "forksCount": 266,
+      "language": "Rust",
+      "topics": [
+        "cloud-gaming",
+        "docker",
+        "game-streaming",
+        "gpu",
+        "hacktoberfest",
+        "html5",
+        "jupyter",
+        "kubernetes",
+        "linux-gaming",
+        "nvidia",
+        "opengl",
+        "rdp",
+        "remote-access",
+        "remote-control",
+        "remote-desktop",
+        "vnc",
+        "vulkan",
+        "webrtc",
+        "x11"
+      ],
+      "releasesUrl": "https://api.github.com/repos/selkies-project/selkies/releases{/id}",
+      "updatedAt": "2026-12-17T12:32:38Z",
+      "createdAt": "2021-09-20T02:40:04Z",
+      "pushedAt": "2026-12-17T12:29:04Z",
+      "downloadCount": 59731,
+      "openIssuesCount": 33,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.3.0",
+          "publishedAt": "2026-12-04T05:31:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.3.0",
+        "fileName": "selkies-2.3.0-aarch64.apk",
+        "apkUrl": "https://github.com/selkies-project/selkies/releases/download/2.3.0/selkies-2.3.0-aarch64.apk",
+        "size": 44947295,
+        "publishedAt": "2026-12-04T05:31:55Z"
+      },
+      "latestReleaseDate": "2026-12-04T05:31:55Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "iconUrl": null,
+      "categories": [
+        "internet",
+        "online-media-player",
+        "remote-controller",
+        "streaming-app",
+        "voice-video-chat"
+      ]
+    },
     {
       "id": 122148947,
       "name": "baresip-studio",
@@ -30,8 +98,8 @@
       "releasesUrl": "https://api.github.com/repos/juha-h/baresip-studio/releases{/id}",
       "updatedAt": "2026-12-17T04:18:02Z",
       "createdAt": "2018-02-20T02:59:45Z",
-      "pushedAt": "2026-12-17T07:04:30Z",
-      "downloadCount": 1998,
+      "pushedAt": "2026-12-17T11:48:23Z",
+      "downloadCount": 2006,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -49,13 +117,140 @@
         "publishedAt": "2026-12-16T11:49:35Z"
       },
       "latestReleaseDate": "2026-12-16T11:49:35Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/juha-h/baresip-studio/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "reading",
         "voice-video-chat"
+      ]
+    },
+    {
+      "id": 1471556756,
+      "name": "DD-Remote",
+      "fullName": "ybblab/DD-Remote",
+      "owner": {
+        "login": "ybblab",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/178346659?v=4"
+      },
+      "description": "DD远程（DD-Remote）：随时随地在电脑、平板或另一部手机上使用 Android 应用。独立虚拟屏幕运行，锁屏不亮屏，免 Root、不占 VPN、无需注册登录、无需自建服务器。Control Android apps remotely on a virtual display while your phone stays locked — no root, no sign-up or login, no self-hosted server.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ybblab/DD-Remote",
+      "stargazersCount": 413,
+      "forksCount": 47,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-remote-control",
+        "cross-platform",
+        "remote-control",
+        "remote-desktop",
+        "screen-streaming",
+        "tailscale",
+        "virtual-display",
+        "webrtc"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/juha-h/baresip-studio/master/fastlane/metadata/android/en-US/images/icon.png"
+      "releasesUrl": "https://api.github.com/repos/ybblab/DD-Remote/releases{/id}",
+      "updatedAt": "2026-12-17T12:24:41Z",
+      "createdAt": "2026-11-25T09:36:01Z",
+      "pushedAt": "2026-12-17T11:56:15Z",
+      "downloadCount": 24346,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.1",
+          "publishedAt": "2026-12-13T07:16:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.1",
+        "fileName": "DD-Remote-Controller-0.3.1-android.apk",
+        "apkUrl": "https://github.com/ybblab/DD-Remote/releases/download/v0.3.1/DD-Remote-Controller-0.3.1-android.apk",
+        "size": 51373132,
+        "publishedAt": "2026-12-13T07:16:57Z"
+      },
+      "latestReleaseDate": "2026-12-13T07:16:57Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": null,
+      "categories": [
+        "phone-sms",
+        "remote-controller",
+        "system",
+        "voice-video-chat",
+        "vpn"
+      ]
+    },
+    {
+      "id": 1364785248,
+      "name": "JemRec",
+      "fullName": "jemcik/JemRec",
+      "owner": {
+        "login": "jemcik",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/4085099?v=4"
+      },
+      "description": "Call recorder for unrooted Android: phone calls and calls in WhatsApp, Telegram, Viber, Google Meet, Zoom, Messenger, imo, WeChat and Google Voice (Android 14+), both sides, and an answering machine that takes a message when you can’t answer a phone call. No root, no Shizuku, no computer.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jemcik/JemRec",
+      "stargazersCount": 168,
+      "forksCount": 31,
+      "language": "Kotlin",
+      "topics": [
+        "adb",
+        "android",
+        "android-app",
+        "answering-machine",
+        "call-recorder",
+        "call-recording",
+        "f-droid",
+        "jetpack-compose",
+        "kotlin",
+        "no-root",
+        "opus",
+        "privacy",
+        "voicemail",
+        "voip",
+        "voip-recording",
+        "wireless-debugging"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jemcik/JemRec/releases{/id}",
+      "updatedAt": "2026-12-17T08:19:17Z",
+      "createdAt": "2026-09-10T19:08:34Z",
+      "pushedAt": "2026-12-17T11:35:20Z",
+      "downloadCount": 9200,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.18.4",
+          "publishedAt": "2026-12-17T11:35:21Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.18.4",
+        "fileName": "jemrec-1.18.4.apk",
+        "apkUrl": "https://github.com/jemcik/JemRec/releases/download/1.18.4/jemrec-1.18.4.apk",
+        "size": 11726107,
+        "publishedAt": "2026-12-17T11:35:21Z"
+      },
+      "latestReleaseDate": "2026-12-17T11:35:21Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/jemcik/JemRec/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "app-store-updater",
+        "development",
+        "messaging",
+        "music-audio",
+        "phone-sms",
+        "security",
+        "system",
+        "voice-video-chat"
+      ]
     }
   ]
 }

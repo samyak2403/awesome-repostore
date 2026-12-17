@@ -4,9 +4,60 @@
   "name": "Browser",
   "stringKey": "cat_name_browser",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:27:13.511567Z",
-  "totalCount": 17,
+  "lastUpdated": "2026-12-17T12:31:20.743380Z",
+  "totalCount": 19,
   "repositories": [
+    {
+      "id": 110178895,
+      "name": "brave-browser",
+      "fullName": "brave/brave-browser",
+      "owner": {
+        "login": "brave",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/12301619?v=4"
+      },
+      "description": "Brave browser for Android, iOS, Linux, macOS, Windows.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/brave/brave-browser",
+      "stargazersCount": 24510,
+      "forksCount": 3322,
+      "language": null,
+      "topics": [
+        "brave",
+        "browser",
+        "chromium",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/brave/brave-browser/releases{/id}",
+      "updatedAt": "2026-12-17T11:49:42Z",
+      "createdAt": "2017-11-09T23:44:38Z",
+      "pushedAt": "2026-12-17T12:34:15Z",
+      "downloadCount": 3250394,
+      "openIssuesCount": 12214,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.102.71",
+          "publishedAt": "2026-12-17T05:13:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.102.71",
+        "fileName": "Bravearm64Universal.apk",
+        "apkUrl": "https://github.com/brave/brave-browser/releases/download/v1.102.71/Bravearm64Universal.apk",
+        "size": 223697238,
+        "publishedAt": "2026-12-17T05:13:00Z"
+      },
+      "latestReleaseDate": "2026-12-17T05:13:00Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "categories": [
+        "browser"
+      ]
+    },
     {
       "id": 825187044,
       "name": "ab-download-manager",
@@ -18,8 +69,8 @@
       "description": "A Download Manager that speeds up your downloads",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/amir1376/ab-download-manager",
-      "stargazersCount": 19923,
-      "forksCount": 1060,
+      "stargazersCount": 19930,
+      "forksCount": 1061,
       "language": "Kotlin",
       "topics": [
         "chrome",
@@ -39,10 +90,10 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/amir1376/ab-download-manager/releases{/id}",
-      "updatedAt": "2026-12-17T07:58:19Z",
+      "updatedAt": "2026-12-17T12:20:40Z",
       "createdAt": "2024-07-07T03:56:25Z",
       "pushedAt": "2026-12-14T07:22:45Z",
-      "downloadCount": 4287722,
+      "downloadCount": 4289782,
       "openIssuesCount": 504,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -60,15 +111,15 @@
         "publishedAt": "2026-12-11T10:10:45Z"
       },
       "latestReleaseDate": "2026-12-11T10:10:45Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 468.2,
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 468.36,
+      "iconUrl": "https://raw.githubusercontent.com/amir1376/ab-download-manager/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
       "categories": [
         "browser",
         "file-transfer",
         "trending"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/amir1376/ab-download-manager/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp"
+      ]
     },
     {
       "id": 684744357,
@@ -81,7 +132,7 @@
       "description": "Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/samolego/Canta",
-      "stargazersCount": 8584,
+      "stargazersCount": 8593,
       "forksCount": 215,
       "language": "Kotlin",
       "topics": [
@@ -92,10 +143,10 @@
         "shizuku"
       ],
       "releasesUrl": "https://api.github.com/repos/samolego/Canta/releases{/id}",
-      "updatedAt": "2026-12-17T07:23:34Z",
+      "updatedAt": "2026-12-17T12:30:40Z",
       "createdAt": "2023-08-29T19:07:03Z",
       "pushedAt": "2026-12-16T20:00:20Z",
-      "downloadCount": 1116629,
+      "downloadCount": 1117386,
       "openIssuesCount": 45,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -115,14 +166,14 @@
       "latestReleaseDate": "2026-10-29T20:57:56Z",
       "releaseRecency": 48,
       "releaseRecencyText": "Released 48 days ago",
-      "trendingScore": 174.47,
+      "trendingScore": 174.62,
+      "iconUrl": "https://raw.githubusercontent.com/samolego/Canta/master/metadata/en-US/images/icon.png",
       "categories": [
         "app-manager",
         "browser",
         "system",
         "trending"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/samolego/Canta/master/metadata/en-US/images/icon.png"
+      ]
     },
     {
       "id": 418086942,
@@ -161,10 +212,10 @@
         "web"
       ],
       "releasesUrl": "https://api.github.com/repos/plainhub/plain-app/releases{/id}",
-      "updatedAt": "2026-12-17T04:00:58Z",
+      "updatedAt": "2026-12-17T10:01:15Z",
       "createdAt": "2021-10-17T10:03:14Z",
       "pushedAt": "2026-12-17T06:52:51Z",
-      "downloadCount": 107993,
+      "downloadCount": 108304,
       "openIssuesCount": 71,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -184,7 +235,8 @@
       "latestReleaseDate": "2026-12-17T06:52:52Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 120.54,
+      "trendingScore": 120.49,
+      "iconUrl": "https://raw.githubusercontent.com/plainhub/plain-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "app-store-updater",
         "browser",
@@ -199,8 +251,7 @@
         "theming",
         "productivity",
         "trending"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/plainhub/plain-app/main/fastlane/metadata/android/en-US/images/icon.png"
+      ]
     },
     {
       "id": 285707519,
@@ -221,7 +272,7 @@
       "updatedAt": "2026-12-17T07:57:38Z",
       "createdAt": "2020-08-07T01:25:05Z",
       "pushedAt": "2026-12-14T15:04:37Z",
-      "downloadCount": 1996401,
+      "downloadCount": 1996680,
       "openIssuesCount": 144,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -242,11 +293,11 @@
       "releaseRecency": 2,
       "releaseRecencyText": "Released 2 days ago",
       "trendingScore": 73.24,
+      "iconUrl": "https://raw.githubusercontent.com/fork-maintainers/iceraven-browser/iceraven/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "browser",
         "trending"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/fork-maintainers/iceraven-browser/iceraven/app/src/main/ic_launcher-playstore.png"
+      ]
     },
     {
       "id": 1216054784,
@@ -267,7 +318,7 @@
       "updatedAt": "2026-12-17T06:20:03Z",
       "createdAt": "2026-04-20T14:17:25Z",
       "pushedAt": "2026-10-27T10:16:32Z",
-      "downloadCount": 58304,
+      "downloadCount": 58362,
       "openIssuesCount": 98,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -288,6 +339,7 @@
       "releaseRecency": 64,
       "releaseRecencyText": "Released 64 days ago",
       "trendingScore": 441.17,
+      "iconUrl": null,
       "categories": [
         "browser",
         "development",
@@ -295,8 +347,7 @@
         "phone-sms",
         "remote-controller",
         "trending"
-      ],
-      "iconUrl": null
+      ]
     },
     {
       "id": 1382865521,
@@ -309,8 +360,8 @@
       "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/nano-muse/nanoMuse",
-      "stargazersCount": 4613,
-      "forksCount": 584,
+      "stargazersCount": 4622,
+      "forksCount": 585,
       "language": "Kotlin",
       "topics": [
         "agent-skills",
@@ -333,11 +384,11 @@
         "personal-agent"
       ],
       "releasesUrl": "https://api.github.com/repos/nano-muse/nanoMuse/releases{/id}",
-      "updatedAt": "2026-12-17T07:52:51Z",
+      "updatedAt": "2026-12-17T12:17:13Z",
       "createdAt": "2026-09-23T06:13:06Z",
       "pushedAt": "2026-12-15T08:34:04Z",
-      "downloadCount": 59713,
-      "openIssuesCount": 218,
+      "downloadCount": 59887,
+      "openIssuesCount": 219,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -356,14 +407,14 @@
       "latestReleaseDate": "2026-12-10T05:31:15Z",
       "releaseRecency": 7,
       "releaseRecencyText": "Released 7 days ago",
-      "trendingScore": 1117.41,
+      "trendingScore": 1119.53,
+      "iconUrl": null,
       "categories": [
         "ai-chat",
         "browser",
         "phone-sms",
         "trending"
-      ],
-      "iconUrl": null
+      ]
     },
     {
       "id": 815899373,
@@ -399,7 +450,7 @@
       "updatedAt": "2026-12-17T01:18:05Z",
       "createdAt": "2024-06-16T13:19:44Z",
       "pushedAt": "2026-12-16T14:39:02Z",
-      "downloadCount": 392362,
+      "downloadCount": 392463,
       "openIssuesCount": 99,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -420,12 +471,12 @@
       "releaseRecency": 9,
       "releaseRecencyText": "Released 9 days ago",
       "trendingScore": 104.49,
+      "iconUrl": "https://raw.githubusercontent.com/PranshulGG/WeatherMaster/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "browser",
         "weather",
         "trending"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/PranshulGG/WeatherMaster/main/fastlane/metadata/android/en-US/images/icon.png"
+      ]
     },
     {
       "id": 604752123,
@@ -452,7 +503,7 @@
       "updatedAt": "2026-12-16T18:57:15Z",
       "createdAt": "2023-02-21T18:03:06Z",
       "pushedAt": "2026-12-04T14:02:21Z",
-      "downloadCount": 50924,
+      "downloadCount": 50930,
       "openIssuesCount": 86,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -473,11 +524,11 @@
       "releaseRecency": 1235,
       "releaseRecencyText": "Released 1235 days ago",
       "trendingScore": 63.72,
+      "iconUrl": "https://raw.githubusercontent.com/LinkSheet/LinkSheet/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "browser",
         "trending"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/LinkSheet/LinkSheet/master/fastlane/metadata/android/en-US/images/icon.png"
+      ]
     },
     {
       "id": 253150295,
@@ -490,7 +541,7 @@
       "description": "A small, fast web browser based on Android WebView. It's tailored for E-Ink devices but also works great on normal android devices.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/plateaukao/einkbro",
-      "stargazersCount": 2095,
+      "stargazersCount": 2096,
       "forksCount": 138,
       "language": "Kotlin",
       "topics": [
@@ -503,10 +554,10 @@
         "webview-app"
       ],
       "releasesUrl": "https://api.github.com/repos/plateaukao/einkbro/releases{/id}",
-      "updatedAt": "2026-12-16T08:08:49Z",
+      "updatedAt": "2026-12-17T10:15:45Z",
       "createdAt": "2020-04-05T03:47:50Z",
       "pushedAt": "2026-12-13T13:51:13Z",
-      "downloadCount": 106602,
+      "downloadCount": 106627,
       "openIssuesCount": 22,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -526,13 +577,13 @@
       "latestReleaseDate": "2026-10-11T14:59:31Z",
       "releaseRecency": 66,
       "releaseRecencyText": "Released 66 days ago",
-      "trendingScore": 67.12,
+      "trendingScore": 67.13,
+      "iconUrl": "https://raw.githubusercontent.com/plateaukao/einkbro/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "browser",
         "internet",
         "trending"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/plateaukao/einkbro/main/fastlane/metadata/android/en-US/images/icon.png"
+      ]
     },
     {
       "id": 99437640,
@@ -553,7 +604,7 @@
       "updatedAt": "2026-12-16T14:55:52Z",
       "createdAt": "2017-08-05T17:26:08Z",
       "pushedAt": "2026-12-12T16:19:27Z",
-      "downloadCount": 851893,
+      "downloadCount": 852390,
       "openIssuesCount": 70,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -574,144 +625,119 @@
       "releaseRecency": 5,
       "releaseRecencyText": "Released 5 days ago",
       "trendingScore": 31.82,
+      "iconUrl": "https://raw.githubusercontent.com/truefedex/tv-bro/master/metadata/en-US/images/icon.png",
       "categories": [
         "browser",
         "internet",
         "remote-controller",
         "trending"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/truefedex/tv-bro/master/metadata/en-US/images/icon.png"
+      ]
     },
     {
-      "id": 1449596949,
-      "name": "bowel",
-      "fullName": "21stware/bowel",
+      "id": 1333629201,
+      "name": "dsh-mobile-apk",
+      "fullName": "kelai141/dsh-mobile-apk",
       "owner": {
-        "login": "21stware",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/291497202?v=4"
+        "login": "kelai141",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/252583569?v=4"
       },
-      "description": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.",
+      "description": "dsh 安卓壳 APK——WebView UI + 内嵌 Termux 运行时快照（解压即跑），为dsh本地运行设计的高性能方案",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/21stware/bowel",
-      "stargazersCount": 1492,
-      "forksCount": 83,
-      "language": "Go",
+      "htmlUrl": "https://github.com/kelai141/dsh-mobile-apk",
+      "stargazersCount": 1217,
+      "forksCount": 139,
+      "language": "Kotlin",
       "topics": [
         "android",
-        "clash",
-        "clash-meta",
-        "flutter",
-        "golang",
-        "gui",
-        "hysteria2",
-        "linux",
-        "macos",
-        "mcp",
-        "mcp-server",
-        "mihomo",
-        "proxy",
-        "proxy-client",
-        "shadowsocks",
-        "tui",
-        "tun",
-        "vless",
-        "vpn",
-        "windows"
+        "dsh-plugin",
+        "kotlin",
+        "termux",
+        "webview"
       ],
-      "releasesUrl": "https://api.github.com/repos/21stware/bowel/releases{/id}",
-      "updatedAt": "2026-12-17T07:38:32Z",
-      "createdAt": "2026-11-07T17:45:52Z",
-      "pushedAt": "2026-12-17T07:49:29Z",
-      "downloadCount": 112423,
-      "openIssuesCount": 7,
+      "releasesUrl": "https://api.github.com/repos/kelai141/dsh-mobile-apk/releases{/id}",
+      "updatedAt": "2026-12-17T03:00:41Z",
+      "createdAt": "2026-08-13T23:55:34Z",
+      "pushedAt": "2026-12-17T12:23:23Z",
+      "downloadCount": 134512,
+      "openIssuesCount": 19,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.5.7",
-          "publishedAt": "2026-12-14T14:03:30Z"
+          "tag": "v0.15.0-preview-2",
+          "publishedAt": "2026-12-17T11:44:20Z"
         }
       },
       "androidApk": {
-        "tag": "v0.5.7",
-        "fileName": "bowel-0.5.7-android-arm64.apk",
-        "apkUrl": "https://github.com/21stware/bowel/releases/download/v0.5.7/bowel-0.5.7-android-arm64.apk",
-        "size": 40827470,
-        "publishedAt": "2026-12-14T14:03:30Z"
+        "tag": "v0.15.0-preview-2",
+        "fileName": "dsh-mobile-apk-v0.15.0-preview-2-arm64.apk",
+        "apkUrl": "https://github.com/kelai141/dsh-mobile-apk/releases/download/v0.15.0-preview-2/dsh-mobile-apk-v0.15.0-preview-2-arm64.apk",
+        "size": 162376726,
+        "publishedAt": "2026-12-17T11:44:20Z"
       },
-      "latestReleaseDate": "2026-12-14T14:03:30Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
+      "latestReleaseDate": "2026-12-17T11:44:20Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
       "categories": [
         "browser",
-        "vpn"
-      ],
-      "iconUrl": null
+        "development"
+      ]
     },
     {
-      "id": 1297304324,
-      "name": "aerium-browser-core",
-      "fullName": "aerium-browser/aerium-browser-core",
+      "id": 1477781781,
+      "name": "dsh-android",
+      "fullName": "bekov001/dsh-android",
       "owner": {
-        "login": "aerium-browser",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/307560897?v=4"
+        "login": "bekov001",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/79100238?v=4"
       },
-      "description": "Fast, private Chromium browser for Android with desktop extensions and a built-in ad blocker using extensions.",
+      "description": "Native Android messenger client for DeepSeek Harness (DSH): pin sessions as named chats, no WebView, 2.8 MB APK, Kotlin + Compose",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/aerium-browser/aerium-browser-core",
-      "stargazersCount": 361,
-      "forksCount": 13,
-      "language": "Java",
+      "htmlUrl": "https://github.com/bekov001/dsh-android",
+      "stargazersCount": 191,
+      "forksCount": 17,
+      "language": "Kotlin",
       "topics": [
-        "ad-block",
+        "ai-agents",
         "android",
-        "android-browser",
-        "anti-fingerprinting",
-        "anti-tracking",
-        "browser",
-        "chrome-extensions",
-        "chromium",
-        "chromium-browser",
-        "chromium-fork",
-        "extensions",
-        "mobile-browers",
-        "mobile-browsers",
-        "open-source",
-        "privacy",
-        "privacy-browser",
-        "privacy-focused",
-        "ublock-origin",
-        "web-browser"
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-mobile",
+        "jetpack-compose",
+        "kotlin",
+        "self-hosted"
       ],
-      "releasesUrl": "https://api.github.com/repos/aerium-browser/aerium-browser-core/releases{/id}",
-      "updatedAt": "2026-12-17T07:30:32Z",
-      "createdAt": "2026-07-11T09:26:28Z",
-      "pushedAt": "2026-12-17T06:14:31Z",
-      "downloadCount": 17492,
-      "openIssuesCount": 3,
+      "releasesUrl": "https://api.github.com/repos/bekov001/dsh-android/releases{/id}",
+      "updatedAt": "2026-12-17T03:42:01Z",
+      "createdAt": "2026-11-30T11:47:02Z",
+      "pushedAt": "2026-12-17T10:47:26Z",
+      "downloadCount": 152,
+      "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v160.0.8195.15",
-          "publishedAt": "2026-12-07T16:03:46Z"
+          "tag": "v0.7.4",
+          "publishedAt": "2026-12-17T10:47:26Z"
         }
       },
       "androidApk": {
-        "tag": "v160.0.8195.15",
-        "fileName": "aerium-160.0.8195.15-arm64-v8a.apk",
-        "apkUrl": "https://github.com/aerium-browser/aerium-browser-core/releases/download/v160.0.8195.15/aerium-160.0.8195.15-arm64-v8a.apk",
-        "size": 185921140,
-        "publishedAt": "2026-12-07T16:03:46Z"
+        "tag": "v0.7.4",
+        "fileName": "DSH-0.7.4.apk",
+        "apkUrl": "https://github.com/bekov001/dsh-android/releases/download/v0.7.4/DSH-0.7.4.apk",
+        "size": 3193409,
+        "publishedAt": "2026-12-17T10:47:26Z"
       },
-      "latestReleaseDate": "2026-12-07T16:03:46Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
+      "latestReleaseDate": "2026-12-17T10:47:26Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
       "categories": [
         "browser",
-        "security"
-      ],
-      "iconUrl": null
+        "messaging"
+      ]
     },
     {
       "id": 1415893183,
@@ -751,8 +777,8 @@
       "releasesUrl": "https://api.github.com/repos/HoangTran0410/tv-remote/releases{/id}",
       "updatedAt": "2026-12-16T19:09:12Z",
       "createdAt": "2026-10-12T17:00:54Z",
-      "pushedAt": "2026-12-16T22:15:10Z",
-      "downloadCount": 1191522,
+      "pushedAt": "2026-12-17T11:54:34Z",
+      "downloadCount": 1195789,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -770,8 +796,9 @@
         "publishedAt": "2026-12-16T10:56:06Z"
       },
       "latestReleaseDate": "2026-12-16T10:56:06Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
       "categories": [
         "browser",
         "development",
@@ -786,8 +813,59 @@
         "system",
         "vpn",
         "productivity"
+      ]
+    },
+    {
+      "id": 1431697208,
+      "name": "lsp-store",
+      "fullName": "tophtab/lsp-store",
+      "owner": {
+        "login": "tophtab",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/74000971?v=4"
+      },
+      "description": "LSPosed 模块的更新与浏览工具 · An updater and browser for LSPosed modules",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/tophtab/lsp-store",
+      "stargazersCount": 137,
+      "forksCount": 8,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "lsposed",
+        "module-manager",
+        "xposed"
       ],
-      "iconUrl": null
+      "releasesUrl": "https://api.github.com/repos/tophtab/lsp-store/releases{/id}",
+      "updatedAt": "2026-12-16T00:40:35Z",
+      "createdAt": "2026-10-24T01:06:23Z",
+      "pushedAt": "2026-12-17T09:41:18Z",
+      "downloadCount": 5792,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.12.8",
+          "publishedAt": "2026-12-14T17:04:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.12.8",
+        "fileName": "LSP-Store-1.12.8.apk",
+        "apkUrl": "https://github.com/tophtab/lsp-store/releases/download/v1.12.8/LSP-Store-1.12.8.apk",
+        "size": 6271672,
+        "publishedAt": "2026-12-14T17:04:06Z"
+      },
+      "latestReleaseDate": "2026-12-14T17:04:06Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/tophtab/lsp-store/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "app-store-updater",
+        "browser",
+        "system"
+      ]
     },
     {
       "id": 1380026886,
@@ -822,9 +900,9 @@
         "zen-browser"
       ],
       "releasesUrl": "https://api.github.com/repos/Kjell6/Tara-Browser/releases{/id}",
-      "updatedAt": "2026-12-17T08:03:34Z",
+      "updatedAt": "2026-12-17T10:39:21Z",
       "createdAt": "2026-09-21T15:32:19Z",
-      "pushedAt": "2026-12-17T07:39:24Z",
+      "pushedAt": "2026-12-17T11:47:18Z",
       "downloadCount": 158,
       "openIssuesCount": 11,
       "archived": false,
@@ -845,171 +923,189 @@
       "latestReleaseDate": "2026-12-13T14:11:40Z",
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Kjell6/Tara-Browser/main/docs/icon.png",
       "categories": [
         "browser"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/Kjell6/Tara-Browser/main/docs/icon.png"
+      ]
     },
     {
-      "id": 1406263184,
-      "name": "agent",
-      "fullName": "Past-da-king/agent",
+      "id": 1425661367,
+      "name": "sofa-tv-browser",
+      "fullName": "sonalder-darlene/sofa-tv-browser",
       "owner": {
-        "login": "Past-da-king",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/97799421?v=4"
+        "login": "sonalder-darlene",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/73744170?v=4"
       },
-      "description": "An autonomous, always-on agent on your Android phone. It has its own browser, keeps a wiki memory of you, and hands the heavy jobs to your own machines. Free and open source, and you bring the model.",
+      "description": "Sofa is a Free and Open Source private web browser for Android TV and Google TV, built to be used with a remote. No ads, no accounts, no tracking.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Past-da-king/agent",
-      "stargazersCount": 70,
-      "forksCount": 12,
+      "htmlUrl": "https://github.com/sonalder-darlene/sofa-tv-browser",
+      "stargazersCount": 105,
+      "forksCount": 6,
       "language": "Kotlin",
       "topics": [
-        "agent",
-        "ai-agent",
+        "ad-blocker",
+        "ad-blocking",
+        "ad-free",
+        "android-tv",
+        "privacy",
+        "talkback-support",
+        "tv-remote",
+        "tv-remote-control",
+        "tv-ui",
+        "web-browser"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sonalder-darlene/sofa-tv-browser/releases{/id}",
+      "updatedAt": "2026-12-16T08:12:35Z",
+      "createdAt": "2026-10-19T13:29:33Z",
+      "pushedAt": "2026-12-17T10:33:15Z",
+      "downloadCount": 10198,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.3",
+          "publishedAt": "2026-12-17T10:33:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.3",
+        "fileName": "sofa-1.3.3.apk",
+        "apkUrl": "https://github.com/sonalder-darlene/sofa-tv-browser/releases/download/v1.3.3/sofa-1.3.3.apk",
+        "size": 2434603,
+        "publishedAt": "2026-12-17T10:33:19Z"
+      },
+      "latestReleaseDate": "2026-12-17T10:33:19Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/sonalder-darlene/sofa-tv-browser/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "browser",
+        "dns-hosts",
+        "internet",
+        "remote-controller",
+        "security"
+      ]
+    },
+    {
+      "id": 1194808584,
+      "name": "lenscast",
+      "fullName": "raulshma/lenscast",
+      "owner": {
+        "login": "raulshma",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/23584787?v=4"
+      },
+      "description": "WiFi camera streaming app for Android. Turn your phone into a WIFI camera. Live MJPEG video + audio to your browser, manual exposure/ISO/focus controls, interval photography, scheduled recording, and remote control via embedded web UI.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/raulshma/lenscast",
+      "stargazersCount": 65,
+      "forksCount": 14,
+      "language": "Kotlin",
+      "topics": [
         "android",
-        "android-app",
-        "automation",
-        "autonomous-agents",
-        "bring-your-own-key",
-        "composio",
+        "android-camera",
+        "audio-streaming",
+        "camera-app",
+        "camera-controls",
+        "camerax",
+        "ip-camera",
         "jetpack-compose",
         "kotlin",
-        "llm",
-        "material-3",
-        "memory",
-        "open-source",
-        "personal-assistant",
-        "privacy",
-        "routines",
-        "self-hosted",
-        "ssh",
-        "termux"
+        "live-streaming",
+        "material3",
+        "mjpeg-streaming",
+        "nanohttpd",
+        "remote-control",
+        "scheduled-recording",
+        "solidjs",
+        "timelapse",
+        "video-streaming",
+        "web-ui",
+        "wifi-camera"
       ],
-      "releasesUrl": "https://api.github.com/repos/Past-da-king/agent/releases{/id}",
-      "updatedAt": "2026-12-16T17:15:15Z",
-      "createdAt": "2026-10-05T19:05:23Z",
-      "pushedAt": "2026-12-17T00:38:53Z",
-      "downloadCount": 2116,
-      "openIssuesCount": 3,
+      "releasesUrl": "https://api.github.com/repos/raulshma/lenscast/releases{/id}",
+      "updatedAt": "2026-12-15T01:47:42Z",
+      "createdAt": "2026-03-28T20:56:14Z",
+      "pushedAt": "2026-12-17T09:09:04Z",
+      "downloadCount": 2495,
+      "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.15.126",
-          "publishedAt": "2026-12-15T19:04:19Z"
+          "tag": "v0.2.6",
+          "publishedAt": "2026-12-13T19:14:04Z"
         }
       },
       "androidApk": {
-        "tag": "v0.15.126",
-        "fileName": "Agent-0.15.126.apk",
-        "apkUrl": "https://github.com/Past-da-king/agent/releases/download/v0.15.126/Agent-0.15.126.apk",
-        "size": 54693414,
-        "publishedAt": "2026-12-15T19:04:19Z"
+        "tag": "v0.2.6",
+        "fileName": "lenscast-0.2.6-arm64-v8a-vc2062.apk",
+        "apkUrl": "https://github.com/raulshma/lenscast/releases/download/v0.2.6/lenscast-0.2.6-arm64-v8a-vc2062.apk",
+        "size": 51702410,
+        "publishedAt": "2026-12-13T19:14:04Z"
       },
-      "latestReleaseDate": "2026-12-15T19:04:19Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
+      "latestReleaseDate": "2026-12-13T19:14:04Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/raulshma/lenscast/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
-        "ai-chat",
         "browser",
-        "development",
+        "connectivity",
+        "internet",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
         "phone-sms",
         "remote-controller",
-        "security",
-        "system",
-        "tools"
-      ],
-      "iconUrl": null
+        "streaming-app"
+      ]
     },
     {
-      "id": 1338827394,
-      "name": "CarWeb",
-      "fullName": "fcaronte/CarWeb",
+      "id": 1220289343,
+      "name": "firedown",
+      "fullName": "solarizeddev/firedown",
       "owner": {
-        "login": "fcaronte",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/26366403?v=4"
+        "login": "solarizeddev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/265300191?v=4"
       },
-      "description": "Modern Android Auto browser, built by blending an old functional hack with a new UI. Developed entirely through endless arguments with Gemini. Download at https://github.com/fcaronte/CarWeb/releases",
+      "description": "Android browser and downloader.  Built on GeckoView, FFmpeg, uBlock Origin built in, off-store, FOSS.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/fcaronte/CarWeb",
-      "stargazersCount": 53,
-      "forksCount": 4,
-      "language": "Kotlin",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/fcaronte/CarWeb/releases{/id}",
-      "updatedAt": "2026-12-15T20:12:14Z",
-      "createdAt": "2026-08-18T20:50:03Z",
-      "pushedAt": "2026-12-16T20:46:52Z",
-      "downloadCount": 10089,
-      "openIssuesCount": 1,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "3.2.2",
-          "publishedAt": "2026-12-16T20:46:56Z"
-        }
-      },
-      "androidApk": {
-        "tag": "3.2.2",
-        "fileName": "CarWeb-v3.2.2.apk",
-        "apkUrl": "https://github.com/fcaronte/CarWeb/releases/download/3.2.2/CarWeb-v3.2.2.apk",
-        "size": 23777127,
-        "publishedAt": "2026-12-16T20:46:56Z"
-      },
-      "latestReleaseDate": "2026-12-16T20:46:56Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "categories": [
-        "ai-chat",
-        "browser"
-      ],
-      "iconUrl": null
-    },
-    {
-      "id": 1162742200,
-      "name": "Clover",
-      "fullName": "otacoo/Clover",
-      "owner": {
-        "login": "otacoo",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/208893667?v=4"
-      },
-      "description": "Clover - imageboard browser for Android",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/otacoo/Clover",
-      "stargazersCount": 51,
-      "forksCount": 2,
+      "htmlUrl": "https://github.com/solarizeddev/firedown",
+      "stargazersCount": 54,
+      "forksCount": 7,
       "language": "Java",
       "topics": [],
-      "releasesUrl": "https://api.github.com/repos/otacoo/Clover/releases{/id}",
-      "updatedAt": "2026-12-16T10:21:36Z",
-      "createdAt": "2026-02-20T16:32:01Z",
-      "pushedAt": "2026-12-17T02:35:44Z",
-      "downloadCount": 15987,
-      "openIssuesCount": 0,
+      "releasesUrl": "https://api.github.com/repos/solarizeddev/firedown/releases{/id}",
+      "updatedAt": "2026-12-15T07:02:45Z",
+      "createdAt": "2026-04-24T18:39:36Z",
+      "pushedAt": "2026-12-17T10:57:29Z",
+      "downloadCount": 57046,
+      "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v3.17.0",
-          "publishedAt": "2026-12-17T02:35:29Z"
+          "tag": "v1.2.14",
+          "publishedAt": "2026-12-11T17:35:36Z"
         }
       },
       "androidApk": {
-        "tag": "v3.17.0",
-        "fileName": "Clover-v3.17.0.apk",
-        "apkUrl": "https://github.com/otacoo/Clover/releases/download/v3.17.0/Clover-v3.17.0.apk",
-        "size": 5732798,
-        "publishedAt": "2026-12-17T02:35:29Z"
+        "tag": "v1.2.14",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/solarizeddev/firedown/releases/download/v1.2.14/app-release.apk",
+        "size": 219201726,
+        "publishedAt": "2026-12-11T17:35:36Z"
       },
-      "latestReleaseDate": "2026-12-17T02:35:29Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
+      "latestReleaseDate": "2026-12-11T17:35:36Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/solarizeddev/firedown/main/app/src/main/ic_launcher-playstore.png",
       "categories": [
-        "browser"
-      ],
-      "iconUrl": null
+        "browser",
+        "file-transfer",
+        "multimedia"
+      ]
     }
   ]
 }

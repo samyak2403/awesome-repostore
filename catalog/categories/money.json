@@ -4,8 +4,8 @@
   "name": "Money",
   "stringKey": "cat_name_money",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:27:13.511567Z",
-  "totalCount": 2,
+  "lastUpdated": "2026-12-17T12:31:20.743380Z",
+  "totalCount": 4,
   "repositories": [
     {
       "id": 430749584,
@@ -45,9 +45,9 @@
       "releasesUrl": "https://api.github.com/repos/OneKeyHQ/app-monorepo/releases{/id}",
       "updatedAt": "2026-12-17T05:52:55Z",
       "createdAt": "2021-11-22T14:54:51Z",
-      "pushedAt": "2026-12-17T08:06:50Z",
-      "downloadCount": 388130,
-      "openIssuesCount": 175,
+      "pushedAt": "2026-12-17T12:28:38Z",
+      "downloadCount": 388235,
+      "openIssuesCount": 177,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -66,12 +66,12 @@
       "latestReleaseDate": "2026-12-02T15:26:11Z",
       "releaseRecency": 14,
       "releaseRecencyText": "Released 14 days ago",
+      "iconUrl": null,
       "categories": [
         "internet",
         "money",
         "wallet"
-      ],
-      "iconUrl": null
+      ]
     },
     {
       "id": 142825178,
@@ -112,8 +112,8 @@
       "releasesUrl": "https://api.github.com/repos/horizontalsystems/unstoppable-wallet-android/releases{/id}",
       "updatedAt": "2026-12-17T07:57:24Z",
       "createdAt": "2018-07-30T04:34:02Z",
-      "pushedAt": "2026-12-17T07:13:49Z",
-      "downloadCount": 45019,
+      "pushedAt": "2026-12-17T11:55:19Z",
+      "downloadCount": 45134,
       "openIssuesCount": 41,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -133,12 +133,114 @@
       "latestReleaseDate": "2026-12-14T18:31:25Z",
       "releaseRecency": 2,
       "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/horizontalsystems/unstoppable-wallet-android/develop/metadata/en-US/images/icon.png",
       "categories": [
         "money",
         "security",
         "wallet"
+      ]
+    },
+    {
+      "id": 192964514,
+      "name": "phoenix",
+      "fullName": "ACINQ/phoenix",
+      "owner": {
+        "login": "ACINQ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7670721?v=4"
+      },
+      "description": "Phoenix is a self-custodial Bitcoin wallet using Lightning to send/receive payments.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/ACINQ/phoenix",
+      "stargazersCount": 885,
+      "forksCount": 156,
+      "language": "Kotlin",
+      "topics": [
+        "bitcoin",
+        "kotlin",
+        "lightning",
+        "lightning-network"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/horizontalsystems/unstoppable-wallet-android/develop/metadata/en-US/images/icon.png"
+      "releasesUrl": "https://api.github.com/repos/ACINQ/phoenix/releases{/id}",
+      "updatedAt": "2026-12-14T12:06:36Z",
+      "createdAt": "2019-06-20T17:52:39Z",
+      "pushedAt": "2026-12-17T10:22:49Z",
+      "downloadCount": 88927,
+      "openIssuesCount": 73,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android-v2.9.0",
+          "publishedAt": "2026-12-17T10:33:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android-v2.9.0",
+        "fileName": "phoenix-121-2.9.0-mainnet.apk",
+        "apkUrl": "https://github.com/ACINQ/phoenix/releases/download/android-v2.9.0/phoenix-121-2.9.0-mainnet.apk",
+        "size": 17965620,
+        "publishedAt": "2026-12-17T10:33:35Z"
+      },
+      "latestReleaseDate": "2026-12-17T10:33:35Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/ACINQ/phoenix/master/phoenix-android/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "money",
+        "wallet"
+      ]
+    },
+    {
+      "id": 19961514,
+      "name": "android-money-manager-ex",
+      "fullName": "moneymanagerex/android-money-manager-ex",
+      "owner": {
+        "login": "moneymanagerex",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5001560?v=4"
+      },
+      "description": "Local-first personal finance app. Encrypted, self-hosted, sync across devices.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/moneymanagerex/android-money-manager-ex",
+      "stargazersCount": 732,
+      "forksCount": 239,
+      "language": "Java",
+      "topics": [
+        "cipher",
+        "encryption",
+        "finance",
+        "mmex4android",
+        "moneymanagerex"
+      ],
+      "releasesUrl": "https://api.github.com/repos/moneymanagerex/android-money-manager-ex/releases{/id}",
+      "updatedAt": "2026-12-10T23:31:31Z",
+      "createdAt": "2014-05-19T23:49:58Z",
+      "pushedAt": "2026-12-17T10:50:18Z",
+      "downloadCount": 94742,
+      "openIssuesCount": 34,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "5.6.2",
+          "publishedAt": "2026-12-17T10:50:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "5.6.2",
+        "fileName": "ammx-5.6.2-foss.apk",
+        "apkUrl": "https://github.com/moneymanagerex/android-money-manager-ex/releases/download/5.6.2/ammx-5.6.2-foss.apk",
+        "size": 33049978,
+        "publishedAt": "2026-12-17T10:50:19Z"
+      },
+      "latestReleaseDate": "2026-12-17T10:50:19Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/moneymanagerex/android-money-manager-ex/master/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "file-encryption",
+        "finance-manager",
+        "money"
+      ]
     }
   ]
 }

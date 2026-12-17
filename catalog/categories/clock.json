@@ -4,9 +4,62 @@
   "name": "Clock",
   "stringKey": "cat_name_clock",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:27:13.511567Z",
-  "totalCount": 1,
+  "lastUpdated": "2026-12-17T12:31:20.743380Z",
+  "totalCount": 4,
   "repositories": [
+    {
+      "id": 588005013,
+      "name": "timeto.me",
+      "fullName": "Medvedev91/timeto.me",
+      "owner": {
+        "login": "Medvedev91",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/100848382?v=4"
+      },
+      "description": "App with goals, checklists, tasks, repetitive tasks, timer, stopwatch, calendar, notes, shortcuts, zen-mode, widgets, pomodoro and 24/7 time tracking. :scream_cat:",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Medvedev91/timeto.me",
+      "stargazersCount": 747,
+      "forksCount": 47,
+      "language": "Kotlin",
+      "topics": [
+        "app",
+        "productivity"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Medvedev91/timeto.me/releases{/id}",
+      "updatedAt": "2026-12-17T07:21:48Z",
+      "createdAt": "2023-01-12T05:01:30Z",
+      "pushedAt": "2026-12-17T08:06:39Z",
+      "downloadCount": 19172,
+      "openIssuesCount": 96,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2026.12.17.630",
+          "publishedAt": "2026-12-17T08:06:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2026.12.17.630",
+        "fileName": "fdroid-release.apk",
+        "apkUrl": "https://github.com/Medvedev91/timeto.me/releases/download/v2026.12.17.630/fdroid-release.apk",
+        "size": 8350223,
+        "publishedAt": "2026-12-17T08:06:40Z"
+      },
+      "latestReleaseDate": "2026-12-17T08:06:40Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/Medvedev91/timeto.me/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calendar-agenda",
+        "clock",
+        "note",
+        "task",
+        "theming",
+        "time",
+        "productivity"
+      ]
+    },
     {
       "id": 1411376071,
       "name": "LibreWrist",
@@ -18,7 +71,7 @@
       "description": "Use Samsung Health Monitor (ECG, blood pressure, IHRN), Samsung Health and the Galaxy Watch Alarm app on a Galaxy Watch paired with a non-Samsung Android phone, plus a bridge for alarms, notifications and calls. Works on One UI 8 Watch. On-device patcher app: no PC, no root, no factory reset.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LibreStatic/LibreWrist",
-      "stargazersCount": 136,
+      "stargazersCount": 135,
       "forksCount": 17,
       "language": "Kotlin",
       "topics": [
@@ -44,11 +97,11 @@
         "wireless-debugging"
       ],
       "releasesUrl": "https://api.github.com/repos/LibreStatic/LibreWrist/releases{/id}",
-      "updatedAt": "2026-12-16T17:39:00Z",
+      "updatedAt": "2026-12-17T10:52:53Z",
       "createdAt": "2026-10-09T06:10:09Z",
-      "pushedAt": "2026-12-17T03:44:42Z",
-      "downloadCount": 51007,
-      "openIssuesCount": 12,
+      "pushedAt": "2026-12-17T12:27:08Z",
+      "downloadCount": 51581,
+      "openIssuesCount": 13,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -67,13 +120,116 @@
       "latestReleaseDate": "2026-12-17T03:44:43Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
+      "iconUrl": null,
       "categories": [
         "clock",
         "phone-sms",
         "sports-health",
         "system"
+      ]
+    },
+    {
+      "id": 1414845281,
+      "name": "expressive-clock",
+      "fullName": "samuelbeckman/expressive-clock",
+      "owner": {
+        "login": "samuelbeckman",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/82313332?v=4"
+      },
+      "description": "Expressive Clock is a modern Material 3 Expressive clock for Android, built upon the open-source Material Clock project by rbouaf. Featuring expressive animations, alarms, timers, stopwatch, world clock, and a refined interface designed for modern Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/samuelbeckman/expressive-clock",
+      "stargazersCount": 103,
+      "forksCount": 15,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/samuelbeckman/expressive-clock/releases{/id}",
+      "updatedAt": "2026-12-16T05:41:10Z",
+      "createdAt": "2026-10-11T23:11:01Z",
+      "pushedAt": "2026-12-17T09:12:52Z",
+      "downloadCount": 4660,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.26",
+          "publishedAt": "2026-12-17T09:12:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.26",
+        "fileName": "ExpressiveClock-v0.1.26.apk",
+        "apkUrl": "https://github.com/samuelbeckman/expressive-clock/releases/download/v0.1.26/ExpressiveClock-v0.1.26.apk",
+        "size": 8234493,
+        "publishedAt": "2026-12-17T09:12:57Z"
+      },
+      "latestReleaseDate": "2026-12-17T09:12:57Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "time"
+      ]
+    },
+    {
+      "id": 1432227067,
+      "name": "UPCPocket",
+      "fullName": "dlam12138/UPCPocket",
+      "owner": {
+        "login": "dlam12138",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/207422055?v=4"
+      },
+      "description": "面向中国石油大学（华东）的非官方 Android 校园工具：校园卡余额、宿舍电量、空闲教室、图书馆座位与 2×2 桌面小组件。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dlam12138/UPCPocket",
+      "stargazersCount": 66,
+      "forksCount": 11,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-widget",
+        "campus-assistant",
+        "campus-card",
+        "china-university-of-petroleum",
+        "electricity-query",
+        "free-classroom",
+        "jetpack-compose",
+        "kotlin",
+        "library-seat",
+        "pomodoro",
+        "upc"
       ],
-      "iconUrl": null
+      "releasesUrl": "https://api.github.com/repos/dlam12138/UPCPocket/releases{/id}",
+      "updatedAt": "2026-12-17T03:14:04Z",
+      "createdAt": "2026-10-24T13:46:43Z",
+      "pushedAt": "2026-12-17T10:18:22Z",
+      "downloadCount": 53795,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.2",
+          "publishedAt": "2026-12-10T12:25:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.2",
+        "fileName": "UPC-Pocket-2.2.2.apk",
+        "apkUrl": "https://github.com/dlam12138/UPCPocket/releases/download/v2.2.2/UPC-Pocket-2.2.2.apk",
+        "size": 6564610,
+        "publishedAt": "2026-12-10T12:25:17Z"
+      },
+      "latestReleaseDate": "2026-12-10T12:25:17Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "productivity"
+      ]
     }
   ]
 }

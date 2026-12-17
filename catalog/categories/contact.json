@@ -4,8 +4,8 @@
   "name": "Contact",
   "stringKey": "cat_name_contact",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:27:13.511567Z",
-  "totalCount": 3,
+  "lastUpdated": "2026-12-17T12:31:20.743380Z",
+  "totalCount": 7,
   "repositories": [
     {
       "id": 418086942,
@@ -44,10 +44,10 @@
         "web"
       ],
       "releasesUrl": "https://api.github.com/repos/plainhub/plain-app/releases{/id}",
-      "updatedAt": "2026-12-17T04:00:58Z",
+      "updatedAt": "2026-12-17T10:01:15Z",
       "createdAt": "2021-10-17T10:03:14Z",
       "pushedAt": "2026-12-17T06:52:51Z",
-      "downloadCount": 107993,
+      "downloadCount": 108304,
       "openIssuesCount": 71,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -67,7 +67,8 @@
       "latestReleaseDate": "2026-12-17T06:52:52Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 120.54,
+      "trendingScore": 120.49,
+      "iconUrl": "https://raw.githubusercontent.com/plainhub/plain-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "app-store-updater",
         "browser",
@@ -82,8 +83,75 @@
         "theming",
         "productivity",
         "trending"
+      ]
+    },
+    {
+      "id": 1355349898,
+      "name": "mail",
+      "fullName": "flectar/mail",
+      "owner": {
+        "login": "flectar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/92962995?v=4"
+      },
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/flectar/mail",
+      "stargazersCount": 4999,
+      "forksCount": 317,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "caldav",
+        "calendar",
+        "contacts",
+        "cross-platform",
+        "desktop-app",
+        "email",
+        "email-client",
+        "groupware",
+        "imap",
+        "ios",
+        "jmap",
+        "lightweight",
+        "linux",
+        "macos",
+        "mail-client",
+        "rust",
+        "slint",
+        "smtp",
+        "windows"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/plainhub/plain-app/main/fastlane/metadata/android/en-US/images/icon.png"
+      "releasesUrl": "https://api.github.com/repos/flectar/mail/releases{/id}",
+      "updatedAt": "2026-12-17T12:26:53Z",
+      "createdAt": "2026-09-03T00:12:32Z",
+      "pushedAt": "2026-12-17T12:26:39Z",
+      "downloadCount": 24599,
+      "openIssuesCount": 147,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.0-beta.1",
+          "publishedAt": "2026-12-03T22:38:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.0-beta.1",
+        "fileName": "flectar-mail-0.1.0-beta.1-android-arm64.apk",
+        "apkUrl": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-android-arm64.apk",
+        "size": 54458811,
+        "publishedAt": "2026-12-03T22:38:06Z"
+      },
+      "latestReleaseDate": "2026-12-03T22:38:06Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/flectar/mail/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calendar-agenda",
+        "contact",
+        "email",
+        "productivity"
+      ]
     },
     {
       "id": 425605420,
@@ -114,8 +182,8 @@
       "releasesUrl": "https://api.github.com/repos/bitfireAT/davx5-ose/releases{/id}",
       "updatedAt": "2026-12-17T00:03:40Z",
       "createdAt": "2021-11-07T20:11:48Z",
-      "pushedAt": "2026-12-16T18:19:33Z",
-      "downloadCount": 591297,
+      "pushedAt": "2026-12-17T10:51:25Z",
+      "downloadCount": 592027,
       "openIssuesCount": 94,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -136,6 +204,7 @@
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
       "trendingScore": 65.36,
+      "iconUrl": null,
       "categories": [
         "calendar-agenda",
         "cloud-storage",
@@ -143,8 +212,69 @@
         "security",
         "task",
         "trending"
+      ]
+    },
+    {
+      "id": 1427280436,
+      "name": "Skykeep",
+      "fullName": "YashwanthKamireddi/Skykeep",
+      "owner": {
+        "login": "YashwanthKamireddi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/91589177?v=4"
+      },
+      "description": "iCloud on Windows, Linux and Android: Apple Notes, Reminders, Calendar, Contacts, iCloud Drive and Photos as native Rust apps. Free and open source.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/YashwanthKamireddi/Skykeep",
+      "stargazersCount": 1081,
+      "forksCount": 70,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "apple-notes",
+        "apple-reminders",
+        "icloud",
+        "icloud-calendar",
+        "icloud-drive",
+        "icloud-photos",
+        "iphone",
+        "linux",
+        "offline-first",
+        "rust",
+        "tauri",
+        "windows"
       ],
-      "iconUrl": null
+      "releasesUrl": "https://api.github.com/repos/YashwanthKamireddi/Skykeep/releases{/id}",
+      "updatedAt": "2026-12-17T12:08:46Z",
+      "createdAt": "2026-10-20T16:25:48Z",
+      "pushedAt": "2026-12-17T12:17:14Z",
+      "downloadCount": 23154,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.1",
+          "publishedAt": "2026-12-14T04:41:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.1",
+        "fileName": "Skykeep-0.2.1-android.apk",
+        "apkUrl": "https://github.com/YashwanthKamireddi/Skykeep/releases/download/v0.2.1/Skykeep-0.2.1-android.apk",
+        "size": 18215999,
+        "publishedAt": "2026-12-14T04:41:04Z"
+      },
+      "latestReleaseDate": "2026-12-14T04:41:04Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "categories": [
+        "calendar-agenda",
+        "contact",
+        "gallery",
+        "note",
+        "productivity"
+      ]
     },
     {
       "id": 1102719615,
@@ -158,14 +288,14 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/teja2495/quick-search",
       "stargazersCount": 713,
-      "forksCount": 60,
+      "forksCount": 61,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/teja2495/quick-search/releases{/id}",
       "updatedAt": "2026-12-16T19:14:52Z",
       "createdAt": "2025-11-24T00:17:23Z",
       "pushedAt": "2026-12-17T06:43:13Z",
-      "downloadCount": 22274,
+      "downloadCount": 22301,
       "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -185,14 +315,134 @@
       "latestReleaseDate": "2026-12-16T00:14:15Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/teja2495/quick-search/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "calendar-agenda",
         "contact",
         "internet",
         "note",
         "productivity"
+      ]
+    },
+    {
+      "id": 1469944654,
+      "name": "EZcall",
+      "fullName": "ehsatn/EZcall",
+      "owner": {
+        "login": "ehsatn",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/116881043?v=4"
+      },
+      "description": "Relay Android SIM calls, SMS and contacts to a nearby iPhone or Android over encrypted Bluetooth. | تماس، پیامک و مخاطبان اندروید روی گوشی دوم با بلوتوث رمزنگاری‌شده",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ehsatn/EZcall",
+      "stargazersCount": 147,
+      "forksCount": 28,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "bluetooth-low-energy",
+        "ios",
+        "kotlin",
+        "sms",
+        "swiftui"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/teja2495/quick-search/main/fastlane/metadata/android/en-US/images/icon.png"
+      "releasesUrl": "https://api.github.com/repos/ehsatn/EZcall/releases{/id}",
+      "updatedAt": "2026-12-16T18:31:13Z",
+      "createdAt": "2026-11-24T09:41:54Z",
+      "pushedAt": "2026-12-17T12:09:32Z",
+      "downloadCount": 25716,
+      "openIssuesCount": 20,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android-0.1.80-0.1.57",
+          "publishedAt": "2026-12-16T16:41:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android-0.1.80-0.1.57",
+        "fileName": "ezcall-receiver-0.1.57-release-arm64.apk",
+        "apkUrl": "https://github.com/ehsatn/EZcall/releases/download/android-0.1.80-0.1.57/ezcall-receiver-0.1.57-release-arm64.apk",
+        "size": 16752906,
+        "publishedAt": "2026-12-16T16:41:42Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:41:42Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "contact",
+        "phone-sms"
+      ]
+    },
+    {
+      "id": 1286932324,
+      "name": "Secure-Dialer",
+      "fullName": "Secure-Phone-apps/Secure-Dialer",
+      "owner": {
+        "login": "Secure-Phone-apps",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/299028803?v=4"
+      },
+      "description": "100% offline, zero-permission FOSS Android dialer & contacts app. The private, ad-free alternative to Google Dialer, Samsung & Truecaller with T9 search, offline spam blocking, AES-256 encrypted backups, and Fake Call simulator.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Secure-Phone-apps/Secure-Dialer",
+      "stargazersCount": 83,
+      "forksCount": 12,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "call-blocker",
+        "contacts-manager",
+        "dialer",
+        "dialer-app",
+        "f-droid",
+        "foss",
+        "google-dialer-alternative",
+        "jetpack-compose",
+        "lightweight",
+        "material-design",
+        "no-internet",
+        "obtanium",
+        "offline",
+        "open-source",
+        "privacy-first",
+        "samsung-dialer-alternative",
+        "spam-blocker",
+        "t9-dialer"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Secure-Phone-apps/Secure-Dialer/releases{/id}",
+      "updatedAt": "2026-12-17T06:17:32Z",
+      "createdAt": "2026-07-02T08:20:01Z",
+      "pushedAt": "2026-12-17T10:47:58Z",
+      "downloadCount": 9266,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.0",
+          "publishedAt": "2026-12-12T05:51:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.0",
+        "fileName": "secure-dialer-2.0.0.apk",
+        "apkUrl": "https://github.com/Secure-Phone-apps/Secure-Dialer/releases/download/v2.0.0/secure-dialer-2.0.0.apk",
+        "size": 14514128,
+        "publishedAt": "2026-12-12T05:51:55Z"
+      },
+      "latestReleaseDate": "2026-12-12T05:51:55Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Secure-Phone-apps/Secure-Dialer/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-store-updater",
+        "contact",
+        "phone-sms"
+      ]
     }
   ]
 }

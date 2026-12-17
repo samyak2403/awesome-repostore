@@ -4,8 +4,8 @@
   "name": "Wallet",
   "stringKey": "cat_name_wallet",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:27:13.511567Z",
-  "totalCount": 3,
+  "lastUpdated": "2026-12-17T12:31:20.743380Z",
+  "totalCount": 6,
   "repositories": [
     {
       "id": 430749584,
@@ -45,9 +45,9 @@
       "releasesUrl": "https://api.github.com/repos/OneKeyHQ/app-monorepo/releases{/id}",
       "updatedAt": "2026-12-17T05:52:55Z",
       "createdAt": "2021-11-22T14:54:51Z",
-      "pushedAt": "2026-12-17T08:06:50Z",
-      "downloadCount": 388130,
-      "openIssuesCount": 175,
+      "pushedAt": "2026-12-17T12:28:38Z",
+      "downloadCount": 388235,
+      "openIssuesCount": 177,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -66,12 +66,12 @@
       "latestReleaseDate": "2026-12-02T15:26:11Z",
       "releaseRecency": 14,
       "releaseRecencyText": "Released 14 days ago",
+      "iconUrl": null,
       "categories": [
         "internet",
         "money",
         "wallet"
-      ],
-      "iconUrl": null
+      ]
     },
     {
       "id": 142825178,
@@ -112,8 +112,8 @@
       "releasesUrl": "https://api.github.com/repos/horizontalsystems/unstoppable-wallet-android/releases{/id}",
       "updatedAt": "2026-12-17T07:57:24Z",
       "createdAt": "2018-07-30T04:34:02Z",
-      "pushedAt": "2026-12-17T07:13:49Z",
-      "downloadCount": 45019,
+      "pushedAt": "2026-12-17T11:55:19Z",
+      "downloadCount": 45134,
       "openIssuesCount": 41,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -133,12 +133,62 @@
       "latestReleaseDate": "2026-12-14T18:31:25Z",
       "releaseRecency": 2,
       "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/horizontalsystems/unstoppable-wallet-android/develop/metadata/en-US/images/icon.png",
       "categories": [
         "money",
         "security",
         "wallet"
+      ]
+    },
+    {
+      "id": 192964514,
+      "name": "phoenix",
+      "fullName": "ACINQ/phoenix",
+      "owner": {
+        "login": "ACINQ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7670721?v=4"
+      },
+      "description": "Phoenix is a self-custodial Bitcoin wallet using Lightning to send/receive payments.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/ACINQ/phoenix",
+      "stargazersCount": 885,
+      "forksCount": 156,
+      "language": "Kotlin",
+      "topics": [
+        "bitcoin",
+        "kotlin",
+        "lightning",
+        "lightning-network"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/horizontalsystems/unstoppable-wallet-android/develop/metadata/en-US/images/icon.png"
+      "releasesUrl": "https://api.github.com/repos/ACINQ/phoenix/releases{/id}",
+      "updatedAt": "2026-12-14T12:06:36Z",
+      "createdAt": "2019-06-20T17:52:39Z",
+      "pushedAt": "2026-12-17T10:22:49Z",
+      "downloadCount": 88927,
+      "openIssuesCount": 73,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android-v2.9.0",
+          "publishedAt": "2026-12-17T10:33:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android-v2.9.0",
+        "fileName": "phoenix-121-2.9.0-mainnet.apk",
+        "apkUrl": "https://github.com/ACINQ/phoenix/releases/download/android-v2.9.0/phoenix-121-2.9.0-mainnet.apk",
+        "size": 17965620,
+        "publishedAt": "2026-12-17T10:33:35Z"
+      },
+      "latestReleaseDate": "2026-12-17T10:33:35Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/ACINQ/phoenix/master/phoenix-android/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "money",
+        "wallet"
+      ]
     },
     {
       "id": 701058624,
@@ -179,9 +229,9 @@
       "releasesUrl": "https://api.github.com/repos/walt-id/waltid-identity/releases{/id}",
       "updatedAt": "2026-12-11T09:04:51Z",
       "createdAt": "2023-10-05T20:33:14Z",
-      "pushedAt": "2026-12-17T07:40:53Z",
-      "downloadCount": 199,
-      "openIssuesCount": 55,
+      "pushedAt": "2026-12-17T12:33:50Z",
+      "downloadCount": 200,
+      "openIssuesCount": 52,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -200,10 +250,102 @@
       "latestReleaseDate": "2026-12-04T15:18:49Z",
       "releaseRecency": 12,
       "releaseRecencyText": "Released 12 days ago",
+      "iconUrl": null,
       "categories": [
         "wallet"
+      ]
+    },
+    {
+      "id": 20371637,
+      "name": "dash-wallet",
+      "fullName": "dashpay/dash-wallet",
+      "owner": {
+        "login": "dashpay",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/11511719?v=4"
+      },
+      "description": "DashPay Wallet for Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/dashpay/dash-wallet",
+      "stargazersCount": 224,
+      "forksCount": 181,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "dash",
+        "wallet"
       ],
-      "iconUrl": null
+      "releasesUrl": "https://api.github.com/repos/dashpay/dash-wallet/releases{/id}",
+      "updatedAt": "2026-12-09T09:49:24Z",
+      "createdAt": "2014-06-01T05:43:00Z",
+      "pushedAt": "2026-12-17T08:00:30Z",
+      "downloadCount": 30272,
+      "openIssuesCount": 151,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v12.1.1",
+          "publishedAt": "2026-12-14T23:57:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v12.1.1",
+        "fileName": "dashpay-wallet-12.1.1-testnet.apk",
+        "apkUrl": "https://github.com/dashpay/dash-wallet/releases/download/v12.1.1/dashpay-wallet-12.1.1-testnet.apk",
+        "size": 409263877,
+        "publishedAt": "2026-12-14T23:57:28Z"
+      },
+      "latestReleaseDate": "2026-12-14T23:57:28Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "categories": [
+        "wallet"
+      ]
+    },
+    {
+      "id": 1016339987,
+      "name": "Numo",
+      "fullName": "cashubtc/Numo",
+      "owner": {
+        "login": "cashubtc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/114246592?v=4"
+      },
+      "description": "Cashu and lightning PoS APP",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/cashubtc/Numo",
+      "stargazersCount": 85,
+      "forksCount": 27,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/cashubtc/Numo/releases{/id}",
+      "updatedAt": "2026-12-15T12:28:57Z",
+      "createdAt": "2025-07-08T21:29:59Z",
+      "pushedAt": "2026-12-17T11:25:43Z",
+      "downloadCount": 2636,
+      "openIssuesCount": 33,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.11",
+          "publishedAt": "2026-12-07T10:17:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.11",
+        "fileName": "numo-v1.11-universal.apk",
+        "apkUrl": "https://github.com/cashubtc/Numo/releases/download/v1.11/numo-v1.11-universal.apk",
+        "size": 152967537,
+        "publishedAt": "2026-12-07T10:17:56Z"
+      },
+      "latestReleaseDate": "2026-12-07T10:17:56Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/cashubtc/Numo/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "wallet"
+      ]
     }
   ]
 }

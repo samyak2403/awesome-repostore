@@ -4,9 +4,77 @@
   "name": "Calendar & Agenda",
   "stringKey": "cat_name_calendar_agenda",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:27:13.511567Z",
-  "totalCount": 8,
+  "lastUpdated": "2026-12-17T12:31:20.743380Z",
+  "totalCount": 11,
   "repositories": [
+    {
+      "id": 1355349898,
+      "name": "mail",
+      "fullName": "flectar/mail",
+      "owner": {
+        "login": "flectar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/92962995?v=4"
+      },
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/flectar/mail",
+      "stargazersCount": 4999,
+      "forksCount": 317,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "caldav",
+        "calendar",
+        "contacts",
+        "cross-platform",
+        "desktop-app",
+        "email",
+        "email-client",
+        "groupware",
+        "imap",
+        "ios",
+        "jmap",
+        "lightweight",
+        "linux",
+        "macos",
+        "mail-client",
+        "rust",
+        "slint",
+        "smtp",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/flectar/mail/releases{/id}",
+      "updatedAt": "2026-12-17T12:26:53Z",
+      "createdAt": "2026-09-03T00:12:32Z",
+      "pushedAt": "2026-12-17T12:26:39Z",
+      "downloadCount": 24599,
+      "openIssuesCount": 147,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.0-beta.1",
+          "publishedAt": "2026-12-03T22:38:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.0-beta.1",
+        "fileName": "flectar-mail-0.1.0-beta.1-android-arm64.apk",
+        "apkUrl": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-android-arm64.apk",
+        "size": 54458811,
+        "publishedAt": "2026-12-03T22:38:06Z"
+      },
+      "latestReleaseDate": "2026-12-03T22:38:06Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/flectar/mail/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calendar-agenda",
+        "contact",
+        "email",
+        "productivity"
+      ]
+    },
     {
       "id": 425605420,
       "name": "davx5-ose",
@@ -36,8 +104,8 @@
       "releasesUrl": "https://api.github.com/repos/bitfireAT/davx5-ose/releases{/id}",
       "updatedAt": "2026-12-17T00:03:40Z",
       "createdAt": "2021-11-07T20:11:48Z",
-      "pushedAt": "2026-12-16T18:19:33Z",
-      "downloadCount": 591297,
+      "pushedAt": "2026-12-17T10:51:25Z",
+      "downloadCount": 592027,
       "openIssuesCount": 94,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -58,6 +126,7 @@
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
       "trendingScore": 65.36,
+      "iconUrl": null,
       "categories": [
         "calendar-agenda",
         "cloud-storage",
@@ -65,8 +134,7 @@
         "security",
         "task",
         "trending"
-      ],
-      "iconUrl": null
+      ]
     },
     {
       "id": 492611621,
@@ -93,7 +161,7 @@
       "updatedAt": "2026-12-17T05:11:51Z",
       "createdAt": "2022-05-15T21:47:59Z",
       "pushedAt": "2026-12-16T00:57:19Z",
-      "downloadCount": 275772,
+      "downloadCount": 275828,
       "openIssuesCount": 360,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -114,13 +182,13 @@
       "releaseRecency": 39,
       "releaseRecencyText": "Released 39 days ago",
       "trendingScore": 61.94,
+      "iconUrl": "https://raw.githubusercontent.com/FossifyOrg/Calendar/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "calendar-agenda",
         "theming",
         "productivity",
         "trending"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/FossifyOrg/Calendar/main/fastlane/metadata/android/en-US/images/icon.png"
+      ]
     },
     {
       "id": 491202920,
@@ -133,7 +201,7 @@
       "description": "All-in-one productivity app and AI assistant with Tasks, Notes, Calendar, Diary and Bookmarks.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/mhss1/MyBrain",
-      "stargazersCount": 2265,
+      "stargazersCount": 2266,
       "forksCount": 201,
       "language": "Kotlin",
       "topics": [
@@ -157,10 +225,10 @@
         "second-brain"
       ],
       "releasesUrl": "https://api.github.com/repos/mhss1/MyBrain/releases{/id}",
-      "updatedAt": "2026-12-17T05:14:17Z",
+      "updatedAt": "2026-12-17T10:28:03Z",
       "createdAt": "2022-05-11T17:06:31Z",
       "pushedAt": "2026-12-05T11:36:41Z",
-      "downloadCount": 23282,
+      "downloadCount": 23295,
       "openIssuesCount": 86,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -178,9 +246,10 @@
         "publishedAt": "2026-12-05T11:36:42Z"
       },
       "latestReleaseDate": "2026-12-05T11:36:42Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 74.96,
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "trendingScore": 74.98,
+      "iconUrl": "https://raw.githubusercontent.com/mhss1/MyBrain/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "ai-chat",
         "bookmark",
@@ -190,74 +259,122 @@
         "task",
         "productivity",
         "trending"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/mhss1/MyBrain/master/fastlane/metadata/android/en-US/images/icon.png"
+      ]
     },
     {
-      "id": 1412617976,
-      "name": "OpenTodo",
-      "fullName": "OpenTodoApp/OpenTodo",
+      "id": 1427280436,
+      "name": "Skykeep",
+      "fullName": "YashwanthKamireddi/Skykeep",
       "owner": {
-        "login": "OpenTodoApp",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/348410951?v=4"
+        "login": "YashwanthKamireddi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/91589177?v=4"
       },
-      "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
+      "description": "iCloud on Windows, Linux and Android: Apple Notes, Reminders, Calendar, Contacts, iCloud Drive and Photos as native Rust apps. Free and open source.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/OpenTodoApp/OpenTodo",
-      "stargazersCount": 1606,
-      "forksCount": 160,
-      "language": "TypeScript",
+      "htmlUrl": "https://github.com/YashwanthKamireddi/Skykeep",
+      "stargazersCount": 1081,
+      "forksCount": 70,
+      "language": "Rust",
       "topics": [
-        "caldav",
-        "end-to-end-encryption",
-        "golang",
-        "gtd",
-        "kanban",
-        "local-first",
-        "mcp",
+        "android",
+        "apple-notes",
+        "apple-reminders",
+        "icloud",
+        "icloud-calendar",
+        "icloud-drive",
+        "icloud-photos",
+        "iphone",
+        "linux",
         "offline-first",
-        "productivity",
-        "pwa",
-        "react",
-        "self-hosted",
-        "selfhosted",
-        "sqlite",
-        "task",
-        "task-manager",
-        "todo",
-        "todo-app",
-        "todoist-alternative"
+        "rust",
+        "tauri",
+        "windows"
       ],
-      "releasesUrl": "https://api.github.com/repos/OpenTodoApp/OpenTodo/releases{/id}",
-      "updatedAt": "2026-12-17T08:04:19Z",
-      "createdAt": "2026-10-10T01:19:28Z",
-      "pushedAt": "2026-12-17T07:35:37Z",
-      "downloadCount": 19997,
-      "openIssuesCount": 198,
+      "releasesUrl": "https://api.github.com/repos/YashwanthKamireddi/Skykeep/releases{/id}",
+      "updatedAt": "2026-12-17T12:08:46Z",
+      "createdAt": "2026-10-20T16:25:48Z",
+      "pushedAt": "2026-12-17T12:17:14Z",
+      "downloadCount": 23154,
+      "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.22.2",
-          "publishedAt": "2026-12-16T15:27:03Z"
+          "tag": "v0.2.1",
+          "publishedAt": "2026-12-14T04:41:04Z"
         }
       },
       "androidApk": {
-        "tag": "v1.22.2",
-        "fileName": "opentodo-android-1.22.2.apk",
-        "apkUrl": "https://github.com/OpenTodoApp/OpenTodo/releases/download/v1.22.2/opentodo-android-1.22.2.apk",
-        "size": 2448476,
-        "publishedAt": "2026-12-16T15:27:03Z"
+        "tag": "v0.2.1",
+        "fileName": "Skykeep-0.2.1-android.apk",
+        "apkUrl": "https://github.com/YashwanthKamireddi/Skykeep/releases/download/v0.2.1/Skykeep-0.2.1-android.apk",
+        "size": 18215999,
+        "publishedAt": "2026-12-14T04:41:04Z"
       },
-      "latestReleaseDate": "2026-12-16T15:27:03Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
+      "latestReleaseDate": "2026-12-14T04:41:04Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
       "categories": [
         "calendar-agenda",
-        "task",
+        "contact",
+        "gallery",
+        "note",
+        "productivity"
+      ]
+    },
+    {
+      "id": 588005013,
+      "name": "timeto.me",
+      "fullName": "Medvedev91/timeto.me",
+      "owner": {
+        "login": "Medvedev91",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/100848382?v=4"
+      },
+      "description": "App with goals, checklists, tasks, repetitive tasks, timer, stopwatch, calendar, notes, shortcuts, zen-mode, widgets, pomodoro and 24/7 time tracking. :scream_cat:",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Medvedev91/timeto.me",
+      "stargazersCount": 747,
+      "forksCount": 47,
+      "language": "Kotlin",
+      "topics": [
+        "app",
         "productivity"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/fastlane/metadata/android/en-US/images/icon.png"
+      "releasesUrl": "https://api.github.com/repos/Medvedev91/timeto.me/releases{/id}",
+      "updatedAt": "2026-12-17T07:21:48Z",
+      "createdAt": "2023-01-12T05:01:30Z",
+      "pushedAt": "2026-12-17T08:06:39Z",
+      "downloadCount": 19172,
+      "openIssuesCount": 96,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2026.12.17.630",
+          "publishedAt": "2026-12-17T08:06:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2026.12.17.630",
+        "fileName": "fdroid-release.apk",
+        "apkUrl": "https://github.com/Medvedev91/timeto.me/releases/download/v2026.12.17.630/fdroid-release.apk",
+        "size": 8350223,
+        "publishedAt": "2026-12-17T08:06:40Z"
+      },
+      "latestReleaseDate": "2026-12-17T08:06:40Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/Medvedev91/timeto.me/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calendar-agenda",
+        "clock",
+        "note",
+        "task",
+        "theming",
+        "time",
+        "productivity"
+      ]
     },
     {
       "id": 1102719615,
@@ -271,14 +388,14 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/teja2495/quick-search",
       "stargazersCount": 713,
-      "forksCount": 60,
+      "forksCount": 61,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/teja2495/quick-search/releases{/id}",
       "updatedAt": "2026-12-16T19:14:52Z",
       "createdAt": "2025-11-24T00:17:23Z",
       "pushedAt": "2026-12-17T06:43:13Z",
-      "downloadCount": 22274,
+      "downloadCount": 22301,
       "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -298,14 +415,70 @@
       "latestReleaseDate": "2026-12-16T00:14:15Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/teja2495/quick-search/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "calendar-agenda",
         "contact",
         "internet",
         "note",
         "productivity"
+      ]
+    },
+    {
+      "id": 100626191,
+      "name": "aaf-easydiary",
+      "fullName": "hanjoongcho/aaf-easydiary",
+      "owner": {
+        "login": "hanjoongcho",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7098851?v=4"
+      },
+      "description": ":blue_book: A diary application optimized for user experience.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/hanjoongcho/aaf-easydiary",
+      "stargazersCount": 566,
+      "forksCount": 133,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-diary",
+        "calendar",
+        "diary",
+        "diary-application",
+        "kotlin",
+        "kotlin-android",
+        "material",
+        "realm"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/teja2495/quick-search/main/fastlane/metadata/android/en-US/images/icon.png"
+      "releasesUrl": "https://api.github.com/repos/hanjoongcho/aaf-easydiary/releases{/id}",
+      "updatedAt": "2026-12-16T23:19:49Z",
+      "createdAt": "2017-08-17T16:56:05Z",
+      "pushedAt": "2026-12-17T11:39:14Z",
+      "downloadCount": 2244,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.360.202612150",
+          "publishedAt": "2026-12-15T12:56:10Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.360.202612150",
+        "fileName": "app-gmsProdRelease-1.4.360.202612150.apk",
+        "apkUrl": "https://github.com/hanjoongcho/aaf-easydiary/releases/download/v1.4.360.202612150/app-gmsProdRelease-1.4.360.202612150.apk",
+        "size": 12463655,
+        "publishedAt": "2026-12-15T12:56:10Z"
+      },
+      "latestReleaseDate": "2026-12-15T12:56:10Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/hanjoongcho/aaf-easydiary/master/metadata/en-US/images/icon.png",
+      "categories": [
+        "calendar-agenda",
+        "reading",
+        "productivity"
+      ]
     },
     {
       "id": 1362391687,
@@ -344,8 +517,8 @@
       "releasesUrl": "https://api.github.com/repos/ImNoammm/Kav/releases{/id}",
       "updatedAt": "2026-12-16T08:54:53Z",
       "createdAt": "2026-09-09T08:10:55Z",
-      "pushedAt": "2026-12-17T05:53:03Z",
-      "downloadCount": 7295,
+      "pushedAt": "2026-12-17T12:08:05Z",
+      "downloadCount": 7526,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -365,13 +538,13 @@
       "latestReleaseDate": "2026-12-16T22:26:36Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/ImNoammm/Kav/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "calendar-agenda",
         "navigation",
         "public-transport",
         "security"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/ImNoammm/Kav/main/fastlane/metadata/android/en-US/images/icon.png"
+      ]
     },
     {
       "id": 1148716659,
@@ -385,7 +558,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LeanBitLab/Lwidget",
       "stargazersCount": 83,
-      "forksCount": 5,
+      "forksCount": 6,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -404,7 +577,7 @@
       "updatedAt": "2026-12-15T18:26:14Z",
       "createdAt": "2026-02-03T09:32:22Z",
       "pushedAt": "2026-12-17T04:04:37Z",
-      "downloadCount": 3324,
+      "downloadCount": 3329,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -424,12 +597,12 @@
       "latestReleaseDate": "2026-12-13T19:13:40Z",
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/LeanBitLab/Lwidget/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "calendar-agenda",
         "theming",
         "time"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/LeanBitLab/Lwidget/main/fastlane/metadata/android/en-US/images/icon.png"
+      ]
     },
     {
       "id": 1207296334,
@@ -470,27 +643,28 @@
       "releasesUrl": "https://api.github.com/repos/stixez/droid-mcp/releases{/id}",
       "updatedAt": "2026-12-15T16:17:42Z",
       "createdAt": "2026-04-10T19:36:06Z",
-      "pushedAt": "2026-12-16T20:41:27Z",
-      "downloadCount": 791,
+      "pushedAt": "2026-12-17T12:26:13Z",
+      "downloadCount": 797,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.17.0",
-          "publishedAt": "2026-12-16T20:49:45Z"
+          "tag": "v0.18.0",
+          "publishedAt": "2026-12-17T12:32:42Z"
         }
       },
       "androidApk": {
-        "tag": "v0.17.0",
-        "fileName": "droid-mcp-0.17.0-arm64-v8a.apk",
-        "apkUrl": "https://github.com/stixez/droid-mcp/releases/download/v0.17.0/droid-mcp-0.17.0-arm64-v8a.apk",
-        "size": 45465387,
-        "publishedAt": "2026-12-16T20:49:45Z"
+        "tag": "v0.18.0",
+        "fileName": "droid-mcp-0.18.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/stixez/droid-mcp/releases/download/v0.18.0/droid-mcp-0.18.0-arm64-v8a.apk",
+        "size": 45659431,
+        "publishedAt": "2026-12-17T12:32:42Z"
       },
-      "latestReleaseDate": "2026-12-16T20:49:45Z",
+      "latestReleaseDate": "2026-12-17T12:32:42Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
+      "iconUrl": null,
       "categories": [
         "ai-chat",
         "app-manager",
@@ -501,8 +675,7 @@
         "security",
         "tools",
         "productivity"
-      ],
-      "iconUrl": null
+      ]
     }
   ]
 }

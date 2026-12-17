@@ -4,8 +4,8 @@
   "name": "Email",
   "stringKey": "cat_name_email",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:27:13.511567Z",
-  "totalCount": 4,
+  "lastUpdated": "2026-12-17T12:31:20.743380Z",
+  "totalCount": 5,
   "repositories": [
     {
       "id": 337594329,
@@ -18,7 +18,7 @@
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/pppscn/SmsForwarder",
-      "stargazersCount": 29645,
+      "stargazersCount": 29650,
       "forksCount": 3616,
       "language": "Kotlin",
       "topics": [
@@ -41,10 +41,10 @@
         "wechatapp"
       ],
       "releasesUrl": "https://api.github.com/repos/pppscn/SmsForwarder/releases{/id}",
-      "updatedAt": "2026-12-17T07:56:58Z",
+      "updatedAt": "2026-12-17T11:39:17Z",
       "createdAt": "2021-02-10T02:23:07Z",
       "pushedAt": "2026-12-17T01:18:08Z",
-      "downloadCount": 317529,
+      "downloadCount": 317696,
       "openIssuesCount": 30,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -64,7 +64,8 @@
       "latestReleaseDate": "2026-02-14T01:03:00Z",
       "releaseRecency": 306,
       "releaseRecencyText": "Released 306 days ago",
-      "trendingScore": 309.57,
+      "trendingScore": 309.62,
+      "iconUrl": "https://raw.githubusercontent.com/pppscn/SmsForwarder/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "ai-chat",
         "email",
@@ -72,8 +73,7 @@
         "phone-sms",
         "remote-controller",
         "trending"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/pppscn/SmsForwarder/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+      ]
     },
     {
       "id": 1326671,
@@ -86,8 +86,8 @@
       "description": "Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/thunderbird/thunderbird-android",
-      "stargazersCount": 14408,
-      "forksCount": 2945,
+      "stargazersCount": 14410,
+      "forksCount": 2946,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -96,11 +96,11 @@
         "mozilla"
       ],
       "releasesUrl": "https://api.github.com/repos/thunderbird/thunderbird-android/releases{/id}",
-      "updatedAt": "2026-12-17T05:26:47Z",
+      "updatedAt": "2026-12-17T12:34:51Z",
       "createdAt": "2011-02-04T02:40:00Z",
-      "pushedAt": "2026-12-17T01:07:45Z",
-      "downloadCount": 2005265,
-      "openIssuesCount": 1180,
+      "pushedAt": "2026-12-17T11:45:44Z",
+      "downloadCount": 2006600,
+      "openIssuesCount": 1182,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -119,12 +119,79 @@
       "latestReleaseDate": "2026-12-14T16:41:15Z",
       "releaseRecency": 2,
       "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 81.73,
+      "iconUrl": null,
       "categories": [
         "email",
         "trending"
+      ]
+    },
+    {
+      "id": 1355349898,
+      "name": "mail",
+      "fullName": "flectar/mail",
+      "owner": {
+        "login": "flectar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/92962995?v=4"
+      },
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/flectar/mail",
+      "stargazersCount": 4999,
+      "forksCount": 317,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "caldav",
+        "calendar",
+        "contacts",
+        "cross-platform",
+        "desktop-app",
+        "email",
+        "email-client",
+        "groupware",
+        "imap",
+        "ios",
+        "jmap",
+        "lightweight",
+        "linux",
+        "macos",
+        "mail-client",
+        "rust",
+        "slint",
+        "smtp",
+        "windows"
       ],
-      "iconUrl": null
+      "releasesUrl": "https://api.github.com/repos/flectar/mail/releases{/id}",
+      "updatedAt": "2026-12-17T12:26:53Z",
+      "createdAt": "2026-09-03T00:12:32Z",
+      "pushedAt": "2026-12-17T12:26:39Z",
+      "downloadCount": 24599,
+      "openIssuesCount": 147,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.0-beta.1",
+          "publishedAt": "2026-12-03T22:38:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.0-beta.1",
+        "fileName": "flectar-mail-0.1.0-beta.1-android-arm64.apk",
+        "apkUrl": "https://github.com/flectar/mail/releases/download/v0.1.0-beta.1/flectar-mail-0.1.0-beta.1-android-arm64.apk",
+        "size": 54458811,
+        "publishedAt": "2026-12-03T22:38:06Z"
+      },
+      "latestReleaseDate": "2026-12-03T22:38:06Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/flectar/mail/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calendar-agenda",
+        "contact",
+        "email",
+        "productivity"
+      ]
     },
     {
       "id": 143298715,
@@ -137,8 +204,8 @@
       "description": "Fully featured, open source, privacy friendly email app for Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/M66B/FairEmail",
-      "stargazersCount": 4890,
-      "forksCount": 720,
+      "stargazersCount": 4891,
+      "forksCount": 719,
       "language": "Java",
       "topics": [
         "android",
@@ -148,10 +215,10 @@
         "security"
       ],
       "releasesUrl": "https://api.github.com/repos/M66B/FairEmail/releases{/id}",
-      "updatedAt": "2026-12-17T04:25:03Z",
+      "updatedAt": "2026-12-17T11:07:27Z",
       "createdAt": "2018-08-02T13:30:25Z",
       "pushedAt": "2026-12-17T07:28:49Z",
-      "downloadCount": 59211,
+      "downloadCount": 59411,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -169,15 +236,15 @@
         "publishedAt": "2026-12-12T08:55:49Z"
       },
       "latestReleaseDate": "2026-12-12T08:55:49Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 63.98,
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 63.99,
+      "iconUrl": "https://raw.githubusercontent.com/M66B/FairEmail/master/metadata/en-US/images/icon.png",
       "categories": [
         "email",
         "security",
         "trending"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/M66B/FairEmail/master/metadata/en-US/images/icon.png"
+      ]
     },
     {
       "id": 1121701878,
@@ -203,7 +270,7 @@
       "updatedAt": "2026-12-16T01:54:44Z",
       "createdAt": "2025-12-23T12:11:30Z",
       "pushedAt": "2026-12-17T04:38:22Z",
-      "downloadCount": 3907,
+      "downloadCount": 3916,
       "openIssuesCount": 22,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -223,11 +290,11 @@
       "latestReleaseDate": "2026-12-17T04:38:26Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/SMS2Email/SMS2Email/main/metadata/en-US/images/icon.png",
       "categories": [
         "email",
         "phone-sms"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/SMS2Email/SMS2Email/main/metadata/en-US/images/icon.png"
+      ]
     }
   ]
 }

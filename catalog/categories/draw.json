@@ -4,8 +4,8 @@
   "name": "Draw",
   "stringKey": "cat_name_draw",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:27:13.511567Z",
-  "totalCount": 3,
+  "lastUpdated": "2026-12-17T12:31:20.743380Z",
+  "totalCount": 5,
   "repositories": [
     {
       "id": 478710402,
@@ -18,8 +18,8 @@
       "description": "🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/T8RIN/ImageToolbox",
-      "stargazersCount": 16106,
-      "forksCount": 716,
+      "stargazersCount": 16113,
+      "forksCount": 717,
       "language": "Kotlin",
       "topics": [
         "ai",
@@ -44,10 +44,10 @@
         "upscaling"
       ],
       "releasesUrl": "https://api.github.com/repos/T8RIN/ImageToolbox/releases{/id}",
-      "updatedAt": "2026-12-17T08:05:37Z",
+      "updatedAt": "2026-12-17T11:23:21Z",
       "createdAt": "2022-04-06T20:06:28Z",
       "pushedAt": "2026-12-17T03:17:52Z",
-      "downloadCount": 702736,
+      "downloadCount": 702928,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -67,7 +67,8 @@
       "latestReleaseDate": "2026-09-04T20:59:32Z",
       "releaseRecency": 103,
       "releaseRecencyText": "Released 103 days ago",
-      "popularityScore": 17538,
+      "trendingScore": 235.91,
+      "iconUrl": "https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "ai-chat",
         "app-store-updater",
@@ -77,8 +78,7 @@
         "theming",
         "tools",
         "trending"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/icon.png"
+      ]
     },
     {
       "id": 14798941,
@@ -137,6 +137,7 @@
       "releaseRecency": 80,
       "releaseRecencyText": "Released 80 days ago",
       "trendingScore": 68.13,
+      "iconUrl": null,
       "categories": [
         "draw",
         "gallery",
@@ -145,8 +146,7 @@
         "network-analyzer",
         "reading",
         "trending"
-      ],
-      "iconUrl": null
+      ]
     },
     {
       "id": 1332818329,
@@ -159,7 +159,7 @@
       "description": "A native Android digital painting app powered by the Krita core engine | 基于 Krita 核心引擎的 Android 原生数字绘画应用",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LanRhyme/ReveriePaint",
-      "stargazersCount": 482,
+      "stargazersCount": 483,
       "forksCount": 29,
       "language": "Kotlin",
       "topics": [
@@ -172,10 +172,10 @@
         "stylus"
       ],
       "releasesUrl": "https://api.github.com/repos/LanRhyme/ReveriePaint/releases{/id}",
-      "updatedAt": "2026-12-17T07:10:45Z",
+      "updatedAt": "2026-12-17T12:23:22Z",
       "createdAt": "2026-08-13T07:13:59Z",
       "pushedAt": "2026-12-17T03:44:25Z",
-      "downloadCount": 48880,
+      "downloadCount": 49063,
       "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -195,10 +195,118 @@
       "latestReleaseDate": "2026-12-16T13:26:47Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/LanRhyme/ReveriePaint/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "draw"
+      ]
+    },
+    {
+      "id": 656227310,
+      "name": "PiPixiv",
+      "fullName": "darriousliu/PiPixiv",
+      "owner": {
+        "login": "darriousliu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/60057825?v=4"
+      },
+      "description": "Cross-platform Pixiv client (Compose Multiplatform) | 全平台第三方 Pixiv 客户端，支持免代理直连、AI 翻译小说与动图导出",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/darriousliu/PiPixiv",
+      "stargazersCount": 355,
+      "forksCount": 15,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "app",
+        "compose",
+        "compose-multiplatform",
+        "desktop",
+        "desktop-app",
+        "illustration",
+        "image",
+        "ios",
+        "jetpack-compose",
+        "linux-app",
+        "macos-app",
+        "open-source",
+        "picture",
+        "pixiv",
+        "third-party",
+        "windows-app"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/LanRhyme/ReveriePaint/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png"
+      "releasesUrl": "https://api.github.com/repos/darriousliu/PiPixiv/releases{/id}",
+      "updatedAt": "2026-12-17T09:24:49Z",
+      "createdAt": "2023-06-20T14:04:44Z",
+      "pushedAt": "2026-12-17T06:05:29Z",
+      "downloadCount": 25312,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.9.1",
+          "publishedAt": "2026-12-15T02:51:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.9.1",
+        "fileName": "PiPixiv-v2.9.1-android-default.apk",
+        "apkUrl": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-default.apk",
+        "size": 11776840,
+        "publishedAt": "2026-12-15T02:51:51Z"
+      },
+      "latestReleaseDate": "2026-12-15T02:51:51Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/darriousliu/PiPixiv/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "ai-chat",
+        "draw"
+      ]
+    },
+    {
+      "id": 1464598310,
+      "name": "Paint-Tool-SAI-pen-pressure-Android",
+      "fullName": "ametrien/Paint-Tool-SAI-pen-pressure-Android",
+      "owner": {
+        "login": "ametrien",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/301871817?v=4"
+      },
+      "description": "Run PaintTool SAI Ver.2 on Samsung Android tablets with real S Pen pressure, gestures and timelapse. Free and open source.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ametrien/Paint-Tool-SAI-pen-pressure-Android",
+      "stargazersCount": 59,
+      "forksCount": 2,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/ametrien/Paint-Tool-SAI-pen-pressure-Android/releases{/id}",
+      "updatedAt": "2026-12-17T12:14:04Z",
+      "createdAt": "2026-11-19T19:53:04Z",
+      "pushedAt": "2026-12-17T11:24:03Z",
+      "downloadCount": 3530,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.7.1",
+          "publishedAt": "2026-12-10T13:28:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.7.1",
+        "fileName": "SAI-Pen-0.7.1.apk",
+        "apkUrl": "https://github.com/ametrien/Paint-Tool-SAI-pen-pressure-Android/releases/download/v0.7.1/SAI-Pen-0.7.1.apk",
+        "size": 124266496,
+        "publishedAt": "2026-12-10T13:28:06Z"
+      },
+      "latestReleaseDate": "2026-12-10T13:28:06Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/ametrien/Paint-Tool-SAI-pen-pressure-Android/main/docs/icon.png",
+      "categories": [
+        "draw",
+        "tools"
+      ]
     }
   ]
 }

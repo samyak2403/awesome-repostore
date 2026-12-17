@@ -4,8 +4,8 @@
   "name": "Text Editor",
   "stringKey": "cat_name_text_editor",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:27:13.511567Z",
-  "totalCount": 5,
+  "lastUpdated": "2026-12-17T12:31:20.743380Z",
+  "totalCount": 6,
   "repositories": [
     {
       "id": 101451042,
@@ -18,7 +18,7 @@
       "description": "Text editor - Notes, ToDo & Filemanager (for Android) - Markdown, todo.txt, plaintext, math, ..",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/gsantner/markor",
-      "stargazersCount": 6585,
+      "stargazersCount": 6588,
       "forksCount": 588,
       "language": "Java",
       "topics": [
@@ -44,10 +44,10 @@
         "zim-wiki"
       ],
       "releasesUrl": "https://api.github.com/repos/gsantner/markor/releases{/id}",
-      "updatedAt": "2026-12-17T07:29:48Z",
+      "updatedAt": "2026-12-17T12:18:14Z",
       "createdAt": "2017-08-26T00:08:35Z",
       "pushedAt": "2026-12-11T15:52:17Z",
-      "downloadCount": 194956,
+      "downloadCount": 195089,
       "openIssuesCount": 244,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -67,7 +67,8 @@
       "latestReleaseDate": "2026-10-25T21:23:23Z",
       "releaseRecency": 52,
       "releaseRecencyText": "Released 52 days ago",
-      "trendingScore": 58.74,
+      "trendingScore": 58.75,
+      "iconUrl": "https://raw.githubusercontent.com/gsantner/markor/master/app/src/main/ic_launcher-web.png",
       "categories": [
         "cloud-storage",
         "note",
@@ -78,8 +79,7 @@
         "writing",
         "productivity",
         "trending"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/gsantner/markor/master/app/src/main/ic_launcher-web.png"
+      ]
     },
     {
       "id": 761046569,
@@ -92,8 +92,8 @@
       "description": "Advanced Text Editor for Android ",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Xed-Editor/Xed-Editor",
-      "stargazersCount": 2503,
-      "forksCount": 178,
+      "stargazersCount": 2504,
+      "forksCount": 179,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -117,10 +117,10 @@
         "xed-editor"
       ],
       "releasesUrl": "https://api.github.com/repos/Xed-Editor/Xed-Editor/releases{/id}",
-      "updatedAt": "2026-12-17T07:17:49Z",
+      "updatedAt": "2026-12-17T08:54:11Z",
       "createdAt": "2024-02-21T06:15:55Z",
       "pushedAt": "2026-12-12T22:51:35Z",
-      "downloadCount": 79818,
+      "downloadCount": 79838,
       "openIssuesCount": 105,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -140,13 +140,13 @@
       "latestReleaseDate": "2026-09-14T06:10:26Z",
       "releaseRecency": 94,
       "releaseRecencyText": "Released 94 days ago",
-      "trendingScore": 80.6,
+      "trendingScore": 80.62,
+      "iconUrl": "https://raw.githubusercontent.com/Xed-Editor/Xed-Editor/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "development",
         "text-editor",
         "trending"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/Xed-Editor/Xed-Editor/main/fastlane/metadata/android/en-US/images/icon.png"
+      ]
     },
     {
       "id": 100590072,
@@ -159,7 +159,7 @@
       "description": "👨‍💻 Squircle CE is a fast and free multi-language code editor for Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/massivemadness/Squircle-CE",
-      "stargazersCount": 1928,
+      "stargazersCount": 1929,
       "forksCount": 178,
       "language": "Kotlin",
       "topics": [
@@ -172,10 +172,10 @@
         "text-editor"
       ],
       "releasesUrl": "https://api.github.com/repos/massivemadness/Squircle-CE/releases{/id}",
-      "updatedAt": "2026-12-17T07:24:00Z",
+      "updatedAt": "2026-12-17T10:38:08Z",
       "createdAt": "2017-08-17T10:07:48Z",
       "pushedAt": "2026-10-13T10:52:41Z",
-      "downloadCount": 18650,
+      "downloadCount": 18652,
       "openIssuesCount": 79,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -195,13 +195,67 @@
       "latestReleaseDate": "2025-05-14T14:11:34Z",
       "releaseRecency": 581,
       "releaseRecencyText": "Released 581 days ago",
-      "trendingScore": 49.31,
+      "trendingScore": 49.32,
+      "iconUrl": "https://raw.githubusercontent.com/massivemadness/Squircle-CE/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "development",
         "text-editor",
         "trending"
+      ]
+    },
+    {
+      "id": 1298110150,
+      "name": "AiCode",
+      "fullName": "jieapi/AiCode",
+      "owner": {
+        "login": "jieapi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/52080223?v=4"
+      },
+      "description": "在 Android 上运行的 AI 编程 Agent，内置 Linux 终端与代码编辑器，支持 MCP 协议扩展。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jieapi/AiCode",
+      "stargazersCount": 533,
+      "forksCount": 106,
+      "language": "Kotlin",
+      "topics": [
+        "ai-agent",
+        "aicode",
+        "alpine-linux",
+        "android",
+        "code-editor",
+        "mcp",
+        "termux"
       ],
-      "iconUrl": "https://raw.githubusercontent.com/massivemadness/Squircle-CE/master/fastlane/metadata/android/en-US/images/icon.png"
+      "releasesUrl": "https://api.github.com/repos/jieapi/AiCode/releases{/id}",
+      "updatedAt": "2026-12-17T11:22:42Z",
+      "createdAt": "2026-07-12T08:27:49Z",
+      "pushedAt": "2026-12-17T11:47:01Z",
+      "downloadCount": 24103,
+      "openIssuesCount": 22,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.14.0",
+          "publishedAt": "2026-12-07T15:12:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.14.0",
+        "fileName": "aicode-universal-v1.14.0.apk",
+        "apkUrl": "https://github.com/jieapi/AiCode/releases/download/v1.14.0/aicode-universal-v1.14.0.apk",
+        "size": 20233350,
+        "publishedAt": "2026-12-07T15:12:23Z"
+      },
+      "latestReleaseDate": "2026-12-07T15:12:23Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/jieapi/AiCode/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "ai-chat",
+        "development",
+        "text-editor"
+      ]
     },
     {
       "id": 965295099,
@@ -214,7 +268,7 @@
       "description": "AI-powered Markdown notepad built with Compose Multiplatform.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/YangDai2003/Kori",
-      "stargazersCount": 410,
+      "stargazersCount": 411,
       "forksCount": 28,
       "language": "Kotlin",
       "topics": [
@@ -236,11 +290,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/YangDai2003/Kori/releases{/id}",
-      "updatedAt": "2026-12-13T12:02:08Z",
+      "updatedAt": "2026-12-17T11:24:36Z",
       "createdAt": "2025-04-12T20:56:51Z",
       "pushedAt": "2026-12-17T06:53:00Z",
-      "downloadCount": 6607,
-      "openIssuesCount": 53,
+      "downloadCount": 6635,
+      "openIssuesCount": 54,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -259,13 +313,13 @@
       "latestReleaseDate": "2026-12-17T06:53:01Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
+      "iconUrl": null,
       "categories": [
         "ai-chat",
         "note",
         "text-editor",
         "writing"
-      ],
-      "iconUrl": null
+      ]
     },
     {
       "id": 1224100935,
@@ -300,9 +354,9 @@
       "releasesUrl": "https://api.github.com/repos/jeiel85/markleaf-android/releases{/id}",
       "updatedAt": "2026-12-17T06:44:05Z",
       "createdAt": "2026-04-29T00:51:29Z",
-      "pushedAt": "2026-12-17T06:22:36Z",
-      "downloadCount": 11588,
-      "openIssuesCount": 9,
+      "pushedAt": "2026-12-17T11:53:02Z",
+      "downloadCount": 11628,
+      "openIssuesCount": 10,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -321,14 +375,14 @@
       "latestReleaseDate": "2026-12-17T01:51:02Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "app-store-updater",
         "note",
         "text-editor",
         "writing",
         "productivity"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/jeiel85/markleaf-android/main/fastlane/metadata/android/en-US/images/icon.png"
+      ]
     }
   ]
 }

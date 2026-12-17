@@ -4,8 +4,8 @@
   "name": "Battery",
   "stringKey": "cat_name_battery",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:27:13.511567Z",
-  "totalCount": 2,
+  "lastUpdated": "2026-12-17T12:31:20.743380Z",
+  "totalCount": 3,
   "repositories": [
     {
       "id": 863717537,
@@ -18,8 +18,8 @@
       "description": "AirPods liberated from Apple's ecosystem.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/librepods-org/librepods",
-      "stargazersCount": 31299,
-      "forksCount": 1961,
+      "stargazersCount": 31302,
+      "forksCount": 1962,
       "language": "Kotlin",
       "topics": [
         "accessiblity",
@@ -34,10 +34,10 @@
         "reverse-engineering"
       ],
       "releasesUrl": "https://api.github.com/repos/librepods-org/librepods/releases{/id}",
-      "updatedAt": "2026-12-17T06:08:43Z",
+      "updatedAt": "2026-12-17T11:44:39Z",
       "createdAt": "2024-09-26T19:31:11Z",
       "pushedAt": "2026-12-07T18:48:59Z",
-      "downloadCount": 271191,
+      "downloadCount": 271339,
       "openIssuesCount": 408,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -57,12 +57,56 @@
       "latestReleaseDate": "2026-10-16T17:32:45Z",
       "releaseRecency": 61,
       "releaseRecencyText": "Released 61 days ago",
-      "trendingScore": 799.86,
+      "trendingScore": 799.94,
+      "iconUrl": null,
       "categories": [
         "battery",
         "trending"
-      ],
-      "iconUrl": null
+      ]
+    },
+    {
+      "id": 632017605,
+      "name": "EnforceDoze",
+      "fullName": "Akylas/EnforceDoze",
+      "owner": {
+        "login": "Akylas",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1582605?v=4"
+      },
+      "description": "Enable Doze mode immediately after screen off and turn off motion sensing to get best battery life",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Akylas/EnforceDoze",
+      "stargazersCount": 381,
+      "forksCount": 14,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Akylas/EnforceDoze/releases{/id}",
+      "updatedAt": "2026-12-14T13:15:48Z",
+      "createdAt": "2023-04-24T14:36:24Z",
+      "pushedAt": "2026-12-17T11:08:36Z",
+      "downloadCount": 31332,
+      "openIssuesCount": 22,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.10.4/88",
+          "publishedAt": "2026-12-14T17:43:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.10.4/88",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/Akylas/EnforceDoze/releases/download/v1.10.4/88/app-release.apk",
+        "size": 2894216,
+        "publishedAt": "2026-12-14T17:43:49Z"
+      },
+      "latestReleaseDate": "2026-12-14T17:43:49Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Akylas/EnforceDoze/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "battery"
+      ]
     },
     {
       "id": 1226277564,
@@ -91,7 +135,7 @@
       "updatedAt": "2026-12-16T07:05:05Z",
       "createdAt": "2026-05-01T07:28:33Z",
       "pushedAt": "2026-12-17T06:23:58Z",
-      "downloadCount": 10048,
+      "downloadCount": 10062,
       "openIssuesCount": 48,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -111,10 +155,10 @@
       "latestReleaseDate": "2026-12-11T17:41:05Z",
       "releaseRecency": 5,
       "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/tswistak/Battery-Monitor/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "battery"
-      ],
-      "iconUrl": "https://raw.githubusercontent.com/tswistak/Battery-Monitor/master/fastlane/metadata/android/en-US/images/icon.png"
+      ]
     }
   ]
 }

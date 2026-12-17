@@ -4,56 +4,789 @@
   "name": "Shopping List",
   "stringKey": "cat_name_shopping_list",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 1,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 14,
   "repositories": [
     {
-      "id": 105889163,
-      "name": "woocommerce-android",
-      "fullName": "woocommerce/woocommerce-android",
+      "id": 335558932,
+      "name": "kitchenowl",
+      "fullName": "TomBursch/kitchenowl",
       "owner": {
-        "login": "woocommerce",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/473596?v=4"
+        "login": "TomBursch",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9092682?v=4"
       },
-      "description": "WooCommerce Android app",
-      "defaultBranch": "trunk",
-      "htmlUrl": "https://github.com/woocommerce/woocommerce-android",
-      "stargazersCount": 318,
-      "forksCount": 153,
-      "language": "Kotlin",
+      "description": "KitchenOwl is a self-hosted grocery list and recipe manager. The backend is made with Flask and the frontend with Flutter. Easily add items to your shopping list before you go shopping. You can also create recipes and add items based on what you want to cook.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TomBursch/kitchenowl",
+      "stargazersCount": 3942,
+      "forksCount": 300,
+      "language": "Dart",
       "topics": [
         "android",
-        "kotlin",
+        "cross-platform",
+        "expense-tracker",
+        "flutter",
+        "grocery-list",
+        "ios",
+        "kitchenowl",
         "mobile-app",
-        "woocommerce"
+        "recipe-manager",
+        "self-hosted"
       ],
-      "releasesUrl": "https://api.github.com/repos/woocommerce/woocommerce-android/releases{/id}",
-      "updatedAt": "2026-12-05T19:52:41Z",
-      "createdAt": "2017-10-05T12:48:30Z",
-      "pushedAt": "2026-12-17T11:01:41Z",
-      "downloadCount": 6207,
-      "openIssuesCount": 43,
+      "releasesUrl": "https://api.github.com/repos/TomBursch/kitchenowl/releases{/id}",
+      "updatedAt": "2026-12-17T15:08:39Z",
+      "createdAt": "2021-02-03T08:39:06Z",
+      "pushedAt": "2026-11-30T00:02:14Z",
+      "downloadCount": 30810,
+      "openIssuesCount": 368,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "26.2",
-          "publishedAt": "2026-12-14T11:52:57Z"
+          "tag": "v0.9.1",
+          "publishedAt": "2026-11-30T00:17:09Z"
         }
       },
       "androidApk": {
-        "tag": "26.2",
-        "fileName": "WooCommerce-26.2-universal.apk",
-        "apkUrl": "https://github.com/woocommerce/woocommerce-android/releases/download/26.2/WooCommerce-26.2-universal.apk",
-        "size": 153030832,
-        "publishedAt": "2026-12-14T11:52:57Z"
+        "tag": "v0.9.1",
+        "fileName": "kitchenowl_Android.apk",
+        "apkUrl": "https://github.com/TomBursch/kitchenowl/releases/download/v0.9.1/kitchenowl_Android.apk",
+        "size": 99543393,
+        "publishedAt": "2026-11-30T00:17:09Z"
       },
-      "latestReleaseDate": "2026-12-14T11:52:57Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
+      "latestReleaseDate": "2026-11-30T00:17:09Z",
+      "releaseRecency": 17,
+      "releaseRecencyText": "Released 17 days ago",
+      "trendingScore": 76.79,
+      "iconUrl": "https://raw.githubusercontent.com/TomBursch/kitchenowl/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "finance-manager",
+        "recipe-manager",
+        "shopping-list",
+        "trending"
+      ]
+    },
+    {
+      "id": 253602846,
+      "name": "grocy-android",
+      "fullName": "patzly/grocy-android",
+      "owner": {
+        "login": "patzly",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/33599892?v=4"
+      },
+      "description": "ERP beyond your fridge, now on your phone – An awesome companion app for Grocy",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/patzly/grocy-android",
+      "stargazersCount": 1218,
+      "forksCount": 151,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "app",
+        "barcode-scanning",
+        "groceries",
+        "grocy",
+        "grocy-android",
+        "material-components"
+      ],
+      "releasesUrl": "https://api.github.com/repos/patzly/grocy-android/releases{/id}",
+      "updatedAt": "2026-12-14T11:35:42Z",
+      "createdAt": "2020-04-06T20:01:15Z",
+      "pushedAt": "2026-08-25T03:02:30Z",
+      "downloadCount": 13317,
+      "openIssuesCount": 185,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.8.3",
+          "publishedAt": "2026-01-02T16:24:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.8.3",
+        "fileName": "Grocy-Android-v3.8.3.apk",
+        "apkUrl": "https://github.com/patzly/grocy-android/releases/download/v3.8.3/Grocy-Android-v3.8.3.apk",
+        "size": 38731350,
+        "publishedAt": "2026-01-02T16:24:11Z"
+      },
+      "latestReleaseDate": "2026-01-02T16:24:11Z",
+      "releaseRecency": 349,
+      "releaseRecencyText": "Released 349 days ago",
+      "trendingScore": 44.96,
+      "iconUrl": "https://raw.githubusercontent.com/patzly/grocy-android/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "inventory",
+        "shopping-list",
+        "trending"
+      ]
+    },
+    {
+      "id": 57301467,
+      "name": "privacy-friendly-shopping-list",
+      "fullName": "SecUSo/privacy-friendly-shopping-list",
+      "owner": {
+        "login": "SecUSo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5667328?v=4"
+      },
+      "description": "Privacy Friendly App to create and manage shoppings lists on Android devices.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/SecUSo/privacy-friendly-shopping-list",
+      "stargazersCount": 66,
+      "forksCount": 34,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/SecUSo/privacy-friendly-shopping-list/releases{/id}",
+      "updatedAt": "2026-11-04T22:25:35Z",
+      "createdAt": "2016-04-28T12:49:16Z",
+      "pushedAt": "2026-12-17T10:02:57Z",
+      "downloadCount": 1034,
+      "openIssuesCount": 74,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.1",
+          "publishedAt": "2025-07-30T20:03:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.1",
+        "fileName": "pfa-shopping-list-release-v1.2.1.apk",
+        "apkUrl": "https://github.com/SecUSo/privacy-friendly-shopping-list/releases/download/v1.2.1/pfa-shopping-list-release-v1.2.1.apk",
+        "size": 9247617,
+        "publishedAt": "2025-07-30T20:03:51Z"
+      },
+      "latestReleaseDate": "2025-07-30T20:03:51Z",
+      "releaseRecency": 504,
+      "releaseRecencyText": "Released 504 days ago",
+      "trendingScore": 25.2,
+      "iconUrl": "https://raw.githubusercontent.com/SecUSo/privacy-friendly-shopping-list/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "security",
+        "shopping-list",
+        "trending"
+      ]
+    },
+    {
+      "id": 975923146,
+      "name": "Mealie-Recipes-APP",
+      "fullName": "Walfrosch92/Mealie-Recipes-APP",
+      "owner": {
+        "login": "Walfrosch92",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/96913757?v=4"
+      },
+      "description": "A native-feeling app for iOS, Mac OS, Windows and Android that connects to your self-hosted Mealie server. Browse recipes, manage your shopping list, and cook with smart timers – all fully integrated via the Mealie API.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Walfrosch92/Mealie-Recipes-APP",
+      "stargazersCount": 66,
+      "forksCount": 11,
+      "language": "Dart",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Walfrosch92/Mealie-Recipes-APP/releases{/id}",
+      "updatedAt": "2026-12-16T14:49:59Z",
+      "createdAt": "2025-05-01T06:39:35Z",
+      "pushedAt": "2026-12-15T18:19:59Z",
+      "downloadCount": 119,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.27.16",
+          "publishedAt": "2026-12-05T07:27:27Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.27.16",
+        "fileName": "MealieRecipes-1.27.16.apk",
+        "apkUrl": "https://github.com/Walfrosch92/Mealie-Recipes-APP/releases/download/1.27.16/MealieRecipes-1.27.16.apk",
+        "size": 100717451,
+        "publishedAt": "2026-12-05T07:27:27Z"
+      },
+      "latestReleaseDate": "2026-12-05T07:27:27Z",
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "trendingScore": 17.22,
+      "iconUrl": "https://raw.githubusercontent.com/Walfrosch92/Mealie-Recipes-APP/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "recipe-manager",
+        "shopping-list",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 397743512,
+      "name": "grocy-android-unlock",
+      "fullName": "patzly/grocy-android-unlock",
+      "owner": {
+        "login": "patzly",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/33599892?v=4"
+      },
+      "description": "Unlock AI-based barcode scanning in Grocy Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/patzly/grocy-android-unlock",
+      "stargazersCount": 54,
+      "forksCount": 5,
+      "language": null,
+      "topics": [
+        "android",
+        "android-app",
+        "app",
+        "barcode-scanning",
+        "groceries",
+        "grocy",
+        "grocy-android",
+        "material-components"
+      ],
+      "releasesUrl": "https://api.github.com/repos/patzly/grocy-android-unlock/releases{/id}",
+      "updatedAt": "2026-10-10T03:40:01Z",
+      "createdAt": "2021-08-18T21:51:42Z",
+      "pushedAt": "2025-01-01T18:32:52Z",
+      "downloadCount": 6401,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.5",
+          "publishedAt": "2024-09-17T13:37:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.5",
+        "fileName": "Grocy-Android-Unlock-v1.0.5.apk",
+        "apkUrl": "https://github.com/patzly/grocy-android-unlock/releases/download/v1.0.5/Grocy-Android-Unlock-v1.0.5.apk",
+        "size": 66942,
+        "publishedAt": "2024-09-17T13:37:39Z"
+      },
+      "latestReleaseDate": "2024-09-17T13:37:39Z",
+      "releaseRecency": 821,
+      "releaseRecencyText": "Released 821 days ago",
+      "trendingScore": 20.33,
+      "iconUrl": "https://raw.githubusercontent.com/patzly/grocy-android-unlock/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "ai-chat",
+        "inventory",
+        "shopping-list",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 336277333,
+      "name": "ShoppingList",
+      "fullName": "Abrynos/ShoppingList",
+      "owner": {
+        "login": "Abrynos",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6608231?v=4"
+      },
+      "description": "A simple shopping list application",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Abrynos/ShoppingList",
+      "stargazersCount": 28,
+      "forksCount": 13,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "app",
+        "hacktoberfest",
+        "i18n",
+        "kotlin",
+        "list",
+        "localization",
+        "shopping",
+        "shoppinglist",
+        "translation",
+        "translations"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Abrynos/ShoppingList/releases{/id}",
+      "updatedAt": "2026-11-11T01:53:51Z",
+      "createdAt": "2021-02-05T13:18:56Z",
+      "pushedAt": "2026-12-17T05:32:20Z",
+      "downloadCount": 1283,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.21.0",
+          "publishedAt": "2026-07-16T19:08:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.21.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/Abrynos/ShoppingList/releases/download/v1.21.0/app-release.apk",
+        "size": 1373886,
+        "publishedAt": "2026-07-16T19:08:13Z"
+      },
+      "latestReleaseDate": "2026-07-16T19:08:13Z",
+      "releaseRecency": 153,
+      "releaseRecencyText": "Released 153 days ago",
+      "trendingScore": 43.16,
       "iconUrl": null,
       "categories": [
         "shopping-list",
+        "trending"
+      ]
+    },
+    {
+      "id": 945822409,
+      "name": "savvry",
+      "fullName": "avan1235/savvry",
+      "owner": {
+        "login": "avan1235",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/11787040?v=4"
+      },
+      "description": "Shopping list app with live updates, available on all platforms thanks to Kotlin Multiplatform",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/avan1235/savvry",
+      "stargazersCount": 21,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "compose-multiplatform",
+        "desktop",
+        "ios",
+        "kotlin-multiplatform",
+        "kotlinx-rpc",
+        "ktor-server",
+        "shopping-list-app",
+        "web"
+      ],
+      "releasesUrl": "https://api.github.com/repos/avan1235/savvry/releases{/id}",
+      "updatedAt": "2026-10-20T06:52:04Z",
+      "createdAt": "2025-03-10T07:20:15Z",
+      "pushedAt": "2026-12-06T22:37:32Z",
+      "downloadCount": 457,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.27",
+          "publishedAt": "2026-12-06T22:29:14Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.27",
+        "fileName": "Savvry-Release-2.0.27.apk",
+        "apkUrl": "https://github.com/avan1235/savvry/releases/download/v2.0.27/Savvry-Release-2.0.27.apk",
+        "size": 71467954,
+        "publishedAt": "2026-12-06T22:29:14Z"
+      },
+      "latestReleaseDate": "2026-12-06T22:29:14Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 53.39,
+      "iconUrl": null,
+      "categories": [
+        "shopping-list",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1286186938,
+      "name": "Shopping-List-Android",
+      "fullName": "otherworld-dev/Shopping-List-Android",
+      "owner": {
+        "login": "otherworld-dev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/209301840?v=4"
+      },
+      "description": null,
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/otherworld-dev/Shopping-List-Android",
+      "stargazersCount": 21,
+      "forksCount": 9,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/otherworld-dev/Shopping-List-Android/releases{/id}",
+      "updatedAt": "2026-12-01T14:14:10Z",
+      "createdAt": "2026-07-01T14:25:12Z",
+      "pushedAt": "2026-12-02T19:02:20Z",
+      "downloadCount": 1178,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.0",
+          "publishedAt": "2026-07-19T17:52:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.0",
+        "fileName": "Shopping-List-for-Nextcloud-0.2.0.apk",
+        "apkUrl": "https://github.com/otherworld-dev/Shopping-List-Android/releases/download/v0.2.0/Shopping-List-for-Nextcloud-0.2.0.apk",
+        "size": 13840448,
+        "publishedAt": "2026-07-19T17:52:57Z"
+      },
+      "latestReleaseDate": "2026-07-19T17:52:57Z",
+      "releaseRecency": 150,
+      "releaseRecencyText": "Released 150 days ago",
+      "trendingScore": 21.86,
+      "iconUrl": null,
+      "categories": [
+        "shopping-list",
+        "trending"
+      ]
+    },
+    {
+      "id": 1437947917,
+      "name": "Taskfern",
+      "fullName": "riyadmondol2006/Taskfern",
+      "owner": {
+        "login": "riyadmondol2006",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/71279502?v=4"
+      },
+      "description": "Taskfern: free, open-source, offline-first Android to-do list and daily planner. Recurring tasks, reminders, subtasks, habit streaks, weekly/monthly/yearly plans, shopping lists, routines, calendar and 5 home-screen widgets. Kotlin, Jetpack Compose, Material 3. No ads, no account, no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/riyadmondol2006/Taskfern",
+      "stargazersCount": 13,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-widget",
+        "calendar",
+        "daily-planner",
+        "habit-tracker",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "offline-first",
+        "planner",
+        "privacy",
+        "productivity",
+        "recurring-tasks",
+        "reminders",
+        "routine-tracker",
+        "shopping-list",
+        "task-manager",
+        "todo-app",
+        "todo-list"
+      ],
+      "releasesUrl": "https://api.github.com/repos/riyadmondol2006/Taskfern/releases{/id}",
+      "updatedAt": "2026-12-17T06:58:25Z",
+      "createdAt": "2026-10-29T04:33:16Z",
+      "pushedAt": "2026-12-15T23:09:47Z",
+      "downloadCount": 685,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.2",
+          "publishedAt": "2026-12-15T23:09:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.2",
+        "fileName": "Taskfern-v1.0.2-release.apk",
+        "apkUrl": "https://github.com/riyadmondol2006/Taskfern/releases/download/v1.0.2/Taskfern-v1.0.2-release.apk",
+        "size": 3947738,
+        "publishedAt": "2026-12-15T23:09:47Z"
+      },
+      "latestReleaseDate": "2026-12-15T23:09:47Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 74.31,
+      "iconUrl": "https://raw.githubusercontent.com/riyadmondol2006/Taskfern/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "categories": [
+        "calendar-agenda",
+        "habit-tracker",
+        "launcher",
+        "security",
+        "shopping-list",
+        "task",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1120554974,
+      "name": "simple-grocery-list",
+      "fullName": "mrsofiane/simple-grocery-list",
+      "owner": {
+        "login": "mrsofiane",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/16692912?v=4"
+      },
+      "description": "A simple, fast, ad-free grocery shopping list for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mrsofiane/simple-grocery-list",
+      "stargazersCount": 10,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "foss",
+        "grocery",
+        "grocery-list",
+        "kotlin",
+        "open-source",
+        "shopping-list"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mrsofiane/simple-grocery-list/releases{/id}",
+      "updatedAt": "2026-11-19T16:08:07Z",
+      "createdAt": "2025-12-21T13:20:32Z",
+      "pushedAt": "2026-05-03T15:59:23Z",
+      "downloadCount": 94,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.1",
+          "publishedAt": "2026-05-03T16:02:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.1",
+        "fileName": "SimpleGroceryList-v1.2.1.apk",
+        "apkUrl": "https://github.com/mrsofiane/simple-grocery-list/releases/download/v1.2.1/SimpleGroceryList-v1.2.1.apk",
+        "size": 1535027,
+        "publishedAt": "2026-05-03T16:02:03Z"
+      },
+      "latestReleaseDate": "2026-05-03T16:02:03Z",
+      "releaseRecency": 228,
+      "releaseRecencyText": "Released 228 days ago",
+      "trendingScore": 48.42,
+      "iconUrl": "https://raw.githubusercontent.com/mrsofiane/simple-grocery-list/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+      "categories": [
+        "shopping-list",
+        "trending"
+      ]
+    },
+    {
+      "id": 1345153108,
+      "name": "shopping-list-calc",
+      "fullName": "buildsbyben/shopping-list-calc",
+      "owner": {
+        "login": "buildsbyben",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/168589913?v=4"
+      },
+      "description": "A small, offline Android app for planning a grocery run and keeping a running total while you shop.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/buildsbyben/shopping-list-calc",
+      "stargazersCount": 9,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "apps",
+        "f-droid",
+        "shopping-list"
+      ],
+      "releasesUrl": "https://api.github.com/repos/buildsbyben/shopping-list-calc/releases{/id}",
+      "updatedAt": "2026-12-15T13:12:42Z",
+      "createdAt": "2026-08-24T16:09:48Z",
+      "pushedAt": "2026-12-03T23:54:35Z",
+      "downloadCount": 372,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.5",
+          "publishedAt": "2026-12-03T23:54:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.5",
+        "fileName": "shopping-list-calculator-v2.5.apk",
+        "apkUrl": "https://github.com/buildsbyben/shopping-list-calc/releases/download/v2.5/shopping-list-calculator-v2.5.apk",
+        "size": 165535,
+        "publishedAt": "2026-12-03T23:54:35Z"
+      },
+      "latestReleaseDate": "2026-12-03T23:54:35Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 41.57,
+      "iconUrl": "https://raw.githubusercontent.com/buildsbyben/shopping-list-calc/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "shopping-list",
+        "workout",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 996744650,
+      "name": "shopt2",
+      "fullName": "domob1812/shopt2",
+      "owner": {
+        "login": "domob1812",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/4943644?v=4"
+      },
+      "description": "Simple Android app for a shopping list",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/domob1812/shopt2",
+      "stargazersCount": 9,
+      "forksCount": 3,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/domob1812/shopt2/releases{/id}",
+      "updatedAt": "2026-11-28T15:36:21Z",
+      "createdAt": "2025-06-05T11:57:04Z",
+      "pushedAt": "2026-10-12T05:35:21Z",
+      "downloadCount": 493,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.5.0",
+          "publishedAt": "2026-10-12T05:36:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.5.0",
+        "fileName": "shopt-2.5.0.apk",
+        "apkUrl": "https://github.com/domob1812/shopt2/releases/download/v2.5.0/shopt-2.5.0.apk",
+        "size": 2359060,
+        "publishedAt": "2026-10-12T05:36:01Z"
+      },
+      "latestReleaseDate": "2026-10-12T05:36:01Z",
+      "releaseRecency": 66,
+      "releaseRecencyText": "Released 66 days ago",
+      "trendingScore": 25.24,
+      "iconUrl": "https://raw.githubusercontent.com/domob1812/shopt2/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "shopping-list",
+        "trending"
+      ]
+    },
+    {
+      "id": 931739314,
+      "name": "Shelfie",
+      "fullName": "qwiklly/Shelfie",
+      "owner": {
+        "login": "qwiklly",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/157243767?v=4"
+      },
+      "description": "Home inventory app for Android that works offline: expiry reminders, barcode scanner, shopping list and custom categories. Built with .NET MAUI Blazor, with an optional ASP.NET Core sync server.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/qwiklly/Shelfie",
+      "stargazersCount": 9,
+      "forksCount": 2,
+      "language": "C#",
+      "topics": [
+        "android",
+        "asp-net-core",
+        "barcode-scanner",
+        "blazor",
+        "csharp",
+        "docker",
+        "dotnet",
+        "expiry-tracker",
+        "inventory-app",
+        "jwt",
+        "localization",
+        "maui",
+        "mobile-app",
+        "offline-first",
+        "postgresql",
+        "shopping-list",
+        "sqlite",
+        "swagger"
+      ],
+      "releasesUrl": "https://api.github.com/repos/qwiklly/Shelfie/releases{/id}",
+      "updatedAt": "2026-11-22T12:00:43Z",
+      "createdAt": "2025-02-12T19:21:19Z",
+      "pushedAt": "2026-11-22T17:34:06Z",
+      "downloadCount": 24,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.0",
+          "publishedAt": "2026-11-15T15:12:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.0",
+        "fileName": "Shelfie-2.0.0.apk",
+        "apkUrl": "https://github.com/qwiklly/Shelfie/releases/download/v2.0.0/Shelfie-2.0.0.apk",
+        "size": 36016563,
+        "publishedAt": "2026-11-15T15:12:53Z"
+      },
+      "latestReleaseDate": "2026-11-15T15:12:53Z",
+      "releaseRecency": 32,
+      "releaseRecencyText": "Released 32 days ago",
+      "trendingScore": 20.2,
+      "iconUrl": null,
+      "categories": [
+        "inventory",
+        "shopping-list",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 1470437988,
+      "name": "ToqueCompagnon",
+      "fullName": "Wuki60/ToqueCompagnon",
+      "owner": {
+        "login": "Wuki60",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/55274158?v=4"
+      },
+      "description": "Phone & tablet companion for Toque (Lidl Monsieur Cuisine robots): follow cooking over home Wi-Fi, recipes, shopping list.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Wuki60/ToqueCompagnon",
+      "stargazersCount": 6,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "companion-app",
+        "cooking",
+        "kotlin",
+        "lidl",
+        "monsieur-cuisine",
+        "recipes",
+        "shopping-list",
+        "silvercrest",
+        "toque"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Wuki60/ToqueCompagnon/releases{/id}",
+      "updatedAt": "2026-12-01T23:05:12Z",
+      "createdAt": "2026-11-24T16:26:16Z",
+      "pushedAt": "2026-12-14T11:28:46Z",
+      "downloadCount": 315,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.0",
+          "publishedAt": "2026-12-14T11:28:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.8.0",
+        "fileName": "ToqueCompagnon-0.8.0.apk",
+        "apkUrl": "https://github.com/Wuki60/ToqueCompagnon/releases/download/v0.8.0/ToqueCompagnon-0.8.0.apk",
+        "size": 1928270,
+        "publishedAt": "2026-12-14T11:28:47Z"
+      },
+      "latestReleaseDate": "2026-12-14T11:28:47Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 46.91,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "recipe-manager",
+        "shopping-list",
+        "trending",
         "new-releases"
       ]
     }

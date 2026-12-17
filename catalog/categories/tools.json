@@ -4,8 +4,8 @@
   "name": "Tools",
   "stringKey": "cat_name_tools",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 61,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 73,
   "repositories": [
     {
       "id": 523534328,
@@ -1224,7 +1224,6 @@
       "trendingScore": 59.03,
       "iconUrl": "https://raw.githubusercontent.com/markusfisch/BinaryEye/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
-        "inventory",
         "tools",
         "trending"
       ]
@@ -1912,6 +1911,80 @@
       ]
     },
     {
+      "id": 1276853525,
+      "name": "overlay-translator",
+      "fullName": "ciddwd/overlay-translator",
+      "owner": {
+        "login": "ciddwd",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/18551476?v=4"
+      },
+      "description": "无需 ROOT 的开源 Android 屏幕实时翻译工具，适合游戏、视觉小说和漫画。支持端侧与云端 OCR、离线 LLM、多种翻译服务和文字朗读（TTS），译文可直接显示在画面上。Open-source no-root Android real-time screen translator for games, visual novels, and manga. Supports on-device and cloud OCR, offline LLMs, multiple translation services, on-screen translations, and text-to-speech (TTS).",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ciddwd/overlay-translator",
+      "stargazersCount": 1580,
+      "forksCount": 91,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "game-translation",
+        "gguf",
+        "kotlin",
+        "llama-cpp",
+        "llm",
+        "manga",
+        "manga-ocr",
+        "mlkit",
+        "no-root",
+        "ocr",
+        "offline-translation",
+        "paddleocr",
+        "screen-translation",
+        "shizuku",
+        "text-to-speech",
+        "translation",
+        "tts",
+        "visual-novel"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ciddwd/overlay-translator/releases{/id}",
+      "updatedAt": "2026-12-17T15:25:03Z",
+      "createdAt": "2026-06-22T10:58:05Z",
+      "pushedAt": "2026-11-30T15:22:41Z",
+      "downloadCount": 57048,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.4.8",
+          "publishedAt": "2026-10-24T16:33:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.4.8",
+        "fileName": "ScreenTranslator-0.4.8.apk",
+        "apkUrl": "https://github.com/ciddwd/overlay-translator/releases/download/v0.4.8/ScreenTranslator-0.4.8.apk",
+        "size": 59200228,
+        "publishedAt": "2026-10-24T16:33:17Z"
+      },
+      "latestReleaseDate": "2026-10-24T16:33:17Z",
+      "releaseRecency": 54,
+      "releaseRecencyText": "Released 54 days ago",
+      "trendingScore": 225.53,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "app-manager",
+        "ebook-reader",
+        "games",
+        "reading",
+        "time",
+        "tools",
+        "translation-dictionary",
+        "trending"
+      ]
+    },
+    {
       "id": 1300094690,
       "name": "ThroneForAndroid",
       "fullName": "throneproj/ThroneForAndroid",
@@ -2077,6 +2150,69 @@
       "categories": [
         "tools",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1406074259,
+      "name": "openwebpbx",
+      "fullName": "embire2/openwebpbx",
+      "owner": {
+        "login": "embire2",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200608632?v=4"
+      },
+      "description": "A free, open-source, multi-tenant business phone system with FreeSWITCH calling, desktop-style administration, a native Android app and 3CX migration tools.",
+      "defaultBranch": "customization",
+      "htmlUrl": "https://github.com/embire2/openwebpbx",
+      "stargazersCount": 823,
+      "forksCount": 6,
+      "language": "PHP",
+      "topics": [
+        "3cx-alternative",
+        "android",
+        "call-center",
+        "debian",
+        "freeswitch",
+        "multi-tenant",
+        "open-source",
+        "pbx",
+        "self-hosted",
+        "sip",
+        "telephony",
+        "unified-communications",
+        "video-conferencing",
+        "voip"
+      ],
+      "releasesUrl": "https://api.github.com/repos/embire2/openwebpbx/releases{/id}",
+      "updatedAt": "2026-12-16T08:32:32Z",
+      "createdAt": "2026-10-05T16:31:42Z",
+      "pushedAt": "2026-12-15T15:43:23Z",
+      "downloadCount": 19500,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android-v1.0.19",
+          "publishedAt": "2026-10-25T16:42:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android-v1.0.19",
+        "fileName": "openwebpbx-1.0.19-android.apk",
+        "apkUrl": "https://github.com/embire2/openwebpbx/releases/download/android-v1.0.19/openwebpbx-1.0.19-android.apk",
+        "size": 59482525,
+        "publishedAt": "2026-10-25T16:42:25Z"
+      },
+      "latestReleaseDate": "2026-10-25T16:42:25Z",
+      "releaseRecency": 53,
+      "releaseRecencyText": "Released 53 days ago",
+      "trendingScore": 245.48,
+      "iconUrl": null,
+      "categories": [
+        "system",
+        "tools",
+        "voice-video-chat",
+        "trending"
       ]
     },
     {
@@ -2437,6 +2573,135 @@
       ]
     },
     {
+      "id": 1193710708,
+      "name": "chimahon",
+      "fullName": "Chimahon/chimahon",
+      "owner": {
+        "login": "Chimahon",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/327161821?v=4"
+      },
+      "description": "Mihon immersion fork with native dictionary lookup (Yomitan), Mokuro manga and anime support, Novel EPUB reader, and instant Anki card mining.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Chimahon/chimahon",
+      "stargazersCount": 284,
+      "forksCount": 45,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anime",
+        "anki",
+        "chinese",
+        "japanese",
+        "korean",
+        "kotlin",
+        "language-learning",
+        "local-ocr",
+        "manga",
+        "mihon",
+        "mokuro",
+        "novel",
+        "ocr",
+        "sentence-mining",
+        "yomitan"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Chimahon/chimahon/releases{/id}",
+      "updatedAt": "2026-12-17T07:47:16Z",
+      "createdAt": "2026-03-27T13:58:01Z",
+      "pushedAt": "2026-12-15T23:33:03Z",
+      "downloadCount": 61371,
+      "openIssuesCount": 20,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.5.8",
+          "publishedAt": "2026-12-13T07:33:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.5.8",
+        "fileName": "chimahon-arm64-v8a-v2.5.8.apk",
+        "apkUrl": "https://github.com/Chimahon/chimahon/releases/download/v2.5.8/chimahon-arm64-v8a-v2.5.8.apk",
+        "size": 98862217,
+        "publishedAt": "2026-12-13T07:33:17Z"
+      },
+      "latestReleaseDate": "2026-12-13T07:33:17Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 64.43,
+      "iconUrl": null,
+      "categories": [
+        "ebook-reader",
+        "video-players",
+        "note",
+        "online-media-player",
+        "reading",
+        "science-education",
+        "streaming-app",
+        "tools",
+        "translation-dictionary",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 642385738,
+      "name": "MoeTranslate",
+      "fullName": "murangogo/MoeTranslate",
+      "owner": {
+        "login": "murangogo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25704888?v=4"
+      },
+      "description": "萌译MoeTranslate，一款安卓端的翻译软件，基于Android 11+的无障碍截图权限开发，支持 AI 驱动的翻译。",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/murangogo/MoeTranslate",
+      "stargazersCount": 263,
+      "forksCount": 18,
+      "language": "C++",
+      "topics": [
+        "android",
+        "game",
+        "llama-cpp",
+        "ocr",
+        "pp-ocrv6",
+        "tools",
+        "translator"
+      ],
+      "releasesUrl": "https://api.github.com/repos/murangogo/MoeTranslate/releases{/id}",
+      "updatedAt": "2026-12-14T08:22:20Z",
+      "createdAt": "2023-05-18T12:58:34Z",
+      "pushedAt": "2026-12-06T06:57:37Z",
+      "downloadCount": 14372,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.5.2",
+          "publishedAt": "2026-11-25T04:02:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.5.2",
+        "fileName": "MoeTranslate_arm64-v8a_5.5.2.apk",
+        "apkUrl": "https://github.com/murangogo/MoeTranslate/releases/download/v5.5.2/MoeTranslate_arm64-v8a_5.5.2.apk",
+        "size": 123669647,
+        "publishedAt": "2026-11-25T04:02:16Z"
+      },
+      "latestReleaseDate": "2026-11-25T04:02:16Z",
+      "releaseRecency": 22,
+      "releaseRecencyText": "Released 22 days ago",
+      "trendingScore": 34.02,
+      "iconUrl": "https://raw.githubusercontent.com/murangogo/MoeTranslate/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.webp",
+      "categories": [
+        "ai-chat",
+        "games",
+        "tools",
+        "translation-dictionary",
+        "trending"
+      ]
+    },
+    {
       "id": 1196375268,
       "name": "ReAppzuku",
       "fullName": "gree1d/ReAppzuku",
@@ -2604,6 +2869,68 @@
       "categories": [
         "development",
         "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1177753671,
+      "name": "EverShelf",
+      "fullName": "dadaloop82/EverShelf",
+      "owner": {
+        "login": "dadaloop82",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/48093535?v=4"
+      },
+      "description": "EverShelf: Your pantry's best friend. A self-hosted, open source smart pantry manager with AI expiry tracking, barcode scanning, smart shopping lists, and Android Kiosk support.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dadaloop82/EverShelf",
+      "stargazersCount": 164,
+      "forksCount": 18,
+      "language": "JavaScript",
+      "topics": [
+        "android-kiosk",
+        "docker",
+        "food-waste",
+        "home-automation",
+        "inventory-management",
+        "inventory-tracking",
+        "iot",
+        "open-source",
+        "pantry-manager",
+        "self-hosted",
+        "smart-kitchen",
+        "sustainability"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dadaloop82/EverShelf/releases{/id}",
+      "updatedAt": "2026-12-17T13:32:30Z",
+      "createdAt": "2026-03-10T10:38:29Z",
+      "pushedAt": "2026-12-16T09:58:05Z",
+      "downloadCount": 104,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "kiosk-1.7.39",
+          "publishedAt": "2026-12-14T13:39:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "kiosk-1.7.39",
+        "fileName": "evershelf-kiosk.apk",
+        "apkUrl": "https://github.com/dadaloop82/EverShelf/releases/download/kiosk-1.7.39/evershelf-kiosk.apk",
+        "size": 6312160,
+        "publishedAt": "2026-12-14T13:39:55Z"
+      },
+      "latestReleaseDate": "2026-12-14T13:39:55Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 16.63,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "inventory",
+        "tools",
+        "trending",
         "new-releases"
       ]
     },
@@ -2882,6 +3209,78 @@
         "games",
         "system",
         "tools",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 775277201,
+      "name": "bitscoper_cyberkit",
+      "fullName": "bitscoper/bitscoper_cyberkit",
+      "owner": {
+        "login": "bitscoper",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/124525752?v=4"
+      },
+      "description": "A Flutter Application: Bluetooth Low Energy Scanner, IPv4 Subnet Scanner, mDNS Scanner, UPnP Scanner, Route Tracer, TCP Port Scanner, Pinger, DNS Record Retriever, File Hash Calculator, String Hash Calculator, Base Encoder, Series URI Crawler, OGP Data Extractor, WHOIS Retriever, CVSS Calculator, Morse Code Translator, and Wi-Fi Details Viewer.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/bitscoper/bitscoper_cyberkit",
+      "stargazersCount": 97,
+      "forksCount": 4,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "calculator",
+        "crawler",
+        "cybersecurity",
+        "dart",
+        "decoder",
+        "docker",
+        "encoder",
+        "extractor",
+        "flutter",
+        "github-action",
+        "ios",
+        "mac",
+        "retriever",
+        "scanner",
+        "tracer",
+        "translator",
+        "web",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/bitscoper/bitscoper_cyberkit/releases{/id}",
+      "updatedAt": "2026-12-15T06:23:32Z",
+      "createdAt": "2024-03-21T04:41:32Z",
+      "pushedAt": "2026-12-03T11:43:28Z",
+      "downloadCount": 319,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2026.12.2+20261202",
+          "publishedAt": "2026-12-03T11:43:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2026.12.2+20261202",
+        "fileName": "Bitscoper_CyberKit-ARM64_V8A-Signed.apk",
+        "apkUrl": "https://github.com/bitscoper/bitscoper_cyberkit/releases/download/v2026.12.2%2B20261202/Bitscoper_CyberKit-ARM64_V8A-Signed.apk",
+        "size": 27391673,
+        "publishedAt": "2026-12-03T11:43:28Z"
+      },
+      "latestReleaseDate": "2026-12-03T11:43:28Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 26.94,
+      "iconUrl": "https://raw.githubusercontent.com/bitscoper/bitscoper_cyberkit/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "connectivity",
+        "dns-hosts",
+        "internet",
+        "tools",
+        "translation-dictionary",
         "trending",
         "new-releases"
       ]
@@ -3414,6 +3813,64 @@
       ]
     },
     {
+      "id": 397743512,
+      "name": "grocy-android-unlock",
+      "fullName": "patzly/grocy-android-unlock",
+      "owner": {
+        "login": "patzly",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/33599892?v=4"
+      },
+      "description": "Unlock AI-based barcode scanning in Grocy Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/patzly/grocy-android-unlock",
+      "stargazersCount": 54,
+      "forksCount": 5,
+      "language": null,
+      "topics": [
+        "android",
+        "android-app",
+        "app",
+        "barcode-scanning",
+        "groceries",
+        "grocy",
+        "grocy-android",
+        "material-components"
+      ],
+      "releasesUrl": "https://api.github.com/repos/patzly/grocy-android-unlock/releases{/id}",
+      "updatedAt": "2026-10-10T03:40:01Z",
+      "createdAt": "2021-08-18T21:51:42Z",
+      "pushedAt": "2025-01-01T18:32:52Z",
+      "downloadCount": 6401,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.5",
+          "publishedAt": "2024-09-17T13:37:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.5",
+        "fileName": "Grocy-Android-Unlock-v1.0.5.apk",
+        "apkUrl": "https://github.com/patzly/grocy-android-unlock/releases/download/v1.0.5/Grocy-Android-Unlock-v1.0.5.apk",
+        "size": 66942,
+        "publishedAt": "2024-09-17T13:37:39Z"
+      },
+      "latestReleaseDate": "2024-09-17T13:37:39Z",
+      "releaseRecency": 821,
+      "releaseRecencyText": "Released 821 days ago",
+      "trendingScore": 20.33,
+      "iconUrl": "https://raw.githubusercontent.com/patzly/grocy-android-unlock/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "ai-chat",
+        "inventory",
+        "shopping-list",
+        "tools",
+        "trending"
+      ]
+    },
+    {
       "id": 1339943709,
       "name": "FxxkMoondrop",
       "fullName": "bqj6666/FxxkMoondrop",
@@ -3519,6 +3976,125 @@
       ]
     },
     {
+      "id": 998995355,
+      "name": "meikidroid",
+      "fullName": "rtr46/meikidroid",
+      "owner": {
+        "login": "rtr46",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/171138461?v=4"
+      },
+      "description": "meikidroid: An Android OCR and on-screen Japanese dictionary for games. Uses jpdb.io.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/rtr46/meikidroid",
+      "stargazersCount": 37,
+      "forksCount": 1,
+      "language": null,
+      "topics": [
+        "android",
+        "dictionary-lookup",
+        "gamepad",
+        "google-lens",
+        "japanese",
+        "japanese-study",
+        "jmdict",
+        "joystick",
+        "jpdb",
+        "language-learning",
+        "meikidroid",
+        "ocr",
+        "osd",
+        "overlay",
+        "popup",
+        "popup-dictionary",
+        "video-games",
+        "visual-novel"
+      ],
+      "releasesUrl": "https://api.github.com/repos/rtr46/meikidroid/releases{/id}",
+      "updatedAt": "2026-11-26T06:30:20Z",
+      "createdAt": "2025-06-09T15:19:01Z",
+      "pushedAt": "2025-06-25T15:33:25Z",
+      "downloadCount": 2198,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v.0.0.7",
+          "publishedAt": "2025-06-21T10:14:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v.0.0.7",
+        "fileName": "meikidroid.v.0.0.7-release.apk",
+        "apkUrl": "https://github.com/rtr46/meikidroid/releases/download/v.0.0.7/meikidroid.v.0.0.7-release.apk",
+        "size": 13090105,
+        "publishedAt": "2025-06-21T10:14:28Z"
+      },
+      "latestReleaseDate": "2025-06-21T10:14:28Z",
+      "releaseRecency": 544,
+      "releaseRecencyText": "Released 544 days ago",
+      "trendingScore": 21.0,
+      "iconUrl": null,
+      "categories": [
+        "games",
+        "science-education",
+        "tools",
+        "translation-dictionary",
+        "trending"
+      ]
+    },
+    {
+      "id": 254320297,
+      "name": "barcodebuddy-android",
+      "fullName": "Forceu/barcodebuddy-android",
+      "owner": {
+        "login": "Forceu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1593467?v=4"
+      },
+      "description": "Android app for Barcode Buddy",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Forceu/barcodebuddy-android",
+      "stargazersCount": 35,
+      "forksCount": 9,
+      "language": "Java",
+      "topics": [
+        "android",
+        "barcode-buddy",
+        "grocy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Forceu/barcodebuddy-android/releases{/id}",
+      "updatedAt": "2026-11-09T00:18:52Z",
+      "createdAt": "2020-04-09T08:55:42Z",
+      "pushedAt": "2026-09-14T20:05:18Z",
+      "downloadCount": 700,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.4.1",
+          "publishedAt": "2024-08-27T14:41:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.4.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/Forceu/barcodebuddy-android/releases/download/v0.4.1/app-release.apk",
+        "size": 5755313,
+        "publishedAt": "2024-08-27T14:41:50Z"
+      },
+      "latestReleaseDate": "2024-08-27T14:41:50Z",
+      "releaseRecency": 842,
+      "releaseRecencyText": "Released 842 days ago",
+      "trendingScore": 40.17,
+      "iconUrl": "https://raw.githubusercontent.com/Forceu/barcodebuddy-android/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "inventory",
+        "tools",
+        "trending"
+      ]
+    },
+    {
       "id": 1196893187,
       "name": "HyperOS-AAU",
       "fullName": "dranehm/HyperOS-AAU",
@@ -3618,6 +4194,194 @@
       "iconUrl": "https://raw.githubusercontent.com/WeilJimmer/SOSFlashlightApp/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "flashlight",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 1145715921,
+      "name": "MantPro",
+      "fullName": "AnabasaSoft/MantPro",
+      "owner": {
+        "login": "AnabasaSoft",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/246460556?v=4"
+      },
+      "description": "Free, open source CMMS / GMAO: preventive and corrective maintenance, spare parts inventory, QR labels and offline Android apps. Windows, Linux and Android, in 8 languages. Optional cloud sync: MantPro Cloud.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AnabasaSoft/MantPro",
+      "stargazersCount": 11,
+      "forksCount": 1,
+      "language": "Python",
+      "topics": [
+        "android",
+        "asset-management",
+        "cmms",
+        "cmms-software",
+        "electrical",
+        "flutter",
+        "gmao",
+        "linux",
+        "maintenance",
+        "maintenance-management",
+        "maintenance-tools",
+        "mantenimiento",
+        "mechanics",
+        "open-source",
+        "preventive",
+        "preventive-maintenance",
+        "preventivo",
+        "pyqt6",
+        "stock",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AnabasaSoft/MantPro/releases{/id}",
+      "updatedAt": "2026-12-03T17:06:14Z",
+      "createdAt": "2026-01-30T05:54:29Z",
+      "pushedAt": "2026-12-17T15:02:03Z",
+      "downloadCount": 4577,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.10.16",
+          "publishedAt": "2026-12-17T09:45:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.10.16",
+        "fileName": "MantPro.apk",
+        "apkUrl": "https://github.com/AnabasaSoft/MantPro/releases/download/v3.10.16/MantPro.apk",
+        "size": 86573929,
+        "publishedAt": "2026-12-17T09:45:57Z"
+      },
+      "latestReleaseDate": "2026-12-17T09:45:57Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 20.51,
+      "iconUrl": null,
+      "categories": [
+        "inventory",
+        "tools",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1168911239,
+      "name": "Basil",
+      "fullName": "sabourinj/Basil",
+      "owner": {
+        "login": "sabourinj",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/16471044?v=4"
+      },
+      "description": "Inventory management front-end for Grocy designed for Android devices with native barcode scanning hardware",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/sabourinj/Basil",
+      "stargazersCount": 10,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "barcode-buddy",
+        "grocy",
+        "grocy-android"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sabourinj/Basil/releases{/id}",
+      "updatedAt": "2026-11-12T05:09:16Z",
+      "createdAt": "2026-02-27T23:54:23Z",
+      "pushedAt": "2026-12-15T04:47:24Z",
+      "downloadCount": 73,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.2.0",
+          "publishedAt": "2026-12-15T04:47:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.2.0",
+        "fileName": "basil-release.apk",
+        "apkUrl": "https://github.com/sabourinj/Basil/releases/download/v3.2.0/basil-release.apk",
+        "size": 84496753,
+        "publishedAt": "2026-12-15T04:47:25Z"
+      },
+      "latestReleaseDate": "2026-12-15T04:47:25Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 25.41,
+      "iconUrl": "https://raw.githubusercontent.com/sabourinj/Basil/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "inventory",
+        "tools",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 931739314,
+      "name": "Shelfie",
+      "fullName": "qwiklly/Shelfie",
+      "owner": {
+        "login": "qwiklly",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/157243767?v=4"
+      },
+      "description": "Home inventory app for Android that works offline: expiry reminders, barcode scanner, shopping list and custom categories. Built with .NET MAUI Blazor, with an optional ASP.NET Core sync server.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/qwiklly/Shelfie",
+      "stargazersCount": 9,
+      "forksCount": 2,
+      "language": "C#",
+      "topics": [
+        "android",
+        "asp-net-core",
+        "barcode-scanner",
+        "blazor",
+        "csharp",
+        "docker",
+        "dotnet",
+        "expiry-tracker",
+        "inventory-app",
+        "jwt",
+        "localization",
+        "maui",
+        "mobile-app",
+        "offline-first",
+        "postgresql",
+        "shopping-list",
+        "sqlite",
+        "swagger"
+      ],
+      "releasesUrl": "https://api.github.com/repos/qwiklly/Shelfie/releases{/id}",
+      "updatedAt": "2026-11-22T12:00:43Z",
+      "createdAt": "2025-02-12T19:21:19Z",
+      "pushedAt": "2026-11-22T17:34:06Z",
+      "downloadCount": 24,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.0",
+          "publishedAt": "2026-11-15T15:12:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.0",
+        "fileName": "Shelfie-2.0.0.apk",
+        "apkUrl": "https://github.com/qwiklly/Shelfie/releases/download/v2.0.0/Shelfie-2.0.0.apk",
+        "size": 36016563,
+        "publishedAt": "2026-11-15T15:12:53Z"
+      },
+      "latestReleaseDate": "2026-11-15T15:12:53Z",
+      "releaseRecency": 32,
+      "releaseRecencyText": "Released 32 days ago",
+      "trendingScore": 20.2,
+      "iconUrl": null,
+      "categories": [
+        "inventory",
+        "shopping-list",
         "tools",
         "trending"
       ]

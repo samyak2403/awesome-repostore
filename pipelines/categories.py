@@ -101,7 +101,8 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "flashlight", "torch", "led-light", "strobe",
     )),
     ("forum", "Forum", "cat_name_forum", (
-        "forum", "reddit", "lemmy", "hackernews", "hacker-news", "discourse", "4chan",
+        "forum", "forums", "forum-client", "reddit-client", "reddit client", "for reddit",
+        "lemmy", "hackernews", "hacker-news", "hacker news", "discourse", "flarum", "discuz", "4chan",
     )),
     ("gallery", "Gallery", "cat_name_gallery", (
         "gallery", "photo-gallery", "photos", "image-viewer", "immich", "photoprism",
@@ -126,7 +127,8 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "internet", "web-browser", "rss", "feed-reader", "crawler", "scraper", "yt-dlp",
     )),
     ("inventory", "Inventory", "cat_name_inventory", (
-        "inventory", "stock", "warehouse", "barcode", "homebox", "grocy", "pantry",
+        "inventory", "inventory-management", "stock-management", "stock-count",
+        "warehouse", "homebox", "grocy", "pantry", "barcode-buddy",
     )),
     ("keyboard-ime", "Keyboard & IME", "cat_name_keyboard_ime", (
         "keyboard", "ime", "input-method", "florisboard", "helioboard", "spellcheck",
@@ -201,7 +203,9 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "podcast", "podcasts", "podcast-player", "podcast-manager", "podcasting20", "antennapod", "rss-podcast",
     )),
     ("public-transport", "Public Transport", "cat_name_public_transport", (
-        "public-transport", "transit", "gtfs", "bus", "train", "metro", "subway", "railway",
+        "public-transport", "public-transportation", "public-transit", "transit",
+        "transit-app", "transit-card", "transportation", "gtfs", "bus", "train",
+        "metro", "subway", "railway", "commute", "公交", "交通卡",
     )),
     ("radio", "Radio", "cat_name_radio", (
         "radio", "fm-radio", "internet-radio", "webradio", "sdr", "dab",
@@ -226,7 +230,8 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "cryptography", "zero-trust", "hardening",
     )),
     ("shopping-list", "Shopping List", "cat_name_shopping_list", (
-        "shopping", "shopping-list", "grocery", "groceries", "checklist", "woocommerce", "ecommerce",
+        "shopping-list", "shopping list", "shoppinglist", "grocery-list",
+        "grocery list", "grocery", "groceries",
     )),
     ("social-network", "Social Network", "cat_name_social_network", (
         "social", "social-network", "mastodon", "fediverse", "activitypub", "bluesky",
@@ -259,19 +264,23 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "time", "time-tracker", "timesheet", "stopwatch", "countdown", "timezone",
     )),
     ("tools", "Tools", "cat_name_tools", (
-        "tool", "tools", "utility", "utilities", "qr", "qr-code", "scanner", "ocr",
+        "tool", "tools", "utility", "utilities", "qr", "qr-code", "barcode", "scanner", "ocr",
         "clipboard", "automation", "file-converter", "helper",
     )),
     ("translation-dictionary", "Translation & Dictionary", "cat_name_translation_dictionary", (
-        "translate", "translation", "translator", "dictionary", "deepl", "libretranslate",
-        "offline-dictionary", "thesaurus",
+        "translator", "ai-translator", "offline-translator", "translation app", "translation-app",
+        "live-translate", "game-translation", "comic-translation", "bilingual-subtitles",
+        "dictionary", "dictionary-app", "offline-dictionary", "deepl", "libretranslate", "thesaurus",
     )),
     ("unit-converter", "Unit Converter", "cat_name_unit_convertor", (
         "unit-converter", "converter", "conversion", "units", "measurement",
     )),
     ("voice-video-chat", "Voice & Video Chat", "cat_name_voice_video_chat", (
-        "video-call", "voice-call", "webrtc", "jitsi", "voip", "sip", "mumble",
-        "voice-chat", "video-chat", "conference",
+        "video-call", "video call", "video calls", "video-calls",
+        "voice-call", "voice call", "voice calls", "audio calls",
+        "jitsi", "jitsi-meet", "voip", "sip", "sip-client", "linphone",
+        "mumble", "voice-chat", "voice chat", "video-chat", "video chat",
+        "conference", "conference-call",
     )),
     ("vpn", "VPN & Proxy", "cat_name_vpn", (
         "vpn", "proxy", "wireguard", "openvpn", "xray", "v2ray", "sing-box", "singbox",
@@ -324,6 +333,9 @@ def classify_repo(repo: dict, is_trending: bool = False, is_new_release: bool = 
             continue
         # Headphone/AirPods companions belong in connectivity, not phone battery tools.
         if slug == "battery" and "airpods" in topic_set:
+            continue
+        # Remote desktop / call-recorder tools are not voice/video chat clients.
+        if slug == "voice-video-chat" and ({"remote-desktop", "call-recorder"} & topic_set):
             continue
         if topic_set.intersection(keywords) or any(_KEYWORD_PATTERNS[kw].search(text) for kw in keywords):
             matched.append(slug)

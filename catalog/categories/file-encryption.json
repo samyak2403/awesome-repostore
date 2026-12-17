@@ -4,8 +4,8 @@
   "name": "File Encryption & Vault",
   "stringKey": "cat_name_file_encryption",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 7,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 9,
   "repositories": [
     {
       "id": 560284721,
@@ -365,6 +365,142 @@
         "file-encryption",
         "password-2fa",
         "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1415531804,
+      "name": "MaiCord",
+      "fullName": "maj113/MaiCord",
+      "owner": {
+        "login": "maj113",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/36992813?v=4"
+      },
+      "description": "Lightweight native Discord client for Windows, Linux and Android (experimental). Written from scratch in C++ and drawn on the GPU with Direct3D 11 and OpenGL ES: no Electron, one ~6 MB program. Voice and video with end-to-end encryption, Go Live, themes, GPU effects and plugins. Unofficial.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/maj113/MaiCord",
+      "stargazersCount": 50,
+      "forksCount": 5,
+      "language": "C++",
+      "topics": [
+        "android",
+        "chat",
+        "cpp",
+        "cpp23",
+        "cross-platform",
+        "desktop-app",
+        "directx",
+        "discord",
+        "discord-client",
+        "end-to-end-encryption",
+        "lightweight",
+        "linux",
+        "native",
+        "opengl",
+        "plugin",
+        "theme",
+        "voip",
+        "wayland",
+        "win32",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/maj113/MaiCord/releases{/id}",
+      "updatedAt": "2026-12-16T21:39:52Z",
+      "createdAt": "2026-10-12T11:53:28Z",
+      "pushedAt": "2026-12-17T13:51:36Z",
+      "downloadCount": 4685,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.1",
+          "publishedAt": "2026-12-16T13:30:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.1",
+        "fileName": "MaiCord-0.9.1-android-arm64.apk",
+        "apkUrl": "https://github.com/maj113/MaiCord/releases/download/v0.9.1/MaiCord-0.9.1-android-arm64.apk",
+        "size": 5530610,
+        "publishedAt": "2026-12-16T13:30:51Z"
+      },
+      "latestReleaseDate": "2026-12-16T13:30:51Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 60.15,
+      "iconUrl": null,
+      "categories": [
+        "file-encryption",
+        "messaging",
+        "video-players",
+        "theming",
+        "voice-video-chat",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1164221746,
+      "name": "HOLLOW",
+      "fullName": "VitalikPro13/HOLLOW",
+      "owner": {
+        "login": "VitalikPro13",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/80096555?v=4"
+      },
+      "description": "End-to-end encrypted chat, voice and video with no central servers. Native apps for Windows, macOS, Linux, Android and iOS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/VitalikPro13/HOLLOW",
+      "stargazersCount": 36,
+      "forksCount": 4,
+      "language": "Rust",
+      "topics": [
+        "discord-alternative",
+        "e2ee",
+        "encryption",
+        "flutter",
+        "messenger",
+        "mls",
+        "peer-to-peer",
+        "privacy",
+        "rust",
+        "self-hosted",
+        "voice-chat",
+        "webrtc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/VitalikPro13/HOLLOW/releases{/id}",
+      "updatedAt": "2026-12-15T14:08:36Z",
+      "createdAt": "2026-02-22T20:17:26Z",
+      "pushedAt": "2026-12-13T21:43:26Z",
+      "downloadCount": 646,
+      "openIssuesCount": 24,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.15.1-beta",
+          "publishedAt": "2026-12-13T21:40:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.15.1-beta",
+        "fileName": "hollow-0.15.1-android.apk",
+        "apkUrl": "https://github.com/VitalikPro13/HOLLOW/releases/download/v0.15.1-beta/hollow-0.15.1-android.apk",
+        "size": 334784160,
+        "publishedAt": "2026-12-13T21:40:57Z"
+      },
+      "latestReleaseDate": "2026-12-13T21:40:57Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 7.42,
+      "iconUrl": null,
+      "categories": [
+        "file-encryption",
+        "messaging",
+        "video-players",
+        "security",
+        "voice-video-chat",
+        "trending",
         "new-releases"
       ]
     },

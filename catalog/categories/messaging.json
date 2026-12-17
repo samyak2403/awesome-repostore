@@ -4,8 +4,8 @@
   "name": "Messaging",
   "stringKey": "cat_name_messaging",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 38,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 56,
   "repositories": [
     {
       "id": 2990192,
@@ -1150,6 +1150,185 @@
       ]
     },
     {
+      "id": 166930996,
+      "name": "messenger-app-android",
+      "fullName": "mesibo/messenger-app-android",
+      "owner": {
+        "login": "mesibo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/19592314?v=4"
+      },
+      "description": "Open Source Messenger App For Android - Real-time Messaging, Voice and Video Calls",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/mesibo/messenger-app-android",
+      "stargazersCount": 729,
+      "forksCount": 229,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/mesibo/messenger-app-android/releases{/id}",
+      "updatedAt": "2026-12-16T22:08:20Z",
+      "createdAt": "2019-01-22T05:09:29Z",
+      "pushedAt": "2026-11-23T11:22:43Z",
+      "downloadCount": 46,
+      "openIssuesCount": 32,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.18.0",
+          "publishedAt": "2026-11-23T11:22:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.18.0",
+        "fileName": "mesibo-messenger.apk",
+        "apkUrl": "https://github.com/mesibo/messenger-app-android/releases/download/v2.18.0/mesibo-messenger.apk",
+        "size": 54169288,
+        "publishedAt": "2026-11-23T11:22:43Z"
+      },
+      "latestReleaseDate": "2026-11-23T11:22:43Z",
+      "releaseRecency": 24,
+      "releaseRecencyText": "Released 24 days ago",
+      "trendingScore": 30.05,
+      "iconUrl": "https://raw.githubusercontent.com/mesibo/messenger-app-android/master/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "categories": [
+        "messaging",
+        "video-players",
+        "time",
+        "voice-video-chat",
+        "trending"
+      ]
+    },
+    {
+      "id": 977593093,
+      "name": "local-llms-on-android",
+      "fullName": "dineshsoudagar/local-llms-on-android",
+      "owner": {
+        "login": "dineshsoudagar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/75389628?v=4"
+      },
+      "description": "Run local LLMs (Gemma 4, Qwen, Llama) on Android: offline private chat, photo and PDF Q&A, offline translator, on-device image generation. LiteRT, ONNX Runtime, GGUF.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dineshsoudagar/local-llms-on-android",
+      "stargazersCount": 546,
+      "forksCount": 67,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "chatbot",
+        "gemma4",
+        "gemma4-e4b",
+        "litert",
+        "litert-lm",
+        "llama3",
+        "llm",
+        "local-llm",
+        "mobile-ai",
+        "offline-ai",
+        "offline-inference",
+        "offline-translator",
+        "on-device-ai",
+        "onnx-runtime",
+        "privacy",
+        "qwen",
+        "stable-diffusion",
+        "text-to-image"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dineshsoudagar/local-llms-on-android/releases{/id}",
+      "updatedAt": "2026-12-16T23:09:03Z",
+      "createdAt": "2025-05-04T15:04:09Z",
+      "pushedAt": "2026-12-09T06:31:29Z",
+      "downloadCount": 28393,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7.1",
+          "publishedAt": "2026-12-06T10:59:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7.1",
+        "fileName": "pocket_llm_v1.7.1.apk",
+        "apkUrl": "https://github.com/dineshsoudagar/local-llms-on-android/releases/download/v1.7.1/pocket_llm_v1.7.1.apk",
+        "size": 308784441,
+        "publishedAt": "2026-12-06T10:59:54Z"
+      },
+      "latestReleaseDate": "2026-12-06T10:59:54Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 58.45,
+      "iconUrl": "https://raw.githubusercontent.com/dineshsoudagar/local-llms-on-android/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "ai-chat",
+        "messaging",
+        "security",
+        "translation-dictionary",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1201771005,
+      "name": "hermes-relay",
+      "fullName": "Codename-11/hermes-relay",
+      "owner": {
+        "login": "Codename-11",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/10284999?v=4"
+      },
+      "description": "Hermes-Relay — Your Hermes AI agent, in your pocket — chat, voice, and control.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Codename-11/hermes-relay",
+      "stargazersCount": 486,
+      "forksCount": 114,
+      "language": "Kotlin",
+      "topics": [
+        "ai-agent",
+        "android",
+        "developer-tools",
+        "device-control",
+        "hermes-agent",
+        "jetpack-compose",
+        "open-source",
+        "remote-access",
+        "self-hosted",
+        "voice-assistant"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Codename-11/hermes-relay/releases{/id}",
+      "updatedAt": "2026-12-16T17:41:29Z",
+      "createdAt": "2026-04-05T06:08:25Z",
+      "pushedAt": "2026-12-14T11:56:20Z",
+      "downloadCount": 16783,
+      "openIssuesCount": 163,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android-v1.19.0",
+          "publishedAt": "2026-10-20T21:36:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android-v1.19.0",
+        "fileName": "hermes-relay-1.19.0-sideload-release.apk",
+        "apkUrl": "https://github.com/Codename-11/hermes-relay/releases/download/android-v1.19.0/hermes-relay-1.19.0-sideload-release.apk",
+        "size": 171080140,
+        "publishedAt": "2026-10-20T21:36:37Z"
+      },
+      "latestReleaseDate": "2026-10-20T21:36:37Z",
+      "releaseRecency": 57,
+      "releaseRecencyText": "Released 57 days ago",
+      "trendingScore": 90.97,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "development",
+        "messaging",
+        "trending"
+      ]
+    },
+    {
       "id": 1313293961,
       "name": "Mirrly-TG-Proxy",
       "fullName": "joycecurcirt539-dot/Mirrly-TG-Proxy",
@@ -1388,6 +1567,56 @@
       ]
     },
     {
+      "id": 664480223,
+      "name": "MastodonRedirect",
+      "fullName": "zacharee/MastodonRedirect",
+      "owner": {
+        "login": "zacharee",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9020352?v=4"
+      },
+      "description": "Deep linking proxy for Mastodon and Lemmy on Android, allowing you to launch your selected client automatically.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/zacharee/MastodonRedirect",
+      "stargazersCount": 204,
+      "forksCount": 8,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/zacharee/MastodonRedirect/releases{/id}",
+      "updatedAt": "2026-12-01T02:06:19Z",
+      "createdAt": "2023-07-10T04:33:23Z",
+      "pushedAt": "2026-12-14T18:37:22Z",
+      "downloadCount": 33417,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.16.6",
+          "publishedAt": "2026-12-14T18:37:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.16.6",
+        "fileName": "LemmyRedirect_1.16.6-release-signed.apk",
+        "apkUrl": "https://github.com/zacharee/MastodonRedirect/releases/download/1.16.6/LemmyRedirect_1.16.6-release-signed.apk",
+        "size": 19852934,
+        "publishedAt": "2026-12-14T18:37:23Z"
+      },
+      "latestReleaseDate": "2026-12-14T18:37:23Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 27.44,
+      "iconUrl": null,
+      "categories": [
+        "forum",
+        "messaging",
+        "social-network",
+        "vpn",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 442319182,
       "name": "battarang-notifier-android",
       "fullName": "ni554n/battarang-notifier-android",
@@ -1555,6 +1784,74 @@
       ]
     },
     {
+      "id": 1360191929,
+      "name": "AiPBX",
+      "fullName": "mahirgul/AiPBX",
+      "owner": {
+        "login": "mahirgul",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/8502843?v=4"
+      },
+      "description": "Open-source IP PBX & unified communications: Asterisk 22 web portal, WebRTC softphone, chat, fax, call center, Android & iOS apps — https://aipbx.bid",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mahirgul/AiPBX",
+      "stargazersCount": 179,
+      "forksCount": 38,
+      "language": "PHP",
+      "topics": [
+        "ai",
+        "asterisk",
+        "asterisk-gui",
+        "audio",
+        "call-center",
+        "fax",
+        "ip-pbx",
+        "open-source",
+        "pbx",
+        "pbx-system",
+        "php",
+        "self-hosted",
+        "sip",
+        "softphone",
+        "unified-communications",
+        "voip",
+        "voip-server",
+        "webrtc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mahirgul/AiPBX/releases{/id}",
+      "updatedAt": "2026-12-16T22:07:38Z",
+      "createdAt": "2026-09-07T12:19:00Z",
+      "pushedAt": "2026-12-17T15:37:10Z",
+      "downloadCount": 1467,
+      "openIssuesCount": 22,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.50.20",
+          "publishedAt": "2026-10-28T00:34:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.50.20",
+        "fileName": "aipbx-latest.apk",
+        "apkUrl": "https://github.com/mahirgul/AiPBX/releases/download/v1.50.20/aipbx-latest.apk",
+        "size": 3693746,
+        "publishedAt": "2026-10-28T00:34:55Z"
+      },
+      "latestReleaseDate": "2026-10-28T00:34:55Z",
+      "releaseRecency": 50,
+      "releaseRecencyText": "Released 50 days ago",
+      "trendingScore": 40.45,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "messaging",
+        "music-audio",
+        "voice-video-chat",
+        "trending"
+      ]
+    },
+    {
       "id": 1388185153,
       "name": "voice-teleprompter-android",
       "fullName": "olerast67/voice-teleprompter-android",
@@ -1689,7 +1986,133 @@
         "music-audio",
         "phone-sms",
         "security",
-        "voice-video-chat",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1488191802,
+      "name": "tensorfold-android",
+      "fullName": "ThinkOffApp/tensorfold-android",
+      "owner": {
+        "login": "ThinkOffApp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/233579950?v=4"
+      },
+      "description": "Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ThinkOffApp/tensorfold-android",
+      "stargazersCount": 160,
+      "forksCount": 10,
+      "language": "Java",
+      "topics": [
+        "adreno",
+        "android",
+        "llm",
+        "local-llm",
+        "mixture-of-experts",
+        "offline-ai",
+        "on-device-ai",
+        "qwen",
+        "qwen4",
+        "snapdragon",
+        "tensorfold",
+        "vulkan"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ThinkOffApp/tensorfold-android/releases{/id}",
+      "updatedAt": "2026-12-17T15:08:45Z",
+      "createdAt": "2026-12-08T08:49:38Z",
+      "pushedAt": "2026-12-15T16:07:23Z",
+      "downloadCount": 1091,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.5",
+          "publishedAt": "2026-12-15T16:07:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.5",
+        "fileName": "LocalFrontier-0.5.apk",
+        "apkUrl": "https://github.com/ThinkOffApp/tensorfold-android/releases/download/v0.5/LocalFrontier-0.5.apk",
+        "size": 4389614,
+        "publishedAt": "2026-12-15T16:07:02Z"
+      },
+      "latestReleaseDate": "2026-12-15T16:07:02Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 395.56,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "messaging",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1343299521,
+      "name": "hermes-console",
+      "fullName": "xP3ta/hermes-console",
+      "owner": {
+        "login": "xP3ta",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/278794522?v=4"
+      },
+      "description": "Console is a private, native Android app for your self-hosted Hermes Agent: chat that shows the agent's work, voice, bots and rooms, cron, tasks, models and an SSH terminal. One code to connect. No account, no telemetry. GPL-3.0.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/xP3ta/hermes-console",
+      "stargazersCount": 155,
+      "forksCount": 27,
+      "language": "Dart",
+      "topics": [
+        "ai-agent",
+        "android",
+        "dart",
+        "flutter",
+        "hermes-agent",
+        "llm",
+        "mobile-app",
+        "obtainium",
+        "open-source",
+        "privacy",
+        "self-hosted",
+        "tailscale"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xP3ta/hermes-console/releases{/id}",
+      "updatedAt": "2026-12-16T21:38:33Z",
+      "createdAt": "2026-08-23T02:06:01Z",
+      "pushedAt": "2026-12-11T00:11:21Z",
+      "downloadCount": 4512,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.0",
+          "publishedAt": "2026-12-11T00:11:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.0",
+        "fileName": "HermesConsole-1.5.0-14050.apk",
+        "apkUrl": "https://github.com/xP3ta/hermes-console/releases/download/v1.5.0/HermesConsole-1.5.0-14050.apk",
+        "size": 304746196,
+        "publishedAt": "2026-12-11T00:11:22Z"
+      },
+      "latestReleaseDate": "2026-12-11T00:11:22Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 56.72,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "development",
+        "messaging",
+        "remote-controller",
+        "security",
+        "task",
+        "vpn",
+        "trending",
         "new-releases"
       ]
     },
@@ -1742,6 +2165,78 @@
       "iconUrl": "https://raw.githubusercontent.com/Parabox-App/Parabox/v2/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "messaging",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 27579860,
+      "name": "EVO-PTT",
+      "fullName": "Theofilos-Chamalis/EVO-PTT",
+      "owner": {
+        "login": "Theofilos-Chamalis",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5832054?v=4"
+      },
+      "description": "Push-to-talk (PTT) walkie-talkie app for business teams: Android app + web dispatch console with live GPS map, SOS alerts, chat, photos and voice recordings. Works on phones and rugged PoC radios, with a private server per company. Free public demo · hosted from €165/mo · full source from €2,800.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Theofilos-Chamalis/EVO-PTT",
+      "stargazersCount": 116,
+      "forksCount": 43,
+      "language": "Java",
+      "topics": [
+        "android",
+        "dispatch",
+        "docker",
+        "emergency-services",
+        "enterprise",
+        "evoptt",
+        "field-ops",
+        "gps-tracking",
+        "hardware-ptt",
+        "logistics",
+        "ptt",
+        "push-to-talk",
+        "real-time-communication",
+        "security",
+        "self-hosted",
+        "sos",
+        "two-way-radio",
+        "voip",
+        "walkie-talkie",
+        "white-label"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Theofilos-Chamalis/EVO-PTT/releases{/id}",
+      "updatedAt": "2026-11-20T15:55:48Z",
+      "createdAt": "2014-12-05T07:26:02Z",
+      "pushedAt": "2026-12-16T07:33:06Z",
+      "downloadCount": 269,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v10.6.1",
+          "publishedAt": "2026-12-16T07:33:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v10.6.1",
+        "fileName": "evo-ptt-v10.6.1-universal.apk",
+        "apkUrl": "https://github.com/Theofilos-Chamalis/EVO-PTT/releases/download/v10.6.1/evo-ptt-v10.6.1-universal.apk",
+        "size": 18728520,
+        "publishedAt": "2026-12-16T07:33:06Z"
+      },
+      "latestReleaseDate": "2026-12-16T07:33:06Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 40.4,
+      "iconUrl": null,
+      "categories": [
+        "gallery",
+        "location-tracker",
+        "messaging",
+        "security",
+        "voice-video-chat",
+        "trending",
         "new-releases"
       ]
     },
@@ -2063,6 +2558,612 @@
         "video-players",
         "online-media-player",
         "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1483546336,
+      "name": "Android-Workspace",
+      "fullName": "theandroidlord/Android-Workspace",
+      "owner": {
+        "login": "theandroidlord",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/77920649?v=4"
+      },
+      "description": "Android Workspace brings Antigravity to your Android device. Run the Antigravity engine natively on your phone with a touch-friendly Material 3 interface—complete with AI agent chat, voice mode, code & diff viewing, and an integrated Alpine Linux terminal.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/theandroidlord/Android-Workspace",
+      "stargazersCount": 52,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/theandroidlord/Android-Workspace/releases{/id}",
+      "updatedAt": "2026-12-15T22:25:42Z",
+      "createdAt": "2026-12-04T13:34:15Z",
+      "pushedAt": "2026-12-06T18:49:15Z",
+      "downloadCount": 782,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.73",
+          "publishedAt": "2026-12-06T18:49:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.73",
+        "fileName": "Android-WorkSpace-v1.2.73.apk",
+        "apkUrl": "https://github.com/theandroidlord/Android-Workspace/releases/download/v1.2.73/Android-WorkSpace-v1.2.73.apk",
+        "size": 24899681,
+        "publishedAt": "2026-12-06T18:49:16Z"
+      },
+      "latestReleaseDate": "2026-12-06T18:49:16Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 105.0,
+      "iconUrl": "https://raw.githubusercontent.com/theandroidlord/Android-Workspace/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "ai-chat",
+        "development",
+        "messaging",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1415531804,
+      "name": "MaiCord",
+      "fullName": "maj113/MaiCord",
+      "owner": {
+        "login": "maj113",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/36992813?v=4"
+      },
+      "description": "Lightweight native Discord client for Windows, Linux and Android (experimental). Written from scratch in C++ and drawn on the GPU with Direct3D 11 and OpenGL ES: no Electron, one ~6 MB program. Voice and video with end-to-end encryption, Go Live, themes, GPU effects and plugins. Unofficial.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/maj113/MaiCord",
+      "stargazersCount": 50,
+      "forksCount": 5,
+      "language": "C++",
+      "topics": [
+        "android",
+        "chat",
+        "cpp",
+        "cpp23",
+        "cross-platform",
+        "desktop-app",
+        "directx",
+        "discord",
+        "discord-client",
+        "end-to-end-encryption",
+        "lightweight",
+        "linux",
+        "native",
+        "opengl",
+        "plugin",
+        "theme",
+        "voip",
+        "wayland",
+        "win32",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/maj113/MaiCord/releases{/id}",
+      "updatedAt": "2026-12-16T21:39:52Z",
+      "createdAt": "2026-10-12T11:53:28Z",
+      "pushedAt": "2026-12-17T13:51:36Z",
+      "downloadCount": 4685,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.1",
+          "publishedAt": "2026-12-16T13:30:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.1",
+        "fileName": "MaiCord-0.9.1-android-arm64.apk",
+        "apkUrl": "https://github.com/maj113/MaiCord/releases/download/v0.9.1/MaiCord-0.9.1-android-arm64.apk",
+        "size": 5530610,
+        "publishedAt": "2026-12-16T13:30:51Z"
+      },
+      "latestReleaseDate": "2026-12-16T13:30:51Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 60.15,
+      "iconUrl": null,
+      "categories": [
+        "file-encryption",
+        "messaging",
+        "video-players",
+        "theming",
+        "voice-video-chat",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1461831169,
+      "name": "XiaoAiSwitch",
+      "fullName": "SeimoDev/XiaoAiSwitch",
+      "owner": {
+        "login": "SeimoDev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/43766162?v=4"
+      },
+      "description": "LSPosed module for switching XiaoAi chat, voice, image, and device-control AI providers",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/SeimoDev/XiaoAiSwitch",
+      "stargazersCount": 40,
+      "forksCount": 4,
+      "language": "Java",
+      "topics": [
+        "android",
+        "kotlin",
+        "lsposed",
+        "xiaoai",
+        "xposed"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SeimoDev/XiaoAiSwitch/releases{/id}",
+      "updatedAt": "2026-12-02T14:08:31Z",
+      "createdAt": "2026-11-17T18:44:36Z",
+      "pushedAt": "2026-12-03T01:00:20Z",
+      "downloadCount": 306,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.10.16",
+          "publishedAt": "2026-11-24T14:29:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.10.16",
+        "fileName": "XiaoAiSwitch-v0.10.16.apk",
+        "apkUrl": "https://github.com/SeimoDev/XiaoAiSwitch/releases/download/v0.10.16/XiaoAiSwitch-v0.10.16.apk",
+        "size": 9820978,
+        "publishedAt": "2026-11-24T14:29:34Z"
+      },
+      "latestReleaseDate": "2026-11-24T14:29:34Z",
+      "releaseRecency": 23,
+      "releaseRecencyText": "Released 23 days ago",
+      "trendingScore": 63.69,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "app-manager",
+        "messaging",
+        "system",
+        "trending"
+      ]
+    },
+    {
+      "id": 1226978847,
+      "name": "Mochu-Local-AI-Assistant",
+      "fullName": "nikunjsingh93/Mochu-Local-AI-Assistant",
+      "owner": {
+        "login": "nikunjsingh93",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/31995471?v=4"
+      },
+      "description": "Mochu AI is an private AI assistant that runs entirely on your Android phone. Chat, ask about documents and photos, create images, search the web, schedule tasks, talk with your voice, and build web, React and Python apps, all with on-device models.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nikunjsingh93/Mochu-Local-AI-Assistant",
+      "stargazersCount": 38,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/nikunjsingh93/Mochu-Local-AI-Assistant/releases{/id}",
+      "updatedAt": "2026-12-13T16:56:19Z",
+      "createdAt": "2026-05-02T03:46:31Z",
+      "pushedAt": "2026-12-03T17:07:25Z",
+      "downloadCount": 1017,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.5.0",
+          "publishedAt": "2026-12-03T17:04:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.5.0",
+        "fileName": "Mochu.AI.v2.5.0.apk",
+        "apkUrl": "https://github.com/nikunjsingh93/Mochu-Local-AI-Assistant/releases/download/v2.5.0/Mochu.AI.v2.5.0.apk",
+        "size": 215645592,
+        "publishedAt": "2026-12-03T17:04:13Z"
+      },
+      "latestReleaseDate": "2026-12-03T17:04:13Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 28.32,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "calendar-agenda",
+        "gallery",
+        "messaging",
+        "task",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 248900671,
+      "name": "messenger-app-android-kotlin",
+      "fullName": "mesibo/messenger-app-android-kotlin",
+      "owner": {
+        "login": "mesibo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/19592314?v=4"
+      },
+      "description": "Open Source Messenger App For iOS - Real-time Messaging, Voice and Video Calls",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/mesibo/messenger-app-android-kotlin",
+      "stargazersCount": 37,
+      "forksCount": 18,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/mesibo/messenger-app-android-kotlin/releases{/id}",
+      "updatedAt": "2026-11-20T11:21:08Z",
+      "createdAt": "2020-03-21T03:37:27Z",
+      "pushedAt": "2026-11-23T11:22:07Z",
+      "downloadCount": 7,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.18.0",
+          "publishedAt": "2026-11-23T11:22:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.18.0",
+        "fileName": "mesibo-messenger.apk",
+        "apkUrl": "https://github.com/mesibo/messenger-app-android-kotlin/releases/download/v2.18.0/mesibo-messenger.apk",
+        "size": 54169288,
+        "publishedAt": "2026-11-23T11:22:07Z"
+      },
+      "latestReleaseDate": "2026-11-23T11:22:07Z",
+      "releaseRecency": 24,
+      "releaseRecencyText": "Released 24 days ago",
+      "trendingScore": 20.23,
+      "iconUrl": "https://raw.githubusercontent.com/mesibo/messenger-app-android-kotlin/master/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "categories": [
+        "messaging",
+        "video-players",
+        "time",
+        "voice-video-chat",
+        "trending"
+      ]
+    },
+    {
+      "id": 1164221746,
+      "name": "HOLLOW",
+      "fullName": "VitalikPro13/HOLLOW",
+      "owner": {
+        "login": "VitalikPro13",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/80096555?v=4"
+      },
+      "description": "End-to-end encrypted chat, voice and video with no central servers. Native apps for Windows, macOS, Linux, Android and iOS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/VitalikPro13/HOLLOW",
+      "stargazersCount": 36,
+      "forksCount": 4,
+      "language": "Rust",
+      "topics": [
+        "discord-alternative",
+        "e2ee",
+        "encryption",
+        "flutter",
+        "messenger",
+        "mls",
+        "peer-to-peer",
+        "privacy",
+        "rust",
+        "self-hosted",
+        "voice-chat",
+        "webrtc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/VitalikPro13/HOLLOW/releases{/id}",
+      "updatedAt": "2026-12-15T14:08:36Z",
+      "createdAt": "2026-02-22T20:17:26Z",
+      "pushedAt": "2026-12-13T21:43:26Z",
+      "downloadCount": 646,
+      "openIssuesCount": 24,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.15.1-beta",
+          "publishedAt": "2026-12-13T21:40:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.15.1-beta",
+        "fileName": "hollow-0.15.1-android.apk",
+        "apkUrl": "https://github.com/VitalikPro13/HOLLOW/releases/download/v0.15.1-beta/hollow-0.15.1-android.apk",
+        "size": 334784160,
+        "publishedAt": "2026-12-13T21:40:57Z"
+      },
+      "latestReleaseDate": "2026-12-13T21:40:57Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 7.42,
+      "iconUrl": null,
+      "categories": [
+        "file-encryption",
+        "messaging",
+        "video-players",
+        "security",
+        "voice-video-chat",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1453436624,
+      "name": "alfatherapp",
+      "fullName": "JusticeFist/alfatherapp",
+      "owner": {
+        "login": "JusticeFist",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/108566800?v=4"
+      },
+      "description": "Native Android + Wear OS client for Hermes Agent: chat, voice, tasks, bots, Pulse and an assistant on the power button.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/JusticeFist/alfatherapp",
+      "stargazersCount": 28,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "ai-assistant",
+        "android",
+        "hermes-agent",
+        "jetpack-compose",
+        "kotlin",
+        "llm",
+        "material3",
+        "wear-os"
+      ],
+      "releasesUrl": "https://api.github.com/repos/JusticeFist/alfatherapp/releases{/id}",
+      "updatedAt": "2026-12-15T08:56:23Z",
+      "createdAt": "2026-11-11T02:36:27Z",
+      "pushedAt": "2026-12-13T20:47:16Z",
+      "downloadCount": 304,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.1",
+          "publishedAt": "2026-12-13T20:47:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.1",
+        "fileName": "AllFather.apk",
+        "apkUrl": "https://github.com/JusticeFist/alfatherapp/releases/download/v1.3.1/AllFather.apk",
+        "size": 10251794,
+        "publishedAt": "2026-12-13T20:47:17Z"
+      },
+      "latestReleaseDate": "2026-12-13T20:47:17Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 81.56,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "messaging",
+        "task",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1434185923,
+      "name": "pomelu",
+      "fullName": "ateymoori/pomelu",
+      "owner": {
+        "login": "ateymoori",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/34753150?v=4"
+      },
+      "description": "Pomelu: open-source Android & iOS app for Hermes Agent (Nous Research). Chat with your self-hosted AI agent on phone, foldable and tablet: voice, files, approvals, Bot Screen.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ateymoori/pomelu",
+      "stargazersCount": 28,
+      "forksCount": 7,
+      "language": "Dart",
+      "topics": [
+        "ai-agent",
+        "ai-assistant",
+        "ai-chat",
+        "android",
+        "chat-client",
+        "dart",
+        "flutter",
+        "foldable",
+        "hermes",
+        "hermes-agent",
+        "ios",
+        "ipad",
+        "liquid-glass",
+        "llm",
+        "mobile-app",
+        "nous-research",
+        "novnc",
+        "open-source",
+        "riverpod",
+        "self-hosted"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ateymoori/pomelu/releases{/id}",
+      "updatedAt": "2026-12-16T09:51:56Z",
+      "createdAt": "2026-10-26T09:48:03Z",
+      "pushedAt": "2026-12-13T00:20:40Z",
+      "downloadCount": 508,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.5",
+          "publishedAt": "2026-11-21T13:57:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.5",
+        "fileName": "pomelu-1.0.5-universal.apk",
+        "apkUrl": "https://github.com/ateymoori/pomelu/releases/download/v1.0.5/pomelu-1.0.5-universal.apk",
+        "size": 90748290,
+        "publishedAt": "2026-11-21T13:57:02Z"
+      },
+      "latestReleaseDate": "2026-11-21T13:57:02Z",
+      "releaseRecency": 26,
+      "releaseRecencyText": "Released 26 days ago",
+      "trendingScore": 40.77,
+      "iconUrl": "https://raw.githubusercontent.com/ateymoori/pomelu/main/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "categories": [
+        "ai-chat",
+        "messaging",
+        "trending"
+      ]
+    },
+    {
+      "id": 939550065,
+      "name": "nuxt4-fullstack-portfolio",
+      "fullName": "Bader-Idris/nuxt4-fullstack-portfolio",
+      "owner": {
+        "login": "Bader-Idris",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/93044377?v=4"
+      },
+      "description": "Nuxt 4 SSR portfolio: WebRTC video/audio calls, Socket.io chat, Redis pub/sub, MongoDB CMS blog, PostgreSQL + Prisma posts, JWT/OAuth AAA, i18n, OG images & SEO. Self-hosted mail (Postfix/Dovecot), DB backups, Nginx, Certbot SSL, Fail2Ban. Deploys to web, Capacitor (iOS/Android) & Electron. 🐳",
+      "defaultBranch": "bader",
+      "htmlUrl": "https://github.com/Bader-Idris/nuxt4-fullstack-portfolio",
+      "stargazersCount": 28,
+      "forksCount": 8,
+      "language": "JavaScript",
+      "topics": [
+        "bunjs",
+        "certbot",
+        "chatting-app",
+        "ddos-protection",
+        "docker",
+        "docker-compose",
+        "fail2ban",
+        "full-stack",
+        "mongodb",
+        "mongoose",
+        "nitro",
+        "notion-api",
+        "nuxt4",
+        "pnpm",
+        "psql",
+        "web-application",
+        "webrtc",
+        "webrtc-call",
+        "webrtc-video"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Bader-Idris/nuxt4-fullstack-portfolio/releases{/id}",
+      "updatedAt": "2026-11-06T11:11:59Z",
+      "createdAt": "2025-02-26T18:08:30Z",
+      "pushedAt": "2026-12-08T09:50:05Z",
+      "downloadCount": 155,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.5.0",
+          "publishedAt": "2026-06-12T15:20:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.5.0",
+        "fileName": "Android-3.5.0.apk",
+        "apkUrl": "https://github.com/Bader-Idris/nuxt4-fullstack-portfolio/releases/download/v3.5.0/Android-3.5.0.apk",
+        "size": 23344261,
+        "publishedAt": "2026-06-12T15:20:45Z"
+      },
+      "latestReleaseDate": "2026-06-12T15:20:45Z",
+      "releaseRecency": 188,
+      "releaseRecencyText": "Released 188 days ago",
+      "trendingScore": 5.51,
+      "iconUrl": null,
+      "categories": [
+        "email",
+        "messaging",
+        "money",
+        "music-audio",
+        "video-players",
+        "voice-video-chat",
+        "writing",
+        "trending"
+      ]
+    },
+    {
+      "id": 1421292722,
+      "name": "ratcast",
+      "fullName": "librats/ratcast",
+      "owner": {
+        "login": "librats",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/239683327?v=4"
+      },
+      "description": "Peer-to-peer voice calls, camera and low-latency screen sharing with sound for watching movies and games together, end-to-end encrypted, with no accounts and no central server. Built on librats, with libratcast, an open media transport library (an alternative to SRT and librist) for Windows and Linux and Mac OS X and Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/librats/ratcast",
+      "stargazersCount": 23,
+      "forksCount": 2,
+      "language": "C++",
+      "topics": [
+        "audio",
+        "av1",
+        "camera",
+        "conference",
+        "cpp",
+        "discord",
+        "gaming",
+        "librist",
+        "opus",
+        "srt",
+        "steam",
+        "streaming",
+        "video"
+      ],
+      "releasesUrl": "https://api.github.com/repos/librats/ratcast/releases{/id}",
+      "updatedAt": "2026-12-17T07:25:41Z",
+      "createdAt": "2026-10-15T20:30:39Z",
+      "pushedAt": "2026-12-10T15:32:49Z",
+      "downloadCount": 1401,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.35",
+          "publishedAt": "2026-12-10T15:32:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.35",
+        "fileName": "ratcast-1.0.35-android-arm64.apk",
+        "apkUrl": "https://github.com/librats/ratcast/releases/download/v1.0.35/ratcast-1.0.35-android-arm64.apk",
+        "size": 97589802,
+        "publishedAt": "2026-12-10T15:32:50Z"
+      },
+      "latestReleaseDate": "2026-12-10T15:32:50Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 22.42,
+      "iconUrl": "https://raw.githubusercontent.com/librats/ratcast/main/docs/logo.png",
+      "categories": [
+        "games",
+        "messaging",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "voice-video-chat",
+        "trending",
         "new-releases"
       ]
     },

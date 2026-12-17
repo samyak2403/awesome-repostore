@@ -4,8 +4,8 @@
   "name": "Social Network",
   "stringKey": "cat_name_social_network",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 3,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 6,
   "repositories": [
     {
       "id": 23427654,
@@ -65,6 +65,117 @@
       ]
     },
     {
+      "id": 443636619,
+      "name": "jerboa",
+      "fullName": "LemmyNet/jerboa",
+      "owner": {
+        "login": "LemmyNet",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/63424117?v=4"
+      },
+      "description": "A native Android app for Lemmy",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/LemmyNet/jerboa",
+      "stargazersCount": 1346,
+      "forksCount": 175,
+      "language": "Kotlin",
+      "topics": [
+        "activitypub",
+        "android",
+        "android-application",
+        "lemmy",
+        "link-aggregator",
+        "mobile-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/LemmyNet/jerboa/releases{/id}",
+      "updatedAt": "2026-12-16T07:47:11Z",
+      "createdAt": "2022-01-01T22:35:56Z",
+      "pushedAt": "2026-12-07T22:38:26Z",
+      "downloadCount": 50931,
+      "openIssuesCount": 172,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.0.88",
+          "publishedAt": "2026-07-21T13:03:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.0.88",
+        "fileName": "jerboa-fdroid-0.0.88.apk",
+        "apkUrl": "https://github.com/LemmyNet/jerboa/releases/download/0.0.88/jerboa-fdroid-0.0.88.apk",
+        "size": 6149642,
+        "publishedAt": "2026-07-21T13:03:06Z"
+      },
+      "latestReleaseDate": "2026-07-21T13:03:06Z",
+      "releaseRecency": 149,
+      "releaseRecencyText": "Released 149 days ago",
+      "trendingScore": 54.87,
+      "iconUrl": "https://raw.githubusercontent.com/LemmyNet/jerboa/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "forum",
+        "social-network",
+        "trending"
+      ]
+    },
+    {
+      "id": 652266983,
+      "name": "thunder",
+      "fullName": "thunder-app/thunder",
+      "owner": {
+        "login": "thunder-app",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/139196696?v=4"
+      },
+      "description": "An open-source cross-platform Lemmy & PieFed client for iOS and Android",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/thunder-app/thunder",
+      "stargazersCount": 1032,
+      "forksCount": 78,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "dart",
+        "fediverse",
+        "fediverse-client",
+        "flutter",
+        "ios",
+        "lemmy",
+        "piefed",
+        "threadiverse"
+      ],
+      "releasesUrl": "https://api.github.com/repos/thunder-app/thunder/releases{/id}",
+      "updatedAt": "2026-12-10T19:26:29Z",
+      "createdAt": "2023-06-11T16:03:16Z",
+      "pushedAt": "2026-12-14T12:14:23Z",
+      "downloadCount": 64127,
+      "openIssuesCount": 274,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.8.6",
+          "publishedAt": "2026-01-07T04:11:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.8.6",
+        "fileName": "thunder-v0.8.6-arm64-v8a.apk",
+        "apkUrl": "https://github.com/thunder-app/thunder/releases/download/0.8.6/thunder-v0.8.6-arm64-v8a.apk",
+        "size": 37103446,
+        "publishedAt": "2026-01-07T04:11:20Z"
+      },
+      "latestReleaseDate": "2026-01-07T04:11:20Z",
+      "releaseRecency": 344,
+      "releaseRecencyText": "Released 344 days ago",
+      "trendingScore": 61.06,
+      "iconUrl": "https://raw.githubusercontent.com/thunder-app/thunder/develop/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "forum",
+        "social-network",
+        "trending"
+      ]
+    },
+    {
       "id": 671206453,
       "name": "Amber",
       "fullName": "greenart7c3/Amber",
@@ -109,6 +220,56 @@
       "iconUrl": "https://raw.githubusercontent.com/greenart7c3/Amber/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "social-network",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 664480223,
+      "name": "MastodonRedirect",
+      "fullName": "zacharee/MastodonRedirect",
+      "owner": {
+        "login": "zacharee",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9020352?v=4"
+      },
+      "description": "Deep linking proxy for Mastodon and Lemmy on Android, allowing you to launch your selected client automatically.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/zacharee/MastodonRedirect",
+      "stargazersCount": 204,
+      "forksCount": 8,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/zacharee/MastodonRedirect/releases{/id}",
+      "updatedAt": "2026-12-01T02:06:19Z",
+      "createdAt": "2023-07-10T04:33:23Z",
+      "pushedAt": "2026-12-14T18:37:22Z",
+      "downloadCount": 33417,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.16.6",
+          "publishedAt": "2026-12-14T18:37:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.16.6",
+        "fileName": "LemmyRedirect_1.16.6-release-signed.apk",
+        "apkUrl": "https://github.com/zacharee/MastodonRedirect/releases/download/1.16.6/LemmyRedirect_1.16.6-release-signed.apk",
+        "size": 19852934,
+        "publishedAt": "2026-12-14T18:37:23Z"
+      },
+      "latestReleaseDate": "2026-12-14T18:37:23Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 27.44,
+      "iconUrl": null,
+      "categories": [
+        "forum",
+        "messaging",
+        "social-network",
+        "vpn",
+        "trending",
         "new-releases"
       ]
     },

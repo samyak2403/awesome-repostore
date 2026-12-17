@@ -4,8 +4,8 @@
   "name": "Gallery",
   "stringKey": "cat_name_gallery",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 20,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 22,
   "repositories": [
     {
       "id": 455229168,
@@ -1205,6 +1205,129 @@
         "streaming-app",
         "wallpaper",
         "trending"
+      ]
+    },
+    {
+      "id": 27579860,
+      "name": "EVO-PTT",
+      "fullName": "Theofilos-Chamalis/EVO-PTT",
+      "owner": {
+        "login": "Theofilos-Chamalis",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5832054?v=4"
+      },
+      "description": "Push-to-talk (PTT) walkie-talkie app for business teams: Android app + web dispatch console with live GPS map, SOS alerts, chat, photos and voice recordings. Works on phones and rugged PoC radios, with a private server per company. Free public demo · hosted from €165/mo · full source from €2,800.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Theofilos-Chamalis/EVO-PTT",
+      "stargazersCount": 116,
+      "forksCount": 43,
+      "language": "Java",
+      "topics": [
+        "android",
+        "dispatch",
+        "docker",
+        "emergency-services",
+        "enterprise",
+        "evoptt",
+        "field-ops",
+        "gps-tracking",
+        "hardware-ptt",
+        "logistics",
+        "ptt",
+        "push-to-talk",
+        "real-time-communication",
+        "security",
+        "self-hosted",
+        "sos",
+        "two-way-radio",
+        "voip",
+        "walkie-talkie",
+        "white-label"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Theofilos-Chamalis/EVO-PTT/releases{/id}",
+      "updatedAt": "2026-11-20T15:55:48Z",
+      "createdAt": "2014-12-05T07:26:02Z",
+      "pushedAt": "2026-12-16T07:33:06Z",
+      "downloadCount": 269,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v10.6.1",
+          "publishedAt": "2026-12-16T07:33:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v10.6.1",
+        "fileName": "evo-ptt-v10.6.1-universal.apk",
+        "apkUrl": "https://github.com/Theofilos-Chamalis/EVO-PTT/releases/download/v10.6.1/evo-ptt-v10.6.1-universal.apk",
+        "size": 18728520,
+        "publishedAt": "2026-12-16T07:33:06Z"
+      },
+      "latestReleaseDate": "2026-12-16T07:33:06Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 40.4,
+      "iconUrl": null,
+      "categories": [
+        "gallery",
+        "location-tracker",
+        "messaging",
+        "security",
+        "voice-video-chat",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1226978847,
+      "name": "Mochu-Local-AI-Assistant",
+      "fullName": "nikunjsingh93/Mochu-Local-AI-Assistant",
+      "owner": {
+        "login": "nikunjsingh93",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/31995471?v=4"
+      },
+      "description": "Mochu AI is an private AI assistant that runs entirely on your Android phone. Chat, ask about documents and photos, create images, search the web, schedule tasks, talk with your voice, and build web, React and Python apps, all with on-device models.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nikunjsingh93/Mochu-Local-AI-Assistant",
+      "stargazersCount": 38,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/nikunjsingh93/Mochu-Local-AI-Assistant/releases{/id}",
+      "updatedAt": "2026-12-13T16:56:19Z",
+      "createdAt": "2026-05-02T03:46:31Z",
+      "pushedAt": "2026-12-03T17:07:25Z",
+      "downloadCount": 1017,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.5.0",
+          "publishedAt": "2026-12-03T17:04:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.5.0",
+        "fileName": "Mochu.AI.v2.5.0.apk",
+        "apkUrl": "https://github.com/nikunjsingh93/Mochu-Local-AI-Assistant/releases/download/v2.5.0/Mochu.AI.v2.5.0.apk",
+        "size": 215645592,
+        "publishedAt": "2026-12-03T17:04:13Z"
+      },
+      "latestReleaseDate": "2026-12-03T17:04:13Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 28.32,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "calendar-agenda",
+        "gallery",
+        "messaging",
+        "task",
+        "trending",
+        "new-releases"
       ]
     }
   ]

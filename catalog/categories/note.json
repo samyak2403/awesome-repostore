@@ -4,8 +4,8 @@
   "name": "Note",
   "stringKey": "cat_name_note",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 21,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 25,
   "repositories": [
     {
       "id": 377496562,
@@ -579,6 +579,80 @@
       ]
     },
     {
+      "id": 1177548822,
+      "name": "playtranslate",
+      "fullName": "dominostars/playtranslate",
+      "owner": {
+        "login": "dominostars",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/266605599?v=4"
+      },
+      "description": "Real-time translation and language learning Android app for games, visual novels, manga, and any other screen text. 屏幕翻译 游戏翻译",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dominostars/playtranslate",
+      "stargazersCount": 1538,
+      "forksCount": 90,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "anki",
+        "ankidroid",
+        "ayn",
+        "emulation",
+        "game",
+        "game-translation",
+        "games",
+        "japanese",
+        "manga",
+        "offline-translation",
+        "paddleocr",
+        "screen-translation",
+        "thor",
+        "translate",
+        "translation",
+        "translator",
+        "visual-novel",
+        "yomitan"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dominostars/playtranslate/releases{/id}",
+      "updatedAt": "2026-12-17T09:48:06Z",
+      "createdAt": "2026-03-10T06:06:37Z",
+      "pushedAt": "2026-12-16T02:52:38Z",
+      "downloadCount": 128732,
+      "openIssuesCount": 11,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.1.1",
+          "publishedAt": "2026-12-16T16:06:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.1.1",
+        "fileName": "PlayTranslate-4.1.1.apk",
+        "apkUrl": "https://github.com/dominostars/playtranslate/releases/download/v4.1.1/PlayTranslate-4.1.1.apk",
+        "size": 133924518,
+        "publishedAt": "2026-12-16T16:06:20Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:06:20Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 149.08,
+      "iconUrl": null,
+      "categories": [
+        "ebook-reader",
+        "games",
+        "note",
+        "reading",
+        "science-education",
+        "time",
+        "translation-dictionary",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1427280436,
       "name": "Skykeep",
       "fullName": "YashwanthKamireddi/Skykeep",
@@ -696,6 +770,72 @@
       ]
     },
     {
+      "id": 875443471,
+      "name": "NotelyVoice",
+      "fullName": "Notely-Voice/NotelyVoice",
+      "owner": {
+        "login": "Notely-Voice",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/243113665?v=4"
+      },
+      "description": "Live Translator and private AI note taker for iPhone and Android. Speak once. Everyone understands.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Notely-Voice/NotelyVoice",
+      "stargazersCount": 845,
+      "forksCount": 84,
+      "language": "C++",
+      "topics": [
+        "accessibility",
+        "ai-note-taker",
+        "android",
+        "interpreter",
+        "ios",
+        "live-translation",
+        "multilingual",
+        "notes-app",
+        "open-source",
+        "real-time-translation",
+        "speech-recognition",
+        "speech-to-text",
+        "transcription",
+        "translator",
+        "voice-notes",
+        "voice-translator"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Notely-Voice/NotelyVoice/releases{/id}",
+      "updatedAt": "2026-12-17T16:19:12Z",
+      "createdAt": "2024-10-20T01:52:39Z",
+      "pushedAt": "2026-12-11T17:30:10Z",
+      "downloadCount": 8468,
+      "openIssuesCount": 43,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.4",
+          "publishedAt": "2026-06-29T09:21:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.4",
+        "fileName": "androidApp-release-v1.3.4.apk",
+        "apkUrl": "https://github.com/Notely-Voice/NotelyVoice/releases/download/v1.3.4/androidApp-release-v1.3.4.apk",
+        "size": 21287067,
+        "publishedAt": "2026-06-29T09:21:39Z"
+      },
+      "latestReleaseDate": "2026-06-29T09:21:39Z",
+      "releaseRecency": 171,
+      "releaseRecencyText": "Released 171 days ago",
+      "trendingScore": 51.45,
+      "iconUrl": "https://raw.githubusercontent.com/Notely-Voice/NotelyVoice/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "ai-chat",
+        "note",
+        "system",
+        "translation-dictionary",
+        "trending"
+      ]
+    },
+    {
       "id": 588005013,
       "name": "timeto.me",
       "fullName": "Medvedev91/timeto.me",
@@ -795,6 +935,76 @@
         "note",
         "productivity",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1223703779,
+      "name": "Hoshi-Reader-Android",
+      "fullName": "HuangAntimony/Hoshi-Reader-Android",
+      "owner": {
+        "login": "HuangAntimony",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/52700998?v=4"
+      },
+      "description": "Hoshi Reader Android: Japanese EPUB reader with Yomitan lookup, Anki mining, audiobook read-along, text-to-speech(TTS), and e-ink support.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/HuangAntimony/Hoshi-Reader-Android",
+      "stargazersCount": 550,
+      "forksCount": 51,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anki",
+        "audiobook",
+        "chinese",
+        "dictionary",
+        "ebook-reader",
+        "eink",
+        "english",
+        "epub",
+        "epub-reader",
+        "japanese",
+        "japanese-learning",
+        "korean",
+        "lightnovel",
+        "novel",
+        "reader",
+        "tts",
+        "yomitan"
+      ],
+      "releasesUrl": "https://api.github.com/repos/HuangAntimony/Hoshi-Reader-Android/releases{/id}",
+      "updatedAt": "2026-12-17T13:57:59Z",
+      "createdAt": "2026-04-28T15:16:33Z",
+      "pushedAt": "2026-12-15T02:14:09Z",
+      "downloadCount": 24737,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.0",
+          "publishedAt": "2026-11-10T13:36:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.0",
+        "fileName": "Hoshi-Reader-v1.5.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/HuangAntimony/Hoshi-Reader-Android/releases/download/v1.5.0/Hoshi-Reader-v1.5.0-arm64-v8a.apk",
+        "size": 12106616,
+        "publishedAt": "2026-11-10T13:36:16Z"
+      },
+      "latestReleaseDate": "2026-11-10T13:36:16Z",
+      "releaseRecency": 37,
+      "releaseRecencyText": "Released 37 days ago",
+      "trendingScore": 87.21,
+      "iconUrl": null,
+      "categories": [
+        "ebook-reader",
+        "music-audio",
+        "note",
+        "reading",
+        "science-education",
+        "translation-dictionary",
+        "trending"
       ]
     },
     {
@@ -929,6 +1139,78 @@
         "note",
         "task",
         "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1193710708,
+      "name": "chimahon",
+      "fullName": "Chimahon/chimahon",
+      "owner": {
+        "login": "Chimahon",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/327161821?v=4"
+      },
+      "description": "Mihon immersion fork with native dictionary lookup (Yomitan), Mokuro manga and anime support, Novel EPUB reader, and instant Anki card mining.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Chimahon/chimahon",
+      "stargazersCount": 284,
+      "forksCount": 45,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anime",
+        "anki",
+        "chinese",
+        "japanese",
+        "korean",
+        "kotlin",
+        "language-learning",
+        "local-ocr",
+        "manga",
+        "mihon",
+        "mokuro",
+        "novel",
+        "ocr",
+        "sentence-mining",
+        "yomitan"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Chimahon/chimahon/releases{/id}",
+      "updatedAt": "2026-12-17T07:47:16Z",
+      "createdAt": "2026-03-27T13:58:01Z",
+      "pushedAt": "2026-12-15T23:33:03Z",
+      "downloadCount": 61371,
+      "openIssuesCount": 20,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.5.8",
+          "publishedAt": "2026-12-13T07:33:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.5.8",
+        "fileName": "chimahon-arm64-v8a-v2.5.8.apk",
+        "apkUrl": "https://github.com/Chimahon/chimahon/releases/download/v2.5.8/chimahon-arm64-v8a-v2.5.8.apk",
+        "size": 98862217,
+        "publishedAt": "2026-12-13T07:33:17Z"
+      },
+      "latestReleaseDate": "2026-12-13T07:33:17Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 64.43,
+      "iconUrl": null,
+      "categories": [
+        "ebook-reader",
+        "video-players",
+        "note",
+        "online-media-player",
+        "reading",
+        "science-education",
+        "streaming-app",
+        "tools",
+        "translation-dictionary",
         "trending",
         "new-releases"
       ]

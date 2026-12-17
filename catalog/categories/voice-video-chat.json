@@ -4,75 +4,224 @@
   "name": "Voice & Video Chat",
   "stringKey": "cat_name_voice_video_chat",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 4,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 17,
   "repositories": [
     {
-      "id": 408290342,
-      "name": "selkies",
-      "fullName": "selkies-project/selkies",
+      "id": 1406074259,
+      "name": "openwebpbx",
+      "fullName": "embire2/openwebpbx",
       "owner": {
-        "login": "selkies-project",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/68121597?v=4"
+        "login": "embire2",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200608632?v=4"
       },
-      "description": "Low-Latency Accelerated Web Remote Desktop Streaming Platform for Self-Hosting, Containers, Kubernetes, or Cloud/HPC",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/selkies-project/selkies",
-      "stargazersCount": 2792,
-      "forksCount": 266,
-      "language": "Rust",
+      "description": "A free, open-source, multi-tenant business phone system with FreeSWITCH calling, desktop-style administration, a native Android app and 3CX migration tools.",
+      "defaultBranch": "customization",
+      "htmlUrl": "https://github.com/embire2/openwebpbx",
+      "stargazersCount": 823,
+      "forksCount": 6,
+      "language": "PHP",
       "topics": [
-        "cloud-gaming",
-        "docker",
-        "game-streaming",
-        "gpu",
-        "hacktoberfest",
-        "html5",
-        "jupyter",
-        "kubernetes",
-        "linux-gaming",
-        "nvidia",
-        "opengl",
-        "rdp",
-        "remote-access",
-        "remote-control",
-        "remote-desktop",
-        "vnc",
-        "vulkan",
-        "webrtc",
-        "x11"
+        "3cx-alternative",
+        "android",
+        "call-center",
+        "debian",
+        "freeswitch",
+        "multi-tenant",
+        "open-source",
+        "pbx",
+        "self-hosted",
+        "sip",
+        "telephony",
+        "unified-communications",
+        "video-conferencing",
+        "voip"
       ],
-      "releasesUrl": "https://api.github.com/repos/selkies-project/selkies/releases{/id}",
-      "updatedAt": "2026-12-17T12:32:38Z",
-      "createdAt": "2021-09-20T02:40:04Z",
-      "pushedAt": "2026-12-17T12:29:04Z",
-      "downloadCount": 59731,
-      "openIssuesCount": 33,
+      "releasesUrl": "https://api.github.com/repos/embire2/openwebpbx/releases{/id}",
+      "updatedAt": "2026-12-16T08:32:32Z",
+      "createdAt": "2026-10-05T16:31:42Z",
+      "pushedAt": "2026-12-15T15:43:23Z",
+      "downloadCount": 19500,
+      "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "2.3.0",
-          "publishedAt": "2026-12-04T05:31:55Z"
+          "tag": "android-v1.0.19",
+          "publishedAt": "2026-10-25T16:42:25Z"
         }
       },
       "androidApk": {
-        "tag": "2.3.0",
-        "fileName": "selkies-2.3.0-aarch64.apk",
-        "apkUrl": "https://github.com/selkies-project/selkies/releases/download/2.3.0/selkies-2.3.0-aarch64.apk",
-        "size": 44947295,
-        "publishedAt": "2026-12-04T05:31:55Z"
+        "tag": "android-v1.0.19",
+        "fileName": "openwebpbx-1.0.19-android.apk",
+        "apkUrl": "https://github.com/embire2/openwebpbx/releases/download/android-v1.0.19/openwebpbx-1.0.19-android.apk",
+        "size": 59482525,
+        "publishedAt": "2026-10-25T16:42:25Z"
       },
-      "latestReleaseDate": "2026-12-04T05:31:55Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago",
+      "latestReleaseDate": "2026-10-25T16:42:25Z",
+      "releaseRecency": 53,
+      "releaseRecencyText": "Released 53 days ago",
+      "trendingScore": 245.48,
       "iconUrl": null,
       "categories": [
-        "online-media-player",
-        "remote-controller",
-        "streaming-app",
+        "system",
+        "tools",
         "voice-video-chat",
+        "trending"
+      ]
+    },
+    {
+      "id": 103100469,
+      "name": "talk-android",
+      "fullName": "nextcloud/talk-android",
+      "owner": {
+        "login": "nextcloud",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/19211038?v=4"
+      },
+      "description": "📱😀 Video & audio calls through Nextcloud on Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/nextcloud/talk-android",
+      "stargazersCount": 758,
+      "forksCount": 348,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "audio",
+        "communication",
+        "hacktoberfest",
+        "nextcloud",
+        "nextcloud-talk",
+        "open-source",
+        "video"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nextcloud/talk-android/releases{/id}",
+      "updatedAt": "2026-12-13T09:16:47Z",
+      "createdAt": "2017-09-11T06:53:14Z",
+      "pushedAt": "2026-12-17T16:40:44Z",
+      "downloadCount": 116482,
+      "openIssuesCount": 378,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "25.2.1",
+          "publishedAt": "2026-12-16T14:34:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "25.2.1",
+        "fileName": "nextcloud-talk-generic-250020190.apk",
+        "apkUrl": "https://github.com/nextcloud/talk-android/releases/download/25.2.1/nextcloud-talk-generic-250020190.apk",
+        "size": 137299045,
+        "publishedAt": "2026-12-16T14:34:50Z"
+      },
+      "latestReleaseDate": "2026-12-16T14:34:50Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 44.48,
+      "iconUrl": "https://raw.githubusercontent.com/nextcloud/talk-android/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "cloud-storage",
+        "music-audio",
+        "video-players",
+        "voice-video-chat",
+        "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 166930996,
+      "name": "messenger-app-android",
+      "fullName": "mesibo/messenger-app-android",
+      "owner": {
+        "login": "mesibo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/19592314?v=4"
+      },
+      "description": "Open Source Messenger App For Android - Real-time Messaging, Voice and Video Calls",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/mesibo/messenger-app-android",
+      "stargazersCount": 729,
+      "forksCount": 229,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/mesibo/messenger-app-android/releases{/id}",
+      "updatedAt": "2026-12-16T22:08:20Z",
+      "createdAt": "2019-01-22T05:09:29Z",
+      "pushedAt": "2026-11-23T11:22:43Z",
+      "downloadCount": 46,
+      "openIssuesCount": 32,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.18.0",
+          "publishedAt": "2026-11-23T11:22:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.18.0",
+        "fileName": "mesibo-messenger.apk",
+        "apkUrl": "https://github.com/mesibo/messenger-app-android/releases/download/v2.18.0/mesibo-messenger.apk",
+        "size": 54169288,
+        "publishedAt": "2026-11-23T11:22:43Z"
+      },
+      "latestReleaseDate": "2026-11-23T11:22:43Z",
+      "releaseRecency": 24,
+      "releaseRecencyText": "Released 24 days ago",
+      "trendingScore": 30.05,
+      "iconUrl": "https://raw.githubusercontent.com/mesibo/messenger-app-android/master/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "categories": [
+        "messaging",
+        "video-players",
+        "time",
+        "voice-video-chat",
+        "trending"
+      ]
+    },
+    {
+      "id": 39628520,
+      "name": "sipdroid",
+      "fullName": "i-p-tel/sipdroid",
+      "owner": {
+        "login": "i-p-tel",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/13908185?v=4"
+      },
+      "description": "Free SIP/VoIP client for Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/i-p-tel/sipdroid",
+      "stargazersCount": 702,
+      "forksCount": 289,
+      "language": "C",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/i-p-tel/sipdroid/releases{/id}",
+      "updatedAt": "2026-12-15T03:15:21Z",
+      "createdAt": "2015-07-24T11:14:25Z",
+      "pushedAt": "2026-07-06T14:18:23Z",
+      "downloadCount": 4158,
+      "openIssuesCount": 488,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "6.5",
+          "publishedAt": "2024-07-01T13:47:15Z"
+        }
+      },
+      "androidApk": {
+        "tag": "6.5",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/i-p-tel/sipdroid/releases/download/6.5/app-release.apk",
+        "size": 1037314,
+        "publishedAt": "2024-07-01T13:47:15Z"
+      },
+      "latestReleaseDate": "2024-07-01T13:47:15Z",
+      "releaseRecency": 899,
+      "releaseRecencyText": "Released 899 days ago",
+      "trendingScore": 8.37,
+      "iconUrl": null,
+      "categories": [
+        "voice-video-chat",
+        "trending"
       ]
     },
     {
@@ -99,8 +248,8 @@
       "updatedAt": "2026-12-17T04:18:02Z",
       "createdAt": "2018-02-20T02:59:45Z",
       "pushedAt": "2026-12-17T11:48:23Z",
-      "downloadCount": 2006,
-      "openIssuesCount": 1,
+      "downloadCount": 2008,
+      "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -119,134 +268,788 @@
       "latestReleaseDate": "2026-12-16T11:49:35Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
+      "trendingScore": 27.79,
       "iconUrl": "https://raw.githubusercontent.com/juha-h/baresip-studio/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "voice-video-chat",
+        "trending",
         "new-releases"
       ]
     },
     {
-      "id": 1471556756,
-      "name": "DD-Remote",
-      "fullName": "ybblab/DD-Remote",
+      "id": 1412791111,
+      "name": "meshlive-android",
+      "fullName": "MeshLive/meshlive-android",
       "owner": {
-        "login": "ybblab",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/178346659?v=4"
+        "login": "MeshLive",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/340394088?v=4"
       },
-      "description": "DD远程（DD-Remote）：随时随地在电脑、平板或另一部手机上使用 Android 应用。独立虚拟屏幕运行，锁屏不亮屏，免 Root、不占 VPN、无需注册登录、无需自建服务器。Control Android apps remotely on a virtual display while your phone stays locked — no root, no sign-up or login, no self-hosted server.",
+      "description": "Encrypted voice and video calls, live audio and video streams between phones over a Bluetooth mesh. No internet needed.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ybblab/DD-Remote",
-      "stargazersCount": 413,
-      "forksCount": 47,
+      "htmlUrl": "https://github.com/MeshLive/meshlive-android",
+      "stargazersCount": 383,
+      "forksCount": 57,
       "language": "Kotlin",
       "topics": [
         "android",
-        "android-remote-control",
-        "cross-platform",
-        "remote-control",
-        "remote-desktop",
-        "screen-streaming",
-        "tailscale",
-        "virtual-display",
-        "webrtc"
+        "android-app",
+        "anti-censorship",
+        "bluetooth",
+        "bluetooth-low-energy",
+        "censorship-resistance",
+        "decentralized",
+        "disaster-response",
+        "end-to-end-encryption",
+        "internet-shutdown",
+        "kotlin",
+        "live-streaming",
+        "mesh-network",
+        "off-grid",
+        "offline-first",
+        "open-source",
+        "p2p",
+        "privacy",
+        "video-calling",
+        "voice-calls"
       ],
-      "releasesUrl": "https://api.github.com/repos/ybblab/DD-Remote/releases{/id}",
-      "updatedAt": "2026-12-17T12:24:41Z",
-      "createdAt": "2026-11-25T09:36:01Z",
-      "pushedAt": "2026-12-17T11:56:15Z",
-      "downloadCount": 24346,
+      "releasesUrl": "https://api.github.com/repos/MeshLive/meshlive-android/releases{/id}",
+      "updatedAt": "2026-12-14T14:19:32Z",
+      "createdAt": "2026-10-10T05:25:21Z",
+      "pushedAt": "2026-12-16T13:28:26Z",
+      "downloadCount": 3258,
       "openIssuesCount": 10,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.3.1",
-          "publishedAt": "2026-12-13T07:16:57Z"
+          "tag": "v0.5.0-beta",
+          "publishedAt": "2026-11-12T02:57:46Z"
         }
       },
       "androidApk": {
-        "tag": "v0.3.1",
-        "fileName": "DD-Remote-Controller-0.3.1-android.apk",
-        "apkUrl": "https://github.com/ybblab/DD-Remote/releases/download/v0.3.1/DD-Remote-Controller-0.3.1-android.apk",
-        "size": 51373132,
-        "publishedAt": "2026-12-13T07:16:57Z"
+        "tag": "v0.5.0-beta",
+        "fileName": "MeshLive-0.5.0-beta-universal.apk",
+        "apkUrl": "https://github.com/MeshLive/meshlive-android/releases/download/v0.5.0-beta/MeshLive-0.5.0-beta-universal.apk",
+        "size": 23805719,
+        "publishedAt": "2026-11-12T02:57:46Z"
       },
-      "latestReleaseDate": "2026-12-13T07:16:57Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
+      "latestReleaseDate": "2026-11-12T02:57:46Z",
+      "releaseRecency": 35,
+      "releaseRecencyText": "Released 35 days ago",
+      "trendingScore": 155.65,
       "iconUrl": null,
       "categories": [
-        "remote-controller",
+        "connectivity",
+        "internet",
+        "music-audio",
+        "video-players",
+        "security",
+        "voice-video-chat",
+        "trending"
+      ]
+    },
+    {
+      "id": 1235045841,
+      "name": "yptun",
+      "fullName": "yanisplugg/yptun",
+      "owner": {
+        "login": "yanisplugg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/182505133?v=4"
+      },
+      "description": "YPtun — fast, versatile VPN client to bypass censorship. Two cores (Xray & sing-box), all major protocols, plus olcRTC support that disguises traffic as a video call. Android is out now; Windows, Linux and more are coming. Grab the APK in Releases.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yanisplugg/yptun",
+      "stargazersCount": 292,
+      "forksCount": 13,
+      "language": "Go",
+      "topics": [
+        "amneziawg",
+        "android",
+        "anti-censorship",
+        "censorship-circumvention",
+        "dpi-bypass",
+        "free-internet",
+        "internet-freedom",
+        "iran",
+        "proxy",
+        "reality",
+        "russia",
+        "sing-box",
+        "vless",
+        "vpn",
+        "webrtc",
+        "wireguard",
+        "xray"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yanisplugg/yptun/releases{/id}",
+      "updatedAt": "2026-12-17T11:43:20Z",
+      "createdAt": "2026-05-11T00:46:27Z",
+      "pushedAt": "2026-12-15T21:09:14Z",
+      "downloadCount": 27199,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.0.4",
+          "publishedAt": "2026-12-14T21:17:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.0.4",
+        "fileName": "YPtun-4.0.4-android-universal.apk",
+        "apkUrl": "https://github.com/yanisplugg/yptun/releases/download/v4.0.4/YPtun-4.0.4-android-universal.apk",
+        "size": 360331077,
+        "publishedAt": "2026-12-14T21:17:37Z"
+      },
+      "latestReleaseDate": "2026-12-14T21:17:37Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 46.55,
+      "iconUrl": null,
+      "categories": [
+        "video-players",
         "voice-video-chat",
         "vpn",
+        "trending",
         "new-releases"
       ]
     },
     {
-      "id": 1364785248,
-      "name": "JemRec",
-      "fullName": "jemcik/JemRec",
+      "id": 1360191929,
+      "name": "AiPBX",
+      "fullName": "mahirgul/AiPBX",
       "owner": {
-        "login": "jemcik",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/4085099?v=4"
+        "login": "mahirgul",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/8502843?v=4"
       },
-      "description": "Call recorder for unrooted Android: phone calls and calls in WhatsApp, Telegram, Viber, Google Meet, Zoom, Messenger, imo, WeChat and Google Voice (Android 14+), both sides, and an answering machine that takes a message when you can’t answer a phone call. No root, no Shizuku, no computer.",
+      "description": "Open-source IP PBX & unified communications: Asterisk 22 web portal, WebRTC softphone, chat, fax, call center, Android & iOS apps — https://aipbx.bid",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/jemcik/JemRec",
-      "stargazersCount": 168,
-      "forksCount": 31,
+      "htmlUrl": "https://github.com/mahirgul/AiPBX",
+      "stargazersCount": 179,
+      "forksCount": 38,
+      "language": "PHP",
+      "topics": [
+        "ai",
+        "asterisk",
+        "asterisk-gui",
+        "audio",
+        "call-center",
+        "fax",
+        "ip-pbx",
+        "open-source",
+        "pbx",
+        "pbx-system",
+        "php",
+        "self-hosted",
+        "sip",
+        "softphone",
+        "unified-communications",
+        "voip",
+        "voip-server",
+        "webrtc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mahirgul/AiPBX/releases{/id}",
+      "updatedAt": "2026-12-16T22:07:38Z",
+      "createdAt": "2026-09-07T12:19:00Z",
+      "pushedAt": "2026-12-17T15:37:10Z",
+      "downloadCount": 1467,
+      "openIssuesCount": 22,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.50.20",
+          "publishedAt": "2026-10-28T00:34:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.50.20",
+        "fileName": "aipbx-latest.apk",
+        "apkUrl": "https://github.com/mahirgul/AiPBX/releases/download/v1.50.20/aipbx-latest.apk",
+        "size": 3693746,
+        "publishedAt": "2026-10-28T00:34:55Z"
+      },
+      "latestReleaseDate": "2026-10-28T00:34:55Z",
+      "releaseRecency": 50,
+      "releaseRecencyText": "Released 50 days ago",
+      "trendingScore": 40.45,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "messaging",
+        "music-audio",
+        "voice-video-chat",
+        "trending"
+      ]
+    },
+    {
+      "id": 27579860,
+      "name": "EVO-PTT",
+      "fullName": "Theofilos-Chamalis/EVO-PTT",
+      "owner": {
+        "login": "Theofilos-Chamalis",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5832054?v=4"
+      },
+      "description": "Push-to-talk (PTT) walkie-talkie app for business teams: Android app + web dispatch console with live GPS map, SOS alerts, chat, photos and voice recordings. Works on phones and rugged PoC radios, with a private server per company. Free public demo · hosted from €165/mo · full source from €2,800.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Theofilos-Chamalis/EVO-PTT",
+      "stargazersCount": 116,
+      "forksCount": 43,
+      "language": "Java",
+      "topics": [
+        "android",
+        "dispatch",
+        "docker",
+        "emergency-services",
+        "enterprise",
+        "evoptt",
+        "field-ops",
+        "gps-tracking",
+        "hardware-ptt",
+        "logistics",
+        "ptt",
+        "push-to-talk",
+        "real-time-communication",
+        "security",
+        "self-hosted",
+        "sos",
+        "two-way-radio",
+        "voip",
+        "walkie-talkie",
+        "white-label"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Theofilos-Chamalis/EVO-PTT/releases{/id}",
+      "updatedAt": "2026-11-20T15:55:48Z",
+      "createdAt": "2014-12-05T07:26:02Z",
+      "pushedAt": "2026-12-16T07:33:06Z",
+      "downloadCount": 269,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v10.6.1",
+          "publishedAt": "2026-12-16T07:33:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v10.6.1",
+        "fileName": "evo-ptt-v10.6.1-universal.apk",
+        "apkUrl": "https://github.com/Theofilos-Chamalis/EVO-PTT/releases/download/v10.6.1/evo-ptt-v10.6.1-universal.apk",
+        "size": 18728520,
+        "publishedAt": "2026-12-16T07:33:06Z"
+      },
+      "latestReleaseDate": "2026-12-16T07:33:06Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 40.4,
+      "iconUrl": null,
+      "categories": [
+        "gallery",
+        "location-tracker",
+        "messaging",
+        "security",
+        "voice-video-chat",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1304312541,
+      "name": "ghostlane",
+      "fullName": "ghostlane-project/ghostlane",
+      "owner": {
+        "login": "ghostlane-project",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/331799414?v=4"
+      },
+      "description": "A VPN client that hides the tunnel inside a WebRTC video call. olcRTC, plus Reality, Hysteria2 and XHTTP. Kotlin Multiplatform — Android, iOS, macOS, Windows, Linux.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ghostlane-project/ghostlane",
+      "stargazersCount": 76,
+      "forksCount": 7,
       "language": "Kotlin",
       "topics": [
-        "adb",
-        "android",
-        "android-app",
-        "answering-machine",
-        "call-recorder",
-        "call-recording",
-        "f-droid",
-        "jetpack-compose",
-        "kotlin",
-        "no-root",
-        "opus",
-        "privacy",
-        "voicemail",
-        "voip",
-        "voip-recording",
-        "wireless-debugging"
+        "censorship-circumvention",
+        "compose-multiplatform",
+        "kotlin-multiplatform",
+        "olcrtc",
+        "sing-box",
+        "vpn",
+        "webrtc",
+        "xray"
       ],
-      "releasesUrl": "https://api.github.com/repos/jemcik/JemRec/releases{/id}",
-      "updatedAt": "2026-12-17T08:19:17Z",
-      "createdAt": "2026-09-10T19:08:34Z",
-      "pushedAt": "2026-12-17T11:35:20Z",
-      "downloadCount": 9200,
+      "releasesUrl": "https://api.github.com/repos/ghostlane-project/ghostlane/releases{/id}",
+      "updatedAt": "2026-12-16T20:22:45Z",
+      "createdAt": "2026-07-17T19:06:37Z",
+      "pushedAt": "2026-12-16T18:06:09Z",
+      "downloadCount": 12925,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.521",
+          "publishedAt": "2026-12-12T11:48:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.521",
+        "fileName": "Ghostlane-universal.apk",
+        "apkUrl": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.521/Ghostlane-universal.apk",
+        "size": 50233291,
+        "publishedAt": "2026-12-12T11:48:24Z"
+      },
+      "latestReleaseDate": "2026-12-12T11:48:24Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 53.0,
+      "iconUrl": "https://raw.githubusercontent.com/ghostlane-project/ghostlane/main/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "video-players",
+        "voice-video-chat",
+        "vpn",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1415531804,
+      "name": "MaiCord",
+      "fullName": "maj113/MaiCord",
+      "owner": {
+        "login": "maj113",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/36992813?v=4"
+      },
+      "description": "Lightweight native Discord client for Windows, Linux and Android (experimental). Written from scratch in C++ and drawn on the GPU with Direct3D 11 and OpenGL ES: no Electron, one ~6 MB program. Voice and video with end-to-end encryption, Go Live, themes, GPU effects and plugins. Unofficial.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/maj113/MaiCord",
+      "stargazersCount": 50,
+      "forksCount": 5,
+      "language": "C++",
+      "topics": [
+        "android",
+        "chat",
+        "cpp",
+        "cpp23",
+        "cross-platform",
+        "desktop-app",
+        "directx",
+        "discord",
+        "discord-client",
+        "end-to-end-encryption",
+        "lightweight",
+        "linux",
+        "native",
+        "opengl",
+        "plugin",
+        "theme",
+        "voip",
+        "wayland",
+        "win32",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/maj113/MaiCord/releases{/id}",
+      "updatedAt": "2026-12-16T21:39:52Z",
+      "createdAt": "2026-10-12T11:53:28Z",
+      "pushedAt": "2026-12-17T13:51:36Z",
+      "downloadCount": 4685,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.1",
+          "publishedAt": "2026-12-16T13:30:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.1",
+        "fileName": "MaiCord-0.9.1-android-arm64.apk",
+        "apkUrl": "https://github.com/maj113/MaiCord/releases/download/v0.9.1/MaiCord-0.9.1-android-arm64.apk",
+        "size": 5530610,
+        "publishedAt": "2026-12-16T13:30:51Z"
+      },
+      "latestReleaseDate": "2026-12-16T13:30:51Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 60.15,
+      "iconUrl": null,
+      "categories": [
+        "file-encryption",
+        "messaging",
+        "video-players",
+        "theming",
+        "voice-video-chat",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1449485030,
+      "name": "simbridge",
+      "fullName": "ttabouch12/simbridge",
+      "owner": {
+        "login": "ttabouch12",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/133230912?v=4"
+      },
+      "description": "Use your phone's SIM on another Android phone over Wi-Fi: calls in the system Phone app, texts, MMS, and live call translation (19 languages). No root, no server, no cloud.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ttabouch12/simbridge",
+      "stargazersCount": 39,
+      "forksCount": 8,
+      "language": "C",
+      "topics": [
+        "android",
+        "call-forwarding",
+        "dual-sim",
+        "gsm-gateway",
+        "hotspot",
+        "imei",
+        "iphone",
+        "no-root",
+        "shizuku",
+        "sim-card",
+        "sip",
+        "sms",
+        "sms-forwarding",
+        "turkey",
+        "voip",
+        "wifi-direct"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ttabouch12/simbridge/releases{/id}",
+      "updatedAt": "2026-12-17T09:33:46Z",
+      "createdAt": "2026-11-07T15:29:54Z",
+      "pushedAt": "2026-12-17T15:47:26Z",
+      "downloadCount": 4571,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.11.0",
+          "publishedAt": "2026-12-13T17:01:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.11.0",
+        "fileName": "SimBridge-2.11.0.apk",
+        "apkUrl": "https://github.com/ttabouch12/simbridge/releases/download/v2.11.0/SimBridge-2.11.0.apk",
+        "size": 30210431,
+        "publishedAt": "2026-12-13T17:01:48Z"
+      },
+      "latestReleaseDate": "2026-12-13T17:01:48Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 39.5,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "connectivity",
+        "phone-sms",
+        "system",
+        "voice-video-chat",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 248900671,
+      "name": "messenger-app-android-kotlin",
+      "fullName": "mesibo/messenger-app-android-kotlin",
+      "owner": {
+        "login": "mesibo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/19592314?v=4"
+      },
+      "description": "Open Source Messenger App For iOS - Real-time Messaging, Voice and Video Calls",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/mesibo/messenger-app-android-kotlin",
+      "stargazersCount": 37,
+      "forksCount": 18,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/mesibo/messenger-app-android-kotlin/releases{/id}",
+      "updatedAt": "2026-11-20T11:21:08Z",
+      "createdAt": "2020-03-21T03:37:27Z",
+      "pushedAt": "2026-11-23T11:22:07Z",
+      "downloadCount": 7,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "1.18.4",
-          "publishedAt": "2026-12-17T11:35:21Z"
+          "tag": "v2.18.0",
+          "publishedAt": "2026-11-23T11:22:07Z"
         }
       },
       "androidApk": {
-        "tag": "1.18.4",
-        "fileName": "jemrec-1.18.4.apk",
-        "apkUrl": "https://github.com/jemcik/JemRec/releases/download/1.18.4/jemrec-1.18.4.apk",
-        "size": 11726107,
-        "publishedAt": "2026-12-17T11:35:21Z"
+        "tag": "v2.18.0",
+        "fileName": "mesibo-messenger.apk",
+        "apkUrl": "https://github.com/mesibo/messenger-app-android-kotlin/releases/download/v2.18.0/mesibo-messenger.apk",
+        "size": 54169288,
+        "publishedAt": "2026-11-23T11:22:07Z"
       },
-      "latestReleaseDate": "2026-12-17T11:35:21Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/jemcik/JemRec/main/fastlane/metadata/android/en-US/images/icon.png",
+      "latestReleaseDate": "2026-11-23T11:22:07Z",
+      "releaseRecency": 24,
+      "releaseRecencyText": "Released 24 days ago",
+      "trendingScore": 20.23,
+      "iconUrl": "https://raw.githubusercontent.com/mesibo/messenger-app-android-kotlin/master/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
       "categories": [
-        "app-manager",
-        "development",
         "messaging",
-        "music-audio",
-        "phone-sms",
+        "video-players",
+        "time",
+        "voice-video-chat",
+        "trending"
+      ]
+    },
+    {
+      "id": 1164221746,
+      "name": "HOLLOW",
+      "fullName": "VitalikPro13/HOLLOW",
+      "owner": {
+        "login": "VitalikPro13",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/80096555?v=4"
+      },
+      "description": "End-to-end encrypted chat, voice and video with no central servers. Native apps for Windows, macOS, Linux, Android and iOS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/VitalikPro13/HOLLOW",
+      "stargazersCount": 36,
+      "forksCount": 4,
+      "language": "Rust",
+      "topics": [
+        "discord-alternative",
+        "e2ee",
+        "encryption",
+        "flutter",
+        "messenger",
+        "mls",
+        "peer-to-peer",
+        "privacy",
+        "rust",
+        "self-hosted",
+        "voice-chat",
+        "webrtc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/VitalikPro13/HOLLOW/releases{/id}",
+      "updatedAt": "2026-12-15T14:08:36Z",
+      "createdAt": "2026-02-22T20:17:26Z",
+      "pushedAt": "2026-12-13T21:43:26Z",
+      "downloadCount": 646,
+      "openIssuesCount": 24,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.15.1-beta",
+          "publishedAt": "2026-12-13T21:40:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.15.1-beta",
+        "fileName": "hollow-0.15.1-android.apk",
+        "apkUrl": "https://github.com/VitalikPro13/HOLLOW/releases/download/v0.15.1-beta/hollow-0.15.1-android.apk",
+        "size": 334784160,
+        "publishedAt": "2026-12-13T21:40:57Z"
+      },
+      "latestReleaseDate": "2026-12-13T21:40:57Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 7.42,
+      "iconUrl": null,
+      "categories": [
+        "file-encryption",
+        "messaging",
+        "video-players",
         "security",
         "voice-video-chat",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 939550065,
+      "name": "nuxt4-fullstack-portfolio",
+      "fullName": "Bader-Idris/nuxt4-fullstack-portfolio",
+      "owner": {
+        "login": "Bader-Idris",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/93044377?v=4"
+      },
+      "description": "Nuxt 4 SSR portfolio: WebRTC video/audio calls, Socket.io chat, Redis pub/sub, MongoDB CMS blog, PostgreSQL + Prisma posts, JWT/OAuth AAA, i18n, OG images & SEO. Self-hosted mail (Postfix/Dovecot), DB backups, Nginx, Certbot SSL, Fail2Ban. Deploys to web, Capacitor (iOS/Android) & Electron. 🐳",
+      "defaultBranch": "bader",
+      "htmlUrl": "https://github.com/Bader-Idris/nuxt4-fullstack-portfolio",
+      "stargazersCount": 28,
+      "forksCount": 8,
+      "language": "JavaScript",
+      "topics": [
+        "bunjs",
+        "certbot",
+        "chatting-app",
+        "ddos-protection",
+        "docker",
+        "docker-compose",
+        "fail2ban",
+        "full-stack",
+        "mongodb",
+        "mongoose",
+        "nitro",
+        "notion-api",
+        "nuxt4",
+        "pnpm",
+        "psql",
+        "web-application",
+        "webrtc",
+        "webrtc-call",
+        "webrtc-video"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Bader-Idris/nuxt4-fullstack-portfolio/releases{/id}",
+      "updatedAt": "2026-11-06T11:11:59Z",
+      "createdAt": "2025-02-26T18:08:30Z",
+      "pushedAt": "2026-12-08T09:50:05Z",
+      "downloadCount": 155,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.5.0",
+          "publishedAt": "2026-06-12T15:20:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.5.0",
+        "fileName": "Android-3.5.0.apk",
+        "apkUrl": "https://github.com/Bader-Idris/nuxt4-fullstack-portfolio/releases/download/v3.5.0/Android-3.5.0.apk",
+        "size": 23344261,
+        "publishedAt": "2026-06-12T15:20:45Z"
+      },
+      "latestReleaseDate": "2026-06-12T15:20:45Z",
+      "releaseRecency": 188,
+      "releaseRecencyText": "Released 188 days ago",
+      "trendingScore": 5.51,
+      "iconUrl": null,
+      "categories": [
+        "email",
+        "messaging",
+        "money",
+        "music-audio",
+        "video-players",
+        "voice-video-chat",
+        "writing",
+        "trending"
+      ]
+    },
+    {
+      "id": 221194459,
+      "name": "Android-Bonjour-WebRTC",
+      "fullName": "warren-bank/Android-Bonjour-WebRTC",
+      "owner": {
+        "login": "warren-bank",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6810270?v=4"
+      },
+      "description": "Android app that allows device discovery on WLAN (w/ Bonjour) and video calls to be placed between devices on WLAN (w/ WebRTC) without any external server.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/warren-bank/Android-Bonjour-WebRTC",
+      "stargazersCount": 26,
+      "forksCount": 7,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/warren-bank/Android-Bonjour-WebRTC/releases{/id}",
+      "updatedAt": "2026-11-25T22:12:17Z",
+      "createdAt": "2019-11-12T10:47:26Z",
+      "pushedAt": "2026-04-01T06:35:43Z",
+      "downloadCount": 2294,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v01.05.03",
+          "publishedAt": "2026-04-01T06:40:21Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v01.05.03",
+        "fileName": "Bonjour-WebRTC-001.05.03-21API-withAllLanguageTranslations-noExternalStorage-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/warren-bank/Android-Bonjour-WebRTC/releases/download/v01.05.03/Bonjour-WebRTC-001.05.03-21API-withAllLanguageTranslations-noExternalStorage-arm64-v8a-release.apk",
+        "size": 6193778,
+        "publishedAt": "2026-04-01T06:40:21Z"
+      },
+      "latestReleaseDate": "2026-04-01T06:40:21Z",
+      "releaseRecency": 260,
+      "releaseRecencyText": "Released 260 days ago",
+      "trendingScore": 25.15,
+      "iconUrl": null,
+      "categories": [
+        "video-players",
+        "voice-video-chat",
+        "trending"
+      ]
+    },
+    {
+      "id": 1421292722,
+      "name": "ratcast",
+      "fullName": "librats/ratcast",
+      "owner": {
+        "login": "librats",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/239683327?v=4"
+      },
+      "description": "Peer-to-peer voice calls, camera and low-latency screen sharing with sound for watching movies and games together, end-to-end encrypted, with no accounts and no central server. Built on librats, with libratcast, an open media transport library (an alternative to SRT and librist) for Windows and Linux and Mac OS X and Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/librats/ratcast",
+      "stargazersCount": 23,
+      "forksCount": 2,
+      "language": "C++",
+      "topics": [
+        "audio",
+        "av1",
+        "camera",
+        "conference",
+        "cpp",
+        "discord",
+        "gaming",
+        "librist",
+        "opus",
+        "srt",
+        "steam",
+        "streaming",
+        "video"
+      ],
+      "releasesUrl": "https://api.github.com/repos/librats/ratcast/releases{/id}",
+      "updatedAt": "2026-12-17T07:25:41Z",
+      "createdAt": "2026-10-15T20:30:39Z",
+      "pushedAt": "2026-12-10T15:32:49Z",
+      "downloadCount": 1401,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.35",
+          "publishedAt": "2026-12-10T15:32:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.35",
+        "fileName": "ratcast-1.0.35-android-arm64.apk",
+        "apkUrl": "https://github.com/librats/ratcast/releases/download/v1.0.35/ratcast-1.0.35-android-arm64.apk",
+        "size": 97589802,
+        "publishedAt": "2026-12-10T15:32:50Z"
+      },
+      "latestReleaseDate": "2026-12-10T15:32:50Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 22.42,
+      "iconUrl": "https://raw.githubusercontent.com/librats/ratcast/main/docs/logo.png",
+      "categories": [
+        "games",
+        "messaging",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "voice-video-chat",
+        "trending",
         "new-releases"
       ]
     }

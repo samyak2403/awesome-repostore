@@ -4,8 +4,8 @@
   "name": "Video Players",
   "stringKey": "cat_name_video_players",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 185,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 199,
   "repositories": [
     {
       "id": 1206390571,
@@ -73,7 +73,6 @@
         "music-audio",
         "video-players",
         "reading",
-        "translation-dictionary",
         "productivity",
         "trending"
       ]
@@ -330,7 +329,6 @@
         "video-players",
         "online-media-player",
         "streaming-app",
-        "translation-dictionary",
         "trending"
       ]
     },
@@ -3200,8 +3198,8 @@
       "releasesUrl": "https://api.github.com/repos/nextcloud/talk-android/releases{/id}",
       "updatedAt": "2026-12-13T09:16:47Z",
       "createdAt": "2017-09-11T06:53:14Z",
-      "pushedAt": "2026-12-17T12:35:36Z",
-      "downloadCount": 116415,
+      "pushedAt": "2026-12-17T16:40:44Z",
+      "downloadCount": 116482,
       "openIssuesCount": 378,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3219,14 +3217,66 @@
         "publishedAt": "2026-12-16T14:34:50Z"
       },
       "latestReleaseDate": "2026-12-16T14:34:50Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/nextcloud/talk-android/master/app/src/main/ic_launcher-web.png",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 44.48,
+      "iconUrl": "https://raw.githubusercontent.com/nextcloud/talk-android/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "cloud-storage",
         "music-audio",
         "video-players",
+        "voice-video-chat",
+        "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 166930996,
+      "name": "messenger-app-android",
+      "fullName": "mesibo/messenger-app-android",
+      "owner": {
+        "login": "mesibo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/19592314?v=4"
+      },
+      "description": "Open Source Messenger App For Android - Real-time Messaging, Voice and Video Calls",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/mesibo/messenger-app-android",
+      "stargazersCount": 729,
+      "forksCount": 229,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/mesibo/messenger-app-android/releases{/id}",
+      "updatedAt": "2026-12-16T22:08:20Z",
+      "createdAt": "2019-01-22T05:09:29Z",
+      "pushedAt": "2026-11-23T11:22:43Z",
+      "downloadCount": 46,
+      "openIssuesCount": 32,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.18.0",
+          "publishedAt": "2026-11-23T11:22:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.18.0",
+        "fileName": "mesibo-messenger.apk",
+        "apkUrl": "https://github.com/mesibo/messenger-app-android/releases/download/v2.18.0/mesibo-messenger.apk",
+        "size": 54169288,
+        "publishedAt": "2026-11-23T11:22:43Z"
+      },
+      "latestReleaseDate": "2026-11-23T11:22:43Z",
+      "releaseRecency": 24,
+      "releaseRecencyText": "Released 24 days ago",
+      "trendingScore": 30.05,
+      "iconUrl": "https://raw.githubusercontent.com/mesibo/messenger-app-android/master/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "categories": [
+        "messaging",
+        "video-players",
+        "time",
+        "voice-video-chat",
+        "trending"
       ]
     },
     {
@@ -3731,6 +3781,78 @@
         "streaming-app",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1412791111,
+      "name": "meshlive-android",
+      "fullName": "MeshLive/meshlive-android",
+      "owner": {
+        "login": "MeshLive",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/340394088?v=4"
+      },
+      "description": "Encrypted voice and video calls, live audio and video streams between phones over a Bluetooth mesh. No internet needed.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MeshLive/meshlive-android",
+      "stargazersCount": 383,
+      "forksCount": 57,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "anti-censorship",
+        "bluetooth",
+        "bluetooth-low-energy",
+        "censorship-resistance",
+        "decentralized",
+        "disaster-response",
+        "end-to-end-encryption",
+        "internet-shutdown",
+        "kotlin",
+        "live-streaming",
+        "mesh-network",
+        "off-grid",
+        "offline-first",
+        "open-source",
+        "p2p",
+        "privacy",
+        "video-calling",
+        "voice-calls"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MeshLive/meshlive-android/releases{/id}",
+      "updatedAt": "2026-12-14T14:19:32Z",
+      "createdAt": "2026-10-10T05:25:21Z",
+      "pushedAt": "2026-12-16T13:28:26Z",
+      "downloadCount": 3258,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.5.0-beta",
+          "publishedAt": "2026-11-12T02:57:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.5.0-beta",
+        "fileName": "MeshLive-0.5.0-beta-universal.apk",
+        "apkUrl": "https://github.com/MeshLive/meshlive-android/releases/download/v0.5.0-beta/MeshLive-0.5.0-beta-universal.apk",
+        "size": 23805719,
+        "publishedAt": "2026-11-12T02:57:46Z"
+      },
+      "latestReleaseDate": "2026-11-12T02:57:46Z",
+      "releaseRecency": 35,
+      "releaseRecencyText": "Released 35 days ago",
+      "trendingScore": 155.65,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "internet",
+        "music-audio",
+        "video-players",
+        "security",
+        "voice-video-chat",
+        "trending"
       ]
     },
     {
@@ -4326,6 +4448,73 @@
       ]
     },
     {
+      "id": 1235045841,
+      "name": "yptun",
+      "fullName": "yanisplugg/yptun",
+      "owner": {
+        "login": "yanisplugg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/182505133?v=4"
+      },
+      "description": "YPtun — fast, versatile VPN client to bypass censorship. Two cores (Xray & sing-box), all major protocols, plus olcRTC support that disguises traffic as a video call. Android is out now; Windows, Linux and more are coming. Grab the APK in Releases.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yanisplugg/yptun",
+      "stargazersCount": 292,
+      "forksCount": 13,
+      "language": "Go",
+      "topics": [
+        "amneziawg",
+        "android",
+        "anti-censorship",
+        "censorship-circumvention",
+        "dpi-bypass",
+        "free-internet",
+        "internet-freedom",
+        "iran",
+        "proxy",
+        "reality",
+        "russia",
+        "sing-box",
+        "vless",
+        "vpn",
+        "webrtc",
+        "wireguard",
+        "xray"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yanisplugg/yptun/releases{/id}",
+      "updatedAt": "2026-12-17T11:43:20Z",
+      "createdAt": "2026-05-11T00:46:27Z",
+      "pushedAt": "2026-12-15T21:09:14Z",
+      "downloadCount": 27199,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.0.4",
+          "publishedAt": "2026-12-14T21:17:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.0.4",
+        "fileName": "YPtun-4.0.4-android-universal.apk",
+        "apkUrl": "https://github.com/yanisplugg/yptun/releases/download/v4.0.4/YPtun-4.0.4-android-universal.apk",
+        "size": 360331077,
+        "publishedAt": "2026-12-14T21:17:37Z"
+      },
+      "latestReleaseDate": "2026-12-14T21:17:37Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 46.55,
+      "iconUrl": null,
+      "categories": [
+        "video-players",
+        "voice-video-chat",
+        "vpn",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1349996760,
       "name": "Hazel",
       "fullName": "SibtainOcn/Hazel",
@@ -4509,6 +4698,78 @@
         "video-players",
         "online-media-player",
         "streaming-app",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1193710708,
+      "name": "chimahon",
+      "fullName": "Chimahon/chimahon",
+      "owner": {
+        "login": "Chimahon",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/327161821?v=4"
+      },
+      "description": "Mihon immersion fork with native dictionary lookup (Yomitan), Mokuro manga and anime support, Novel EPUB reader, and instant Anki card mining.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Chimahon/chimahon",
+      "stargazersCount": 284,
+      "forksCount": 45,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anime",
+        "anki",
+        "chinese",
+        "japanese",
+        "korean",
+        "kotlin",
+        "language-learning",
+        "local-ocr",
+        "manga",
+        "mihon",
+        "mokuro",
+        "novel",
+        "ocr",
+        "sentence-mining",
+        "yomitan"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Chimahon/chimahon/releases{/id}",
+      "updatedAt": "2026-12-17T07:47:16Z",
+      "createdAt": "2026-03-27T13:58:01Z",
+      "pushedAt": "2026-12-15T23:33:03Z",
+      "downloadCount": 61371,
+      "openIssuesCount": 20,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.5.8",
+          "publishedAt": "2026-12-13T07:33:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.5.8",
+        "fileName": "chimahon-arm64-v8a-v2.5.8.apk",
+        "apkUrl": "https://github.com/Chimahon/chimahon/releases/download/v2.5.8/chimahon-arm64-v8a-v2.5.8.apk",
+        "size": 98862217,
+        "publishedAt": "2026-12-13T07:33:17Z"
+      },
+      "latestReleaseDate": "2026-12-13T07:33:17Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 64.43,
+      "iconUrl": null,
+      "categories": [
+        "ebook-reader",
+        "video-players",
+        "note",
+        "online-media-player",
+        "reading",
+        "science-education",
+        "streaming-app",
+        "tools",
+        "translation-dictionary",
         "trending",
         "new-releases"
       ]
@@ -7003,6 +7264,61 @@
       ]
     },
     {
+      "id": 1442193641,
+      "name": "hackertube.tv",
+      "fullName": "ephraimduncan/hackertube.tv",
+      "owner": {
+        "login": "ephraimduncan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/55143799?v=4"
+      },
+      "description": "HackerTube for Android TV: the videos Hacker News recommends, played in the YouTube app on your TV.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ephraimduncan/hackertube.tv",
+      "stargazersCount": 91,
+      "forksCount": 13,
+      "language": "Kotlin",
+      "topics": [
+        "android-tv",
+        "hacker-news",
+        "jetpack-compose",
+        "kotlin",
+        "youtube"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ephraimduncan/hackertube.tv/releases{/id}",
+      "updatedAt": "2026-12-12T14:48:11Z",
+      "createdAt": "2026-11-01T20:10:48Z",
+      "pushedAt": "2026-11-01T20:32:38Z",
+      "downloadCount": 360,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-11-01T20:11:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "hackertube-tv.apk",
+        "apkUrl": "https://github.com/ephraimduncan/hackertube.tv/releases/download/v1.0.0/hackertube-tv.apk",
+        "size": 1512508,
+        "publishedAt": "2026-11-01T20:11:16Z"
+      },
+      "latestReleaseDate": "2026-11-01T20:11:16Z",
+      "releaseRecency": 45,
+      "releaseRecencyText": "Released 45 days ago",
+      "trendingScore": 91.44,
+      "iconUrl": "https://raw.githubusercontent.com/ephraimduncan/hackertube.tv/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "forum",
+        "video-players",
+        "news",
+        "online-media-player",
+        "trending"
+      ]
+    },
+    {
       "id": 1400770413,
       "name": "omp",
       "fullName": "spacesarmat/omp",
@@ -7484,6 +7800,64 @@
       ]
     },
     {
+      "id": 1304312541,
+      "name": "ghostlane",
+      "fullName": "ghostlane-project/ghostlane",
+      "owner": {
+        "login": "ghostlane-project",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/331799414?v=4"
+      },
+      "description": "A VPN client that hides the tunnel inside a WebRTC video call. olcRTC, plus Reality, Hysteria2 and XHTTP. Kotlin Multiplatform — Android, iOS, macOS, Windows, Linux.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ghostlane-project/ghostlane",
+      "stargazersCount": 76,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "censorship-circumvention",
+        "compose-multiplatform",
+        "kotlin-multiplatform",
+        "olcrtc",
+        "sing-box",
+        "vpn",
+        "webrtc",
+        "xray"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ghostlane-project/ghostlane/releases{/id}",
+      "updatedAt": "2026-12-16T20:22:45Z",
+      "createdAt": "2026-07-17T19:06:37Z",
+      "pushedAt": "2026-12-16T18:06:09Z",
+      "downloadCount": 12925,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.521",
+          "publishedAt": "2026-12-12T11:48:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.521",
+        "fileName": "Ghostlane-universal.apk",
+        "apkUrl": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.521/Ghostlane-universal.apk",
+        "size": 50233291,
+        "publishedAt": "2026-12-12T11:48:24Z"
+      },
+      "latestReleaseDate": "2026-12-12T11:48:24Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 53.0,
+      "iconUrl": "https://raw.githubusercontent.com/ghostlane-project/ghostlane/main/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "video-players",
+        "voice-video-chat",
+        "vpn",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1334877458,
       "name": "MetroVerse",
       "fullName": "RizkLee/MetroVerse",
@@ -7683,7 +8057,6 @@
       "trendingScore": 65.3,
       "iconUrl": "https://raw.githubusercontent.com/SysAdminDoc/Aura/main/app/src/main/ic_launcher-playstore.png",
       "categories": [
-        "forum",
         "internet",
         "video-players",
         "online-media-player",
@@ -8135,6 +8508,78 @@
         "video-players",
         "online-media-player",
         "streaming-app",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1415531804,
+      "name": "MaiCord",
+      "fullName": "maj113/MaiCord",
+      "owner": {
+        "login": "maj113",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/36992813?v=4"
+      },
+      "description": "Lightweight native Discord client for Windows, Linux and Android (experimental). Written from scratch in C++ and drawn on the GPU with Direct3D 11 and OpenGL ES: no Electron, one ~6 MB program. Voice and video with end-to-end encryption, Go Live, themes, GPU effects and plugins. Unofficial.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/maj113/MaiCord",
+      "stargazersCount": 50,
+      "forksCount": 5,
+      "language": "C++",
+      "topics": [
+        "android",
+        "chat",
+        "cpp",
+        "cpp23",
+        "cross-platform",
+        "desktop-app",
+        "directx",
+        "discord",
+        "discord-client",
+        "end-to-end-encryption",
+        "lightweight",
+        "linux",
+        "native",
+        "opengl",
+        "plugin",
+        "theme",
+        "voip",
+        "wayland",
+        "win32",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/maj113/MaiCord/releases{/id}",
+      "updatedAt": "2026-12-16T21:39:52Z",
+      "createdAt": "2026-10-12T11:53:28Z",
+      "pushedAt": "2026-12-17T13:51:36Z",
+      "downloadCount": 4685,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.1",
+          "publishedAt": "2026-12-16T13:30:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.1",
+        "fileName": "MaiCord-0.9.1-android-arm64.apk",
+        "apkUrl": "https://github.com/maj113/MaiCord/releases/download/v0.9.1/MaiCord-0.9.1-android-arm64.apk",
+        "size": 5530610,
+        "publishedAt": "2026-12-16T13:30:51Z"
+      },
+      "latestReleaseDate": "2026-12-16T13:30:51Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 60.15,
+      "iconUrl": null,
+      "categories": [
+        "file-encryption",
+        "messaging",
+        "video-players",
+        "theming",
+        "voice-video-chat",
         "trending",
         "new-releases"
       ]
@@ -8749,6 +9194,64 @@
       ]
     },
     {
+      "id": 1377914160,
+      "name": "Mizune",
+      "fullName": "finchett/Mizune",
+      "owner": {
+        "login": "finchett",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/113969694?v=4"
+      },
+      "description": "Learn Japanese from the shows you love: a video player with a dictionary built into the subtitles. macOS, Windows, Linux, Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/finchett/Mizune",
+      "stargazersCount": 37,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "immersion",
+        "immersion-learning",
+        "japanese-language",
+        "japanese-study",
+        "language-learning",
+        "mpv"
+      ],
+      "releasesUrl": "https://api.github.com/repos/finchett/Mizune/releases{/id}",
+      "updatedAt": "2026-12-16T14:27:09Z",
+      "createdAt": "2026-09-20T04:35:53Z",
+      "pushedAt": "2026-12-17T10:40:46Z",
+      "downloadCount": 4500,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.2",
+          "publishedAt": "2026-12-14T13:39:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.2",
+        "fileName": "mizune-1.5.2-arm64.apk",
+        "apkUrl": "https://github.com/finchett/Mizune/releases/download/v1.5.2/mizune-1.5.2-arm64.apk",
+        "size": 65484656,
+        "publishedAt": "2026-12-14T13:39:01Z"
+      },
+      "latestReleaseDate": "2026-12-14T13:39:01Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 48.41,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "video-players",
+        "science-education",
+        "translation-dictionary",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1112421266,
       "name": "Lerxu",
       "fullName": "MochengCK/Lerxu",
@@ -8880,6 +9383,55 @@
       ]
     },
     {
+      "id": 248900671,
+      "name": "messenger-app-android-kotlin",
+      "fullName": "mesibo/messenger-app-android-kotlin",
+      "owner": {
+        "login": "mesibo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/19592314?v=4"
+      },
+      "description": "Open Source Messenger App For iOS - Real-time Messaging, Voice and Video Calls",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/mesibo/messenger-app-android-kotlin",
+      "stargazersCount": 37,
+      "forksCount": 18,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/mesibo/messenger-app-android-kotlin/releases{/id}",
+      "updatedAt": "2026-11-20T11:21:08Z",
+      "createdAt": "2020-03-21T03:37:27Z",
+      "pushedAt": "2026-11-23T11:22:07Z",
+      "downloadCount": 7,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.18.0",
+          "publishedAt": "2026-11-23T11:22:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.18.0",
+        "fileName": "mesibo-messenger.apk",
+        "apkUrl": "https://github.com/mesibo/messenger-app-android-kotlin/releases/download/v2.18.0/mesibo-messenger.apk",
+        "size": 54169288,
+        "publishedAt": "2026-11-23T11:22:07Z"
+      },
+      "latestReleaseDate": "2026-11-23T11:22:07Z",
+      "releaseRecency": 24,
+      "releaseRecencyText": "Released 24 days ago",
+      "trendingScore": 20.23,
+      "iconUrl": "https://raw.githubusercontent.com/mesibo/messenger-app-android-kotlin/master/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "categories": [
+        "messaging",
+        "video-players",
+        "time",
+        "voice-video-chat",
+        "trending"
+      ]
+    },
+    {
       "id": 1463036258,
       "name": "subcast-mobile",
       "fullName": "joeseesun/subcast-mobile",
@@ -8987,6 +9539,70 @@
         "sports-health",
         "streaming-app",
         "trending"
+      ]
+    },
+    {
+      "id": 1164221746,
+      "name": "HOLLOW",
+      "fullName": "VitalikPro13/HOLLOW",
+      "owner": {
+        "login": "VitalikPro13",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/80096555?v=4"
+      },
+      "description": "End-to-end encrypted chat, voice and video with no central servers. Native apps for Windows, macOS, Linux, Android and iOS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/VitalikPro13/HOLLOW",
+      "stargazersCount": 36,
+      "forksCount": 4,
+      "language": "Rust",
+      "topics": [
+        "discord-alternative",
+        "e2ee",
+        "encryption",
+        "flutter",
+        "messenger",
+        "mls",
+        "peer-to-peer",
+        "privacy",
+        "rust",
+        "self-hosted",
+        "voice-chat",
+        "webrtc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/VitalikPro13/HOLLOW/releases{/id}",
+      "updatedAt": "2026-12-15T14:08:36Z",
+      "createdAt": "2026-02-22T20:17:26Z",
+      "pushedAt": "2026-12-13T21:43:26Z",
+      "downloadCount": 646,
+      "openIssuesCount": 24,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.15.1-beta",
+          "publishedAt": "2026-12-13T21:40:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.15.1-beta",
+        "fileName": "hollow-0.15.1-android.apk",
+        "apkUrl": "https://github.com/VitalikPro13/HOLLOW/releases/download/v0.15.1-beta/hollow-0.15.1-android.apk",
+        "size": 334784160,
+        "publishedAt": "2026-12-13T21:40:57Z"
+      },
+      "latestReleaseDate": "2026-12-13T21:40:57Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 7.42,
+      "iconUrl": null,
+      "categories": [
+        "file-encryption",
+        "messaging",
+        "video-players",
+        "security",
+        "voice-video-chat",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -9338,6 +9954,78 @@
       ]
     },
     {
+      "id": 939550065,
+      "name": "nuxt4-fullstack-portfolio",
+      "fullName": "Bader-Idris/nuxt4-fullstack-portfolio",
+      "owner": {
+        "login": "Bader-Idris",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/93044377?v=4"
+      },
+      "description": "Nuxt 4 SSR portfolio: WebRTC video/audio calls, Socket.io chat, Redis pub/sub, MongoDB CMS blog, PostgreSQL + Prisma posts, JWT/OAuth AAA, i18n, OG images & SEO. Self-hosted mail (Postfix/Dovecot), DB backups, Nginx, Certbot SSL, Fail2Ban. Deploys to web, Capacitor (iOS/Android) & Electron. 🐳",
+      "defaultBranch": "bader",
+      "htmlUrl": "https://github.com/Bader-Idris/nuxt4-fullstack-portfolio",
+      "stargazersCount": 28,
+      "forksCount": 8,
+      "language": "JavaScript",
+      "topics": [
+        "bunjs",
+        "certbot",
+        "chatting-app",
+        "ddos-protection",
+        "docker",
+        "docker-compose",
+        "fail2ban",
+        "full-stack",
+        "mongodb",
+        "mongoose",
+        "nitro",
+        "notion-api",
+        "nuxt4",
+        "pnpm",
+        "psql",
+        "web-application",
+        "webrtc",
+        "webrtc-call",
+        "webrtc-video"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Bader-Idris/nuxt4-fullstack-portfolio/releases{/id}",
+      "updatedAt": "2026-11-06T11:11:59Z",
+      "createdAt": "2025-02-26T18:08:30Z",
+      "pushedAt": "2026-12-08T09:50:05Z",
+      "downloadCount": 155,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.5.0",
+          "publishedAt": "2026-06-12T15:20:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.5.0",
+        "fileName": "Android-3.5.0.apk",
+        "apkUrl": "https://github.com/Bader-Idris/nuxt4-fullstack-portfolio/releases/download/v3.5.0/Android-3.5.0.apk",
+        "size": 23344261,
+        "publishedAt": "2026-06-12T15:20:45Z"
+      },
+      "latestReleaseDate": "2026-06-12T15:20:45Z",
+      "releaseRecency": 188,
+      "releaseRecencyText": "Released 188 days ago",
+      "trendingScore": 5.51,
+      "iconUrl": null,
+      "categories": [
+        "email",
+        "messaging",
+        "money",
+        "music-audio",
+        "video-players",
+        "voice-video-chat",
+        "writing",
+        "trending"
+      ]
+    },
+    {
       "id": 661407782,
       "name": "Sanchitra",
       "fullName": "PyPiSan/Sanchitra",
@@ -9404,6 +10092,53 @@
         "online-media-player",
         "science-education",
         "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 221194459,
+      "name": "Android-Bonjour-WebRTC",
+      "fullName": "warren-bank/Android-Bonjour-WebRTC",
+      "owner": {
+        "login": "warren-bank",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6810270?v=4"
+      },
+      "description": "Android app that allows device discovery on WLAN (w/ Bonjour) and video calls to be placed between devices on WLAN (w/ WebRTC) without any external server.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/warren-bank/Android-Bonjour-WebRTC",
+      "stargazersCount": 26,
+      "forksCount": 7,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/warren-bank/Android-Bonjour-WebRTC/releases{/id}",
+      "updatedAt": "2026-11-25T22:12:17Z",
+      "createdAt": "2019-11-12T10:47:26Z",
+      "pushedAt": "2026-04-01T06:35:43Z",
+      "downloadCount": 2294,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v01.05.03",
+          "publishedAt": "2026-04-01T06:40:21Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v01.05.03",
+        "fileName": "Bonjour-WebRTC-001.05.03-21API-withAllLanguageTranslations-noExternalStorage-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/warren-bank/Android-Bonjour-WebRTC/releases/download/v01.05.03/Bonjour-WebRTC-001.05.03-21API-withAllLanguageTranslations-noExternalStorage-arm64-v8a-release.apk",
+        "size": 6193778,
+        "publishedAt": "2026-04-01T06:40:21Z"
+      },
+      "latestReleaseDate": "2026-04-01T06:40:21Z",
+      "releaseRecency": 260,
+      "releaseRecencyText": "Released 260 days ago",
+      "trendingScore": 25.15,
+      "iconUrl": null,
+      "categories": [
+        "video-players",
+        "voice-video-chat",
         "trending"
       ]
     },
@@ -9475,6 +10210,62 @@
         "online-media-player",
         "streaming-app",
         "trending"
+      ]
+    },
+    {
+      "id": 1466605181,
+      "name": "CallReel",
+      "fullName": "fluxism/CallReel",
+      "owner": {
+        "login": "fluxism",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/4649844?v=4"
+      },
+      "description": "Record phone calls and the video of video calls on non-rooted Android, powered by Shizuku. A fork of ShizuCallRecorder with video call recording.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/fluxism/CallReel",
+      "stargazersCount": 25,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "call-recorder",
+        "foss",
+        "kotlin",
+        "shizuku",
+        "video-call-recorder"
+      ],
+      "releasesUrl": "https://api.github.com/repos/fluxism/CallReel/releases{/id}",
+      "updatedAt": "2026-12-08T10:45:12Z",
+      "createdAt": "2026-11-21T14:06:04Z",
+      "pushedAt": "2026-12-14T08:09:44Z",
+      "downloadCount": 277,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.5",
+          "publishedAt": "2026-12-14T08:15:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.5",
+        "fileName": "CallReel-1.3.5.apk",
+        "apkUrl": "https://github.com/fluxism/CallReel/releases/download/v1.3.5/CallReel-1.3.5.apk",
+        "size": 59220757,
+        "publishedAt": "2026-12-14T08:15:44Z"
+      },
+      "latestReleaseDate": "2026-12-14T08:15:44Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 62.42,
+      "iconUrl": "https://raw.githubusercontent.com/fluxism/CallReel/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "video-players",
+        "phone-sms",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -9806,6 +10597,74 @@
         "streaming-app",
         "theming",
         "trending"
+      ]
+    },
+    {
+      "id": 1421292722,
+      "name": "ratcast",
+      "fullName": "librats/ratcast",
+      "owner": {
+        "login": "librats",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/239683327?v=4"
+      },
+      "description": "Peer-to-peer voice calls, camera and low-latency screen sharing with sound for watching movies and games together, end-to-end encrypted, with no accounts and no central server. Built on librats, with libratcast, an open media transport library (an alternative to SRT and librist) for Windows and Linux and Mac OS X and Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/librats/ratcast",
+      "stargazersCount": 23,
+      "forksCount": 2,
+      "language": "C++",
+      "topics": [
+        "audio",
+        "av1",
+        "camera",
+        "conference",
+        "cpp",
+        "discord",
+        "gaming",
+        "librist",
+        "opus",
+        "srt",
+        "steam",
+        "streaming",
+        "video"
+      ],
+      "releasesUrl": "https://api.github.com/repos/librats/ratcast/releases{/id}",
+      "updatedAt": "2026-12-17T07:25:41Z",
+      "createdAt": "2026-10-15T20:30:39Z",
+      "pushedAt": "2026-12-10T15:32:49Z",
+      "downloadCount": 1401,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.35",
+          "publishedAt": "2026-12-10T15:32:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.35",
+        "fileName": "ratcast-1.0.35-android-arm64.apk",
+        "apkUrl": "https://github.com/librats/ratcast/releases/download/v1.0.35/ratcast-1.0.35-android-arm64.apk",
+        "size": 97589802,
+        "publishedAt": "2026-12-10T15:32:50Z"
+      },
+      "latestReleaseDate": "2026-12-10T15:32:50Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 22.42,
+      "iconUrl": "https://raw.githubusercontent.com/librats/ratcast/main/docs/logo.png",
+      "categories": [
+        "games",
+        "messaging",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "voice-video-chat",
+        "trending",
+        "new-releases"
       ]
     },
     {

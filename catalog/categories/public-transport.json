@@ -4,9 +4,222 @@
   "name": "Public Transport",
   "stringKey": "cat_name_public_transport",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 1,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 8,
   "repositories": [
+    {
+      "id": 38433456,
+      "name": "metrodroid",
+      "fullName": "metrodroid/metrodroid",
+      "owner": {
+        "login": "metrodroid",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/22649483?v=4"
+      },
+      "description": "Read data from public transit cards using your NFC Android phone! (iOS 13 and PC/SC support coming soon)",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/metrodroid/metrodroid",
+      "stargazersCount": 676,
+      "forksCount": 93,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "cepas",
+        "felica",
+        "ios",
+        "iphone",
+        "iso14443a",
+        "mifare",
+        "mifare-classic",
+        "mifare-desfire",
+        "mifare-ultralight",
+        "nfc",
+        "pcsc",
+        "public-transport",
+        "suica"
+      ],
+      "releasesUrl": "https://api.github.com/repos/metrodroid/metrodroid/releases{/id}",
+      "updatedAt": "2026-12-14T13:54:03Z",
+      "createdAt": "2015-07-02T13:10:08Z",
+      "pushedAt": "2026-10-02T11:38:05Z",
+      "downloadCount": 8074,
+      "openIssuesCount": 80,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.1.0",
+          "publishedAt": "2025-11-14T02:32:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.1.0",
+        "fileName": "metrodroid-release-3.1.0.apk",
+        "apkUrl": "https://github.com/metrodroid/metrodroid/releases/download/v3.1.0/metrodroid-release-3.1.0.apk",
+        "size": 8699493,
+        "publishedAt": "2025-11-14T02:32:39Z"
+      },
+      "latestReleaseDate": "2025-11-14T02:32:39Z",
+      "releaseRecency": 398,
+      "releaseRecencyText": "Released 398 days ago",
+      "trendingScore": 43.23,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "public-transport",
+        "trending"
+      ]
+    },
+    {
+      "id": 1438882160,
+      "name": "Trackr",
+      "fullName": "5151561/Trackr",
+      "owner": {
+        "login": "5151561",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/62234963?v=4"
+      },
+      "description": "公交实时到站查询与动态追踪",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/5151561/Trackr",
+      "stargazersCount": 606,
+      "forksCount": 89,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/5151561/Trackr/releases{/id}",
+      "updatedAt": "2026-12-17T11:23:13Z",
+      "createdAt": "2026-10-29T19:41:43Z",
+      "pushedAt": "2026-12-17T09:57:05Z",
+      "downloadCount": 2202,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.4",
+          "publishedAt": "2026-12-13T19:06:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.4",
+        "fileName": "trackr-0.2.4-arm64-v8a.apk",
+        "apkUrl": "https://github.com/5151561/Trackr/releases/download/v0.2.4/trackr-0.2.4-arm64-v8a.apk",
+        "size": 50154120,
+        "publishedAt": "2026-12-13T19:06:09Z"
+      },
+      "latestReleaseDate": "2026-12-13T19:06:09Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/5151561/Trackr/main/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "public-transport",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1873841,
+      "name": "onebusaway-android",
+      "fullName": "OneBusAway/onebusaway-android",
+      "owner": {
+        "login": "OneBusAway",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1428806?v=4"
+      },
+      "description": "The official Android app for OneBusAway",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/OneBusAway/onebusaway-android",
+      "stargazersCount": 585,
+      "forksCount": 414,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "java",
+        "onebusaway",
+        "open-transit-software-foundation",
+        "public-transportation",
+        "transit"
+      ],
+      "releasesUrl": "https://api.github.com/repos/OneBusAway/onebusaway-android/releases{/id}",
+      "updatedAt": "2026-12-14T15:17:46Z",
+      "createdAt": "2011-06-10T01:07:10Z",
+      "pushedAt": "2026-12-14T21:57:31Z",
+      "downloadCount": 9126,
+      "openIssuesCount": 211,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.14.5",
+          "publishedAt": "2024-11-03T15:14:52Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.14.5",
+        "fileName": "obaGoogleRelease-v2.14.5.apk",
+        "apkUrl": "https://github.com/OneBusAway/onebusaway-android/releases/download/v2.14.5/obaGoogleRelease-v2.14.5.apk",
+        "size": 12755704,
+        "publishedAt": "2024-11-03T15:14:52Z"
+      },
+      "latestReleaseDate": "2024-11-03T15:14:52Z",
+      "releaseRecency": 774,
+      "releaseRecencyText": "Released 774 days ago",
+      "trendingScore": 45.06,
+      "iconUrl": "https://raw.githubusercontent.com/OneBusAway/onebusaway-android/main/onebusaway-android/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "public-transport",
+        "trending"
+      ]
+    },
+    {
+      "id": 234996274,
+      "name": "nfsee",
+      "fullName": "nfcim/nfsee",
+      "owner": {
+        "login": "nfcim",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/38403267?v=4"
+      },
+      "description": "Read your Transit/Bank/ID cards on Android/iOS phone with NFSee App",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/nfcim/nfsee",
+      "stargazersCount": 308,
+      "forksCount": 34,
+      "language": "Dart",
+      "topics": [
+        "flutter",
+        "flutter-app",
+        "nfc",
+        "nfc-reader",
+        "nfc-tag"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nfcim/nfsee/releases{/id}",
+      "updatedAt": "2026-12-09T00:58:54Z",
+      "createdAt": "2020-01-20T01:32:55Z",
+      "pushedAt": "2026-03-01T16:09:12Z",
+      "downloadCount": 2622,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.0+20400",
+          "publishedAt": "2025-01-16T14:35:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.0+20400",
+        "fileName": "app-debug.apk",
+        "apkUrl": "https://github.com/nfcim/nfsee/releases/download/v2.4.0%2B20400/app-debug.apk",
+        "size": 203039802,
+        "publishedAt": "2025-01-16T14:35:35Z"
+      },
+      "latestReleaseDate": "2025-01-16T14:35:35Z",
+      "releaseRecency": 700,
+      "releaseRecencyText": "Released 700 days ago",
+      "trendingScore": 16.83,
+      "iconUrl": "https://raw.githubusercontent.com/nfcim/nfsee/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "connectivity",
+        "public-transport",
+        "trending"
+      ]
+    },
     {
       "id": 1362391687,
       "name": "Kav",
@@ -44,9 +257,9 @@
       "releasesUrl": "https://api.github.com/repos/ImNoammm/Kav/releases{/id}",
       "updatedAt": "2026-12-16T08:54:53Z",
       "createdAt": "2026-09-09T08:10:55Z",
-      "pushedAt": "2026-12-17T12:08:05Z",
-      "downloadCount": 7526,
-      "openIssuesCount": 2,
+      "pushedAt": "2026-12-17T17:00:56Z",
+      "downloadCount": 7844,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -65,12 +278,179 @@
       "latestReleaseDate": "2026-12-16T22:26:36Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
+      "trendingScore": 84.79,
       "iconUrl": "https://raw.githubusercontent.com/ImNoammm/Kav/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "calendar-agenda",
         "navigation",
         "public-transport",
         "security",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 24649585,
+      "name": "mtransit-for-android",
+      "fullName": "mtransitapps/mtransit-for-android",
+      "owner": {
+        "login": "mtransitapps",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6185836?v=4"
+      },
+      "description": "MonTransit for Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/mtransitapps/mtransit-for-android",
+      "stargazersCount": 45,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "canada",
+        "gbfs",
+        "gtfs",
+        "open-data",
+        "transit"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mtransitapps/mtransit-for-android/releases{/id}",
+      "updatedAt": "2026-11-12T15:53:48Z",
+      "createdAt": "2014-09-30T18:11:34Z",
+      "pushedAt": "2026-12-17T15:04:25Z",
+      "downloadCount": 2236,
+      "openIssuesCount": 78,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "26.10.31_r5532",
+          "publishedAt": "2026-10-31T13:43:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "26.10.31_r5532",
+        "fileName": "MT_v26.10.31_r5532-release.apk",
+        "apkUrl": "https://github.com/mtransitapps/mtransit-for-android/releases/download/26.10.31_r5532/MT_v26.10.31_r5532-release.apk",
+        "size": 14495259,
+        "publishedAt": "2026-10-31T13:43:01Z"
+      },
+      "latestReleaseDate": "2026-10-31T13:43:01Z",
+      "releaseRecency": 47,
+      "releaseRecencyText": "Released 47 days ago",
+      "trendingScore": 40.12,
+      "iconUrl": null,
+      "categories": [
+        "public-transport",
+        "trending"
+      ]
+    },
+    {
+      "id": 1415056868,
+      "name": "TrafArch",
+      "fullName": "TrafArch/TrafArch",
+      "owner": {
+        "login": "TrafArch",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/346187836?v=4"
+      },
+      "description": "TrafArch 是一款 Android 交通卡读取工具。将卡片贴近手机，即可查看卡片信息、可读取的余额和最近行程；也可以保存卡片，之后随时查看已保存的记录.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TrafArch/TrafArch",
+      "stargazersCount": 39,
+      "forksCount": 4,
+      "language": "Dart",
+      "topics": [
+        "nfc",
+        "nfc-card-reader",
+        "nfc-reader",
+        "transit",
+        "transit-card",
+        "transit-data",
+        "transition"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TrafArch/TrafArch/releases{/id}",
+      "updatedAt": "2026-12-14T09:34:48Z",
+      "createdAt": "2026-10-12T04:30:22Z",
+      "pushedAt": "2026-12-17T16:53:26Z",
+      "downloadCount": 431,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.0-beta.4",
+          "publishedAt": "2026-11-28T12:03:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.0-beta.4",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/TrafArch/TrafArch/releases/download/v2.0.0-beta.4/app-arm64-v8a-release.apk",
+        "size": 36527262,
+        "publishedAt": "2026-11-28T12:03:02Z"
+      },
+      "latestReleaseDate": "2026-11-28T12:03:02Z",
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 26.82,
+      "iconUrl": "https://raw.githubusercontent.com/TrafArch/TrafArch/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "connectivity",
+        "public-transport",
+        "trending"
+      ]
+    },
+    {
+      "id": 1453553685,
+      "name": "CommuteCapsule",
+      "fullName": "Invalided/CommuteCapsule",
+      "owner": {
+        "login": "Invalided",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/39646604?v=4"
+      },
+      "description": "本地优先的 Android 通勤陪伴 App：自动识别出门与乘车，实时通知胶囊全程提醒，到站前提示下车。数据不出本机。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Invalided/CommuteCapsule",
+      "stargazersCount": 23,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "commute",
+        "jetpack-compose",
+        "kotlin",
+        "live-updates",
+        "offline-first",
+        "privacy",
+        "transit"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Invalided/CommuteCapsule/releases{/id}",
+      "updatedAt": "2026-12-17T03:46:52Z",
+      "createdAt": "2026-11-11T05:18:08Z",
+      "pushedAt": "2026-12-16T13:50:12Z",
+      "downloadCount": 158,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.5.2",
+          "publishedAt": "2026-12-16T13:50:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.5.2",
+        "fileName": "CommuteCapsule-0.5.2.apk",
+        "apkUrl": "https://github.com/Invalided/CommuteCapsule/releases/download/v0.5.2/CommuteCapsule-0.5.2.apk",
+        "size": 3821741,
+        "publishedAt": "2026-12-16T13:50:07Z"
+      },
+      "latestReleaseDate": "2026-12-16T13:50:07Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 78.78,
+      "iconUrl": null,
+      "categories": [
+        "public-transport",
+        "security",
+        "trending",
         "new-releases"
       ]
     }

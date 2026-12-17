@@ -4,8 +4,8 @@
   "name": "Development",
   "stringKey": "cat_name_development",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 70,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 73,
   "repositories": [
     {
       "id": 15634981,
@@ -2804,6 +2804,65 @@
       ]
     },
     {
+      "id": 1201771005,
+      "name": "hermes-relay",
+      "fullName": "Codename-11/hermes-relay",
+      "owner": {
+        "login": "Codename-11",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/10284999?v=4"
+      },
+      "description": "Hermes-Relay — Your Hermes AI agent, in your pocket — chat, voice, and control.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Codename-11/hermes-relay",
+      "stargazersCount": 486,
+      "forksCount": 114,
+      "language": "Kotlin",
+      "topics": [
+        "ai-agent",
+        "android",
+        "developer-tools",
+        "device-control",
+        "hermes-agent",
+        "jetpack-compose",
+        "open-source",
+        "remote-access",
+        "self-hosted",
+        "voice-assistant"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Codename-11/hermes-relay/releases{/id}",
+      "updatedAt": "2026-12-16T17:41:29Z",
+      "createdAt": "2026-04-05T06:08:25Z",
+      "pushedAt": "2026-12-14T11:56:20Z",
+      "downloadCount": 16783,
+      "openIssuesCount": 163,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android-v1.19.0",
+          "publishedAt": "2026-10-20T21:36:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android-v1.19.0",
+        "fileName": "hermes-relay-1.19.0-sideload-release.apk",
+        "apkUrl": "https://github.com/Codename-11/hermes-relay/releases/download/android-v1.19.0/hermes-relay-1.19.0-sideload-release.apk",
+        "size": 171080140,
+        "publishedAt": "2026-10-20T21:36:37Z"
+      },
+      "latestReleaseDate": "2026-10-20T21:36:37Z",
+      "releaseRecency": 57,
+      "releaseRecencyText": "Released 57 days ago",
+      "trendingScore": 90.97,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "development",
+        "messaging",
+        "trending"
+      ]
+    },
+    {
       "id": 1335559977,
       "name": "Shizako",
       "fullName": "cr1437/Shizako",
@@ -3629,7 +3688,6 @@
         "music-audio",
         "phone-sms",
         "security",
-        "voice-video-chat",
         "new-releases"
       ]
     },
@@ -3705,6 +3763,72 @@
         "theming",
         "productivity",
         "trending"
+      ]
+    },
+    {
+      "id": 1343299521,
+      "name": "hermes-console",
+      "fullName": "xP3ta/hermes-console",
+      "owner": {
+        "login": "xP3ta",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/278794522?v=4"
+      },
+      "description": "Console is a private, native Android app for your self-hosted Hermes Agent: chat that shows the agent's work, voice, bots and rooms, cron, tasks, models and an SSH terminal. One code to connect. No account, no telemetry. GPL-3.0.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/xP3ta/hermes-console",
+      "stargazersCount": 155,
+      "forksCount": 27,
+      "language": "Dart",
+      "topics": [
+        "ai-agent",
+        "android",
+        "dart",
+        "flutter",
+        "hermes-agent",
+        "llm",
+        "mobile-app",
+        "obtainium",
+        "open-source",
+        "privacy",
+        "self-hosted",
+        "tailscale"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xP3ta/hermes-console/releases{/id}",
+      "updatedAt": "2026-12-16T21:38:33Z",
+      "createdAt": "2026-08-23T02:06:01Z",
+      "pushedAt": "2026-12-11T00:11:21Z",
+      "downloadCount": 4512,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.0",
+          "publishedAt": "2026-12-11T00:11:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.0",
+        "fileName": "HermesConsole-1.5.0-14050.apk",
+        "apkUrl": "https://github.com/xP3ta/hermes-console/releases/download/v1.5.0/HermesConsole-1.5.0-14050.apk",
+        "size": 304746196,
+        "publishedAt": "2026-12-11T00:11:22Z"
+      },
+      "latestReleaseDate": "2026-12-11T00:11:22Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 56.72,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "development",
+        "messaging",
+        "remote-controller",
+        "security",
+        "task",
+        "vpn",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -4136,6 +4260,55 @@
       "iconUrl": "https://raw.githubusercontent.com/zanjie1999/workdayAlarmClockAndroid/master/app/src/main/res/mipmap-xhdpi/ic_launcher.webp",
       "categories": [
         "development",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1483546336,
+      "name": "Android-Workspace",
+      "fullName": "theandroidlord/Android-Workspace",
+      "owner": {
+        "login": "theandroidlord",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/77920649?v=4"
+      },
+      "description": "Android Workspace brings Antigravity to your Android device. Run the Antigravity engine natively on your phone with a touch-friendly Material 3 interface—complete with AI agent chat, voice mode, code & diff viewing, and an integrated Alpine Linux terminal.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/theandroidlord/Android-Workspace",
+      "stargazersCount": 52,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/theandroidlord/Android-Workspace/releases{/id}",
+      "updatedAt": "2026-12-15T22:25:42Z",
+      "createdAt": "2026-12-04T13:34:15Z",
+      "pushedAt": "2026-12-06T18:49:15Z",
+      "downloadCount": 782,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.73",
+          "publishedAt": "2026-12-06T18:49:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.73",
+        "fileName": "Android-WorkSpace-v1.2.73.apk",
+        "apkUrl": "https://github.com/theandroidlord/Android-Workspace/releases/download/v1.2.73/Android-WorkSpace-v1.2.73.apk",
+        "size": 24899681,
+        "publishedAt": "2026-12-06T18:49:16Z"
+      },
+      "latestReleaseDate": "2026-12-06T18:49:16Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 105.0,
+      "iconUrl": "https://raw.githubusercontent.com/theandroidlord/Android-Workspace/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "ai-chat",
+        "development",
+        "messaging",
         "trending",
         "new-releases"
       ]

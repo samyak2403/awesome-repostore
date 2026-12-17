@@ -4,8 +4,8 @@
   "name": "Internet",
   "stringKey": "cat_name_internet",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 28,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 30,
   "repositories": [
     {
       "id": 481797111,
@@ -952,6 +952,78 @@
       ]
     },
     {
+      "id": 1412791111,
+      "name": "meshlive-android",
+      "fullName": "MeshLive/meshlive-android",
+      "owner": {
+        "login": "MeshLive",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/340394088?v=4"
+      },
+      "description": "Encrypted voice and video calls, live audio and video streams between phones over a Bluetooth mesh. No internet needed.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MeshLive/meshlive-android",
+      "stargazersCount": 383,
+      "forksCount": 57,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "anti-censorship",
+        "bluetooth",
+        "bluetooth-low-energy",
+        "censorship-resistance",
+        "decentralized",
+        "disaster-response",
+        "end-to-end-encryption",
+        "internet-shutdown",
+        "kotlin",
+        "live-streaming",
+        "mesh-network",
+        "off-grid",
+        "offline-first",
+        "open-source",
+        "p2p",
+        "privacy",
+        "video-calling",
+        "voice-calls"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MeshLive/meshlive-android/releases{/id}",
+      "updatedAt": "2026-12-14T14:19:32Z",
+      "createdAt": "2026-10-10T05:25:21Z",
+      "pushedAt": "2026-12-16T13:28:26Z",
+      "downloadCount": 3258,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.5.0-beta",
+          "publishedAt": "2026-11-12T02:57:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.5.0-beta",
+        "fileName": "MeshLive-0.5.0-beta-universal.apk",
+        "apkUrl": "https://github.com/MeshLive/meshlive-android/releases/download/v0.5.0-beta/MeshLive-0.5.0-beta-universal.apk",
+        "size": 23805719,
+        "publishedAt": "2026-11-12T02:57:46Z"
+      },
+      "latestReleaseDate": "2026-11-12T02:57:46Z",
+      "releaseRecency": 35,
+      "releaseRecencyText": "Released 35 days ago",
+      "trendingScore": 155.65,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "internet",
+        "music-audio",
+        "video-players",
+        "security",
+        "voice-video-chat",
+        "trending"
+      ]
+    },
+    {
       "id": 1349996760,
       "name": "Hazel",
       "fullName": "SibtainOcn/Hazel",
@@ -1283,6 +1355,78 @@
       ]
     },
     {
+      "id": 775277201,
+      "name": "bitscoper_cyberkit",
+      "fullName": "bitscoper/bitscoper_cyberkit",
+      "owner": {
+        "login": "bitscoper",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/124525752?v=4"
+      },
+      "description": "A Flutter Application: Bluetooth Low Energy Scanner, IPv4 Subnet Scanner, mDNS Scanner, UPnP Scanner, Route Tracer, TCP Port Scanner, Pinger, DNS Record Retriever, File Hash Calculator, String Hash Calculator, Base Encoder, Series URI Crawler, OGP Data Extractor, WHOIS Retriever, CVSS Calculator, Morse Code Translator, and Wi-Fi Details Viewer.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/bitscoper/bitscoper_cyberkit",
+      "stargazersCount": 97,
+      "forksCount": 4,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "calculator",
+        "crawler",
+        "cybersecurity",
+        "dart",
+        "decoder",
+        "docker",
+        "encoder",
+        "extractor",
+        "flutter",
+        "github-action",
+        "ios",
+        "mac",
+        "retriever",
+        "scanner",
+        "tracer",
+        "translator",
+        "web",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/bitscoper/bitscoper_cyberkit/releases{/id}",
+      "updatedAt": "2026-12-15T06:23:32Z",
+      "createdAt": "2024-03-21T04:41:32Z",
+      "pushedAt": "2026-12-03T11:43:28Z",
+      "downloadCount": 319,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2026.12.2+20261202",
+          "publishedAt": "2026-12-03T11:43:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2026.12.2+20261202",
+        "fileName": "Bitscoper_CyberKit-ARM64_V8A-Signed.apk",
+        "apkUrl": "https://github.com/bitscoper/bitscoper_cyberkit/releases/download/v2026.12.2%2B20261202/Bitscoper_CyberKit-ARM64_V8A-Signed.apk",
+        "size": 27391673,
+        "publishedAt": "2026-12-03T11:43:28Z"
+      },
+      "latestReleaseDate": "2026-12-03T11:43:28Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 26.94,
+      "iconUrl": "https://raw.githubusercontent.com/bitscoper/bitscoper_cyberkit/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "connectivity",
+        "dns-hosts",
+        "internet",
+        "tools",
+        "translation-dictionary",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1472380680,
       "name": "BatteryWatch",
       "fullName": "FoxSoftware-code/BatteryWatch",
@@ -1472,7 +1616,6 @@
       "trendingScore": 65.3,
       "iconUrl": "https://raw.githubusercontent.com/SysAdminDoc/Aura/main/app/src/main/ic_launcher-playstore.png",
       "categories": [
-        "forum",
         "internet",
         "video-players",
         "online-media-player",

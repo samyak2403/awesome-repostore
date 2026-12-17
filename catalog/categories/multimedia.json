@@ -4,8 +4,8 @@
   "name": "Multimedia",
   "stringKey": "cat_name_multimedia",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 58,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 59,
   "repositories": [
     {
       "id": 283211901,
@@ -3333,6 +3333,74 @@
         "video-players",
         "online-media-player",
         "streaming-app",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1421292722,
+      "name": "ratcast",
+      "fullName": "librats/ratcast",
+      "owner": {
+        "login": "librats",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/239683327?v=4"
+      },
+      "description": "Peer-to-peer voice calls, camera and low-latency screen sharing with sound for watching movies and games together, end-to-end encrypted, with no accounts and no central server. Built on librats, with libratcast, an open media transport library (an alternative to SRT and librist) for Windows and Linux and Mac OS X and Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/librats/ratcast",
+      "stargazersCount": 23,
+      "forksCount": 2,
+      "language": "C++",
+      "topics": [
+        "audio",
+        "av1",
+        "camera",
+        "conference",
+        "cpp",
+        "discord",
+        "gaming",
+        "librist",
+        "opus",
+        "srt",
+        "steam",
+        "streaming",
+        "video"
+      ],
+      "releasesUrl": "https://api.github.com/repos/librats/ratcast/releases{/id}",
+      "updatedAt": "2026-12-17T07:25:41Z",
+      "createdAt": "2026-10-15T20:30:39Z",
+      "pushedAt": "2026-12-10T15:32:49Z",
+      "downloadCount": 1401,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.35",
+          "publishedAt": "2026-12-10T15:32:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.35",
+        "fileName": "ratcast-1.0.35-android-arm64.apk",
+        "apkUrl": "https://github.com/librats/ratcast/releases/download/v1.0.35/ratcast-1.0.35-android-arm64.apk",
+        "size": 97589802,
+        "publishedAt": "2026-12-10T15:32:50Z"
+      },
+      "latestReleaseDate": "2026-12-10T15:32:50Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 22.42,
+      "iconUrl": "https://raw.githubusercontent.com/librats/ratcast/main/docs/logo.png",
+      "categories": [
+        "games",
+        "messaging",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "voice-video-chat",
         "trending",
         "new-releases"
       ]

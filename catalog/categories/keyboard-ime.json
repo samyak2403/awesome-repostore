@@ -4,8 +4,8 @@
   "name": "Keyboard & IME",
   "stringKey": "cat_name_keyboard_ime",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 14,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 16,
   "repositories": [
     {
       "id": 254202848,
@@ -576,7 +576,6 @@
       "categories": [
         "keyboard-ime",
         "security",
-        "translation-dictionary",
         "new-releases"
       ]
     },
@@ -634,6 +633,77 @@
       "categories": [
         "ai-chat",
         "keyboard-ime",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1391006031,
+      "name": "voltip",
+      "fullName": "sunerpy/voltip",
+      "owner": {
+        "login": "sunerpy",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/30691040?v=4"
+      },
+      "description": "Push-to-talk voice typing for Windows, macOS, Linux and Android. On-device or cloud speech recognition, AI polish with presets, a dictionary, rules and scenes, long recordings with subtitles; the phone works on its own or pairs end-to-end encrypted as the computer's microphone and keyboard.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sunerpy/voltip",
+      "stargazersCount": 163,
+      "forksCount": 17,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "asr",
+        "cross-platform",
+        "dictation",
+        "end-to-end-encryption",
+        "llm",
+        "noise-protocol",
+        "offline",
+        "productivity",
+        "push-to-talk",
+        "qwen3-asr",
+        "react",
+        "rust",
+        "sensevoice",
+        "speech-recognition",
+        "speech-to-text",
+        "tauri",
+        "tauri-app",
+        "voice-input",
+        "voice-typing"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sunerpy/voltip/releases{/id}",
+      "updatedAt": "2026-12-17T16:13:47Z",
+      "createdAt": "2026-09-27T15:08:15Z",
+      "pushedAt": "2026-12-13T04:55:36Z",
+      "downloadCount": 9630,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.3",
+          "publishedAt": "2026-12-03T00:36:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.3",
+        "fileName": "Voltip_0.3.3_android_arm64.apk",
+        "apkUrl": "https://github.com/sunerpy/voltip/releases/download/v0.3.3/Voltip_0.3.3_android_arm64.apk",
+        "size": 32431277,
+        "publishedAt": "2026-12-03T00:36:43Z"
+      },
+      "latestReleaseDate": "2026-12-03T00:36:43Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 75.25,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "keyboard-ime",
+        "translation-dictionary",
+        "productivity",
+        "trending",
         "new-releases"
       ]
     },
@@ -804,6 +874,67 @@
       "iconUrl": "https://raw.githubusercontent.com/snooptiger9/bkey-keyboard/main/metadata/en-US/images/icon.png",
       "categories": [
         "keyboard-ime",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 895997808,
+      "name": "dictionary_toolbox",
+      "fullName": "halifox/dictionary_toolbox",
+      "owner": {
+        "login": "halifox",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/106858061?v=4"
+      },
+      "description": "在 Android 上浏览、导入、管理和转换输入法词库，支持搜狗、百度、QQ、Gboard、Rime 和 Fcitx5 等格式。",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/halifox/dictionary_toolbox",
+      "stargazersCount": 61,
+      "forksCount": 5,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "baidu",
+        "chinese-input",
+        "dictionary",
+        "dictionary-converter",
+        "fcitx5",
+        "flutter",
+        "gboard",
+        "ime",
+        "qq",
+        "rime",
+        "sogou"
+      ],
+      "releasesUrl": "https://api.github.com/repos/halifox/dictionary_toolbox/releases{/id}",
+      "updatedAt": "2026-12-13T12:16:35Z",
+      "createdAt": "2024-11-29T10:42:57Z",
+      "pushedAt": "2026-12-07T12:14:47Z",
+      "downloadCount": 755,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "4.0.2",
+          "publishedAt": "2026-12-07T11:38:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "4.0.2",
+        "fileName": "Dictionary-Toolbox-4.0.2-arm64.apk",
+        "apkUrl": "https://github.com/halifox/dictionary_toolbox/releases/download/4.0.2/Dictionary-Toolbox-4.0.2-arm64.apk",
+        "size": 23239772,
+        "publishedAt": "2026-12-07T11:38:43Z"
+      },
+      "latestReleaseDate": "2026-12-07T11:38:43Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 31.63,
+      "iconUrl": "https://raw.githubusercontent.com/halifox/dictionary_toolbox/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "keyboard-ime",
+        "translation-dictionary",
+        "trending",
         "new-releases"
       ]
     }

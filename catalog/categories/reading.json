@@ -4,8 +4,8 @@
   "name": "Reading",
   "stringKey": "cat_name_reading",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 39,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 47,
   "repositories": [
     {
       "id": 1206390571,
@@ -73,7 +73,6 @@
         "music-audio",
         "video-players",
         "reading",
-        "translation-dictionary",
         "productivity",
         "trending"
       ]
@@ -1207,6 +1206,154 @@
       ]
     },
     {
+      "id": 1276853525,
+      "name": "overlay-translator",
+      "fullName": "ciddwd/overlay-translator",
+      "owner": {
+        "login": "ciddwd",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/18551476?v=4"
+      },
+      "description": "无需 ROOT 的开源 Android 屏幕实时翻译工具，适合游戏、视觉小说和漫画。支持端侧与云端 OCR、离线 LLM、多种翻译服务和文字朗读（TTS），译文可直接显示在画面上。Open-source no-root Android real-time screen translator for games, visual novels, and manga. Supports on-device and cloud OCR, offline LLMs, multiple translation services, on-screen translations, and text-to-speech (TTS).",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ciddwd/overlay-translator",
+      "stargazersCount": 1580,
+      "forksCount": 91,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "game-translation",
+        "gguf",
+        "kotlin",
+        "llama-cpp",
+        "llm",
+        "manga",
+        "manga-ocr",
+        "mlkit",
+        "no-root",
+        "ocr",
+        "offline-translation",
+        "paddleocr",
+        "screen-translation",
+        "shizuku",
+        "text-to-speech",
+        "translation",
+        "tts",
+        "visual-novel"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ciddwd/overlay-translator/releases{/id}",
+      "updatedAt": "2026-12-17T15:25:03Z",
+      "createdAt": "2026-06-22T10:58:05Z",
+      "pushedAt": "2026-11-30T15:22:41Z",
+      "downloadCount": 57048,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.4.8",
+          "publishedAt": "2026-10-24T16:33:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.4.8",
+        "fileName": "ScreenTranslator-0.4.8.apk",
+        "apkUrl": "https://github.com/ciddwd/overlay-translator/releases/download/v0.4.8/ScreenTranslator-0.4.8.apk",
+        "size": 59200228,
+        "publishedAt": "2026-10-24T16:33:17Z"
+      },
+      "latestReleaseDate": "2026-10-24T16:33:17Z",
+      "releaseRecency": 54,
+      "releaseRecencyText": "Released 54 days ago",
+      "trendingScore": 225.53,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "app-manager",
+        "ebook-reader",
+        "games",
+        "reading",
+        "time",
+        "tools",
+        "translation-dictionary",
+        "trending"
+      ]
+    },
+    {
+      "id": 1177548822,
+      "name": "playtranslate",
+      "fullName": "dominostars/playtranslate",
+      "owner": {
+        "login": "dominostars",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/266605599?v=4"
+      },
+      "description": "Real-time translation and language learning Android app for games, visual novels, manga, and any other screen text. 屏幕翻译 游戏翻译",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dominostars/playtranslate",
+      "stargazersCount": 1538,
+      "forksCount": 90,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "anki",
+        "ankidroid",
+        "ayn",
+        "emulation",
+        "game",
+        "game-translation",
+        "games",
+        "japanese",
+        "manga",
+        "offline-translation",
+        "paddleocr",
+        "screen-translation",
+        "thor",
+        "translate",
+        "translation",
+        "translator",
+        "visual-novel",
+        "yomitan"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dominostars/playtranslate/releases{/id}",
+      "updatedAt": "2026-12-17T09:48:06Z",
+      "createdAt": "2026-03-10T06:06:37Z",
+      "pushedAt": "2026-12-16T02:52:38Z",
+      "downloadCount": 128732,
+      "openIssuesCount": 11,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.1.1",
+          "publishedAt": "2026-12-16T16:06:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.1.1",
+        "fileName": "PlayTranslate-4.1.1.apk",
+        "apkUrl": "https://github.com/dominostars/playtranslate/releases/download/v4.1.1/PlayTranslate-4.1.1.apk",
+        "size": 133924518,
+        "publishedAt": "2026-12-16T16:06:20Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:06:20Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 149.08,
+      "iconUrl": null,
+      "categories": [
+        "ebook-reader",
+        "games",
+        "note",
+        "reading",
+        "science-education",
+        "time",
+        "translation-dictionary",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1090523770,
       "name": "Kotatsu-Redo",
       "fullName": "Kotatsu-Redo/Kotatsu-Redo",
@@ -1407,6 +1554,67 @@
       ]
     },
     {
+      "id": 1114423939,
+      "name": "manga-translator-android",
+      "fullName": "jedzqer/manga-translator-android",
+      "owner": {
+        "login": "jedzqer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/97783269?v=4"
+      },
+      "description": "安卓 AI 漫画翻译 · Android AI manga translator. Translate manga into English, Português (Brasil), Русский, 简体中文 or 繁體中文.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jedzqer/manga-translator-android",
+      "stargazersCount": 619,
+      "forksCount": 33,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "comic",
+        "comic-translation",
+        "llm",
+        "manga",
+        "manga-reader",
+        "manga-translation",
+        "manga-translator",
+        "screen-translation",
+        "webtoon"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jedzqer/manga-translator-android/releases{/id}",
+      "updatedAt": "2026-12-17T07:27:00Z",
+      "createdAt": "2025-12-11T10:56:58Z",
+      "pushedAt": "2026-12-13T08:56:57Z",
+      "downloadCount": 32446,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.9.6",
+          "publishedAt": "2026-12-11T06:57:05Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.9.6",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/jedzqer/manga-translator-android/releases/download/v3.9.6/app-release.apk",
+        "size": 205981396,
+        "publishedAt": "2026-12-11T06:57:05Z"
+      },
+      "latestReleaseDate": "2026-12-11T06:57:05Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 73.37,
+      "iconUrl": "https://raw.githubusercontent.com/jedzqer/manga-translator-android/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "categories": [
+        "ai-chat",
+        "ebook-reader",
+        "reading",
+        "translation-dictionary",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 100626191,
       "name": "aaf-easydiary",
       "fullName": "hanjoongcho/aaf-easydiary",
@@ -1461,6 +1669,76 @@
         "reading",
         "productivity",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1223703779,
+      "name": "Hoshi-Reader-Android",
+      "fullName": "HuangAntimony/Hoshi-Reader-Android",
+      "owner": {
+        "login": "HuangAntimony",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/52700998?v=4"
+      },
+      "description": "Hoshi Reader Android: Japanese EPUB reader with Yomitan lookup, Anki mining, audiobook read-along, text-to-speech(TTS), and e-ink support.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/HuangAntimony/Hoshi-Reader-Android",
+      "stargazersCount": 550,
+      "forksCount": 51,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anki",
+        "audiobook",
+        "chinese",
+        "dictionary",
+        "ebook-reader",
+        "eink",
+        "english",
+        "epub",
+        "epub-reader",
+        "japanese",
+        "japanese-learning",
+        "korean",
+        "lightnovel",
+        "novel",
+        "reader",
+        "tts",
+        "yomitan"
+      ],
+      "releasesUrl": "https://api.github.com/repos/HuangAntimony/Hoshi-Reader-Android/releases{/id}",
+      "updatedAt": "2026-12-17T13:57:59Z",
+      "createdAt": "2026-04-28T15:16:33Z",
+      "pushedAt": "2026-12-15T02:14:09Z",
+      "downloadCount": 24737,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.0",
+          "publishedAt": "2026-11-10T13:36:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.0",
+        "fileName": "Hoshi-Reader-v1.5.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/HuangAntimony/Hoshi-Reader-Android/releases/download/v1.5.0/Hoshi-Reader-v1.5.0-arm64-v8a.apk",
+        "size": 12106616,
+        "publishedAt": "2026-11-10T13:36:16Z"
+      },
+      "latestReleaseDate": "2026-11-10T13:36:16Z",
+      "releaseRecency": 37,
+      "releaseRecencyText": "Released 37 days ago",
+      "trendingScore": 87.21,
+      "iconUrl": null,
+      "categories": [
+        "ebook-reader",
+        "music-audio",
+        "note",
+        "reading",
+        "science-education",
+        "translation-dictionary",
+        "trending"
       ]
     },
     {
@@ -1524,6 +1802,140 @@
       "categories": [
         "ai-chat",
         "reading",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 387951008,
+      "name": "NovelDokusha",
+      "fullName": "nanihadesuka/NovelDokusha",
+      "owner": {
+        "login": "nanihadesuka",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/87673002?v=4"
+      },
+      "description": "Android web novel reader",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/nanihadesuka/NovelDokusha",
+      "stargazersCount": 365,
+      "forksCount": 41,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "epub-reader",
+        "jetpack-compose",
+        "kotlin",
+        "light-novel",
+        "light-novel-reader",
+        "light-novels",
+        "novel",
+        "reader",
+        "reading-app",
+        "speech-to-text",
+        "translator",
+        "webnovel"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nanihadesuka/NovelDokusha/releases{/id}",
+      "updatedAt": "2026-12-14T20:44:08Z",
+      "createdAt": "2021-07-21T00:52:32Z",
+      "pushedAt": "2026-10-11T22:43:21Z",
+      "downloadCount": 28486,
+      "openIssuesCount": 35,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.0",
+          "publishedAt": "2024-08-06T21:21:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.0",
+        "fileName": "NovelDokusha_v2.2.0_foss.apk",
+        "apkUrl": "https://github.com/nanihadesuka/NovelDokusha/releases/download/v2.2.0/NovelDokusha_v2.2.0_foss.apk",
+        "size": 5297037,
+        "publishedAt": "2024-08-06T21:21:09Z"
+      },
+      "latestReleaseDate": "2024-08-06T21:21:09Z",
+      "releaseRecency": 862,
+      "releaseRecencyText": "Released 862 days ago",
+      "trendingScore": 69.7,
+      "iconUrl": "https://raw.githubusercontent.com/nanihadesuka/NovelDokusha/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "reading",
+        "translation-dictionary",
+        "trending"
+      ]
+    },
+    {
+      "id": 1193710708,
+      "name": "chimahon",
+      "fullName": "Chimahon/chimahon",
+      "owner": {
+        "login": "Chimahon",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/327161821?v=4"
+      },
+      "description": "Mihon immersion fork with native dictionary lookup (Yomitan), Mokuro manga and anime support, Novel EPUB reader, and instant Anki card mining.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Chimahon/chimahon",
+      "stargazersCount": 284,
+      "forksCount": 45,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anime",
+        "anki",
+        "chinese",
+        "japanese",
+        "korean",
+        "kotlin",
+        "language-learning",
+        "local-ocr",
+        "manga",
+        "mihon",
+        "mokuro",
+        "novel",
+        "ocr",
+        "sentence-mining",
+        "yomitan"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Chimahon/chimahon/releases{/id}",
+      "updatedAt": "2026-12-17T07:47:16Z",
+      "createdAt": "2026-03-27T13:58:01Z",
+      "pushedAt": "2026-12-15T23:33:03Z",
+      "downloadCount": 61371,
+      "openIssuesCount": 20,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.5.8",
+          "publishedAt": "2026-12-13T07:33:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.5.8",
+        "fileName": "chimahon-arm64-v8a-v2.5.8.apk",
+        "apkUrl": "https://github.com/Chimahon/chimahon/releases/download/v2.5.8/chimahon-arm64-v8a-v2.5.8.apk",
+        "size": 98862217,
+        "publishedAt": "2026-12-13T07:33:17Z"
+      },
+      "latestReleaseDate": "2026-12-13T07:33:17Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 64.43,
+      "iconUrl": null,
+      "categories": [
+        "ebook-reader",
+        "video-players",
+        "note",
+        "online-media-player",
+        "reading",
+        "science-education",
+        "streaming-app",
+        "tools",
+        "translation-dictionary",
+        "trending",
         "new-releases"
       ]
     },
@@ -1921,6 +2333,72 @@
       ]
     },
     {
+      "id": 1103493123,
+      "name": "NoveLA",
+      "fullName": "HnDK0/NoveLA",
+      "owner": {
+        "login": "HnDK0",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/212071365?v=4"
+      },
+      "description": "Free Android reader for web novels, light novels, ranobe, webtoons & EPUB, FB2. 25+ sources, built-in Google/Gemini translator, TTS, offline reading, Cloudflare bypass. Alternative to LNReader & NovelDokusha.",
+      "defaultBranch": "default",
+      "htmlUrl": "https://github.com/HnDK0/NoveLA",
+      "stargazersCount": 125,
+      "forksCount": 18,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "cloudflare-bypass",
+        "epub-reader",
+        "jetpack-compose",
+        "kotlin",
+        "light-novel",
+        "lua-plugins",
+        "material3",
+        "novel",
+        "offline-reader",
+        "ranobe",
+        "reader",
+        "translator",
+        "tts",
+        "webnovel"
+      ],
+      "releasesUrl": "https://api.github.com/repos/HnDK0/NoveLA/releases{/id}",
+      "updatedAt": "2026-12-17T00:27:49Z",
+      "createdAt": "2025-11-25T00:15:24Z",
+      "pushedAt": "2026-12-14T22:16:34Z",
+      "downloadCount": 5691,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.1",
+          "publishedAt": "2026-09-24T21:25:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6.1",
+        "fileName": "NoveLA_v1.6.1-release.apk",
+        "apkUrl": "https://github.com/HnDK0/NoveLA/releases/download/v1.6.1/NoveLA_v1.6.1-release.apk",
+        "size": 7244674,
+        "publishedAt": "2026-09-24T21:25:07Z"
+      },
+      "latestReleaseDate": "2026-09-24T21:25:07Z",
+      "releaseRecency": 83,
+      "releaseRecencyText": "Released 83 days ago",
+      "trendingScore": 72.46,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "ebook-reader",
+        "reading",
+        "translation-dictionary",
+        "trending"
+      ]
+    },
+    {
       "id": 1308879144,
       "name": "rokku",
       "fullName": "rokku-app/rokku",
@@ -2123,6 +2601,53 @@
         "reading",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 546516911,
+      "name": "immersion_reader",
+      "fullName": "mathewthe2/immersion_reader",
+      "owner": {
+        "login": "mathewthe2",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/13146030?v=4"
+      },
+      "description": "iOS/Android reader that supports Japanese dictionaries and audiobooks",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mathewthe2/immersion_reader",
+      "stargazersCount": 57,
+      "forksCount": 5,
+      "language": "Dart",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/mathewthe2/immersion_reader/releases{/id}",
+      "updatedAt": "2026-12-16T23:46:18Z",
+      "createdAt": "2022-10-06T07:48:17Z",
+      "pushedAt": "2026-04-05T23:27:42Z",
+      "downloadCount": 371,
+      "openIssuesCount": 21,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7.9+9",
+          "publishedAt": "2026-04-05T23:27:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7.9+9",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/mathewthe2/immersion_reader/releases/download/v1.7.9%2B9/app-release.apk",
+        "size": 87964108,
+        "publishedAt": "2026-04-05T23:27:42Z"
+      },
+      "latestReleaseDate": "2026-04-05T23:27:42Z",
+      "releaseRecency": 255,
+      "releaseRecencyText": "Released 255 days ago",
+      "trendingScore": 15.74,
+      "iconUrl": null,
+      "categories": [
+        "music-audio",
+        "reading",
+        "trending"
       ]
     },
     {

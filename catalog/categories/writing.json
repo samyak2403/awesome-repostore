@@ -4,8 +4,8 @@
   "name": "Writing",
   "stringKey": "cat_name_writing",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 9,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 11,
   "repositories": [
     {
       "id": 377496562,
@@ -576,6 +576,140 @@
         "note",
         "writing",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1319331753,
+      "name": "wudict",
+      "fullName": "wuweidict/wudict",
+      "owner": {
+        "login": "wuweidict",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/314542158?v=4"
+      },
+      "description": "Native dictionary app that runs on android, linux, mac, windows, reads AARD2 (.slob), MDict (.mdx/.mdd), Babylon (.bgl), Stardict (.ifo), Lingvo (.dsl), ZIM (.zim), wudict markdown (.wudict.md/.wudict.md.gz)",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/wuweidict/wudict",
+      "stargazersCount": 63,
+      "forksCount": 5,
+      "language": "Go",
+      "topics": [
+        "abbyy",
+        "android",
+        "babylon",
+        "bgl",
+        "dictionary",
+        "dsl",
+        "golang",
+        "lingvo",
+        "lingvodsl",
+        "mdict",
+        "mdict-android",
+        "octopus-mdict",
+        "stardict"
+      ],
+      "releasesUrl": "https://api.github.com/repos/wuweidict/wudict/releases{/id}",
+      "updatedAt": "2026-12-17T10:22:29Z",
+      "createdAt": "2026-08-01T13:49:56Z",
+      "pushedAt": "2026-12-14T11:07:21Z",
+      "downloadCount": 3703,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.7.12",
+          "publishedAt": "2026-12-07T22:50:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.7.12",
+        "fileName": "wudict-android-arm64-foss-3.7.12.apk",
+        "apkUrl": "https://github.com/wuweidict/wudict/releases/download/v3.7.12/wudict-android-arm64-foss-3.7.12.apk",
+        "size": 8401722,
+        "publishedAt": "2026-12-07T22:50:11Z"
+      },
+      "latestReleaseDate": "2026-12-07T22:50:11Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 29.13,
+      "iconUrl": "https://raw.githubusercontent.com/wuweidict/wudict/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "translation-dictionary",
+        "writing",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 939550065,
+      "name": "nuxt4-fullstack-portfolio",
+      "fullName": "Bader-Idris/nuxt4-fullstack-portfolio",
+      "owner": {
+        "login": "Bader-Idris",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/93044377?v=4"
+      },
+      "description": "Nuxt 4 SSR portfolio: WebRTC video/audio calls, Socket.io chat, Redis pub/sub, MongoDB CMS blog, PostgreSQL + Prisma posts, JWT/OAuth AAA, i18n, OG images & SEO. Self-hosted mail (Postfix/Dovecot), DB backups, Nginx, Certbot SSL, Fail2Ban. Deploys to web, Capacitor (iOS/Android) & Electron. 🐳",
+      "defaultBranch": "bader",
+      "htmlUrl": "https://github.com/Bader-Idris/nuxt4-fullstack-portfolio",
+      "stargazersCount": 28,
+      "forksCount": 8,
+      "language": "JavaScript",
+      "topics": [
+        "bunjs",
+        "certbot",
+        "chatting-app",
+        "ddos-protection",
+        "docker",
+        "docker-compose",
+        "fail2ban",
+        "full-stack",
+        "mongodb",
+        "mongoose",
+        "nitro",
+        "notion-api",
+        "nuxt4",
+        "pnpm",
+        "psql",
+        "web-application",
+        "webrtc",
+        "webrtc-call",
+        "webrtc-video"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Bader-Idris/nuxt4-fullstack-portfolio/releases{/id}",
+      "updatedAt": "2026-11-06T11:11:59Z",
+      "createdAt": "2025-02-26T18:08:30Z",
+      "pushedAt": "2026-12-08T09:50:05Z",
+      "downloadCount": 155,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.5.0",
+          "publishedAt": "2026-06-12T15:20:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.5.0",
+        "fileName": "Android-3.5.0.apk",
+        "apkUrl": "https://github.com/Bader-Idris/nuxt4-fullstack-portfolio/releases/download/v3.5.0/Android-3.5.0.apk",
+        "size": 23344261,
+        "publishedAt": "2026-06-12T15:20:45Z"
+      },
+      "latestReleaseDate": "2026-06-12T15:20:45Z",
+      "releaseRecency": 188,
+      "releaseRecencyText": "Released 188 days ago",
+      "trendingScore": 5.51,
+      "iconUrl": null,
+      "categories": [
+        "email",
+        "messaging",
+        "money",
+        "music-audio",
+        "video-players",
+        "voice-video-chat",
+        "writing",
+        "trending"
       ]
     }
   ]

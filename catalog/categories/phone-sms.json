@@ -4,8 +4,8 @@
   "name": "Phone & SMS",
   "stringKey": "cat_name_phone_sms",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 14,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 16,
   "repositories": [
     {
       "id": 337594329,
@@ -548,7 +548,6 @@
         "music-audio",
         "phone-sms",
         "security",
-        "voice-video-chat",
         "new-releases"
       ]
     },
@@ -855,6 +854,130 @@
         "security",
         "tools",
         "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1449485030,
+      "name": "simbridge",
+      "fullName": "ttabouch12/simbridge",
+      "owner": {
+        "login": "ttabouch12",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/133230912?v=4"
+      },
+      "description": "Use your phone's SIM on another Android phone over Wi-Fi: calls in the system Phone app, texts, MMS, and live call translation (19 languages). No root, no server, no cloud.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ttabouch12/simbridge",
+      "stargazersCount": 39,
+      "forksCount": 8,
+      "language": "C",
+      "topics": [
+        "android",
+        "call-forwarding",
+        "dual-sim",
+        "gsm-gateway",
+        "hotspot",
+        "imei",
+        "iphone",
+        "no-root",
+        "shizuku",
+        "sim-card",
+        "sip",
+        "sms",
+        "sms-forwarding",
+        "turkey",
+        "voip",
+        "wifi-direct"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ttabouch12/simbridge/releases{/id}",
+      "updatedAt": "2026-12-17T09:33:46Z",
+      "createdAt": "2026-11-07T15:29:54Z",
+      "pushedAt": "2026-12-17T15:47:26Z",
+      "downloadCount": 4571,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.11.0",
+          "publishedAt": "2026-12-13T17:01:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.11.0",
+        "fileName": "SimBridge-2.11.0.apk",
+        "apkUrl": "https://github.com/ttabouch12/simbridge/releases/download/v2.11.0/SimBridge-2.11.0.apk",
+        "size": 30210431,
+        "publishedAt": "2026-12-13T17:01:48Z"
+      },
+      "latestReleaseDate": "2026-12-13T17:01:48Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 39.5,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "connectivity",
+        "phone-sms",
+        "system",
+        "voice-video-chat",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1466605181,
+      "name": "CallReel",
+      "fullName": "fluxism/CallReel",
+      "owner": {
+        "login": "fluxism",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/4649844?v=4"
+      },
+      "description": "Record phone calls and the video of video calls on non-rooted Android, powered by Shizuku. A fork of ShizuCallRecorder with video call recording.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/fluxism/CallReel",
+      "stargazersCount": 25,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "call-recorder",
+        "foss",
+        "kotlin",
+        "shizuku",
+        "video-call-recorder"
+      ],
+      "releasesUrl": "https://api.github.com/repos/fluxism/CallReel/releases{/id}",
+      "updatedAt": "2026-12-08T10:45:12Z",
+      "createdAt": "2026-11-21T14:06:04Z",
+      "pushedAt": "2026-12-14T08:09:44Z",
+      "downloadCount": 277,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.5",
+          "publishedAt": "2026-12-14T08:15:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.5",
+        "fileName": "CallReel-1.3.5.apk",
+        "apkUrl": "https://github.com/fluxism/CallReel/releases/download/v1.3.5/CallReel-1.3.5.apk",
+        "size": 59220757,
+        "publishedAt": "2026-12-14T08:15:44Z"
+      },
+      "latestReleaseDate": "2026-12-14T08:15:44Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 62.42,
+      "iconUrl": "https://raw.githubusercontent.com/fluxism/CallReel/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "video-players",
+        "phone-sms",
+        "trending",
         "new-releases"
       ]
     }

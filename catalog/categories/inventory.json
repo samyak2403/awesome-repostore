@@ -4,57 +4,372 @@
   "name": "Inventory",
   "stringKey": "cat_name_inventory",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 3,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 14,
   "repositories": [
     {
-      "id": 101552674,
-      "name": "BinaryEye",
-      "fullName": "markusfisch/BinaryEye",
+      "id": 253602846,
+      "name": "grocy-android",
+      "fullName": "patzly/grocy-android",
       "owner": {
-        "login": "markusfisch",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/485246?v=4"
+        "login": "patzly",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/33599892?v=4"
       },
-      "description": "Yet another barcode scanner for Android",
+      "description": "ERP beyond your fridge, now on your phone – An awesome companion app for Grocy",
       "defaultBranch": "master",
-      "htmlUrl": "https://github.com/markusfisch/BinaryEye",
-      "stargazersCount": 2554,
-      "forksCount": 193,
-      "language": "Kotlin",
+      "htmlUrl": "https://github.com/patzly/grocy-android",
+      "stargazersCount": 1218,
+      "forksCount": 151,
+      "language": "Java",
       "topics": [
         "android",
-        "android-camera",
-        "hacktoberfest",
-        "kotlin-android",
-        "renderscript",
-        "zxing"
+        "android-app",
+        "app",
+        "barcode-scanning",
+        "groceries",
+        "grocy",
+        "grocy-android",
+        "material-components"
       ],
-      "releasesUrl": "https://api.github.com/repos/markusfisch/BinaryEye/releases{/id}",
-      "updatedAt": "2026-12-17T10:59:51Z",
-      "createdAt": "2017-08-27T13:03:48Z",
-      "pushedAt": "2026-12-15T19:11:55Z",
-      "downloadCount": 198917,
-      "openIssuesCount": 155,
+      "releasesUrl": "https://api.github.com/repos/patzly/grocy-android/releases{/id}",
+      "updatedAt": "2026-12-14T11:35:42Z",
+      "createdAt": "2020-04-06T20:01:15Z",
+      "pushedAt": "2026-08-25T03:02:30Z",
+      "downloadCount": 13317,
+      "openIssuesCount": 185,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "1.77.1",
-          "publishedAt": "2026-12-13T14:32:23Z"
+          "tag": "v3.8.3",
+          "publishedAt": "2026-01-02T16:24:11Z"
         }
       },
       "androidApk": {
-        "tag": "1.77.1",
-        "fileName": "app-release.apk",
-        "apkUrl": "https://github.com/markusfisch/BinaryEye/releases/download/1.77.1/app-release.apk",
-        "size": 7601726,
-        "publishedAt": "2026-12-13T14:32:23Z"
+        "tag": "v3.8.3",
+        "fileName": "Grocy-Android-v3.8.3.apk",
+        "apkUrl": "https://github.com/patzly/grocy-android/releases/download/v3.8.3/Grocy-Android-v3.8.3.apk",
+        "size": 38731350,
+        "publishedAt": "2026-01-02T16:24:11Z"
       },
-      "latestReleaseDate": "2026-12-13T14:32:23Z",
+      "latestReleaseDate": "2026-01-02T16:24:11Z",
+      "releaseRecency": 349,
+      "releaseRecencyText": "Released 349 days ago",
+      "trendingScore": 44.96,
+      "iconUrl": "https://raw.githubusercontent.com/patzly/grocy-android/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "inventory",
+        "shopping-list",
+        "trending"
+      ]
+    },
+    {
+      "id": 1312705906,
+      "name": "tmc-android",
+      "fullName": "samyost1/tmc-android",
+      "owner": {
+        "login": "samyost1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/90903248?v=4"
+      },
+      "description": "Minish Cap dual-screen mod for the AYN Thor — bottom-screen map, quest status and touch inventory, all decoded from the ROM at runtime",
+      "defaultBranch": "dual-screen-native",
+      "htmlUrl": "https://github.com/samyost1/tmc-android",
+      "stargazersCount": 211,
+      "forksCount": 18,
+      "language": "C",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/samyost1/tmc-android/releases{/id}",
+      "updatedAt": "2026-12-17T07:36:11Z",
+      "createdAt": "2026-07-26T10:33:34Z",
+      "pushedAt": "2026-08-19T15:06:11Z",
+      "downloadCount": 110296,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2",
+          "publishedAt": "2026-08-19T15:06:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2",
+        "fileName": "tmc-dual-screen-v1.2.apk",
+        "apkUrl": "https://github.com/samyost1/tmc-android/releases/download/v1.2/tmc-dual-screen-v1.2.apk",
+        "size": 28531109,
+        "publishedAt": "2026-08-19T15:06:11Z"
+      },
+      "latestReleaseDate": "2026-08-19T15:06:11Z",
+      "releaseRecency": 120,
+      "releaseRecencyText": "Released 120 days ago",
+      "trendingScore": 29.31,
+      "iconUrl": "https://raw.githubusercontent.com/samyost1/tmc-android/dual-screen-native/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "inventory",
+        "trending"
+      ]
+    },
+    {
+      "id": 164479074,
+      "name": "littlelight",
+      "fullName": "LittleLightForDestiny/littlelight",
+      "owner": {
+        "login": "LittleLightForDestiny",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/49253443?v=4"
+      },
+      "description": "Little Light is an inventory manager/companion app for Destiny 2 for both iOS and Android. It helps guardians move their gear and track their ingame progress.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/LittleLightForDestiny/littlelight",
+      "stargazersCount": 167,
+      "forksCount": 32,
+      "language": "Dart",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/LittleLightForDestiny/littlelight/releases{/id}",
+      "updatedAt": "2026-12-13T17:15:27Z",
+      "createdAt": "2019-01-07T19:12:31Z",
+      "pushedAt": "2026-09-22T23:06:01Z",
+      "downloadCount": 1944,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.13",
+          "publishedAt": "2026-09-22T23:05:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.13",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/LittleLightForDestiny/littlelight/releases/download/v2.2.13/app-release.apk",
+        "size": 84688841,
+        "publishedAt": "2026-09-22T23:05:39Z"
+      },
+      "latestReleaseDate": "2026-09-22T23:05:39Z",
+      "releaseRecency": 85,
+      "releaseRecencyText": "Released 85 days ago",
+      "trendingScore": 16.15,
+      "iconUrl": "https://raw.githubusercontent.com/LittleLightForDestiny/littlelight/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "inventory",
+        "trending"
+      ]
+    },
+    {
+      "id": 1177753671,
+      "name": "EverShelf",
+      "fullName": "dadaloop82/EverShelf",
+      "owner": {
+        "login": "dadaloop82",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/48093535?v=4"
+      },
+      "description": "EverShelf: Your pantry's best friend. A self-hosted, open source smart pantry manager with AI expiry tracking, barcode scanning, smart shopping lists, and Android Kiosk support.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dadaloop82/EverShelf",
+      "stargazersCount": 164,
+      "forksCount": 18,
+      "language": "JavaScript",
+      "topics": [
+        "android-kiosk",
+        "docker",
+        "food-waste",
+        "home-automation",
+        "inventory-management",
+        "inventory-tracking",
+        "iot",
+        "open-source",
+        "pantry-manager",
+        "self-hosted",
+        "smart-kitchen",
+        "sustainability"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dadaloop82/EverShelf/releases{/id}",
+      "updatedAt": "2026-12-17T13:32:30Z",
+      "createdAt": "2026-03-10T10:38:29Z",
+      "pushedAt": "2026-12-16T09:58:05Z",
+      "downloadCount": 104,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "kiosk-1.7.39",
+          "publishedAt": "2026-12-14T13:39:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "kiosk-1.7.39",
+        "fileName": "evershelf-kiosk.apk",
+        "apkUrl": "https://github.com/dadaloop82/EverShelf/releases/download/kiosk-1.7.39/evershelf-kiosk.apk",
+        "size": 6312160,
+        "publishedAt": "2026-12-14T13:39:55Z"
+      },
+      "latestReleaseDate": "2026-12-14T13:39:55Z",
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 59.03,
-      "iconUrl": "https://raw.githubusercontent.com/markusfisch/BinaryEye/master/fastlane/metadata/android/en-US/images/icon.png",
+      "trendingScore": 16.63,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "inventory",
+        "tools",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 95107644,
+      "name": "android-inventory-agent",
+      "fullName": "glpi-project/android-inventory-agent",
+      "owner": {
+        "login": "glpi-project",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/13361707?v=4"
+      },
+      "description": "GLPI Android Inventory Agent",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/glpi-project/android-inventory-agent",
+      "stargazersCount": 87,
+      "forksCount": 37,
+      "language": "Java",
+      "topics": [
+        "android",
+        "inventory",
+        "inventory-agent"
+      ],
+      "releasesUrl": "https://api.github.com/repos/glpi-project/android-inventory-agent/releases{/id}",
+      "updatedAt": "2026-12-15T03:54:53Z",
+      "createdAt": "2017-06-22T11:16:58Z",
+      "pushedAt": "2026-12-14T16:40:02Z",
+      "downloadCount": 5916,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.9.0",
+          "publishedAt": "2026-08-31T14:12:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.9.0",
+        "fileName": "android-inventory-agent-v1.9.0.apk",
+        "apkUrl": "https://github.com/glpi-project/android-inventory-agent/releases/download/1.9.0/android-inventory-agent-v1.9.0.apk",
+        "size": 8330926,
+        "publishedAt": "2026-08-31T14:12:32Z"
+      },
+      "latestReleaseDate": "2026-08-31T14:12:32Z",
+      "releaseRecency": 108,
+      "releaseRecencyText": "Released 108 days ago",
+      "trendingScore": 40.5,
+      "iconUrl": "https://raw.githubusercontent.com/glpi-project/android-inventory-agent/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "inventory",
+        "trending"
+      ]
+    },
+    {
+      "id": 397743512,
+      "name": "grocy-android-unlock",
+      "fullName": "patzly/grocy-android-unlock",
+      "owner": {
+        "login": "patzly",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/33599892?v=4"
+      },
+      "description": "Unlock AI-based barcode scanning in Grocy Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/patzly/grocy-android-unlock",
+      "stargazersCount": 54,
+      "forksCount": 5,
+      "language": null,
+      "topics": [
+        "android",
+        "android-app",
+        "app",
+        "barcode-scanning",
+        "groceries",
+        "grocy",
+        "grocy-android",
+        "material-components"
+      ],
+      "releasesUrl": "https://api.github.com/repos/patzly/grocy-android-unlock/releases{/id}",
+      "updatedAt": "2026-10-10T03:40:01Z",
+      "createdAt": "2021-08-18T21:51:42Z",
+      "pushedAt": "2025-01-01T18:32:52Z",
+      "downloadCount": 6401,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.5",
+          "publishedAt": "2024-09-17T13:37:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.5",
+        "fileName": "Grocy-Android-Unlock-v1.0.5.apk",
+        "apkUrl": "https://github.com/patzly/grocy-android-unlock/releases/download/v1.0.5/Grocy-Android-Unlock-v1.0.5.apk",
+        "size": 66942,
+        "publishedAt": "2024-09-17T13:37:39Z"
+      },
+      "latestReleaseDate": "2024-09-17T13:37:39Z",
+      "releaseRecency": 821,
+      "releaseRecencyText": "Released 821 days ago",
+      "trendingScore": 20.33,
+      "iconUrl": "https://raw.githubusercontent.com/patzly/grocy-android-unlock/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "ai-chat",
+        "inventory",
+        "shopping-list",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 254320297,
+      "name": "barcodebuddy-android",
+      "fullName": "Forceu/barcodebuddy-android",
+      "owner": {
+        "login": "Forceu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1593467?v=4"
+      },
+      "description": "Android app for Barcode Buddy",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Forceu/barcodebuddy-android",
+      "stargazersCount": 35,
+      "forksCount": 9,
+      "language": "Java",
+      "topics": [
+        "android",
+        "barcode-buddy",
+        "grocy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Forceu/barcodebuddy-android/releases{/id}",
+      "updatedAt": "2026-11-09T00:18:52Z",
+      "createdAt": "2020-04-09T08:55:42Z",
+      "pushedAt": "2026-09-14T20:05:18Z",
+      "downloadCount": 700,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.4.1",
+          "publishedAt": "2024-08-27T14:41:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.4.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/Forceu/barcodebuddy-android/releases/download/v0.4.1/app-release.apk",
+        "size": 5755313,
+        "publishedAt": "2024-08-27T14:41:50Z"
+      },
+      "latestReleaseDate": "2024-08-27T14:41:50Z",
+      "releaseRecency": 842,
+      "releaseRecencyText": "Released 842 days ago",
+      "trendingScore": 40.17,
+      "iconUrl": "https://raw.githubusercontent.com/Forceu/barcodebuddy-android/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "inventory",
         "tools",
@@ -62,103 +377,391 @@
       ]
     },
     {
-      "id": 925948469,
-      "name": "YagniLauncher",
-      "fullName": "T31n/YagniLauncher",
+      "id": 16749187,
+      "name": "net.twisterrob.inventory",
+      "fullName": "TWiStErRob/net.twisterrob.inventory",
       "owner": {
-        "login": "T31n",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/141921460?v=4"
+        "login": "TWiStErRob",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2906988?v=4"
       },
-      "description": "Stock Android Launcher From Scratch",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/T31n/YagniLauncher",
-      "stargazersCount": 725,
-      "forksCount": 48,
-      "language": "Kotlin",
+      "description": "Magic Home Inventory https://play.google.com/store/apps/details?id=net.twisterrob.inventory",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TWiStErRob/net.twisterrob.inventory",
+      "stargazersCount": 23,
+      "forksCount": 2,
+      "language": "Java",
       "topics": [
         "android",
-        "android-clean-architecture",
-        "android-launcher",
-        "jetpack-compose",
-        "kotlin",
-        "kotlin-coroutines",
-        "launcher3"
+        "android-application",
+        "issue-tracker"
       ],
-      "releasesUrl": "https://api.github.com/repos/T31n/YagniLauncher/releases{/id}",
-      "updatedAt": "2026-12-15T10:09:16Z",
-      "createdAt": "2025-02-02T06:24:51Z",
-      "pushedAt": "2026-12-17T10:57:45Z",
-      "downloadCount": 19969,
-      "openIssuesCount": 92,
+      "releasesUrl": "https://api.github.com/repos/TWiStErRob/net.twisterrob.inventory/releases{/id}",
+      "updatedAt": "2026-11-06T02:29:12Z",
+      "createdAt": "2014-02-11T23:16:45Z",
+      "pushedAt": "2026-12-11T12:47:45Z",
+      "downloadCount": 97,
+      "openIssuesCount": 173,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.2.2-alpha",
-          "publishedAt": "2026-12-17T10:58:20Z"
+          "tag": "v1.2.0",
+          "publishedAt": "2023-08-30T14:54:25Z"
         }
       },
       "androidApk": {
-        "tag": "v1.2.2-alpha",
-        "fileName": "YagniLauncher-v1.2.2-alpha.apk",
-        "apkUrl": "https://github.com/T31n/YagniLauncher/releases/download/v1.2.2-alpha/YagniLauncher-v1.2.2-alpha.apk",
-        "size": 7263378,
-        "publishedAt": "2026-12-17T10:58:20Z"
+        "tag": "v1.2.0",
+        "fileName": "net.twisterrob.inventory@12001279-v1.2.0.1279-8eca619+release.apk",
+        "apkUrl": "https://github.com/TWiStErRob/net.twisterrob.inventory/releases/download/v1.2.0/net.twisterrob.inventory%4012001279-v1.2.0.1279-8eca619%2Brelease.apk",
+        "size": 2671022,
+        "publishedAt": "2023-08-30T14:54:25Z"
       },
-      "latestReleaseDate": "2026-12-17T10:58:20Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/T31n/YagniLauncher/master/fastlane/metadata/android/en-US/images/icon.png",
+      "latestReleaseDate": "2023-08-30T14:54:25Z",
+      "releaseRecency": 1205,
+      "releaseRecencyText": "Released 1205 days ago",
+      "trendingScore": 35.06,
+      "iconUrl": null,
       "categories": [
         "inventory",
-        "launcher",
-        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 94747469,
+      "name": "android-inventory-library",
+      "fullName": "glpi-project/android-inventory-library",
+      "owner": {
+        "login": "glpi-project",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/13361707?v=4"
+      },
+      "description": "Inventory client library written in Java for developing applications on Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/glpi-project/android-inventory-library",
+      "stargazersCount": 19,
+      "forksCount": 23,
+      "language": "Java",
+      "topics": [
+        "android-inventory",
+        "library"
+      ],
+      "releasesUrl": "https://api.github.com/repos/glpi-project/android-inventory-library/releases{/id}",
+      "updatedAt": "2026-11-30T13:44:32Z",
+      "createdAt": "2017-06-19T07:14:12Z",
+      "pushedAt": "2026-04-01T14:39:38Z",
+      "downloadCount": 401,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.6.1",
+          "publishedAt": "2024-12-17T13:35:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.6.1",
+        "fileName": "example_java-v1.6.1.apk",
+        "apkUrl": "https://github.com/glpi-project/android-inventory-library/releases/download/1.6.1/example_java-v1.6.1.apk",
+        "size": 1573815,
+        "publishedAt": "2024-12-17T13:35:17Z"
+      },
+      "latestReleaseDate": "2024-12-17T13:35:17Z",
+      "releaseRecency": 730,
+      "releaseRecencyText": "Released 730 days ago",
+      "trendingScore": 25.08,
+      "iconUrl": null,
+      "categories": [
+        "inventory",
+        "trending"
+      ]
+    },
+    {
+      "id": 1145715921,
+      "name": "MantPro",
+      "fullName": "AnabasaSoft/MantPro",
+      "owner": {
+        "login": "AnabasaSoft",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/246460556?v=4"
+      },
+      "description": "Free, open source CMMS / GMAO: preventive and corrective maintenance, spare parts inventory, QR labels and offline Android apps. Windows, Linux and Android, in 8 languages. Optional cloud sync: MantPro Cloud.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AnabasaSoft/MantPro",
+      "stargazersCount": 11,
+      "forksCount": 1,
+      "language": "Python",
+      "topics": [
+        "android",
+        "asset-management",
+        "cmms",
+        "cmms-software",
+        "electrical",
+        "flutter",
+        "gmao",
+        "linux",
+        "maintenance",
+        "maintenance-management",
+        "maintenance-tools",
+        "mantenimiento",
+        "mechanics",
+        "open-source",
+        "preventive",
+        "preventive-maintenance",
+        "preventivo",
+        "pyqt6",
+        "stock",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AnabasaSoft/MantPro/releases{/id}",
+      "updatedAt": "2026-12-03T17:06:14Z",
+      "createdAt": "2026-01-30T05:54:29Z",
+      "pushedAt": "2026-12-17T15:02:03Z",
+      "downloadCount": 4577,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.10.16",
+          "publishedAt": "2026-12-17T09:45:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.10.16",
+        "fileName": "MantPro.apk",
+        "apkUrl": "https://github.com/AnabasaSoft/MantPro/releases/download/v3.10.16/MantPro.apk",
+        "size": 86573929,
+        "publishedAt": "2026-12-17T09:45:57Z"
+      },
+      "latestReleaseDate": "2026-12-17T09:45:57Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 20.51,
+      "iconUrl": null,
+      "categories": [
+        "inventory",
+        "tools",
+        "trending",
         "new-releases"
       ]
     },
     {
-      "id": 1498552509,
-      "name": "joyride",
-      "fullName": "fundotinc/joyride",
+      "id": 1168911239,
+      "name": "Basil",
+      "fullName": "sabourinj/Basil",
       "owner": {
-        "login": "fundotinc",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/320802434?v=4"
+        "login": "sabourinj",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/16471044?v=4"
       },
-      "description": "Skydive foreground prototype for stock Android",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/fundotinc/joyride",
-      "stargazersCount": 106,
-      "forksCount": 14,
+      "description": "Inventory management front-end for Grocy designed for Android devices with native barcode scanning hardware",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/sabourinj/Basil",
+      "stargazersCount": 10,
+      "forksCount": 0,
       "language": "Kotlin",
+      "topics": [
+        "barcode-buddy",
+        "grocy",
+        "grocy-android"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sabourinj/Basil/releases{/id}",
+      "updatedAt": "2026-11-12T05:09:16Z",
+      "createdAt": "2026-02-27T23:54:23Z",
+      "pushedAt": "2026-12-15T04:47:24Z",
+      "downloadCount": 73,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.2.0",
+          "publishedAt": "2026-12-15T04:47:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.2.0",
+        "fileName": "basil-release.apk",
+        "apkUrl": "https://github.com/sabourinj/Basil/releases/download/v3.2.0/basil-release.apk",
+        "size": 84496753,
+        "publishedAt": "2026-12-15T04:47:25Z"
+      },
+      "latestReleaseDate": "2026-12-15T04:47:25Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 25.41,
+      "iconUrl": "https://raw.githubusercontent.com/sabourinj/Basil/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "inventory",
+        "tools",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 931739314,
+      "name": "Shelfie",
+      "fullName": "qwiklly/Shelfie",
+      "owner": {
+        "login": "qwiklly",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/157243767?v=4"
+      },
+      "description": "Home inventory app for Android that works offline: expiry reminders, barcode scanner, shopping list and custom categories. Built with .NET MAUI Blazor, with an optional ASP.NET Core sync server.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/qwiklly/Shelfie",
+      "stargazersCount": 9,
+      "forksCount": 2,
+      "language": "C#",
+      "topics": [
+        "android",
+        "asp-net-core",
+        "barcode-scanner",
+        "blazor",
+        "csharp",
+        "docker",
+        "dotnet",
+        "expiry-tracker",
+        "inventory-app",
+        "jwt",
+        "localization",
+        "maui",
+        "mobile-app",
+        "offline-first",
+        "postgresql",
+        "shopping-list",
+        "sqlite",
+        "swagger"
+      ],
+      "releasesUrl": "https://api.github.com/repos/qwiklly/Shelfie/releases{/id}",
+      "updatedAt": "2026-11-22T12:00:43Z",
+      "createdAt": "2025-02-12T19:21:19Z",
+      "pushedAt": "2026-11-22T17:34:06Z",
+      "downloadCount": 24,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.0",
+          "publishedAt": "2026-11-15T15:12:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.0",
+        "fileName": "Shelfie-2.0.0.apk",
+        "apkUrl": "https://github.com/qwiklly/Shelfie/releases/download/v2.0.0/Shelfie-2.0.0.apk",
+        "size": 36016563,
+        "publishedAt": "2026-11-15T15:12:53Z"
+      },
+      "latestReleaseDate": "2026-11-15T15:12:53Z",
+      "releaseRecency": 32,
+      "releaseRecencyText": "Released 32 days ago",
+      "trendingScore": 20.2,
+      "iconUrl": null,
+      "categories": [
+        "inventory",
+        "shopping-list",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 1465286155,
+      "name": "POS-OKAY",
+      "fullName": "PrinceSanguan/POS-OKAY",
+      "owner": {
+        "login": "PrinceSanguan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/132465461?v=4"
+      },
+      "description": "POS-Okay: free offline POS and inventory for sari-sari stores and karinderyas on Android. Tap to sell, sukli, tingi units, utang list, cash drawer and daily tubo reports. No ads, no account. By Student Web Solutions.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/PrinceSanguan/POS-OKAY",
+      "stargazersCount": 9,
+      "forksCount": 0,
+      "language": null,
       "topics": [],
-      "releasesUrl": "https://api.github.com/repos/fundotinc/joyride/releases{/id}",
-      "updatedAt": "2026-12-17T12:34:32Z",
-      "createdAt": "2026-12-16T01:03:43Z",
-      "pushedAt": "2026-12-17T07:55:54Z",
-      "downloadCount": 2124,
+      "releasesUrl": "https://api.github.com/repos/PrinceSanguan/POS-OKAY/releases{/id}",
+      "updatedAt": "2026-12-16T21:24:22Z",
+      "createdAt": "2026-11-20T10:23:24Z",
+      "pushedAt": "2026-11-23T10:28:26Z",
+      "downloadCount": 6245,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.1.18",
-          "publishedAt": "2026-12-17T07:56:01Z"
+          "tag": "v1.1.0",
+          "publishedAt": "2026-11-23T10:21:13Z"
         }
       },
       "androidApk": {
-        "tag": "v0.1.18",
-        "fileName": "joyride.apk",
-        "apkUrl": "https://github.com/fundotinc/joyride/releases/download/v0.1.18/joyride.apk",
-        "size": 20028441,
-        "publishedAt": "2026-12-17T07:56:01Z"
+        "tag": "v1.1.0",
+        "fileName": "PosOkay-1.1.0.apk",
+        "apkUrl": "https://github.com/PrinceSanguan/POS-OKAY/releases/download/v1.1.0/PosOkay-1.1.0.apk",
+        "size": 11505195,
+        "publishedAt": "2026-11-23T10:21:13Z"
       },
-      "latestReleaseDate": "2026-12-17T07:56:01Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
+      "latestReleaseDate": "2026-11-23T10:21:13Z",
+      "releaseRecency": 24,
+      "releaseRecencyText": "Released 24 days ago",
+      "trendingScore": 11.67,
       "iconUrl": null,
       "categories": [
         "inventory",
-        "new-releases"
+        "unit-converter",
+        "trending"
+      ]
+    },
+    {
+      "id": 1409639268,
+      "name": "Stillroom",
+      "fullName": "exquisiteskink/Stillroom",
+      "owner": {
+        "login": "exquisiteskink",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/103159805?v=4"
+      },
+      "description": "A kitchen companion for the Grocy pantry you already run.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/exquisiteskink/Stillroom",
+      "stargazersCount": 7,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "grocy",
+        "household",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "pantry"
+      ],
+      "releasesUrl": "https://api.github.com/repos/exquisiteskink/Stillroom/releases{/id}",
+      "updatedAt": "2026-11-01T03:40:49Z",
+      "createdAt": "2026-10-08T02:57:39Z",
+      "pushedAt": "2026-10-20T02:08:03Z",
+      "downloadCount": 141,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.4.2",
+          "publishedAt": "2026-10-20T02:08:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.4.2",
+        "fileName": "Stillroom-0.4.2.apk",
+        "apkUrl": "https://github.com/exquisiteskink/Stillroom/releases/download/v0.4.2/Stillroom-0.4.2.apk",
+        "size": 38715599,
+        "publishedAt": "2026-10-20T02:08:09Z"
+      },
+      "latestReleaseDate": "2026-10-20T02:08:09Z",
+      "releaseRecency": 58,
+      "releaseRecencyText": "Released 58 days ago",
+      "trendingScore": 62.2,
+      "iconUrl": "https://raw.githubusercontent.com/exquisiteskink/Stillroom/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "inventory",
+        "trending"
       ]
     }
   ]

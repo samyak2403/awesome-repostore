@@ -4,8 +4,8 @@
   "name": "Security",
   "stringKey": "cat_name_security",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 73,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 82,
   "repositories": [
     {
       "id": 291438522,
@@ -1829,6 +1829,58 @@
       ]
     },
     {
+      "id": 535721285,
+      "name": "TranslateYou",
+      "fullName": "you-apps/TranslateYou",
+      "owner": {
+        "login": "you-apps",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/142103099?v=4"
+      },
+      "description": "Privacy focused translator app built with MD3",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/you-apps/TranslateYou",
+      "stargazersCount": 1610,
+      "forksCount": 88,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "kotlin",
+        "translate"
+      ],
+      "releasesUrl": "https://api.github.com/repos/you-apps/TranslateYou/releases{/id}",
+      "updatedAt": "2026-12-17T15:23:54Z",
+      "createdAt": "2022-09-12T15:03:15Z",
+      "pushedAt": "2026-12-12T21:16:09Z",
+      "downloadCount": 81266,
+      "openIssuesCount": 23,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v21.0",
+          "publishedAt": "2026-12-12T21:19:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v21.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/you-apps/TranslateYou/releases/download/v21.0/app-release.apk",
+        "size": 9906321,
+        "publishedAt": "2026-12-12T21:19:55Z"
+      },
+      "latestReleaseDate": "2026-12-12T21:19:55Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 63.68,
+      "iconUrl": "https://raw.githubusercontent.com/you-apps/TranslateYou/master/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "categories": [
+        "security",
+        "translation-dictionary",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 280846158,
       "name": "Habo",
       "fullName": "xpavle00/Habo",
@@ -2177,7 +2229,6 @@
       "categories": [
         "keyboard-ime",
         "security",
-        "translation-dictionary",
         "new-releases"
       ]
     },
@@ -2811,6 +2862,77 @@
       ]
     },
     {
+      "id": 977593093,
+      "name": "local-llms-on-android",
+      "fullName": "dineshsoudagar/local-llms-on-android",
+      "owner": {
+        "login": "dineshsoudagar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/75389628?v=4"
+      },
+      "description": "Run local LLMs (Gemma 4, Qwen, Llama) on Android: offline private chat, photo and PDF Q&A, offline translator, on-device image generation. LiteRT, ONNX Runtime, GGUF.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dineshsoudagar/local-llms-on-android",
+      "stargazersCount": 546,
+      "forksCount": 67,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "chatbot",
+        "gemma4",
+        "gemma4-e4b",
+        "litert",
+        "litert-lm",
+        "llama3",
+        "llm",
+        "local-llm",
+        "mobile-ai",
+        "offline-ai",
+        "offline-inference",
+        "offline-translator",
+        "on-device-ai",
+        "onnx-runtime",
+        "privacy",
+        "qwen",
+        "stable-diffusion",
+        "text-to-image"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dineshsoudagar/local-llms-on-android/releases{/id}",
+      "updatedAt": "2026-12-16T23:09:03Z",
+      "createdAt": "2025-05-04T15:04:09Z",
+      "pushedAt": "2026-12-09T06:31:29Z",
+      "downloadCount": 28393,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7.1",
+          "publishedAt": "2026-12-06T10:59:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7.1",
+        "fileName": "pocket_llm_v1.7.1.apk",
+        "apkUrl": "https://github.com/dineshsoudagar/local-llms-on-android/releases/download/v1.7.1/pocket_llm_v1.7.1.apk",
+        "size": 308784441,
+        "publishedAt": "2026-12-06T10:59:54Z"
+      },
+      "latestReleaseDate": "2026-12-06T10:59:54Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 58.45,
+      "iconUrl": "https://raw.githubusercontent.com/dineshsoudagar/local-llms-on-android/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "ai-chat",
+        "messaging",
+        "security",
+        "translation-dictionary",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1258042092,
       "name": "WizeStream",
       "fullName": "wizdom13/WizeStream",
@@ -2877,6 +2999,78 @@
         "security",
         "streaming-app",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1412791111,
+      "name": "meshlive-android",
+      "fullName": "MeshLive/meshlive-android",
+      "owner": {
+        "login": "MeshLive",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/340394088?v=4"
+      },
+      "description": "Encrypted voice and video calls, live audio and video streams between phones over a Bluetooth mesh. No internet needed.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MeshLive/meshlive-android",
+      "stargazersCount": 383,
+      "forksCount": 57,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "anti-censorship",
+        "bluetooth",
+        "bluetooth-low-energy",
+        "censorship-resistance",
+        "decentralized",
+        "disaster-response",
+        "end-to-end-encryption",
+        "internet-shutdown",
+        "kotlin",
+        "live-streaming",
+        "mesh-network",
+        "off-grid",
+        "offline-first",
+        "open-source",
+        "p2p",
+        "privacy",
+        "video-calling",
+        "voice-calls"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MeshLive/meshlive-android/releases{/id}",
+      "updatedAt": "2026-12-14T14:19:32Z",
+      "createdAt": "2026-10-10T05:25:21Z",
+      "pushedAt": "2026-12-16T13:28:26Z",
+      "downloadCount": 3258,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.5.0-beta",
+          "publishedAt": "2026-11-12T02:57:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.5.0-beta",
+        "fileName": "MeshLive-0.5.0-beta-universal.apk",
+        "apkUrl": "https://github.com/MeshLive/meshlive-android/releases/download/v0.5.0-beta/MeshLive-0.5.0-beta-universal.apk",
+        "size": 23805719,
+        "publishedAt": "2026-11-12T02:57:46Z"
+      },
+      "latestReleaseDate": "2026-11-12T02:57:46Z",
+      "releaseRecency": 35,
+      "releaseRecencyText": "Released 35 days ago",
+      "trendingScore": 155.65,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "internet",
+        "music-audio",
+        "video-players",
+        "security",
+        "voice-video-chat",
+        "trending"
       ]
     },
     {
@@ -3283,7 +3477,6 @@
         "music-audio",
         "phone-sms",
         "security",
-        "voice-video-chat",
         "new-releases"
       ]
     },
@@ -3347,6 +3540,72 @@
       "categories": [
         "file-transfer",
         "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1343299521,
+      "name": "hermes-console",
+      "fullName": "xP3ta/hermes-console",
+      "owner": {
+        "login": "xP3ta",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/278794522?v=4"
+      },
+      "description": "Console is a private, native Android app for your self-hosted Hermes Agent: chat that shows the agent's work, voice, bots and rooms, cron, tasks, models and an SSH terminal. One code to connect. No account, no telemetry. GPL-3.0.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/xP3ta/hermes-console",
+      "stargazersCount": 155,
+      "forksCount": 27,
+      "language": "Dart",
+      "topics": [
+        "ai-agent",
+        "android",
+        "dart",
+        "flutter",
+        "hermes-agent",
+        "llm",
+        "mobile-app",
+        "obtainium",
+        "open-source",
+        "privacy",
+        "self-hosted",
+        "tailscale"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xP3ta/hermes-console/releases{/id}",
+      "updatedAt": "2026-12-16T21:38:33Z",
+      "createdAt": "2026-08-23T02:06:01Z",
+      "pushedAt": "2026-12-11T00:11:21Z",
+      "downloadCount": 4512,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.0",
+          "publishedAt": "2026-12-11T00:11:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.0",
+        "fileName": "HermesConsole-1.5.0-14050.apk",
+        "apkUrl": "https://github.com/xP3ta/hermes-console/releases/download/v1.5.0/HermesConsole-1.5.0-14050.apk",
+        "size": 304746196,
+        "publishedAt": "2026-12-11T00:11:22Z"
+      },
+      "latestReleaseDate": "2026-12-11T00:11:22Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 56.72,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "development",
+        "messaging",
+        "remote-controller",
+        "security",
+        "task",
+        "vpn",
+        "trending",
         "new-releases"
       ]
     },
@@ -3520,6 +3779,78 @@
         "security",
         "tools",
         "trending"
+      ]
+    },
+    {
+      "id": 27579860,
+      "name": "EVO-PTT",
+      "fullName": "Theofilos-Chamalis/EVO-PTT",
+      "owner": {
+        "login": "Theofilos-Chamalis",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5832054?v=4"
+      },
+      "description": "Push-to-talk (PTT) walkie-talkie app for business teams: Android app + web dispatch console with live GPS map, SOS alerts, chat, photos and voice recordings. Works on phones and rugged PoC radios, with a private server per company. Free public demo · hosted from €165/mo · full source from €2,800.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Theofilos-Chamalis/EVO-PTT",
+      "stargazersCount": 116,
+      "forksCount": 43,
+      "language": "Java",
+      "topics": [
+        "android",
+        "dispatch",
+        "docker",
+        "emergency-services",
+        "enterprise",
+        "evoptt",
+        "field-ops",
+        "gps-tracking",
+        "hardware-ptt",
+        "logistics",
+        "ptt",
+        "push-to-talk",
+        "real-time-communication",
+        "security",
+        "self-hosted",
+        "sos",
+        "two-way-radio",
+        "voip",
+        "walkie-talkie",
+        "white-label"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Theofilos-Chamalis/EVO-PTT/releases{/id}",
+      "updatedAt": "2026-11-20T15:55:48Z",
+      "createdAt": "2014-12-05T07:26:02Z",
+      "pushedAt": "2026-12-16T07:33:06Z",
+      "downloadCount": 269,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v10.6.1",
+          "publishedAt": "2026-12-16T07:33:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v10.6.1",
+        "fileName": "evo-ptt-v10.6.1-universal.apk",
+        "apkUrl": "https://github.com/Theofilos-Chamalis/EVO-PTT/releases/download/v10.6.1/evo-ptt-v10.6.1-universal.apk",
+        "size": 18728520,
+        "publishedAt": "2026-12-16T07:33:06Z"
+      },
+      "latestReleaseDate": "2026-12-16T07:33:06Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 40.4,
+      "iconUrl": null,
+      "categories": [
+        "gallery",
+        "location-tracker",
+        "messaging",
+        "security",
+        "voice-video-chat",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -3806,9 +4137,9 @@
       "releasesUrl": "https://api.github.com/repos/ImNoammm/Kav/releases{/id}",
       "updatedAt": "2026-12-16T08:54:53Z",
       "createdAt": "2026-09-09T08:10:55Z",
-      "pushedAt": "2026-12-17T12:08:05Z",
-      "downloadCount": 7526,
-      "openIssuesCount": 2,
+      "pushedAt": "2026-12-17T17:00:56Z",
+      "downloadCount": 7844,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -3827,12 +4158,14 @@
       "latestReleaseDate": "2026-12-16T22:26:36Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
+      "trendingScore": 84.79,
       "iconUrl": "https://raw.githubusercontent.com/ImNoammm/Kav/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "calendar-agenda",
         "navigation",
         "public-transport",
         "security",
+        "trending",
         "new-releases"
       ]
     },
@@ -4039,6 +4372,53 @@
         "tools",
         "productivity",
         "new-releases"
+      ]
+    },
+    {
+      "id": 57301467,
+      "name": "privacy-friendly-shopping-list",
+      "fullName": "SecUSo/privacy-friendly-shopping-list",
+      "owner": {
+        "login": "SecUSo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5667328?v=4"
+      },
+      "description": "Privacy Friendly App to create and manage shoppings lists on Android devices.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/SecUSo/privacy-friendly-shopping-list",
+      "stargazersCount": 66,
+      "forksCount": 34,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/SecUSo/privacy-friendly-shopping-list/releases{/id}",
+      "updatedAt": "2026-11-04T22:25:35Z",
+      "createdAt": "2016-04-28T12:49:16Z",
+      "pushedAt": "2026-12-17T10:02:57Z",
+      "downloadCount": 1034,
+      "openIssuesCount": 74,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.1",
+          "publishedAt": "2025-07-30T20:03:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.1",
+        "fileName": "pfa-shopping-list-release-v1.2.1.apk",
+        "apkUrl": "https://github.com/SecUSo/privacy-friendly-shopping-list/releases/download/v1.2.1/pfa-shopping-list-release-v1.2.1.apk",
+        "size": 9247617,
+        "publishedAt": "2025-07-30T20:03:51Z"
+      },
+      "latestReleaseDate": "2025-07-30T20:03:51Z",
+      "releaseRecency": 504,
+      "releaseRecencyText": "Released 504 days ago",
+      "trendingScore": 25.2,
+      "iconUrl": "https://raw.githubusercontent.com/SecUSo/privacy-friendly-shopping-list/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "security",
+        "shopping-list",
+        "trending"
       ]
     },
     {
@@ -4356,6 +4736,70 @@
       ]
     },
     {
+      "id": 1164221746,
+      "name": "HOLLOW",
+      "fullName": "VitalikPro13/HOLLOW",
+      "owner": {
+        "login": "VitalikPro13",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/80096555?v=4"
+      },
+      "description": "End-to-end encrypted chat, voice and video with no central servers. Native apps for Windows, macOS, Linux, Android and iOS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/VitalikPro13/HOLLOW",
+      "stargazersCount": 36,
+      "forksCount": 4,
+      "language": "Rust",
+      "topics": [
+        "discord-alternative",
+        "e2ee",
+        "encryption",
+        "flutter",
+        "messenger",
+        "mls",
+        "peer-to-peer",
+        "privacy",
+        "rust",
+        "self-hosted",
+        "voice-chat",
+        "webrtc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/VitalikPro13/HOLLOW/releases{/id}",
+      "updatedAt": "2026-12-15T14:08:36Z",
+      "createdAt": "2026-02-22T20:17:26Z",
+      "pushedAt": "2026-12-13T21:43:26Z",
+      "downloadCount": 646,
+      "openIssuesCount": 24,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.15.1-beta",
+          "publishedAt": "2026-12-13T21:40:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.15.1-beta",
+        "fileName": "hollow-0.15.1-android.apk",
+        "apkUrl": "https://github.com/VitalikPro13/HOLLOW/releases/download/v0.15.1-beta/hollow-0.15.1-android.apk",
+        "size": 334784160,
+        "publishedAt": "2026-12-13T21:40:57Z"
+      },
+      "latestReleaseDate": "2026-12-13T21:40:57Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 7.42,
+      "iconUrl": null,
+      "categories": [
+        "file-encryption",
+        "messaging",
+        "video-players",
+        "security",
+        "voice-video-chat",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 43291217,
       "name": "privacy-friendly-torchlight",
       "fullName": "SecUSo/privacy-friendly-torchlight",
@@ -4399,6 +4843,63 @@
       "categories": [
         "security",
         "trending"
+      ]
+    },
+    {
+      "id": 1453553685,
+      "name": "CommuteCapsule",
+      "fullName": "Invalided/CommuteCapsule",
+      "owner": {
+        "login": "Invalided",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/39646604?v=4"
+      },
+      "description": "本地优先的 Android 通勤陪伴 App：自动识别出门与乘车，实时通知胶囊全程提醒，到站前提示下车。数据不出本机。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Invalided/CommuteCapsule",
+      "stargazersCount": 23,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "commute",
+        "jetpack-compose",
+        "kotlin",
+        "live-updates",
+        "offline-first",
+        "privacy",
+        "transit"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Invalided/CommuteCapsule/releases{/id}",
+      "updatedAt": "2026-12-17T03:46:52Z",
+      "createdAt": "2026-11-11T05:18:08Z",
+      "pushedAt": "2026-12-16T13:50:12Z",
+      "downloadCount": 158,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.5.2",
+          "publishedAt": "2026-12-16T13:50:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.5.2",
+        "fileName": "CommuteCapsule-0.5.2.apk",
+        "apkUrl": "https://github.com/Invalided/CommuteCapsule/releases/download/v0.5.2/CommuteCapsule-0.5.2.apk",
+        "size": 3821741,
+        "publishedAt": "2026-12-16T13:50:07Z"
+      },
+      "latestReleaseDate": "2026-12-16T13:50:07Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 78.78,
+      "iconUrl": null,
+      "categories": [
+        "public-transport",
+        "security",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -4456,6 +4957,80 @@
         "security",
         "sports-health",
         "time",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1437947917,
+      "name": "Taskfern",
+      "fullName": "riyadmondol2006/Taskfern",
+      "owner": {
+        "login": "riyadmondol2006",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/71279502?v=4"
+      },
+      "description": "Taskfern: free, open-source, offline-first Android to-do list and daily planner. Recurring tasks, reminders, subtasks, habit streaks, weekly/monthly/yearly plans, shopping lists, routines, calendar and 5 home-screen widgets. Kotlin, Jetpack Compose, Material 3. No ads, no account, no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/riyadmondol2006/Taskfern",
+      "stargazersCount": 13,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-widget",
+        "calendar",
+        "daily-planner",
+        "habit-tracker",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "offline-first",
+        "planner",
+        "privacy",
+        "productivity",
+        "recurring-tasks",
+        "reminders",
+        "routine-tracker",
+        "shopping-list",
+        "task-manager",
+        "todo-app",
+        "todo-list"
+      ],
+      "releasesUrl": "https://api.github.com/repos/riyadmondol2006/Taskfern/releases{/id}",
+      "updatedAt": "2026-12-17T06:58:25Z",
+      "createdAt": "2026-10-29T04:33:16Z",
+      "pushedAt": "2026-12-15T23:09:47Z",
+      "downloadCount": 685,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.2",
+          "publishedAt": "2026-12-15T23:09:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.2",
+        "fileName": "Taskfern-v1.0.2-release.apk",
+        "apkUrl": "https://github.com/riyadmondol2006/Taskfern/releases/download/v1.0.2/Taskfern-v1.0.2-release.apk",
+        "size": 3947738,
+        "publishedAt": "2026-12-15T23:09:47Z"
+      },
+      "latestReleaseDate": "2026-12-15T23:09:47Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 74.31,
+      "iconUrl": "https://raw.githubusercontent.com/riyadmondol2006/Taskfern/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "categories": [
+        "calendar-agenda",
+        "habit-tracker",
+        "launcher",
+        "security",
+        "shopping-list",
+        "task",
+        "productivity",
         "trending",
         "new-releases"
       ]

@@ -4,8 +4,8 @@
   "name": "Science & Education",
   "stringKey": "cat_name_science_education",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 15,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 21,
   "repositories": [
     {
       "id": 7716883,
@@ -528,6 +528,222 @@
       ]
     },
     {
+      "id": 1177548822,
+      "name": "playtranslate",
+      "fullName": "dominostars/playtranslate",
+      "owner": {
+        "login": "dominostars",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/266605599?v=4"
+      },
+      "description": "Real-time translation and language learning Android app for games, visual novels, manga, and any other screen text. 屏幕翻译 游戏翻译",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dominostars/playtranslate",
+      "stargazersCount": 1538,
+      "forksCount": 90,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "anki",
+        "ankidroid",
+        "ayn",
+        "emulation",
+        "game",
+        "game-translation",
+        "games",
+        "japanese",
+        "manga",
+        "offline-translation",
+        "paddleocr",
+        "screen-translation",
+        "thor",
+        "translate",
+        "translation",
+        "translator",
+        "visual-novel",
+        "yomitan"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dominostars/playtranslate/releases{/id}",
+      "updatedAt": "2026-12-17T09:48:06Z",
+      "createdAt": "2026-03-10T06:06:37Z",
+      "pushedAt": "2026-12-16T02:52:38Z",
+      "downloadCount": 128732,
+      "openIssuesCount": 11,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.1.1",
+          "publishedAt": "2026-12-16T16:06:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.1.1",
+        "fileName": "PlayTranslate-4.1.1.apk",
+        "apkUrl": "https://github.com/dominostars/playtranslate/releases/download/v4.1.1/PlayTranslate-4.1.1.apk",
+        "size": 133924518,
+        "publishedAt": "2026-12-16T16:06:20Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:06:20Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 149.08,
+      "iconUrl": null,
+      "categories": [
+        "ebook-reader",
+        "games",
+        "note",
+        "reading",
+        "science-education",
+        "time",
+        "translation-dictionary",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1223703779,
+      "name": "Hoshi-Reader-Android",
+      "fullName": "HuangAntimony/Hoshi-Reader-Android",
+      "owner": {
+        "login": "HuangAntimony",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/52700998?v=4"
+      },
+      "description": "Hoshi Reader Android: Japanese EPUB reader with Yomitan lookup, Anki mining, audiobook read-along, text-to-speech(TTS), and e-ink support.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/HuangAntimony/Hoshi-Reader-Android",
+      "stargazersCount": 550,
+      "forksCount": 51,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anki",
+        "audiobook",
+        "chinese",
+        "dictionary",
+        "ebook-reader",
+        "eink",
+        "english",
+        "epub",
+        "epub-reader",
+        "japanese",
+        "japanese-learning",
+        "korean",
+        "lightnovel",
+        "novel",
+        "reader",
+        "tts",
+        "yomitan"
+      ],
+      "releasesUrl": "https://api.github.com/repos/HuangAntimony/Hoshi-Reader-Android/releases{/id}",
+      "updatedAt": "2026-12-17T13:57:59Z",
+      "createdAt": "2026-04-28T15:16:33Z",
+      "pushedAt": "2026-12-15T02:14:09Z",
+      "downloadCount": 24737,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.0",
+          "publishedAt": "2026-11-10T13:36:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.0",
+        "fileName": "Hoshi-Reader-v1.5.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/HuangAntimony/Hoshi-Reader-Android/releases/download/v1.5.0/Hoshi-Reader-v1.5.0-arm64-v8a.apk",
+        "size": 12106616,
+        "publishedAt": "2026-11-10T13:36:16Z"
+      },
+      "latestReleaseDate": "2026-11-10T13:36:16Z",
+      "releaseRecency": 37,
+      "releaseRecencyText": "Released 37 days ago",
+      "trendingScore": 87.21,
+      "iconUrl": null,
+      "categories": [
+        "ebook-reader",
+        "music-audio",
+        "note",
+        "reading",
+        "science-education",
+        "translation-dictionary",
+        "trending"
+      ]
+    },
+    {
+      "id": 1193710708,
+      "name": "chimahon",
+      "fullName": "Chimahon/chimahon",
+      "owner": {
+        "login": "Chimahon",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/327161821?v=4"
+      },
+      "description": "Mihon immersion fork with native dictionary lookup (Yomitan), Mokuro manga and anime support, Novel EPUB reader, and instant Anki card mining.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Chimahon/chimahon",
+      "stargazersCount": 284,
+      "forksCount": 45,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anime",
+        "anki",
+        "chinese",
+        "japanese",
+        "korean",
+        "kotlin",
+        "language-learning",
+        "local-ocr",
+        "manga",
+        "mihon",
+        "mokuro",
+        "novel",
+        "ocr",
+        "sentence-mining",
+        "yomitan"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Chimahon/chimahon/releases{/id}",
+      "updatedAt": "2026-12-17T07:47:16Z",
+      "createdAt": "2026-03-27T13:58:01Z",
+      "pushedAt": "2026-12-15T23:33:03Z",
+      "downloadCount": 61371,
+      "openIssuesCount": 20,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.5.8",
+          "publishedAt": "2026-12-13T07:33:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.5.8",
+        "fileName": "chimahon-arm64-v8a-v2.5.8.apk",
+        "apkUrl": "https://github.com/Chimahon/chimahon/releases/download/v2.5.8/chimahon-arm64-v8a-v2.5.8.apk",
+        "size": 98862217,
+        "publishedAt": "2026-12-13T07:33:17Z"
+      },
+      "latestReleaseDate": "2026-12-13T07:33:17Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 64.43,
+      "iconUrl": null,
+      "categories": [
+        "ebook-reader",
+        "video-players",
+        "note",
+        "online-media-player",
+        "reading",
+        "science-education",
+        "streaming-app",
+        "tools",
+        "translation-dictionary",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 247077893,
       "name": "AndroidCelestia",
       "fullName": "celestiamobile/AndroidCelestia",
@@ -776,6 +992,63 @@
       ]
     },
     {
+      "id": 1484503020,
+      "name": "YakiQuiz-Mobile",
+      "fullName": "Rensama808/YakiQuiz-Mobile",
+      "owner": {
+        "login": "Rensama808",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/186462705?v=4"
+      },
+      "description": "Offline N5-N1 Japanese Learning App (Android & iOS) with VOICEVOX Nemo TTS, Gojuon Dictionary & 3-Round FSRS Drill",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Rensama808/YakiQuiz-Mobile",
+      "stargazersCount": 59,
+      "forksCount": 5,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "fsrs",
+        "ios",
+        "japanese",
+        "jlpt",
+        "offline",
+        "open-source",
+        "voicevox"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Rensama808/YakiQuiz-Mobile/releases{/id}",
+      "updatedAt": "2026-12-14T13:33:59Z",
+      "createdAt": "2026-12-05T09:20:21Z",
+      "pushedAt": "2026-12-14T09:13:33Z",
+      "downloadCount": 826,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.0",
+          "publishedAt": "2026-12-14T09:13:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.0",
+        "fileName": "YakiQuiz-Android-0.2.0.apk",
+        "apkUrl": "https://github.com/Rensama808/YakiQuiz-Mobile/releases/download/v0.2.0/YakiQuiz-Android-0.2.0.apk",
+        "size": 217726736,
+        "publishedAt": "2026-12-14T09:13:34Z"
+      },
+      "latestReleaseDate": "2026-12-14T09:13:34Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 118.33,
+      "iconUrl": null,
+      "categories": [
+        "science-education",
+        "translation-dictionary",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1404557568,
       "name": "kuma3-anki-app",
       "fullName": "Pedrubik2000/kuma3-anki-app",
@@ -884,6 +1157,132 @@
         "music-audio",
         "podcast",
         "science-education",
+        "trending"
+      ]
+    },
+    {
+      "id": 1377914160,
+      "name": "Mizune",
+      "fullName": "finchett/Mizune",
+      "owner": {
+        "login": "finchett",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/113969694?v=4"
+      },
+      "description": "Learn Japanese from the shows you love: a video player with a dictionary built into the subtitles. macOS, Windows, Linux, Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/finchett/Mizune",
+      "stargazersCount": 37,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "immersion",
+        "immersion-learning",
+        "japanese-language",
+        "japanese-study",
+        "language-learning",
+        "mpv"
+      ],
+      "releasesUrl": "https://api.github.com/repos/finchett/Mizune/releases{/id}",
+      "updatedAt": "2026-12-16T14:27:09Z",
+      "createdAt": "2026-09-20T04:35:53Z",
+      "pushedAt": "2026-12-17T10:40:46Z",
+      "downloadCount": 4500,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.2",
+          "publishedAt": "2026-12-14T13:39:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.2",
+        "fileName": "mizune-1.5.2-arm64.apk",
+        "apkUrl": "https://github.com/finchett/Mizune/releases/download/v1.5.2/mizune-1.5.2-arm64.apk",
+        "size": 65484656,
+        "publishedAt": "2026-12-14T13:39:01Z"
+      },
+      "latestReleaseDate": "2026-12-14T13:39:01Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 48.41,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "video-players",
+        "science-education",
+        "translation-dictionary",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 998995355,
+      "name": "meikidroid",
+      "fullName": "rtr46/meikidroid",
+      "owner": {
+        "login": "rtr46",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/171138461?v=4"
+      },
+      "description": "meikidroid: An Android OCR and on-screen Japanese dictionary for games. Uses jpdb.io.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/rtr46/meikidroid",
+      "stargazersCount": 37,
+      "forksCount": 1,
+      "language": null,
+      "topics": [
+        "android",
+        "dictionary-lookup",
+        "gamepad",
+        "google-lens",
+        "japanese",
+        "japanese-study",
+        "jmdict",
+        "joystick",
+        "jpdb",
+        "language-learning",
+        "meikidroid",
+        "ocr",
+        "osd",
+        "overlay",
+        "popup",
+        "popup-dictionary",
+        "video-games",
+        "visual-novel"
+      ],
+      "releasesUrl": "https://api.github.com/repos/rtr46/meikidroid/releases{/id}",
+      "updatedAt": "2026-11-26T06:30:20Z",
+      "createdAt": "2025-06-09T15:19:01Z",
+      "pushedAt": "2025-06-25T15:33:25Z",
+      "downloadCount": 2198,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v.0.0.7",
+          "publishedAt": "2025-06-21T10:14:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v.0.0.7",
+        "fileName": "meikidroid.v.0.0.7-release.apk",
+        "apkUrl": "https://github.com/rtr46/meikidroid/releases/download/v.0.0.7/meikidroid.v.0.0.7-release.apk",
+        "size": 13090105,
+        "publishedAt": "2025-06-21T10:14:28Z"
+      },
+      "latestReleaseDate": "2025-06-21T10:14:28Z",
+      "releaseRecency": 544,
+      "releaseRecencyText": "Released 544 days ago",
+      "trendingScore": 21.0,
+      "iconUrl": null,
+      "categories": [
+        "games",
+        "science-education",
+        "tools",
+        "translation-dictionary",
         "trending"
       ]
     },

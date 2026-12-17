@@ -4,8 +4,8 @@
   "name": "VPN & Proxy",
   "stringKey": "cat_name_vpn",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 42,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 46,
   "repositories": [
     {
       "id": 678716433,
@@ -1651,7 +1651,6 @@
       "iconUrl": null,
       "categories": [
         "remote-controller",
-        "voice-video-chat",
         "vpn",
         "new-releases"
       ]
@@ -1743,6 +1742,73 @@
       "iconUrl": null,
       "categories": [
         "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1235045841,
+      "name": "yptun",
+      "fullName": "yanisplugg/yptun",
+      "owner": {
+        "login": "yanisplugg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/182505133?v=4"
+      },
+      "description": "YPtun — fast, versatile VPN client to bypass censorship. Two cores (Xray & sing-box), all major protocols, plus olcRTC support that disguises traffic as a video call. Android is out now; Windows, Linux and more are coming. Grab the APK in Releases.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yanisplugg/yptun",
+      "stargazersCount": 292,
+      "forksCount": 13,
+      "language": "Go",
+      "topics": [
+        "amneziawg",
+        "android",
+        "anti-censorship",
+        "censorship-circumvention",
+        "dpi-bypass",
+        "free-internet",
+        "internet-freedom",
+        "iran",
+        "proxy",
+        "reality",
+        "russia",
+        "sing-box",
+        "vless",
+        "vpn",
+        "webrtc",
+        "wireguard",
+        "xray"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yanisplugg/yptun/releases{/id}",
+      "updatedAt": "2026-12-17T11:43:20Z",
+      "createdAt": "2026-05-11T00:46:27Z",
+      "pushedAt": "2026-12-15T21:09:14Z",
+      "downloadCount": 27199,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.0.4",
+          "publishedAt": "2026-12-14T21:17:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.0.4",
+        "fileName": "YPtun-4.0.4-android-universal.apk",
+        "apkUrl": "https://github.com/yanisplugg/yptun/releases/download/v4.0.4/YPtun-4.0.4-android-universal.apk",
+        "size": 360331077,
+        "publishedAt": "2026-12-14T21:17:37Z"
+      },
+      "latestReleaseDate": "2026-12-14T21:17:37Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 46.55,
+      "iconUrl": null,
+      "categories": [
+        "video-players",
+        "voice-video-chat",
+        "vpn",
+        "trending",
         "new-releases"
       ]
     },
@@ -1854,6 +1920,56 @@
         "sports-health",
         "vpn",
         "trending"
+      ]
+    },
+    {
+      "id": 664480223,
+      "name": "MastodonRedirect",
+      "fullName": "zacharee/MastodonRedirect",
+      "owner": {
+        "login": "zacharee",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9020352?v=4"
+      },
+      "description": "Deep linking proxy for Mastodon and Lemmy on Android, allowing you to launch your selected client automatically.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/zacharee/MastodonRedirect",
+      "stargazersCount": 204,
+      "forksCount": 8,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/zacharee/MastodonRedirect/releases{/id}",
+      "updatedAt": "2026-12-01T02:06:19Z",
+      "createdAt": "2023-07-10T04:33:23Z",
+      "pushedAt": "2026-12-14T18:37:22Z",
+      "downloadCount": 33417,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.16.6",
+          "publishedAt": "2026-12-14T18:37:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.16.6",
+        "fileName": "LemmyRedirect_1.16.6-release-signed.apk",
+        "apkUrl": "https://github.com/zacharee/MastodonRedirect/releases/download/1.16.6/LemmyRedirect_1.16.6-release-signed.apk",
+        "size": 19852934,
+        "publishedAt": "2026-12-14T18:37:23Z"
+      },
+      "latestReleaseDate": "2026-12-14T18:37:23Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 27.44,
+      "iconUrl": null,
+      "categories": [
+        "forum",
+        "messaging",
+        "social-network",
+        "vpn",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -2099,6 +2215,72 @@
         "streaming-app",
         "vpn",
         "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1343299521,
+      "name": "hermes-console",
+      "fullName": "xP3ta/hermes-console",
+      "owner": {
+        "login": "xP3ta",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/278794522?v=4"
+      },
+      "description": "Console is a private, native Android app for your self-hosted Hermes Agent: chat that shows the agent's work, voice, bots and rooms, cron, tasks, models and an SSH terminal. One code to connect. No account, no telemetry. GPL-3.0.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/xP3ta/hermes-console",
+      "stargazersCount": 155,
+      "forksCount": 27,
+      "language": "Dart",
+      "topics": [
+        "ai-agent",
+        "android",
+        "dart",
+        "flutter",
+        "hermes-agent",
+        "llm",
+        "mobile-app",
+        "obtainium",
+        "open-source",
+        "privacy",
+        "self-hosted",
+        "tailscale"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xP3ta/hermes-console/releases{/id}",
+      "updatedAt": "2026-12-16T21:38:33Z",
+      "createdAt": "2026-08-23T02:06:01Z",
+      "pushedAt": "2026-12-11T00:11:21Z",
+      "downloadCount": 4512,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.0",
+          "publishedAt": "2026-12-11T00:11:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.0",
+        "fileName": "HermesConsole-1.5.0-14050.apk",
+        "apkUrl": "https://github.com/xP3ta/hermes-console/releases/download/v1.5.0/HermesConsole-1.5.0-14050.apk",
+        "size": 304746196,
+        "publishedAt": "2026-12-11T00:11:22Z"
+      },
+      "latestReleaseDate": "2026-12-11T00:11:22Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 56.72,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "development",
+        "messaging",
+        "remote-controller",
+        "security",
+        "task",
+        "vpn",
         "trending",
         "new-releases"
       ]
@@ -2436,6 +2618,64 @@
         "video-players",
         "online-media-player",
         "streaming-app",
+        "vpn",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1304312541,
+      "name": "ghostlane",
+      "fullName": "ghostlane-project/ghostlane",
+      "owner": {
+        "login": "ghostlane-project",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/331799414?v=4"
+      },
+      "description": "A VPN client that hides the tunnel inside a WebRTC video call. olcRTC, plus Reality, Hysteria2 and XHTTP. Kotlin Multiplatform — Android, iOS, macOS, Windows, Linux.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ghostlane-project/ghostlane",
+      "stargazersCount": 76,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "censorship-circumvention",
+        "compose-multiplatform",
+        "kotlin-multiplatform",
+        "olcrtc",
+        "sing-box",
+        "vpn",
+        "webrtc",
+        "xray"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ghostlane-project/ghostlane/releases{/id}",
+      "updatedAt": "2026-12-16T20:22:45Z",
+      "createdAt": "2026-07-17T19:06:37Z",
+      "pushedAt": "2026-12-16T18:06:09Z",
+      "downloadCount": 12925,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.521",
+          "publishedAt": "2026-12-12T11:48:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.521",
+        "fileName": "Ghostlane-universal.apk",
+        "apkUrl": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.521/Ghostlane-universal.apk",
+        "size": 50233291,
+        "publishedAt": "2026-12-12T11:48:24Z"
+      },
+      "latestReleaseDate": "2026-12-12T11:48:24Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 53.0,
+      "iconUrl": "https://raw.githubusercontent.com/ghostlane-project/ghostlane/main/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "video-players",
+        "voice-video-chat",
         "vpn",
         "trending",
         "new-releases"

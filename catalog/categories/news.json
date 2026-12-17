@@ -4,8 +4,8 @@
   "name": "News",
   "stringKey": "cat_name_news",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 10,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 12,
   "repositories": [
     {
       "id": 464981831,
@@ -255,6 +255,65 @@
       ]
     },
     {
+      "id": 441600120,
+      "name": "Hacki",
+      "fullName": "Livinglist/Hacki",
+      "owner": {
+        "login": "Livinglist",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7277662?v=4"
+      },
+      "description": "A highly customizable, open-source Hacker News client.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Livinglist/Hacki",
+      "stargazersCount": 1653,
+      "forksCount": 136,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-app",
+        "dart",
+        "flutter",
+        "flutter-app",
+        "flutter-bloc",
+        "hacker-news",
+        "hacker-news-client",
+        "ios",
+        "ios-app",
+        "mobile-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Livinglist/Hacki/releases{/id}",
+      "updatedAt": "2026-12-16T10:44:10Z",
+      "createdAt": "2021-12-25T03:59:50Z",
+      "pushedAt": "2026-12-16T19:13:01Z",
+      "downloadCount": 27361,
+      "openIssuesCount": 37,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.8.2",
+          "publishedAt": "2026-10-11T00:19:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.8.2",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/Livinglist/Hacki/releases/download/v3.8.2/app-arm64-v8a-release.apk",
+        "size": 32989454,
+        "publishedAt": "2026-10-11T00:19:28Z"
+      },
+      "latestReleaseDate": "2026-10-11T00:19:28Z",
+      "releaseRecency": 67,
+      "releaseRecencyText": "Released 67 days ago",
+      "trendingScore": 43.18,
+      "iconUrl": "https://raw.githubusercontent.com/Livinglist/Hacki/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "forum",
+        "news",
+        "trending"
+      ]
+    },
+    {
       "id": 754217830,
       "name": "PodAura",
       "fullName": "SkyD666/PodAura",
@@ -345,7 +404,7 @@
       "updatedAt": "2026-12-13T07:55:16Z",
       "createdAt": "2023-05-23T16:36:56Z",
       "pushedAt": "2026-12-17T07:12:46Z",
-      "downloadCount": 14674,
+      "downloadCount": 14689,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -363,11 +422,14 @@
         "publishedAt": "2026-12-11T14:48:15Z"
       },
       "latestReleaseDate": "2026-12-11T14:48:15Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 41.17,
       "iconUrl": "https://raw.githubusercontent.com/SimonHalvdansson/Harmonic-HN/main/metadata/en-US/images/icon.png",
       "categories": [
+        "forum",
         "news",
+        "trending",
         "new-releases"
       ]
     },
@@ -577,6 +639,61 @@
         "podcast",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1442193641,
+      "name": "hackertube.tv",
+      "fullName": "ephraimduncan/hackertube.tv",
+      "owner": {
+        "login": "ephraimduncan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/55143799?v=4"
+      },
+      "description": "HackerTube for Android TV: the videos Hacker News recommends, played in the YouTube app on your TV.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ephraimduncan/hackertube.tv",
+      "stargazersCount": 91,
+      "forksCount": 13,
+      "language": "Kotlin",
+      "topics": [
+        "android-tv",
+        "hacker-news",
+        "jetpack-compose",
+        "kotlin",
+        "youtube"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ephraimduncan/hackertube.tv/releases{/id}",
+      "updatedAt": "2026-12-12T14:48:11Z",
+      "createdAt": "2026-11-01T20:10:48Z",
+      "pushedAt": "2026-11-01T20:32:38Z",
+      "downloadCount": 360,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-11-01T20:11:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "hackertube-tv.apk",
+        "apkUrl": "https://github.com/ephraimduncan/hackertube.tv/releases/download/v1.0.0/hackertube-tv.apk",
+        "size": 1512508,
+        "publishedAt": "2026-11-01T20:11:16Z"
+      },
+      "latestReleaseDate": "2026-11-01T20:11:16Z",
+      "releaseRecency": 45,
+      "releaseRecencyText": "Released 45 days ago",
+      "trendingScore": 91.44,
+      "iconUrl": "https://raw.githubusercontent.com/ephraimduncan/hackertube.tv/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "forum",
+        "video-players",
+        "news",
+        "online-media-player",
+        "trending"
       ]
     },
     {

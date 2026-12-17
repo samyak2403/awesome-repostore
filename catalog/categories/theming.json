@@ -4,8 +4,8 @@
   "name": "Theming",
   "stringKey": "cat_name_theming",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 41,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 43,
   "repositories": [
     {
       "id": 478710402,
@@ -1134,6 +1134,73 @@
       ]
     },
     {
+      "id": 683503463,
+      "name": "freeDictionaryApp",
+      "fullName": "yamin8000/freeDictionaryApp",
+      "owner": {
+        "login": "yamin8000",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5001708?v=4"
+      },
+      "description": "freeDictionaryApp or free Dictionary App is a simple Android application for freeDictionaryAPI and Wiktionary API. (a reincarnation of https://github.com/yamin8000/Owl2) implemented using Kotlin and Jetpack Compose",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/yamin8000/freeDictionaryApp",
+      "stargazersCount": 224,
+      "forksCount": 16,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "clean-architecture",
+        "dictionary",
+        "dictionary-app",
+        "dictionary-application",
+        "dictionaryapi",
+        "f-droid",
+        "fdroid",
+        "foss",
+        "free",
+        "freedictionary",
+        "freedictionary-api",
+        "jetpack-compose",
+        "kotlin",
+        "libre",
+        "material-you",
+        "material3",
+        "wiktionary",
+        "wiktionary-api"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yamin8000/freeDictionaryApp/releases{/id}",
+      "updatedAt": "2026-12-16T11:22:49Z",
+      "createdAt": "2023-08-26T19:20:14Z",
+      "pushedAt": "2026-12-17T02:53:43Z",
+      "downloadCount": 8194,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.8.5",
+          "publishedAt": "2026-11-20T20:03:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.8.5",
+        "fileName": "io.github.yamin8000.owl-v59-n1.8.5-release.apk",
+        "apkUrl": "https://github.com/yamin8000/freeDictionaryApp/releases/download/1.8.5/io.github.yamin8000.owl-v59-n1.8.5-release.apk",
+        "size": 3194826,
+        "publishedAt": "2026-11-20T20:03:00Z"
+      },
+      "latestReleaseDate": "2026-11-20T20:03:00Z",
+      "releaseRecency": 26,
+      "releaseRecencyText": "Released 26 days ago",
+      "trendingScore": 72.71,
+      "iconUrl": "https://raw.githubusercontent.com/yamin8000/freeDictionaryApp/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "theming",
+        "translation-dictionary",
+        "trending"
+      ]
+    },
+    {
       "id": 442319182,
       "name": "battarang-notifier-android",
       "fullName": "ni554n/battarang-notifier-android",
@@ -2034,7 +2101,6 @@
       "trendingScore": 65.3,
       "iconUrl": "https://raw.githubusercontent.com/SysAdminDoc/Aura/main/app/src/main/ic_launcher-playstore.png",
       "categories": [
-        "forum",
         "internet",
         "video-players",
         "online-media-player",
@@ -2106,6 +2172,78 @@
         "online-media-player",
         "streaming-app",
         "theming",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1415531804,
+      "name": "MaiCord",
+      "fullName": "maj113/MaiCord",
+      "owner": {
+        "login": "maj113",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/36992813?v=4"
+      },
+      "description": "Lightweight native Discord client for Windows, Linux and Android (experimental). Written from scratch in C++ and drawn on the GPU with Direct3D 11 and OpenGL ES: no Electron, one ~6 MB program. Voice and video with end-to-end encryption, Go Live, themes, GPU effects and plugins. Unofficial.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/maj113/MaiCord",
+      "stargazersCount": 50,
+      "forksCount": 5,
+      "language": "C++",
+      "topics": [
+        "android",
+        "chat",
+        "cpp",
+        "cpp23",
+        "cross-platform",
+        "desktop-app",
+        "directx",
+        "discord",
+        "discord-client",
+        "end-to-end-encryption",
+        "lightweight",
+        "linux",
+        "native",
+        "opengl",
+        "plugin",
+        "theme",
+        "voip",
+        "wayland",
+        "win32",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/maj113/MaiCord/releases{/id}",
+      "updatedAt": "2026-12-16T21:39:52Z",
+      "createdAt": "2026-10-12T11:53:28Z",
+      "pushedAt": "2026-12-17T13:51:36Z",
+      "downloadCount": 4685,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.1",
+          "publishedAt": "2026-12-16T13:30:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.1",
+        "fileName": "MaiCord-0.9.1-android-arm64.apk",
+        "apkUrl": "https://github.com/maj113/MaiCord/releases/download/v0.9.1/MaiCord-0.9.1-android-arm64.apk",
+        "size": 5530610,
+        "publishedAt": "2026-12-16T13:30:51Z"
+      },
+      "latestReleaseDate": "2026-12-16T13:30:51Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 60.15,
+      "iconUrl": null,
+      "categories": [
+        "file-encryption",
+        "messaging",
+        "video-players",
+        "theming",
+        "voice-video-chat",
         "trending",
         "new-releases"
       ]

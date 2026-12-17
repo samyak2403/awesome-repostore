@@ -4,8 +4,8 @@
   "name": "Online Media Player",
   "stringKey": "cat_name_online_media_player",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 187,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 190,
   "repositories": [
     {
       "id": 338719962,
@@ -129,7 +129,6 @@
         "video-players",
         "online-media-player",
         "streaming-app",
-        "translation-dictionary",
         "trending"
       ]
     },
@@ -1977,7 +1976,6 @@
         "online-media-player",
         "remote-controller",
         "streaming-app",
-        "voice-video-chat",
         "new-releases"
       ]
     },
@@ -4216,6 +4214,78 @@
         "video-players",
         "online-media-player",
         "streaming-app",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1193710708,
+      "name": "chimahon",
+      "fullName": "Chimahon/chimahon",
+      "owner": {
+        "login": "Chimahon",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/327161821?v=4"
+      },
+      "description": "Mihon immersion fork with native dictionary lookup (Yomitan), Mokuro manga and anime support, Novel EPUB reader, and instant Anki card mining.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Chimahon/chimahon",
+      "stargazersCount": 284,
+      "forksCount": 45,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anime",
+        "anki",
+        "chinese",
+        "japanese",
+        "korean",
+        "kotlin",
+        "language-learning",
+        "local-ocr",
+        "manga",
+        "mihon",
+        "mokuro",
+        "novel",
+        "ocr",
+        "sentence-mining",
+        "yomitan"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Chimahon/chimahon/releases{/id}",
+      "updatedAt": "2026-12-17T07:47:16Z",
+      "createdAt": "2026-03-27T13:58:01Z",
+      "pushedAt": "2026-12-15T23:33:03Z",
+      "downloadCount": 61371,
+      "openIssuesCount": 20,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.5.8",
+          "publishedAt": "2026-12-13T07:33:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.5.8",
+        "fileName": "chimahon-arm64-v8a-v2.5.8.apk",
+        "apkUrl": "https://github.com/Chimahon/chimahon/releases/download/v2.5.8/chimahon-arm64-v8a-v2.5.8.apk",
+        "size": 98862217,
+        "publishedAt": "2026-12-13T07:33:17Z"
+      },
+      "latestReleaseDate": "2026-12-13T07:33:17Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 64.43,
+      "iconUrl": null,
+      "categories": [
+        "ebook-reader",
+        "video-players",
+        "note",
+        "online-media-player",
+        "reading",
+        "science-education",
+        "streaming-app",
+        "tools",
+        "translation-dictionary",
         "trending",
         "new-releases"
       ]
@@ -6724,6 +6794,61 @@
       ]
     },
     {
+      "id": 1442193641,
+      "name": "hackertube.tv",
+      "fullName": "ephraimduncan/hackertube.tv",
+      "owner": {
+        "login": "ephraimduncan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/55143799?v=4"
+      },
+      "description": "HackerTube for Android TV: the videos Hacker News recommends, played in the YouTube app on your TV.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ephraimduncan/hackertube.tv",
+      "stargazersCount": 91,
+      "forksCount": 13,
+      "language": "Kotlin",
+      "topics": [
+        "android-tv",
+        "hacker-news",
+        "jetpack-compose",
+        "kotlin",
+        "youtube"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ephraimduncan/hackertube.tv/releases{/id}",
+      "updatedAt": "2026-12-12T14:48:11Z",
+      "createdAt": "2026-11-01T20:10:48Z",
+      "pushedAt": "2026-11-01T20:32:38Z",
+      "downloadCount": 360,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-11-01T20:11:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "hackertube-tv.apk",
+        "apkUrl": "https://github.com/ephraimduncan/hackertube.tv/releases/download/v1.0.0/hackertube-tv.apk",
+        "size": 1512508,
+        "publishedAt": "2026-11-01T20:11:16Z"
+      },
+      "latestReleaseDate": "2026-11-01T20:11:16Z",
+      "releaseRecency": 45,
+      "releaseRecencyText": "Released 45 days ago",
+      "trendingScore": 91.44,
+      "iconUrl": "https://raw.githubusercontent.com/ephraimduncan/hackertube.tv/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "forum",
+        "video-players",
+        "news",
+        "online-media-player",
+        "trending"
+      ]
+    },
+    {
       "id": 1400770413,
       "name": "omp",
       "fullName": "spacesarmat/omp",
@@ -7509,7 +7634,6 @@
       "trendingScore": 65.3,
       "iconUrl": "https://raw.githubusercontent.com/SysAdminDoc/Aura/main/app/src/main/ic_launcher-playstore.png",
       "categories": [
-        "forum",
         "internet",
         "video-players",
         "online-media-player",
@@ -9744,6 +9868,74 @@
         "streaming-app",
         "theming",
         "trending"
+      ]
+    },
+    {
+      "id": 1421292722,
+      "name": "ratcast",
+      "fullName": "librats/ratcast",
+      "owner": {
+        "login": "librats",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/239683327?v=4"
+      },
+      "description": "Peer-to-peer voice calls, camera and low-latency screen sharing with sound for watching movies and games together, end-to-end encrypted, with no accounts and no central server. Built on librats, with libratcast, an open media transport library (an alternative to SRT and librist) for Windows and Linux and Mac OS X and Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/librats/ratcast",
+      "stargazersCount": 23,
+      "forksCount": 2,
+      "language": "C++",
+      "topics": [
+        "audio",
+        "av1",
+        "camera",
+        "conference",
+        "cpp",
+        "discord",
+        "gaming",
+        "librist",
+        "opus",
+        "srt",
+        "steam",
+        "streaming",
+        "video"
+      ],
+      "releasesUrl": "https://api.github.com/repos/librats/ratcast/releases{/id}",
+      "updatedAt": "2026-12-17T07:25:41Z",
+      "createdAt": "2026-10-15T20:30:39Z",
+      "pushedAt": "2026-12-10T15:32:49Z",
+      "downloadCount": 1401,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.35",
+          "publishedAt": "2026-12-10T15:32:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.35",
+        "fileName": "ratcast-1.0.35-android-arm64.apk",
+        "apkUrl": "https://github.com/librats/ratcast/releases/download/v1.0.35/ratcast-1.0.35-android-arm64.apk",
+        "size": 97589802,
+        "publishedAt": "2026-12-10T15:32:50Z"
+      },
+      "latestReleaseDate": "2026-12-10T15:32:50Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 22.42,
+      "iconUrl": "https://raw.githubusercontent.com/librats/ratcast/main/docs/logo.png",
+      "categories": [
+        "games",
+        "messaging",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "voice-video-chat",
+        "trending",
+        "new-releases"
       ]
     },
     {

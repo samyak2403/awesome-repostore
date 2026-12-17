@@ -4,8 +4,8 @@
   "name": "Forum",
   "stringKey": "cat_name_forum",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 3,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 17,
   "repositories": [
     {
       "id": 142456757,
@@ -31,7 +31,7 @@
       "updatedAt": "2026-12-17T11:23:38Z",
       "createdAt": "2018-07-26T15:02:51Z",
       "pushedAt": "2026-12-16T09:14:47Z",
-      "downloadCount": 430949,
+      "downloadCount": 431025,
       "openIssuesCount": 167,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -49,12 +49,276 @@
         "publishedAt": "2026-11-19T13:59:43Z"
       },
       "latestReleaseDate": "2026-11-19T13:59:43Z",
-      "releaseRecency": 27,
-      "releaseRecencyText": "Released 27 days ago",
-      "trendingScore": 70.23,
+      "releaseRecency": 28,
+      "releaseRecencyText": "Released 28 days ago",
+      "trendingScore": 79.22,
       "iconUrl": "https://raw.githubusercontent.com/Docile-Alligator/Infinity-For-Reddit/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "forum",
+        "trending"
+      ]
+    },
+    {
+      "id": 961274979,
+      "name": "continuum",
+      "fullName": "cygnusx-1-org/continuum",
+      "owner": {
+        "login": "cygnusx-1-org",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/206400783?v=4"
+      },
+      "description": "A Reddit client for Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/cygnusx-1-org/continuum",
+      "stargazersCount": 1838,
+      "forksCount": 65,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/cygnusx-1-org/continuum/releases{/id}",
+      "updatedAt": "2026-12-17T11:23:21Z",
+      "createdAt": "2025-04-06T06:37:38Z",
+      "pushedAt": "2026-12-07T02:15:47Z",
+      "downloadCount": 655628,
+      "openIssuesCount": 37,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "8.4.0.2",
+          "publishedAt": "2026-11-25T22:43:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "8.4.0.2",
+        "fileName": "continuum-arm64-v8a-8.4.0.2.apk",
+        "apkUrl": "https://github.com/cygnusx-1-org/continuum/releases/download/8.4.0.2/continuum-arm64-v8a-8.4.0.2.apk",
+        "size": 34980833,
+        "publishedAt": "2026-11-25T22:43:13Z"
+      },
+      "latestReleaseDate": "2026-11-25T22:43:13Z",
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 84.29,
+      "iconUrl": "https://raw.githubusercontent.com/cygnusx-1-org/continuum/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "forum",
+        "trending"
+      ]
+    },
+    {
+      "id": 441600120,
+      "name": "Hacki",
+      "fullName": "Livinglist/Hacki",
+      "owner": {
+        "login": "Livinglist",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7277662?v=4"
+      },
+      "description": "A highly customizable, open-source Hacker News client.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Livinglist/Hacki",
+      "stargazersCount": 1653,
+      "forksCount": 136,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-app",
+        "dart",
+        "flutter",
+        "flutter-app",
+        "flutter-bloc",
+        "hacker-news",
+        "hacker-news-client",
+        "ios",
+        "ios-app",
+        "mobile-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Livinglist/Hacki/releases{/id}",
+      "updatedAt": "2026-12-16T10:44:10Z",
+      "createdAt": "2021-12-25T03:59:50Z",
+      "pushedAt": "2026-12-16T19:13:01Z",
+      "downloadCount": 27361,
+      "openIssuesCount": 37,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.8.2",
+          "publishedAt": "2026-10-11T00:19:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.8.2",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/Livinglist/Hacki/releases/download/v3.8.2/app-arm64-v8a-release.apk",
+        "size": 32989454,
+        "publishedAt": "2026-10-11T00:19:28Z"
+      },
+      "latestReleaseDate": "2026-10-11T00:19:28Z",
+      "releaseRecency": 67,
+      "releaseRecencyText": "Released 67 days ago",
+      "trendingScore": 43.18,
+      "iconUrl": "https://raw.githubusercontent.com/Livinglist/Hacki/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "forum",
+        "news",
+        "trending"
+      ]
+    },
+    {
+      "id": 443636619,
+      "name": "jerboa",
+      "fullName": "LemmyNet/jerboa",
+      "owner": {
+        "login": "LemmyNet",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/63424117?v=4"
+      },
+      "description": "A native Android app for Lemmy",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/LemmyNet/jerboa",
+      "stargazersCount": 1346,
+      "forksCount": 175,
+      "language": "Kotlin",
+      "topics": [
+        "activitypub",
+        "android",
+        "android-application",
+        "lemmy",
+        "link-aggregator",
+        "mobile-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/LemmyNet/jerboa/releases{/id}",
+      "updatedAt": "2026-12-16T07:47:11Z",
+      "createdAt": "2022-01-01T22:35:56Z",
+      "pushedAt": "2026-12-07T22:38:26Z",
+      "downloadCount": 50931,
+      "openIssuesCount": 172,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.0.88",
+          "publishedAt": "2026-07-21T13:03:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.0.88",
+        "fileName": "jerboa-fdroid-0.0.88.apk",
+        "apkUrl": "https://github.com/LemmyNet/jerboa/releases/download/0.0.88/jerboa-fdroid-0.0.88.apk",
+        "size": 6149642,
+        "publishedAt": "2026-07-21T13:03:06Z"
+      },
+      "latestReleaseDate": "2026-07-21T13:03:06Z",
+      "releaseRecency": 149,
+      "releaseRecencyText": "Released 149 days ago",
+      "trendingScore": 54.87,
+      "iconUrl": "https://raw.githubusercontent.com/LemmyNet/jerboa/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "forum",
+        "social-network",
+        "trending"
+      ]
+    },
+    {
+      "id": 644499668,
+      "name": "Harmonic-HN",
+      "fullName": "SimonHalvdansson/Harmonic-HN",
+      "owner": {
+        "login": "SimonHalvdansson",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/49042625?v=4"
+      },
+      "description": "Modern Android client for Hacker News",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SimonHalvdansson/Harmonic-HN",
+      "stargazersCount": 1054,
+      "forksCount": 95,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/SimonHalvdansson/Harmonic-HN/releases{/id}",
+      "updatedAt": "2026-12-13T07:55:16Z",
+      "createdAt": "2023-05-23T16:36:56Z",
+      "pushedAt": "2026-12-17T07:12:46Z",
+      "downloadCount": 14689,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.2.13",
+          "publishedAt": "2026-12-11T14:48:15Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.2.13",
+        "fileName": "app-release-llm.apk",
+        "apkUrl": "https://github.com/SimonHalvdansson/Harmonic-HN/releases/download/v3.2.13/app-release-llm.apk",
+        "size": 137621598,
+        "publishedAt": "2026-12-11T14:48:15Z"
+      },
+      "latestReleaseDate": "2026-12-11T14:48:15Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 41.17,
+      "iconUrl": "https://raw.githubusercontent.com/SimonHalvdansson/Harmonic-HN/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "forum",
+        "news",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 652266983,
+      "name": "thunder",
+      "fullName": "thunder-app/thunder",
+      "owner": {
+        "login": "thunder-app",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/139196696?v=4"
+      },
+      "description": "An open-source cross-platform Lemmy & PieFed client for iOS and Android",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/thunder-app/thunder",
+      "stargazersCount": 1032,
+      "forksCount": 78,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "dart",
+        "fediverse",
+        "fediverse-client",
+        "flutter",
+        "ios",
+        "lemmy",
+        "piefed",
+        "threadiverse"
+      ],
+      "releasesUrl": "https://api.github.com/repos/thunder-app/thunder/releases{/id}",
+      "updatedAt": "2026-12-10T19:26:29Z",
+      "createdAt": "2023-06-11T16:03:16Z",
+      "pushedAt": "2026-12-14T12:14:23Z",
+      "downloadCount": 64127,
+      "openIssuesCount": 274,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.8.6",
+          "publishedAt": "2026-01-07T04:11:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.8.6",
+        "fileName": "thunder-v0.8.6-arm64-v8a.apk",
+        "apkUrl": "https://github.com/thunder-app/thunder/releases/download/0.8.6/thunder-v0.8.6-arm64-v8a.apk",
+        "size": 37103446,
+        "publishedAt": "2026-01-07T04:11:20Z"
+      },
+      "latestReleaseDate": "2026-01-07T04:11:20Z",
+      "releaseRecency": 344,
+      "releaseRecencyText": "Released 344 days ago",
+      "trendingScore": 61.06,
+      "iconUrl": "https://raw.githubusercontent.com/thunder-app/thunder/develop/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "forum",
+        "social-network",
         "trending"
       ]
     },
@@ -112,67 +376,509 @@
       ]
     },
     {
-      "id": 1163722813,
-      "name": "Aura",
-      "fullName": "SysAdminDoc/Aura",
+      "id": 651983399,
+      "name": "Infinity-For-Reddit",
+      "fullName": "KhoalaS/Infinity-For-Reddit",
       "owner": {
-        "login": "SysAdminDoc",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/54586742?v=4"
+        "login": "KhoalaS",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/83372697?v=4"
       },
-      "description": "Aura is an open-source Zedge alternative with YouTube and Reddit integration. Wallpapers, video wallpapers, ringtones & sounds. yt-dlp powered. No accounts, no ads.",
+      "description": "A Reddit client for Android",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/SysAdminDoc/Aura",
-      "stargazersCount": 64,
-      "forksCount": 5,
+      "htmlUrl": "https://github.com/KhoalaS/Infinity-For-Reddit",
+      "stargazersCount": 315,
+      "forksCount": 13,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/KhoalaS/Infinity-For-Reddit/releases{/id}",
+      "updatedAt": "2026-11-26T12:28:49Z",
+      "createdAt": "2023-06-10T17:45:40Z",
+      "pushedAt": "2026-07-15T18:36:47Z",
+      "downloadCount": 29744,
+      "openIssuesCount": 14,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2024.06.0",
+          "publishedAt": "2025-01-18T14:08:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2024.06.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/KhoalaS/Infinity-For-Reddit/releases/download/v2024.06.0/app-release.apk",
+        "size": 34832473,
+        "publishedAt": "2025-01-18T14:08:45Z"
+      },
+      "latestReleaseDate": "2025-01-18T14:08:45Z",
+      "releaseRecency": 698,
+      "releaseRecencyText": "Released 698 days ago",
+      "trendingScore": 28.68,
+      "iconUrl": "https://raw.githubusercontent.com/KhoalaS/Infinity-For-Reddit/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "forum",
+        "trending"
+      ]
+    },
+    {
+      "id": 664480223,
+      "name": "MastodonRedirect",
+      "fullName": "zacharee/MastodonRedirect",
+      "owner": {
+        "login": "zacharee",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9020352?v=4"
+      },
+      "description": "Deep linking proxy for Mastodon and Lemmy on Android, allowing you to launch your selected client automatically.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/zacharee/MastodonRedirect",
+      "stargazersCount": 204,
+      "forksCount": 8,
       "language": "Kotlin",
-      "topics": [
-        "android",
-        "dark-theme",
-        "jetpack-compose",
-        "kotlin",
-        "live-wallpaper",
-        "material3",
-        "newpipe",
-        "open-source",
-        "ringtone",
-        "wallpaper",
-        "youtube",
-        "yt-dlp",
-        "zedge-alternative"
-      ],
-      "releasesUrl": "https://api.github.com/repos/SysAdminDoc/Aura/releases{/id}",
-      "updatedAt": "2026-12-16T19:19:35Z",
-      "createdAt": "2026-02-22T03:23:22Z",
-      "pushedAt": "2026-12-06T16:27:35Z",
-      "downloadCount": 6511,
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/zacharee/MastodonRedirect/releases{/id}",
+      "updatedAt": "2026-12-01T02:06:19Z",
+      "createdAt": "2023-07-10T04:33:23Z",
+      "pushedAt": "2026-12-14T18:37:22Z",
+      "downloadCount": 33417,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v6.47.0",
-          "publishedAt": "2026-12-06T16:27:48Z"
+          "tag": "1.16.6",
+          "publishedAt": "2026-12-14T18:37:23Z"
         }
       },
       "androidApk": {
-        "tag": "v6.47.0",
-        "fileName": "Aura-v6.47.0-versionCode-152-universal-release.apk",
-        "apkUrl": "https://github.com/SysAdminDoc/Aura/releases/download/v6.47.0/Aura-v6.47.0-versionCode-152-universal-release.apk",
-        "size": 70675025,
-        "publishedAt": "2026-12-06T16:27:48Z"
+        "tag": "1.16.6",
+        "fileName": "LemmyRedirect_1.16.6-release-signed.apk",
+        "apkUrl": "https://github.com/zacharee/MastodonRedirect/releases/download/1.16.6/LemmyRedirect_1.16.6-release-signed.apk",
+        "size": 19852934,
+        "publishedAt": "2026-12-14T18:37:23Z"
       },
-      "latestReleaseDate": "2026-12-06T16:27:48Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago",
-      "trendingScore": 65.3,
-      "iconUrl": "https://raw.githubusercontent.com/SysAdminDoc/Aura/main/app/src/main/ic_launcher-playstore.png",
+      "latestReleaseDate": "2026-12-14T18:37:23Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 27.44,
+      "iconUrl": null,
       "categories": [
         "forum",
-        "internet",
+        "messaging",
+        "social-network",
+        "vpn",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1387559,
+      "name": "Awful.apk",
+      "fullName": "Awful/Awful.apk",
+      "owner": {
+        "login": "Awful",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2438983?v=4"
+      },
+      "description": "Native Android client for the Something Awful forums",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/Awful/Awful.apk",
+      "stargazersCount": 115,
+      "forksCount": 73,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Awful/Awful.apk/releases{/id}",
+      "updatedAt": "2026-12-10T17:06:57Z",
+      "createdAt": "2011-02-19T21:56:57Z",
+      "pushedAt": "2026-12-10T16:06:35Z",
+      "downloadCount": 223,
+      "openIssuesCount": 66,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.6.10",
+          "publishedAt": "2020-04-01T03:03:05Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.6.10",
+        "fileName": "awful_30610.apk",
+        "apkUrl": "https://github.com/Awful/Awful.apk/releases/download/v3.6.10/awful_30610.apk",
+        "size": 10653785,
+        "publishedAt": "2020-04-01T03:03:05Z"
+      },
+      "latestReleaseDate": "2020-04-01T03:03:05Z",
+      "releaseRecency": 2451,
+      "releaseRecencyText": "Released 2451 days ago",
+      "trendingScore": 25.4,
+      "iconUrl": "https://raw.githubusercontent.com/Awful/Awful.apk/develop/Awful.apk/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "forum",
+        "trending"
+      ]
+    },
+    {
+      "id": 1442193641,
+      "name": "hackertube.tv",
+      "fullName": "ephraimduncan/hackertube.tv",
+      "owner": {
+        "login": "ephraimduncan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/55143799?v=4"
+      },
+      "description": "HackerTube for Android TV: the videos Hacker News recommends, played in the YouTube app on your TV.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ephraimduncan/hackertube.tv",
+      "stargazersCount": 91,
+      "forksCount": 13,
+      "language": "Kotlin",
+      "topics": [
+        "android-tv",
+        "hacker-news",
+        "jetpack-compose",
+        "kotlin",
+        "youtube"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ephraimduncan/hackertube.tv/releases{/id}",
+      "updatedAt": "2026-12-12T14:48:11Z",
+      "createdAt": "2026-11-01T20:10:48Z",
+      "pushedAt": "2026-11-01T20:32:38Z",
+      "downloadCount": 360,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-11-01T20:11:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "hackertube-tv.apk",
+        "apkUrl": "https://github.com/ephraimduncan/hackertube.tv/releases/download/v1.0.0/hackertube-tv.apk",
+        "size": 1512508,
+        "publishedAt": "2026-11-01T20:11:16Z"
+      },
+      "latestReleaseDate": "2026-11-01T20:11:16Z",
+      "releaseRecency": 45,
+      "releaseRecencyText": "Released 45 days ago",
+      "trendingScore": 91.44,
+      "iconUrl": "https://raw.githubusercontent.com/ephraimduncan/hackertube.tv/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "forum",
         "video-players",
+        "news",
         "online-media-player",
-        "theming",
-        "wallpaper",
+        "trending"
+      ]
+    },
+    {
+      "id": 561212510,
+      "name": "MemerizeApp",
+      "fullName": "SuhasDissa/MemerizeApp",
+      "owner": {
+        "login": "SuhasDissa",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/64766434?v=4"
+      },
+      "description": "Android app to view Memes",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SuhasDissa/MemerizeApp",
+      "stargazersCount": 46,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "kotlin",
+        "lemmy",
+        "meme",
+        "memes",
+        "reddit",
+        "reddit-memes"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SuhasDissa/MemerizeApp/releases{/id}",
+      "updatedAt": "2026-11-29T23:00:57Z",
+      "createdAt": "2022-11-03T07:43:01Z",
+      "pushedAt": "2026-06-17T14:30:25Z",
+      "downloadCount": 941,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.5",
+          "publishedAt": "2026-06-17T14:30:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.5",
+        "fileName": "Memerize-v2.5.apk",
+        "apkUrl": "https://github.com/SuhasDissa/MemerizeApp/releases/download/v2.5/Memerize-v2.5.apk",
+        "size": 3175865,
+        "publishedAt": "2026-06-17T14:30:25Z"
+      },
+      "latestReleaseDate": "2026-06-17T14:30:25Z",
+      "releaseRecency": 183,
+      "releaseRecencyText": "Released 183 days ago",
+      "trendingScore": 48.46,
+      "iconUrl": "https://raw.githubusercontent.com/SuhasDissa/MemerizeApp/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "forum",
+        "trending"
+      ]
+    },
+    {
+      "id": 33335017,
+      "name": "Redface",
+      "fullName": "ForumHFR/Redface",
+      "owner": {
+        "login": "ForumHFR",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/64032566?v=4"
+      },
+      "description": "Android client for HFR's forum",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/ForumHFR/Redface",
+      "stargazersCount": 43,
+      "forksCount": 21,
+      "language": "HTML",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/ForumHFR/Redface/releases{/id}",
+      "updatedAt": "2026-10-18T17:11:22Z",
+      "createdAt": "2015-04-02T22:30:22Z",
+      "pushedAt": "2026-10-24T11:36:58Z",
+      "downloadCount": 2395,
+      "openIssuesCount": 83,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.1.0",
+          "publishedAt": "2025-09-14T11:46:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.1.0",
+        "fileName": "redface-v5.1.0.apk",
+        "apkUrl": "https://github.com/ForumHFR/Redface/releases/download/v5.1.0/redface-v5.1.0.apk",
+        "size": 7751344,
+        "publishedAt": "2025-09-14T11:46:20Z"
+      },
+      "latestReleaseDate": "2025-09-14T11:46:20Z",
+      "releaseRecency": 459,
+      "releaseRecencyText": "Released 459 days ago",
+      "trendingScore": 5.12,
+      "iconUrl": "https://raw.githubusercontent.com/ForumHFR/Redface/master/app/src/main/ic_launcher-web.png",
+      "categories": [
+        "forum",
+        "trending"
+      ]
+    },
+    {
+      "id": 1294439305,
+      "name": "s1er",
+      "fullName": "Shirolin/s1er",
+      "owner": {
+        "login": "Shirolin",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/34873864?v=4"
+      },
+      "description": "Cross-platform Stage1st (S1) forum client built with Flutter & Material 3 (Android / Windows / Web / iOS / Desktop). 全平台第三方 S1 论坛客户端。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Shirolin/s1er",
+      "stargazersCount": 39,
+      "forksCount": 3,
+      "language": "Dart",
+      "topics": [
+        "dart",
+        "discuz",
+        "flutter",
+        "forum-client",
+        "material-design",
+        "stage1st"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Shirolin/s1er/releases{/id}",
+      "updatedAt": "2026-12-15T07:45:52Z",
+      "createdAt": "2026-07-09T00:21:50Z",
+      "pushedAt": "2026-12-06T06:47:20Z",
+      "downloadCount": 2979,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.18.0",
+          "publishedAt": "2026-12-06T06:43:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.18.0",
+        "fileName": "s1er-0.18.0+30-android-universal.apk",
+        "apkUrl": "https://github.com/Shirolin/s1er/releases/download/v0.18.0/s1er-0.18.0%2B30-android-universal.apk",
+        "size": 93586246,
+        "publishedAt": "2026-12-06T06:43:18Z"
+      },
+      "latestReleaseDate": "2026-12-06T06:43:18Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 34.84,
+      "iconUrl": "https://raw.githubusercontent.com/Shirolin/s1er/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "forum",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1446505947,
+      "name": "Faden",
+      "fullName": "Radixtrator/Faden",
+      "owner": {
+        "login": "Radixtrator",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/29869856?v=4"
+      },
+      "description": "A from-scratch Android Reddit client modeled on Sync for Reddit",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Radixtrator/Faden",
+      "stargazersCount": 31,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Radixtrator/Faden/releases{/id}",
+      "updatedAt": "2026-12-16T10:18:23Z",
+      "createdAt": "2026-11-05T03:56:02Z",
+      "pushedAt": "2026-12-17T16:47:28Z",
+      "downloadCount": 354,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.18.1",
+          "publishedAt": "2026-12-04T19:18:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.18.1",
+        "fileName": "faden-v0.18.1.apk",
+        "apkUrl": "https://github.com/Radixtrator/Faden/releases/download/v0.18.1/faden-v0.18.1.apk",
+        "size": 5226808,
+        "publishedAt": "2026-12-04T19:18:44Z"
+      },
+      "latestReleaseDate": "2026-12-04T19:18:44Z",
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "trendingScore": 39.76,
+      "iconUrl": null,
+      "categories": [
+        "forum",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1145709595,
+      "name": "StarForum",
+      "fullName": "cubevlmu/StarForum",
+      "owner": {
+        "login": "cubevlmu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/54226073?v=4"
+      },
+      "description": "A cross-platform Flutter flarum forum client application, targeting Android, iOS, and Desktop.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/cubevlmu/StarForum",
+      "stargazersCount": 29,
+      "forksCount": 6,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "cross-platform",
+        "flarum",
+        "flarum-forum",
+        "flutter",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/cubevlmu/StarForum/releases{/id}",
+      "updatedAt": "2026-12-15T14:15:38Z",
+      "createdAt": "2026-01-30T05:42:04Z",
+      "pushedAt": "2026-07-17T05:10:08Z",
+      "downloadCount": 168,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.0.1",
+          "publishedAt": "2026-07-17T05:10:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.0.1",
+        "fileName": "starforum-arm64v8a-v2.0.1.apk",
+        "apkUrl": "https://github.com/cubevlmu/StarForum/releases/download/2.0.1/starforum-arm64v8a-v2.0.1.apk",
+        "size": 25498089,
+        "publishedAt": "2026-07-17T05:10:08Z"
+      },
+      "latestReleaseDate": "2026-07-17T05:10:08Z",
+      "releaseRecency": 153,
+      "releaseRecencyText": "Released 153 days ago",
+      "trendingScore": 46.81,
+      "iconUrl": "https://raw.githubusercontent.com/cubevlmu/StarForum/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "forum",
+        "trending"
+      ]
+    },
+    {
+      "id": 1358323090,
+      "name": "subshell",
+      "fullName": "brealorg/subshell",
+      "owner": {
+        "login": "brealorg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6815997?v=4"
+      },
+      "description": "subshell for Reddit: an independent Android Reddit client.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/brealorg/subshell",
+      "stargazersCount": 27,
+      "forksCount": 0,
+      "language": "HTML",
+      "topics": [
+        "android",
+        "android-app",
+        "foss",
+        "kotlin",
+        "material3",
+        "reddit",
+        "reddit-app",
+        "reddit-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/brealorg/subshell/releases{/id}",
+      "updatedAt": "2026-12-03T22:43:35Z",
+      "createdAt": "2026-09-05T15:32:09Z",
+      "pushedAt": "2026-12-17T15:58:29Z",
+      "downloadCount": 1334,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.14",
+          "publishedAt": "2026-12-16T05:06:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.14",
+        "fileName": "Subshell-1.0.14.apk",
+        "apkUrl": "https://github.com/brealorg/subshell/releases/download/v1.0.14/Subshell-1.0.14.apk",
+        "size": 9463488,
+        "publishedAt": "2026-12-16T05:06:12Z"
+      },
+      "latestReleaseDate": "2026-12-16T05:06:12Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 31.93,
+      "iconUrl": null,
+      "categories": [
+        "forum",
         "trending",
         "new-releases"
       ]

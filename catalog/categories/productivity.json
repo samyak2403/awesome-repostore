@@ -4,8 +4,8 @@
   "name": "Productivity",
   "stringKey": "cat_name_productivity",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 65,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 68,
   "repositories": [
     {
       "id": 1206390571,
@@ -73,7 +73,6 @@
         "music-audio",
         "video-players",
         "reading",
-        "translation-dictionary",
         "productivity",
         "trending"
       ]
@@ -1897,7 +1896,6 @@
       "releaseRecencyText": "Released today",
       "iconUrl": "https://raw.githubusercontent.com/T31n/YagniLauncher/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
-        "inventory",
         "launcher",
         "productivity",
         "new-releases"
@@ -2912,6 +2910,77 @@
       ]
     },
     {
+      "id": 1391006031,
+      "name": "voltip",
+      "fullName": "sunerpy/voltip",
+      "owner": {
+        "login": "sunerpy",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/30691040?v=4"
+      },
+      "description": "Push-to-talk voice typing for Windows, macOS, Linux and Android. On-device or cloud speech recognition, AI polish with presets, a dictionary, rules and scenes, long recordings with subtitles; the phone works on its own or pairs end-to-end encrypted as the computer's microphone and keyboard.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sunerpy/voltip",
+      "stargazersCount": 163,
+      "forksCount": 17,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "asr",
+        "cross-platform",
+        "dictation",
+        "end-to-end-encryption",
+        "llm",
+        "noise-protocol",
+        "offline",
+        "productivity",
+        "push-to-talk",
+        "qwen3-asr",
+        "react",
+        "rust",
+        "sensevoice",
+        "speech-recognition",
+        "speech-to-text",
+        "tauri",
+        "tauri-app",
+        "voice-input",
+        "voice-typing"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sunerpy/voltip/releases{/id}",
+      "updatedAt": "2026-12-17T16:13:47Z",
+      "createdAt": "2026-09-27T15:08:15Z",
+      "pushedAt": "2026-12-13T04:55:36Z",
+      "downloadCount": 9630,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.3",
+          "publishedAt": "2026-12-03T00:36:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.3",
+        "fileName": "Voltip_0.3.3_android_arm64.apk",
+        "apkUrl": "https://github.com/sunerpy/voltip/releases/download/v0.3.3/Voltip_0.3.3_android_arm64.apk",
+        "size": 32431277,
+        "publishedAt": "2026-12-03T00:36:43Z"
+      },
+      "latestReleaseDate": "2026-12-03T00:36:43Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 75.25,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "keyboard-ime",
+        "translation-dictionary",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1001636100,
       "name": "KillMyApps",
       "fullName": "dedeadend/KillMyApps",
@@ -3294,6 +3363,71 @@
         "tools",
         "productivity",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1371683614,
+      "name": "ZettaBridge",
+      "fullName": "ZailoxTT/ZettaBridge",
+      "owner": {
+        "login": "ZailoxTT",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/88113162?v=4"
+      },
+      "description": "Run 32-bit Android apps on 64-bit-only ARM phones: source-available ARM32 -> ARM64 native code translator and app launcher",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ZailoxTT/ZettaBridge",
+      "stargazersCount": 71,
+      "forksCount": 17,
+      "language": "C++",
+      "topics": [
+        "32-bit",
+        "aarch64",
+        "android",
+        "android-launcher",
+        "arm",
+        "arm64",
+        "armv7",
+        "binary-translation",
+        "compatibility-layer",
+        "cpp",
+        "dynarmic",
+        "emulator",
+        "jit",
+        "jni",
+        "opengl-es",
+        "translator"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ZailoxTT/ZettaBridge/releases{/id}",
+      "updatedAt": "2026-12-17T16:51:13Z",
+      "createdAt": "2026-09-15T15:15:57Z",
+      "pushedAt": "2026-11-20T23:54:14Z",
+      "downloadCount": 2921,
+      "openIssuesCount": 33,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.1",
+          "publishedAt": "2026-11-20T23:53:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.1",
+        "fileName": "ZettaBridge-0.1.1.apk",
+        "apkUrl": "https://github.com/ZailoxTT/ZettaBridge/releases/download/v0.1.1/ZettaBridge-0.1.1.apk",
+        "size": 6734724,
+        "publishedAt": "2026-11-20T23:53:47Z"
+      },
+      "latestReleaseDate": "2026-11-20T23:53:47Z",
+      "releaseRecency": 26,
+      "releaseRecencyText": "Released 26 days ago",
+      "trendingScore": 45.27,
+      "iconUrl": null,
+      "categories": [
+        "launcher",
+        "translation-dictionary",
+        "productivity",
+        "trending"
       ]
     },
     {
@@ -3950,6 +4084,80 @@
         "launcher",
         "productivity",
         "trending"
+      ]
+    },
+    {
+      "id": 1437947917,
+      "name": "Taskfern",
+      "fullName": "riyadmondol2006/Taskfern",
+      "owner": {
+        "login": "riyadmondol2006",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/71279502?v=4"
+      },
+      "description": "Taskfern: free, open-source, offline-first Android to-do list and daily planner. Recurring tasks, reminders, subtasks, habit streaks, weekly/monthly/yearly plans, shopping lists, routines, calendar and 5 home-screen widgets. Kotlin, Jetpack Compose, Material 3. No ads, no account, no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/riyadmondol2006/Taskfern",
+      "stargazersCount": 13,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-widget",
+        "calendar",
+        "daily-planner",
+        "habit-tracker",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "offline-first",
+        "planner",
+        "privacy",
+        "productivity",
+        "recurring-tasks",
+        "reminders",
+        "routine-tracker",
+        "shopping-list",
+        "task-manager",
+        "todo-app",
+        "todo-list"
+      ],
+      "releasesUrl": "https://api.github.com/repos/riyadmondol2006/Taskfern/releases{/id}",
+      "updatedAt": "2026-12-17T06:58:25Z",
+      "createdAt": "2026-10-29T04:33:16Z",
+      "pushedAt": "2026-12-15T23:09:47Z",
+      "downloadCount": 685,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.2",
+          "publishedAt": "2026-12-15T23:09:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.2",
+        "fileName": "Taskfern-v1.0.2-release.apk",
+        "apkUrl": "https://github.com/riyadmondol2006/Taskfern/releases/download/v1.0.2/Taskfern-v1.0.2-release.apk",
+        "size": 3947738,
+        "publishedAt": "2026-12-15T23:09:47Z"
+      },
+      "latestReleaseDate": "2026-12-15T23:09:47Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 74.31,
+      "iconUrl": "https://raw.githubusercontent.com/riyadmondol2006/Taskfern/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "categories": [
+        "calendar-agenda",
+        "habit-tracker",
+        "launcher",
+        "security",
+        "shopping-list",
+        "task",
+        "productivity",
+        "trending",
+        "new-releases"
       ]
     }
   ]

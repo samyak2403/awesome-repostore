@@ -4,8 +4,8 @@
   "name": "Remote Controller",
   "stringKey": "cat_name_remote_controller",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 23,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 24,
   "repositories": [
     {
       "id": 299354207,
@@ -691,7 +691,6 @@
         "online-media-player",
         "remote-controller",
         "streaming-app",
-        "voice-video-chat",
         "new-releases"
       ]
     },
@@ -875,7 +874,6 @@
       "iconUrl": null,
       "categories": [
         "remote-controller",
-        "voice-video-chat",
         "vpn",
         "new-releases"
       ]
@@ -1012,6 +1010,72 @@
         "streaming-app",
         "vpn",
         "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1343299521,
+      "name": "hermes-console",
+      "fullName": "xP3ta/hermes-console",
+      "owner": {
+        "login": "xP3ta",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/278794522?v=4"
+      },
+      "description": "Console is a private, native Android app for your self-hosted Hermes Agent: chat that shows the agent's work, voice, bots and rooms, cron, tasks, models and an SSH terminal. One code to connect. No account, no telemetry. GPL-3.0.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/xP3ta/hermes-console",
+      "stargazersCount": 155,
+      "forksCount": 27,
+      "language": "Dart",
+      "topics": [
+        "ai-agent",
+        "android",
+        "dart",
+        "flutter",
+        "hermes-agent",
+        "llm",
+        "mobile-app",
+        "obtainium",
+        "open-source",
+        "privacy",
+        "self-hosted",
+        "tailscale"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xP3ta/hermes-console/releases{/id}",
+      "updatedAt": "2026-12-16T21:38:33Z",
+      "createdAt": "2026-08-23T02:06:01Z",
+      "pushedAt": "2026-12-11T00:11:21Z",
+      "downloadCount": 4512,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.0",
+          "publishedAt": "2026-12-11T00:11:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.0",
+        "fileName": "HermesConsole-1.5.0-14050.apk",
+        "apkUrl": "https://github.com/xP3ta/hermes-console/releases/download/v1.5.0/HermesConsole-1.5.0-14050.apk",
+        "size": 304746196,
+        "publishedAt": "2026-12-11T00:11:22Z"
+      },
+      "latestReleaseDate": "2026-12-11T00:11:22Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 56.72,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "development",
+        "messaging",
+        "remote-controller",
+        "security",
+        "task",
+        "vpn",
         "trending",
         "new-releases"
       ]

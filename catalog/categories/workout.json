@@ -4,8 +4,8 @@
   "name": "Workout",
   "stringKey": "cat_name_workout",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 4,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 5,
   "repositories": [
     {
       "id": 151525919,
@@ -240,6 +240,59 @@
       "iconUrl": null,
       "categories": [
         "workout",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1345153108,
+      "name": "shopping-list-calc",
+      "fullName": "buildsbyben/shopping-list-calc",
+      "owner": {
+        "login": "buildsbyben",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/168589913?v=4"
+      },
+      "description": "A small, offline Android app for planning a grocery run and keeping a running total while you shop.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/buildsbyben/shopping-list-calc",
+      "stargazersCount": 9,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "apps",
+        "f-droid",
+        "shopping-list"
+      ],
+      "releasesUrl": "https://api.github.com/repos/buildsbyben/shopping-list-calc/releases{/id}",
+      "updatedAt": "2026-12-15T13:12:42Z",
+      "createdAt": "2026-08-24T16:09:48Z",
+      "pushedAt": "2026-12-03T23:54:35Z",
+      "downloadCount": 372,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.5",
+          "publishedAt": "2026-12-03T23:54:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.5",
+        "fileName": "shopping-list-calculator-v2.5.apk",
+        "apkUrl": "https://github.com/buildsbyben/shopping-list-calc/releases/download/v2.5/shopping-list-calculator-v2.5.apk",
+        "size": 165535,
+        "publishedAt": "2026-12-03T23:54:35Z"
+      },
+      "latestReleaseDate": "2026-12-03T23:54:35Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 41.57,
+      "iconUrl": "https://raw.githubusercontent.com/buildsbyben/shopping-list-calc/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "shopping-list",
+        "workout",
+        "trending",
         "new-releases"
       ]
     }

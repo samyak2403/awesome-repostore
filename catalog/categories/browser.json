@@ -4,8 +4,8 @@
   "name": "Browser",
   "stringKey": "cat_name_browser",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 24,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 25,
   "repositories": [
     {
       "id": 110178895,
@@ -695,6 +695,53 @@
       "iconUrl": "https://raw.githubusercontent.com/truefedex/tv-bro/master/metadata/en-US/images/icon.png",
       "categories": [
         "browser",
+        "trending"
+      ]
+    },
+    {
+      "id": 914071495,
+      "name": "offline-translator",
+      "fullName": "DavidVentura/offline-translator",
+      "owner": {
+        "login": "DavidVentura",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/3650670?v=4"
+      },
+      "description": "Use Firefox Translation Models for on-device translation on Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/DavidVentura/offline-translator",
+      "stargazersCount": 1456,
+      "forksCount": 67,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/DavidVentura/offline-translator/releases{/id}",
+      "updatedAt": "2026-12-17T04:05:20Z",
+      "createdAt": "2025-01-08T22:26:55Z",
+      "pushedAt": "2026-12-17T10:04:30Z",
+      "downloadCount": 59947,
+      "openIssuesCount": 46,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.7",
+          "publishedAt": "2026-10-26T13:40:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.8.7",
+        "fileName": "translator-arm64-0.8.7.apk",
+        "apkUrl": "https://github.com/DavidVentura/offline-translator/releases/download/v0.8.7/translator-arm64-0.8.7.apk",
+        "size": 44880710,
+        "publishedAt": "2026-10-26T13:40:02Z"
+      },
+      "latestReleaseDate": "2026-10-26T13:40:02Z",
+      "releaseRecency": 52,
+      "releaseRecencyText": "Released 52 days ago",
+      "trendingScore": 66.19,
+      "iconUrl": "https://raw.githubusercontent.com/DavidVentura/offline-translator/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "browser",
+        "translation-dictionary",
         "trending"
       ]
     },

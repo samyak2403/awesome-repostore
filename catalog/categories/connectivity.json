@@ -4,8 +4,8 @@
   "name": "Connectivity",
   "stringKey": "cat_name_connectivity",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 40,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 47,
   "repositories": [
     {
       "id": 863717537,
@@ -874,6 +874,68 @@
       ]
     },
     {
+      "id": 38433456,
+      "name": "metrodroid",
+      "fullName": "metrodroid/metrodroid",
+      "owner": {
+        "login": "metrodroid",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/22649483?v=4"
+      },
+      "description": "Read data from public transit cards using your NFC Android phone! (iOS 13 and PC/SC support coming soon)",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/metrodroid/metrodroid",
+      "stargazersCount": 676,
+      "forksCount": 93,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "cepas",
+        "felica",
+        "ios",
+        "iphone",
+        "iso14443a",
+        "mifare",
+        "mifare-classic",
+        "mifare-desfire",
+        "mifare-ultralight",
+        "nfc",
+        "pcsc",
+        "public-transport",
+        "suica"
+      ],
+      "releasesUrl": "https://api.github.com/repos/metrodroid/metrodroid/releases{/id}",
+      "updatedAt": "2026-12-14T13:54:03Z",
+      "createdAt": "2015-07-02T13:10:08Z",
+      "pushedAt": "2026-10-02T11:38:05Z",
+      "downloadCount": 8074,
+      "openIssuesCount": 80,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.1.0",
+          "publishedAt": "2025-11-14T02:32:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.1.0",
+        "fileName": "metrodroid-release-3.1.0.apk",
+        "apkUrl": "https://github.com/metrodroid/metrodroid/releases/download/v3.1.0/metrodroid-release-3.1.0.apk",
+        "size": 8699493,
+        "publishedAt": "2025-11-14T02:32:39Z"
+      },
+      "latestReleaseDate": "2025-11-14T02:32:39Z",
+      "releaseRecency": 398,
+      "releaseRecencyText": "Released 398 days ago",
+      "trendingScore": 43.23,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "public-transport",
+        "trending"
+      ]
+    },
+    {
       "id": 1416344047,
       "name": "PairFree",
       "fullName": "Omega-Destroyer/PairFree",
@@ -1010,6 +1072,131 @@
         "streaming-app",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1412791111,
+      "name": "meshlive-android",
+      "fullName": "MeshLive/meshlive-android",
+      "owner": {
+        "login": "MeshLive",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/340394088?v=4"
+      },
+      "description": "Encrypted voice and video calls, live audio and video streams between phones over a Bluetooth mesh. No internet needed.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MeshLive/meshlive-android",
+      "stargazersCount": 383,
+      "forksCount": 57,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "anti-censorship",
+        "bluetooth",
+        "bluetooth-low-energy",
+        "censorship-resistance",
+        "decentralized",
+        "disaster-response",
+        "end-to-end-encryption",
+        "internet-shutdown",
+        "kotlin",
+        "live-streaming",
+        "mesh-network",
+        "off-grid",
+        "offline-first",
+        "open-source",
+        "p2p",
+        "privacy",
+        "video-calling",
+        "voice-calls"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MeshLive/meshlive-android/releases{/id}",
+      "updatedAt": "2026-12-14T14:19:32Z",
+      "createdAt": "2026-10-10T05:25:21Z",
+      "pushedAt": "2026-12-16T13:28:26Z",
+      "downloadCount": 3258,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.5.0-beta",
+          "publishedAt": "2026-11-12T02:57:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.5.0-beta",
+        "fileName": "MeshLive-0.5.0-beta-universal.apk",
+        "apkUrl": "https://github.com/MeshLive/meshlive-android/releases/download/v0.5.0-beta/MeshLive-0.5.0-beta-universal.apk",
+        "size": 23805719,
+        "publishedAt": "2026-11-12T02:57:46Z"
+      },
+      "latestReleaseDate": "2026-11-12T02:57:46Z",
+      "releaseRecency": 35,
+      "releaseRecencyText": "Released 35 days ago",
+      "trendingScore": 155.65,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "internet",
+        "music-audio",
+        "video-players",
+        "security",
+        "voice-video-chat",
+        "trending"
+      ]
+    },
+    {
+      "id": 234996274,
+      "name": "nfsee",
+      "fullName": "nfcim/nfsee",
+      "owner": {
+        "login": "nfcim",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/38403267?v=4"
+      },
+      "description": "Read your Transit/Bank/ID cards on Android/iOS phone with NFSee App",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/nfcim/nfsee",
+      "stargazersCount": 308,
+      "forksCount": 34,
+      "language": "Dart",
+      "topics": [
+        "flutter",
+        "flutter-app",
+        "nfc",
+        "nfc-reader",
+        "nfc-tag"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nfcim/nfsee/releases{/id}",
+      "updatedAt": "2026-12-09T00:58:54Z",
+      "createdAt": "2020-01-20T01:32:55Z",
+      "pushedAt": "2026-03-01T16:09:12Z",
+      "downloadCount": 2622,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.0+20400",
+          "publishedAt": "2025-01-16T14:35:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.0+20400",
+        "fileName": "app-debug.apk",
+        "apkUrl": "https://github.com/nfcim/nfsee/releases/download/v2.4.0%2B20400/app-debug.apk",
+        "size": 203039802,
+        "publishedAt": "2025-01-16T14:35:35Z"
+      },
+      "latestReleaseDate": "2025-01-16T14:35:35Z",
+      "releaseRecency": 700,
+      "releaseRecencyText": "Released 700 days ago",
+      "trendingScore": 16.83,
+      "iconUrl": "https://raw.githubusercontent.com/nfcim/nfsee/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "connectivity",
+        "public-transport",
+        "trending"
       ]
     },
     {
@@ -1688,6 +1875,78 @@
       ]
     },
     {
+      "id": 775277201,
+      "name": "bitscoper_cyberkit",
+      "fullName": "bitscoper/bitscoper_cyberkit",
+      "owner": {
+        "login": "bitscoper",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/124525752?v=4"
+      },
+      "description": "A Flutter Application: Bluetooth Low Energy Scanner, IPv4 Subnet Scanner, mDNS Scanner, UPnP Scanner, Route Tracer, TCP Port Scanner, Pinger, DNS Record Retriever, File Hash Calculator, String Hash Calculator, Base Encoder, Series URI Crawler, OGP Data Extractor, WHOIS Retriever, CVSS Calculator, Morse Code Translator, and Wi-Fi Details Viewer.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/bitscoper/bitscoper_cyberkit",
+      "stargazersCount": 97,
+      "forksCount": 4,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "calculator",
+        "crawler",
+        "cybersecurity",
+        "dart",
+        "decoder",
+        "docker",
+        "encoder",
+        "extractor",
+        "flutter",
+        "github-action",
+        "ios",
+        "mac",
+        "retriever",
+        "scanner",
+        "tracer",
+        "translator",
+        "web",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/bitscoper/bitscoper_cyberkit/releases{/id}",
+      "updatedAt": "2026-12-15T06:23:32Z",
+      "createdAt": "2024-03-21T04:41:32Z",
+      "pushedAt": "2026-12-03T11:43:28Z",
+      "downloadCount": 319,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2026.12.2+20261202",
+          "publishedAt": "2026-12-03T11:43:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2026.12.2+20261202",
+        "fileName": "Bitscoper_CyberKit-ARM64_V8A-Signed.apk",
+        "apkUrl": "https://github.com/bitscoper/bitscoper_cyberkit/releases/download/v2026.12.2%2B20261202/Bitscoper_CyberKit-ARM64_V8A-Signed.apk",
+        "size": 27391673,
+        "publishedAt": "2026-12-03T11:43:28Z"
+      },
+      "latestReleaseDate": "2026-12-03T11:43:28Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 26.94,
+      "iconUrl": "https://raw.githubusercontent.com/bitscoper/bitscoper_cyberkit/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "connectivity",
+        "dns-hosts",
+        "internet",
+        "tools",
+        "translation-dictionary",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1446159586,
       "name": "TV-Tools",
       "fullName": "Avithegod2010/TV-Tools",
@@ -2095,6 +2354,129 @@
       ]
     },
     {
+      "id": 1449485030,
+      "name": "simbridge",
+      "fullName": "ttabouch12/simbridge",
+      "owner": {
+        "login": "ttabouch12",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/133230912?v=4"
+      },
+      "description": "Use your phone's SIM on another Android phone over Wi-Fi: calls in the system Phone app, texts, MMS, and live call translation (19 languages). No root, no server, no cloud.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ttabouch12/simbridge",
+      "stargazersCount": 39,
+      "forksCount": 8,
+      "language": "C",
+      "topics": [
+        "android",
+        "call-forwarding",
+        "dual-sim",
+        "gsm-gateway",
+        "hotspot",
+        "imei",
+        "iphone",
+        "no-root",
+        "shizuku",
+        "sim-card",
+        "sip",
+        "sms",
+        "sms-forwarding",
+        "turkey",
+        "voip",
+        "wifi-direct"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ttabouch12/simbridge/releases{/id}",
+      "updatedAt": "2026-12-17T09:33:46Z",
+      "createdAt": "2026-11-07T15:29:54Z",
+      "pushedAt": "2026-12-17T15:47:26Z",
+      "downloadCount": 4571,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.11.0",
+          "publishedAt": "2026-12-13T17:01:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.11.0",
+        "fileName": "SimBridge-2.11.0.apk",
+        "apkUrl": "https://github.com/ttabouch12/simbridge/releases/download/v2.11.0/SimBridge-2.11.0.apk",
+        "size": 30210431,
+        "publishedAt": "2026-12-13T17:01:48Z"
+      },
+      "latestReleaseDate": "2026-12-13T17:01:48Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 39.5,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "connectivity",
+        "phone-sms",
+        "system",
+        "voice-video-chat",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1415056868,
+      "name": "TrafArch",
+      "fullName": "TrafArch/TrafArch",
+      "owner": {
+        "login": "TrafArch",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/346187836?v=4"
+      },
+      "description": "TrafArch 是一款 Android 交通卡读取工具。将卡片贴近手机，即可查看卡片信息、可读取的余额和最近行程；也可以保存卡片，之后随时查看已保存的记录.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TrafArch/TrafArch",
+      "stargazersCount": 39,
+      "forksCount": 4,
+      "language": "Dart",
+      "topics": [
+        "nfc",
+        "nfc-card-reader",
+        "nfc-reader",
+        "transit",
+        "transit-card",
+        "transit-data",
+        "transition"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TrafArch/TrafArch/releases{/id}",
+      "updatedAt": "2026-12-14T09:34:48Z",
+      "createdAt": "2026-10-12T04:30:22Z",
+      "pushedAt": "2026-12-17T16:53:26Z",
+      "downloadCount": 431,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.0-beta.4",
+          "publishedAt": "2026-11-28T12:03:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.0-beta.4",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/TrafArch/TrafArch/releases/download/v2.0.0-beta.4/app-arm64-v8a-release.apk",
+        "size": 36527262,
+        "publishedAt": "2026-11-28T12:03:02Z"
+      },
+      "latestReleaseDate": "2026-11-28T12:03:02Z",
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 26.82,
+      "iconUrl": "https://raw.githubusercontent.com/TrafArch/TrafArch/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "connectivity",
+        "public-transport",
+        "trending"
+      ]
+    },
+    {
       "id": 1346683510,
       "name": "lululemon-mirror-repurpose",
       "fullName": "TimStewartJ/lululemon-mirror-repurpose",
@@ -2363,6 +2745,66 @@
         "video-players",
         "online-media-player",
         "streaming-app",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1470437988,
+      "name": "ToqueCompagnon",
+      "fullName": "Wuki60/ToqueCompagnon",
+      "owner": {
+        "login": "Wuki60",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/55274158?v=4"
+      },
+      "description": "Phone & tablet companion for Toque (Lidl Monsieur Cuisine robots): follow cooking over home Wi-Fi, recipes, shopping list.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Wuki60/ToqueCompagnon",
+      "stargazersCount": 6,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "companion-app",
+        "cooking",
+        "kotlin",
+        "lidl",
+        "monsieur-cuisine",
+        "recipes",
+        "shopping-list",
+        "silvercrest",
+        "toque"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Wuki60/ToqueCompagnon/releases{/id}",
+      "updatedAt": "2026-12-01T23:05:12Z",
+      "createdAt": "2026-11-24T16:26:16Z",
+      "pushedAt": "2026-12-14T11:28:46Z",
+      "downloadCount": 315,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.0",
+          "publishedAt": "2026-12-14T11:28:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.8.0",
+        "fileName": "ToqueCompagnon-0.8.0.apk",
+        "apkUrl": "https://github.com/Wuki60/ToqueCompagnon/releases/download/v0.8.0/ToqueCompagnon-0.8.0.apk",
+        "size": 1928270,
+        "publishedAt": "2026-12-14T11:28:47Z"
+      },
+      "latestReleaseDate": "2026-12-14T11:28:47Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 46.91,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "recipe-manager",
+        "shopping-list",
         "trending",
         "new-releases"
       ]

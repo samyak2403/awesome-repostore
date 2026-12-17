@@ -4,8 +4,8 @@
   "name": "System",
   "stringKey": "cat_name_system",
   "platform": "android",
-  "lastUpdated": "2026-12-17T15:32:06Z",
-  "totalCount": 69,
+  "lastUpdated": "2026-12-17T17:29:54Z",
+  "totalCount": 73,
   "repositories": [
     {
       "id": 67702184,
@@ -1910,6 +1910,135 @@
       ]
     },
     {
+      "id": 875443471,
+      "name": "NotelyVoice",
+      "fullName": "Notely-Voice/NotelyVoice",
+      "owner": {
+        "login": "Notely-Voice",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/243113665?v=4"
+      },
+      "description": "Live Translator and private AI note taker for iPhone and Android. Speak once. Everyone understands.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Notely-Voice/NotelyVoice",
+      "stargazersCount": 845,
+      "forksCount": 84,
+      "language": "C++",
+      "topics": [
+        "accessibility",
+        "ai-note-taker",
+        "android",
+        "interpreter",
+        "ios",
+        "live-translation",
+        "multilingual",
+        "notes-app",
+        "open-source",
+        "real-time-translation",
+        "speech-recognition",
+        "speech-to-text",
+        "transcription",
+        "translator",
+        "voice-notes",
+        "voice-translator"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Notely-Voice/NotelyVoice/releases{/id}",
+      "updatedAt": "2026-12-17T16:19:12Z",
+      "createdAt": "2024-10-20T01:52:39Z",
+      "pushedAt": "2026-12-11T17:30:10Z",
+      "downloadCount": 8468,
+      "openIssuesCount": 43,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.4",
+          "publishedAt": "2026-06-29T09:21:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.4",
+        "fileName": "androidApp-release-v1.3.4.apk",
+        "apkUrl": "https://github.com/Notely-Voice/NotelyVoice/releases/download/v1.3.4/androidApp-release-v1.3.4.apk",
+        "size": 21287067,
+        "publishedAt": "2026-06-29T09:21:39Z"
+      },
+      "latestReleaseDate": "2026-06-29T09:21:39Z",
+      "releaseRecency": 171,
+      "releaseRecencyText": "Released 171 days ago",
+      "trendingScore": 51.45,
+      "iconUrl": "https://raw.githubusercontent.com/Notely-Voice/NotelyVoice/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "ai-chat",
+        "note",
+        "system",
+        "translation-dictionary",
+        "trending"
+      ]
+    },
+    {
+      "id": 1406074259,
+      "name": "openwebpbx",
+      "fullName": "embire2/openwebpbx",
+      "owner": {
+        "login": "embire2",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200608632?v=4"
+      },
+      "description": "A free, open-source, multi-tenant business phone system with FreeSWITCH calling, desktop-style administration, a native Android app and 3CX migration tools.",
+      "defaultBranch": "customization",
+      "htmlUrl": "https://github.com/embire2/openwebpbx",
+      "stargazersCount": 823,
+      "forksCount": 6,
+      "language": "PHP",
+      "topics": [
+        "3cx-alternative",
+        "android",
+        "call-center",
+        "debian",
+        "freeswitch",
+        "multi-tenant",
+        "open-source",
+        "pbx",
+        "self-hosted",
+        "sip",
+        "telephony",
+        "unified-communications",
+        "video-conferencing",
+        "voip"
+      ],
+      "releasesUrl": "https://api.github.com/repos/embire2/openwebpbx/releases{/id}",
+      "updatedAt": "2026-12-16T08:32:32Z",
+      "createdAt": "2026-10-05T16:31:42Z",
+      "pushedAt": "2026-12-15T15:43:23Z",
+      "downloadCount": 19500,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android-v1.0.19",
+          "publishedAt": "2026-10-25T16:42:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android-v1.0.19",
+        "fileName": "openwebpbx-1.0.19-android.apk",
+        "apkUrl": "https://github.com/embire2/openwebpbx/releases/download/android-v1.0.19/openwebpbx-1.0.19-android.apk",
+        "size": 59482525,
+        "publishedAt": "2026-10-25T16:42:25Z"
+      },
+      "latestReleaseDate": "2026-10-25T16:42:25Z",
+      "releaseRecency": 53,
+      "releaseRecencyText": "Released 53 days ago",
+      "trendingScore": 245.48,
+      "iconUrl": null,
+      "categories": [
+        "system",
+        "tools",
+        "voice-video-chat",
+        "trending"
+      ]
+    },
+    {
       "id": 1335117729,
       "name": "HyperChanger",
       "fullName": "ColdP/HyperChanger",
@@ -3618,6 +3747,129 @@
         "security",
         "system",
         "theming",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1461831169,
+      "name": "XiaoAiSwitch",
+      "fullName": "SeimoDev/XiaoAiSwitch",
+      "owner": {
+        "login": "SeimoDev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/43766162?v=4"
+      },
+      "description": "LSPosed module for switching XiaoAi chat, voice, image, and device-control AI providers",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/SeimoDev/XiaoAiSwitch",
+      "stargazersCount": 40,
+      "forksCount": 4,
+      "language": "Java",
+      "topics": [
+        "android",
+        "kotlin",
+        "lsposed",
+        "xiaoai",
+        "xposed"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SeimoDev/XiaoAiSwitch/releases{/id}",
+      "updatedAt": "2026-12-02T14:08:31Z",
+      "createdAt": "2026-11-17T18:44:36Z",
+      "pushedAt": "2026-12-03T01:00:20Z",
+      "downloadCount": 306,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.10.16",
+          "publishedAt": "2026-11-24T14:29:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.10.16",
+        "fileName": "XiaoAiSwitch-v0.10.16.apk",
+        "apkUrl": "https://github.com/SeimoDev/XiaoAiSwitch/releases/download/v0.10.16/XiaoAiSwitch-v0.10.16.apk",
+        "size": 9820978,
+        "publishedAt": "2026-11-24T14:29:34Z"
+      },
+      "latestReleaseDate": "2026-11-24T14:29:34Z",
+      "releaseRecency": 23,
+      "releaseRecencyText": "Released 23 days ago",
+      "trendingScore": 63.69,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "app-manager",
+        "messaging",
+        "system",
+        "trending"
+      ]
+    },
+    {
+      "id": 1449485030,
+      "name": "simbridge",
+      "fullName": "ttabouch12/simbridge",
+      "owner": {
+        "login": "ttabouch12",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/133230912?v=4"
+      },
+      "description": "Use your phone's SIM on another Android phone over Wi-Fi: calls in the system Phone app, texts, MMS, and live call translation (19 languages). No root, no server, no cloud.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ttabouch12/simbridge",
+      "stargazersCount": 39,
+      "forksCount": 8,
+      "language": "C",
+      "topics": [
+        "android",
+        "call-forwarding",
+        "dual-sim",
+        "gsm-gateway",
+        "hotspot",
+        "imei",
+        "iphone",
+        "no-root",
+        "shizuku",
+        "sim-card",
+        "sip",
+        "sms",
+        "sms-forwarding",
+        "turkey",
+        "voip",
+        "wifi-direct"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ttabouch12/simbridge/releases{/id}",
+      "updatedAt": "2026-12-17T09:33:46Z",
+      "createdAt": "2026-11-07T15:29:54Z",
+      "pushedAt": "2026-12-17T15:47:26Z",
+      "downloadCount": 4571,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.11.0",
+          "publishedAt": "2026-12-13T17:01:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.11.0",
+        "fileName": "SimBridge-2.11.0.apk",
+        "apkUrl": "https://github.com/ttabouch12/simbridge/releases/download/v2.11.0/SimBridge-2.11.0.apk",
+        "size": 30210431,
+        "publishedAt": "2026-12-13T17:01:48Z"
+      },
+      "latestReleaseDate": "2026-12-13T17:01:48Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 39.5,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "connectivity",
+        "phone-sms",
+        "system",
+        "voice-video-chat",
         "trending",
         "new-releases"
       ]

@@ -703,6 +703,22 @@ async def fetch_trending(client: GitHubClient, budget: Optional[int] = None) -> 
         ("wallpaper android", 30, 1),
         ("battery monitor android", 10, 1),
         ("charging limit battery android", 10, 1),
+        ("reddit client android", 20, 1),
+        ("lemmy android", 10, 1),
+        ("hacker news android", 20, 1),
+        ("forum client android", 10, 1),
+        ("inventory android", 5, 1),
+        ("grocy android", 5, 1),
+        ("public transport android", 10, 1),
+        ("transit android", 20, 1),
+        ("gtfs android", 10, 1),
+        ("shopping list android", 5, 1),
+        ("grocery list android", 5, 1),
+        ("translator android", 30, 1),
+        ("dictionary android", 30, 1),
+        ("video call android", 20, 1),
+        ("sip voip android", 20, 1),
+        ("jitsi mumble android", 10, 1),
     ):
         specs.append({"query": f"{kw_query} stars:>{min_stars} archived:false pushed:>={past}", "sort": "stars", "pages": pages, "weight": 1.0})
 

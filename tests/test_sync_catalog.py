@@ -331,3 +331,17 @@ def test_classify_iptv_repo():
     assert "video-players" in cats
     assert "online-media-player" in cats
     assert "streaming-app" in cats
+    assert "local-media-player" not in cats
+
+
+def test_classify_avoids_distribution_and_generic_false_positives():
+    reader = {
+        "name": "Liseur",
+        "description": "Open-source EPUB reader on your phone without root",
+        "topics": ["android", "epub", "fdroid", "f-droid", "obtainium"],
+    }
+    cats = categories.classify_repo(reader)
+    assert "ebook-reader" in cats
+    assert "app-store-updater" not in cats
+    assert "phone-sms" not in cats
+    assert "system" not in cats

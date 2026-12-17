@@ -4,8 +4,8 @@
   "name": "Remote Controller",
   "stringKey": "cat_name_remote_controller",
   "platform": "android",
-  "lastUpdated": "2026-12-17T13:03:17Z",
-  "totalCount": 34,
+  "lastUpdated": "2026-12-17T14:42:15Z",
+  "totalCount": 21,
   "repositories": [
     {
       "id": 299354207,
@@ -269,10 +269,8 @@
         "ai-chat",
         "connectivity",
         "multimedia",
-        "phone-sms",
         "remote-controller",
         "system",
-        "theming",
         "tools",
         "vpn"
       ]
@@ -343,7 +341,6 @@
         "ai-chat",
         "development",
         "file-transfer",
-        "internet",
         "remote-controller"
       ]
     },
@@ -392,59 +389,8 @@
         "browser",
         "development",
         "graphics",
-        "phone-sms",
         "remote-controller",
         "trending"
-      ]
-    },
-    {
-      "id": 1334325657,
-      "name": "ds-harness-remote",
-      "fullName": "liguobao/ds-harness-remote",
-      "owner": {
-        "login": "liguobao",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/10910802?v=4"
-      },
-      "description": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/liguobao/ds-harness-remote",
-      "stargazersCount": 4791,
-      "forksCount": 350,
-      "language": "TypeScript",
-      "topics": [
-        "deepseek",
-        "dsh-plugin"
-      ],
-      "releasesUrl": "https://api.github.com/repos/liguobao/ds-harness-remote/releases{/id}",
-      "updatedAt": "2026-12-17T12:31:04Z",
-      "createdAt": "2026-08-14T15:33:53Z",
-      "pushedAt": "2026-12-17T12:25:59Z",
-      "downloadCount": 49305,
-      "openIssuesCount": 56,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.6.11",
-          "publishedAt": "2026-12-13T10:25:24Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.6.11",
-        "fileName": "dsh-remote-android-v0.6.11.apk",
-        "apkUrl": "https://github.com/liguobao/ds-harness-remote/releases/download/v0.6.11/dsh-remote-android-v0.6.11.apk",
-        "size": 88243585,
-        "publishedAt": "2026-12-13T10:25:24Z"
-      },
-      "latestReleaseDate": "2026-12-13T10:25:24Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/liguobao/ds-harness-remote/main/icon.png",
-      "categories": [
-        "ai-chat",
-        "development",
-        "internet",
-        "remote-controller"
       ]
     },
     {
@@ -560,12 +506,9 @@
       "categories": [
         "development",
         "gallery",
-        "internet",
         "multimedia",
         "online-media-player",
-        "phone-sms",
         "remote-controller",
-        "system",
         "vpn",
         "trending"
       ]
@@ -741,59 +684,10 @@
       "releaseRecencyText": "Released 13 days ago",
       "iconUrl": null,
       "categories": [
-        "internet",
         "online-media-player",
         "remote-controller",
         "streaming-app",
         "voice-video-chat"
-      ]
-    },
-    {
-      "id": 99437640,
-      "name": "tv-bro",
-      "fullName": "truefedex/tv-bro",
-      "owner": {
-        "login": "truefedex",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/1333872?v=4"
-      },
-      "description": "Simple web browser for android optimized to use with TV remote",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/truefedex/tv-bro",
-      "stargazersCount": 2022,
-      "forksCount": 212,
-      "language": "Kotlin",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/truefedex/tv-bro/releases{/id}",
-      "updatedAt": "2026-12-16T14:55:52Z",
-      "createdAt": "2017-08-05T17:26:08Z",
-      "pushedAt": "2026-12-12T16:19:27Z",
-      "downloadCount": 852390,
-      "openIssuesCount": 70,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v3.2.0",
-          "publishedAt": "2026-12-11T21:15:42Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v3.2.0",
-        "fileName": "tvbro-3.2.0-generic-geckoIncluded-arm64-v8a.apk",
-        "apkUrl": "https://github.com/truefedex/tv-bro/releases/download/v3.2.0/tvbro-3.2.0-generic-geckoIncluded-arm64-v8a.apk",
-        "size": 194800933,
-        "publishedAt": "2026-12-11T21:15:42Z"
-      },
-      "latestReleaseDate": "2026-12-11T21:15:42Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 31.82,
-      "iconUrl": "https://raw.githubusercontent.com/truefedex/tv-bro/master/metadata/en-US/images/icon.png",
-      "categories": [
-        "browser",
-        "internet",
-        "remote-controller",
-        "trending"
       ]
     },
     {
@@ -848,7 +742,6 @@
       "iconUrl": "https://raw.githubusercontent.com/owntracks/android/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "development",
-        "internet",
         "location-tracker",
         "remote-controller",
         "trending"
@@ -919,224 +812,9 @@
         "development",
         "dns-hosts",
         "launcher",
-        "phone-sms",
         "remote-controller",
         "security",
-        "system",
         "productivity"
-      ]
-    },
-    {
-      "id": 1163251865,
-      "name": "Agora",
-      "fullName": "newo-ether/Agora",
-      "owner": {
-        "login": "newo-ether",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/173235011?v=4"
-      },
-      "description": "Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/newo-ether/Agora",
-      "stargazersCount": 793,
-      "forksCount": 145,
-      "language": "Kotlin",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/newo-ether/Agora/releases{/id}",
-      "updatedAt": "2026-12-17T10:50:12Z",
-      "createdAt": "2026-02-21T10:38:33Z",
-      "pushedAt": "2026-12-17T03:30:30Z",
-      "downloadCount": 22599,
-      "openIssuesCount": 120,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.3.7",
-          "publishedAt": "2026-12-14T08:31:15Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.3.7",
-        "fileName": "app-release.apk",
-        "apkUrl": "https://github.com/newo-ether/Agora/releases/download/v2.3.7/app-release.apk",
-        "size": 62827392,
-        "publishedAt": "2026-12-14T08:31:15Z"
-      },
-      "latestReleaseDate": "2026-12-14T08:31:15Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/newo-ether/Agora/master/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "ai-chat",
-        "remote-controller"
-      ]
-    },
-    {
-      "id": 922474276,
-      "name": "android-ip-camera",
-      "fullName": "DigitallyRefined/android-ip-camera",
-      "owner": {
-        "login": "DigitallyRefined",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/129616584?v=4"
-      },
-      "description": "Turn your Android device into a remote security IP camera",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/DigitallyRefined/android-ip-camera",
-      "stargazersCount": 603,
-      "forksCount": 103,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-kotlin",
-        "camera",
-        "camerax",
-        "ip-camera",
-        "kotlin"
-      ],
-      "releasesUrl": "https://api.github.com/repos/DigitallyRefined/android-ip-camera/releases{/id}",
-      "updatedAt": "2026-12-17T10:38:13Z",
-      "createdAt": "2025-01-26T10:09:26Z",
-      "pushedAt": "2026-12-17T10:50:01Z",
-      "downloadCount": 16065,
-      "openIssuesCount": 3,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.24.0",
-          "publishedAt": "2026-12-14T14:04:40Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.24.0",
-        "fileName": "androidipcamera-0.24.0-universal-release.apk",
-        "apkUrl": "https://github.com/DigitallyRefined/android-ip-camera/releases/download/v0.24.0/androidipcamera-0.24.0-universal-release.apk",
-        "size": 11052760,
-        "publishedAt": "2026-12-14T14:04:40Z"
-      },
-      "latestReleaseDate": "2026-12-14T14:04:40Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/DigitallyRefined/android-ip-camera/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "multimedia",
-        "remote-controller",
-        "security"
-      ]
-    },
-    {
-      "id": 1490733056,
-      "name": "droidpod",
-      "fullName": "HyunSeob/droidpod",
-      "owner": {
-        "login": "HyunSeob",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/6940487?v=4"
-      },
-      "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/HyunSeob/droidpod",
-      "stargazersCount": 497,
-      "forksCount": 81,
-      "language": "Java",
-      "topics": [
-        "accessibility",
-        "ai-agent",
-        "ai-agents",
-        "android",
-        "android-automation",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "oauth2",
-        "remote-mcp",
-        "self-hosted",
-        "streamable-http",
-        "tailscale",
-        "tsnet"
-      ],
-      "releasesUrl": "https://api.github.com/repos/HyunSeob/droidpod/releases{/id}",
-      "updatedAt": "2026-12-17T11:49:40Z",
-      "createdAt": "2026-12-10T03:10:12Z",
-      "pushedAt": "2026-12-17T11:48:42Z",
-      "downloadCount": 9104,
-      "openIssuesCount": 5,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.8.1",
-          "publishedAt": "2026-12-17T06:14:42Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.8.1",
-        "fileName": "droidpod-v0.8.1-armeabi-v7a.apk",
-        "apkUrl": "https://github.com/HyunSeob/droidpod/releases/download/v0.8.1/droidpod-v0.8.1-armeabi-v7a.apk",
-        "size": 34875832,
-        "publishedAt": "2026-12-17T06:14:42Z"
-      },
-      "latestReleaseDate": "2026-12-17T06:14:42Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": null,
-      "categories": [
-        "ai-chat",
-        "phone-sms",
-        "remote-controller",
-        "system",
-        "vpn"
-      ]
-    },
-    {
-      "id": 1223582282,
-      "name": "Halcyon",
-      "fullName": "Kifranei/Halcyon",
-      "owner": {
-        "login": "Kifranei",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/79257237?v=4"
-      },
-      "description": "A MIUI / HyperOS-style Android music player with local playback, remote sources, online sources, word-by-word lyrics, floating lyrics, and FFmpeg decoding.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Kifranei/Halcyon",
-      "stargazersCount": 432,
-      "forksCount": 30,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "kotlin",
-        "miuix",
-        "music-player"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Kifranei/Halcyon/releases{/id}",
-      "updatedAt": "2026-12-17T08:13:36Z",
-      "createdAt": "2026-04-28T13:09:48Z",
-      "pushedAt": "2026-12-17T05:17:30Z",
-      "downloadCount": 10087,
-      "openIssuesCount": 35,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "1.3.1",
-          "publishedAt": "2026-12-11T15:51:08Z"
-        }
-      },
-      "androidApk": {
-        "tag": "1.3.1",
-        "fileName": "Halcyon-1.3.1-r-g9fd57342-132156-universal-release.APK",
-        "apkUrl": "https://github.com/Kifranei/Halcyon/releases/download/1.3.1/Halcyon-1.3.1-r-g9fd57342-132156-universal-release.APK",
-        "size": 92947434,
-        "publishedAt": "2026-12-11T15:51:08Z"
-      },
-      "latestReleaseDate": "2026-12-11T15:51:08Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "iconUrl": null,
-      "categories": [
-        "local-media-player",
-        "multimedia",
-        "music-audio",
-        "remote-controller"
       ]
     },
     {
@@ -1190,261 +868,9 @@
       "releaseRecencyText": "Released 4 days ago",
       "iconUrl": null,
       "categories": [
-        "phone-sms",
         "remote-controller",
-        "system",
         "voice-video-chat",
         "vpn"
-      ]
-    },
-    {
-      "id": 1315440714,
-      "name": "liseur",
-      "fullName": "chmouel/liseur",
-      "owner": {
-        "login": "chmouel",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/98980?v=4"
-      },
-      "description": "Open-source EPUB reader and remote library client for Android, with a Kindle-inspired reading experience",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/chmouel/liseur",
-      "stargazersCount": 284,
-      "forksCount": 27,
-      "language": "Kotlin",
-      "topics": [
-        "ai-assisted",
-        "android",
-        "calibre-web",
-        "ebook-reader",
-        "epub",
-        "epub-reader",
-        "f-droid",
-        "foss",
-        "jetpack-compose",
-        "kobo-sync",
-        "kotlin",
-        "llm",
-        "opds",
-        "readium"
-      ],
-      "releasesUrl": "https://api.github.com/repos/chmouel/liseur/releases{/id}",
-      "updatedAt": "2026-12-17T11:58:47Z",
-      "createdAt": "2026-07-28T21:22:53Z",
-      "pushedAt": "2026-12-17T08:27:40Z",
-      "downloadCount": 12481,
-      "openIssuesCount": 57,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.39.0",
-          "publishedAt": "2026-12-16T23:18:52Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.39.0",
-        "fileName": "liseur-v0.39.0.apk",
-        "apkUrl": "https://github.com/chmouel/liseur/releases/download/v0.39.0/liseur-v0.39.0.apk",
-        "size": 15942695,
-        "publishedAt": "2026-12-16T23:18:52Z"
-      },
-      "latestReleaseDate": "2026-12-16T23:18:52Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/chmouel/liseur/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "ai-chat",
-        "app-store-updater",
-        "ebook-reader",
-        "reading",
-        "remote-controller"
-      ]
-    },
-    {
-      "id": 1043941814,
-      "name": "Extreme-InfiniTV",
-      "fullName": "infinitel8p/Extreme-InfiniTV",
-      "owner": {
-        "login": "infinitel8p",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/50703696?v=4"
-      },
-      "description": "Cross-platform IPTV player for Xtream Codes and M3U/M3U8 playlists. TV remote support, EPG, and offline downloads. Windows, macOS, Linux, Android and TV - on Microsoft Store, Google Play and Snap Store.  ",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/infinitel8p/Extreme-InfiniTV",
-      "stargazersCount": 231,
-      "forksCount": 33,
-      "language": "TypeScript",
-      "topics": [
-        "android",
-        "cross-platform",
-        "epg",
-        "iptv",
-        "iptv-application",
-        "iptv-m3u",
-        "iptv-player",
-        "iptv-player-application",
-        "linux",
-        "m3u",
-        "m3u8",
-        "macos",
-        "player",
-        "playlist",
-        "streaming",
-        "tv",
-        "video",
-        "windows",
-        "xmltv",
-        "xtream-codes"
-      ],
-      "releasesUrl": "https://api.github.com/repos/infinitel8p/Extreme-InfiniTV/releases{/id}",
-      "updatedAt": "2026-12-13T02:46:21Z",
-      "createdAt": "2025-08-25T00:00:49Z",
-      "pushedAt": "2026-12-16T19:59:22Z",
-      "downloadCount": 695565,
-      "openIssuesCount": 41,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.9.0",
-          "publishedAt": "2026-08-31T18:17:31Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.9.0",
-        "fileName": "Extreme-InfiniTV-receiver.apk",
-        "apkUrl": "https://github.com/infinitel8p/Extreme-InfiniTV/releases/download/v1.9.0/Extreme-InfiniTV-receiver.apk",
-        "size": 46594508,
-        "publishedAt": "2026-08-31T18:17:31Z"
-      },
-      "latestReleaseDate": "2026-08-31T18:17:31Z",
-      "releaseRecency": 107,
-      "releaseRecencyText": "Released 107 days ago",
-      "trendingScore": 44.65,
-      "iconUrl": null,
-      "categories": [
-        "video-players",
-        "online-media-player",
-        "remote-controller",
-        "streaming-app",
-        "trending"
-      ]
-    },
-    {
-      "id": 1431351984,
-      "name": "tiviate",
-      "fullName": "Amitk2108/tiviate",
-      "owner": {
-        "login": "Amitk2108",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/107529174?v=4"
-      },
-      "description": "Free, open-source IPTV player for Android TV, Fire TV / Firestick, phones and tablets. M3U, Xtream Codes, XMLTV TV guide, remote and touch, 41 languages. A TiviMate alternative where every feature is free. Player only: bring your own subscription.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Amitk2108/tiviate",
-      "stargazersCount": 201,
-      "forksCount": 26,
-      "language": "Kotlin",
-      "topics": [
-        "android-tv",
-        "android-tv-app",
-        "epg",
-        "exoplayer",
-        "fire-tv",
-        "firestick",
-        "iptv",
-        "iptv-client",
-        "iptv-player",
-        "jetpack-compose",
-        "kotlin",
-        "live-tv",
-        "m3u",
-        "m3u8",
-        "media3",
-        "open-source",
-        "tivimate-alternative",
-        "tv-guide",
-        "xmltv",
-        "xtream-codes"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Amitk2108/tiviate/releases{/id}",
-      "updatedAt": "2026-12-17T09:28:33Z",
-      "createdAt": "2026-10-23T17:30:09Z",
-      "pushedAt": "2026-12-17T06:15:52Z",
-      "downloadCount": 35025,
-      "openIssuesCount": 5,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.9.7",
-          "publishedAt": "2026-12-17T06:03:19Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.9.7",
-        "fileName": "Tiviate-0.9.7.apk",
-        "apkUrl": "https://github.com/Amitk2108/tiviate/releases/download/v0.9.7/Tiviate-0.9.7.apk",
-        "size": 12579986,
-        "publishedAt": "2026-12-17T06:03:19Z"
-      },
-      "latestReleaseDate": "2026-12-17T06:03:19Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 125.44,
-      "iconUrl": "https://raw.githubusercontent.com/Amitk2108/tiviate/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "local-media-player",
-        "video-players",
-        "online-media-player",
-        "remote-controller",
-        "streaming-app",
-        "trending"
-      ]
-    },
-    {
-      "id": 1158795643,
-      "name": "oc-remote",
-      "fullName": "crim50n/oc-remote",
-      "owner": {
-        "login": "crim50n",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/16401199?v=4"
-      },
-      "description": "Android client for OpenCode servers",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/crim50n/oc-remote",
-      "stargazersCount": 189,
-      "forksCount": 38,
-      "language": "Kotlin",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/crim50n/oc-remote/releases{/id}",
-      "updatedAt": "2026-12-17T12:07:54Z",
-      "createdAt": "2026-02-15T23:17:16Z",
-      "pushedAt": "2026-12-17T08:18:15Z",
-      "downloadCount": 13291,
-      "openIssuesCount": 5,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.1.0",
-          "publishedAt": "2026-12-17T08:18:27Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.1.0",
-        "fileName": "oc-remote-2.1.0-arm64-v8a.apk",
-        "apkUrl": "https://github.com/crim50n/oc-remote/releases/download/v2.1.0/oc-remote-2.1.0-arm64-v8a.apk",
-        "size": 22997322,
-        "publishedAt": "2026-12-17T08:18:27Z"
-      },
-      "latestReleaseDate": "2026-12-17T08:18:27Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/crim50n/oc-remote/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "categories": [
-        "ai-chat",
-        "development",
-        "remote-controller"
       ]
     },
     {
@@ -1573,11 +999,9 @@
         "launcher",
         "video-players",
         "online-media-player",
-        "phone-sms",
         "remote-controller",
         "security",
         "streaming-app",
-        "system",
         "vpn",
         "productivity",
         "trending"
@@ -1763,7 +1187,6 @@
       "trendingScore": 43.68,
       "iconUrl": "https://raw.githubusercontent.com/spacesarmat/omp/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
-        "local-media-player",
         "video-players",
         "online-media-player",
         "remote-controller",
@@ -1833,14 +1256,12 @@
       "releaseRecencyText": "Released 2 days ago",
       "iconUrl": "https://raw.githubusercontent.com/Avithegod2010/TV-Tools/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
-        "app-store-updater",
         "connectivity",
         "development",
         "file-transfer",
         "remote-controller",
         "security",
         "sports-health",
-        "system",
         "tools"
       ]
     },
@@ -1908,206 +1329,12 @@
       "categories": [
         "browser",
         "connectivity",
-        "internet",
         "multimedia",
         "music-audio",
         "video-players",
         "online-media-player",
-        "phone-sms",
         "remote-controller",
         "streaming-app"
-      ]
-    },
-    {
-      "id": 1432054800,
-      "name": "PITV",
-      "fullName": "jn950/PITV",
-      "owner": {
-        "login": "jn950",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/163558143?v=4"
-      },
-      "description": "📺 High-performance IPTV player for Android TV & TV Box. Features hardware acceleration, low-latency live streaming, sports schedule hub, local Web remote control, and custom M3U playlist management.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/jn950/PITV",
-      "stargazersCount": 36,
-      "forksCount": 6,
-      "language": null,
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/jn950/PITV/releases{/id}",
-      "updatedAt": "2026-12-10T10:13:18Z",
-      "createdAt": "2026-10-24T10:13:36Z",
-      "pushedAt": "2026-11-22T03:53:41Z",
-      "downloadCount": 155,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "pitv",
-          "publishedAt": "2026-10-24T11:40:22Z"
-        }
-      },
-      "androidApk": {
-        "tag": "pitv",
-        "fileName": "TV-v1.3.5.0.apk",
-        "apkUrl": "https://github.com/jn950/PITV/releases/download/pitv/TV-v1.3.5.0.apk",
-        "size": 2935424,
-        "publishedAt": "2026-10-24T11:40:22Z"
-      },
-      "latestReleaseDate": "2026-10-24T11:40:22Z",
-      "releaseRecency": 54,
-      "releaseRecencyText": "Released 54 days ago",
-      "trendingScore": 18.33,
-      "iconUrl": null,
-      "categories": [
-        "calendar-agenda",
-        "internet",
-        "video-players",
-        "online-media-player",
-        "remote-controller",
-        "sports-health",
-        "streaming-app",
-        "trending"
-      ]
-    },
-    {
-      "id": 1435508214,
-      "name": "Zerk-Play-2.0",
-      "fullName": "florinp93/Zerk-Play-2.0",
-      "owner": {
-        "login": "florinp93",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/84400002?v=4"
-      },
-      "description": "Free, open-source Emby and Jellyfin client for Windows, Linux and Android TV / Google TV. mpv-powered HDR player, Seerr requests, Live TV with IPTV and EPG guide, TMDB metadata, trailers and a remote-friendly 10-foot UI.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/florinp93/Zerk-Play-2.0",
-      "stargazersCount": 22,
-      "forksCount": 3,
-      "language": "Dart",
-      "topics": [
-        "android-tv",
-        "emby",
-        "emby-client",
-        "flutter",
-        "google-tv",
-        "hdr",
-        "home-theater",
-        "htpc",
-        "iptv",
-        "jellyfin",
-        "jellyfin-client",
-        "libmpv",
-        "linux",
-        "media-center",
-        "media-player",
-        "mpv",
-        "seerr",
-        "self-hosted",
-        "tmdb",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/florinp93/Zerk-Play-2.0/releases{/id}",
-      "updatedAt": "2026-12-16T13:07:51Z",
-      "createdAt": "2026-10-27T09:22:46Z",
-      "pushedAt": "2026-12-17T07:31:17Z",
-      "downloadCount": 1352,
-      "openIssuesCount": 3,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2-beta.32",
-          "publishedAt": "2026-12-16T20:01:17Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2-beta.32",
-        "fileName": "ZerkPlay-Public-Android.apk",
-        "apkUrl": "https://github.com/florinp93/Zerk-Play-2.0/releases/download/v2-beta.32/ZerkPlay-Public-Android.apk",
-        "size": 75386711,
-        "publishedAt": "2026-12-16T20:01:17Z"
-      },
-      "latestReleaseDate": "2026-12-16T20:01:17Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 23.63,
-      "iconUrl": "https://raw.githubusercontent.com/florinp93/Zerk-Play-2.0/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "categories": [
-        "local-media-player",
-        "multimedia",
-        "video-players",
-        "online-media-player",
-        "remote-controller",
-        "streaming-app",
-        "trending"
-      ]
-    },
-    {
-      "id": 1335215772,
-      "name": "OpenIPTV",
-      "fullName": "shayanline/OpenIPTV",
-      "owner": {
-        "login": "shayanline",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/6969424?v=4"
-      },
-      "description": "Open source IPTV player for Samsung Tizen TVs and Android TV. Watch live TV, movies and series with M3U playlists or Xtream Codes, with subtitles and phone remote control.",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/shayanline/OpenIPTV",
-      "stargazersCount": 17,
-      "forksCount": 6,
-      "language": "TypeScript",
-      "topics": [
-        "android",
-        "android-tv",
-        "hls",
-        "iptv",
-        "iptv-player",
-        "live-tv",
-        "m3u",
-        "m3u-player",
-        "media-player",
-        "player",
-        "samsung-tv",
-        "smart-tv",
-        "television",
-        "tizen",
-        "video-player",
-        "xtream-codes"
-      ],
-      "releasesUrl": "https://api.github.com/repos/shayanline/OpenIPTV/releases{/id}",
-      "updatedAt": "2026-12-16T13:31:34Z",
-      "createdAt": "2026-08-15T15:53:11Z",
-      "pushedAt": "2026-12-17T12:15:43Z",
-      "downloadCount": 1642,
-      "openIssuesCount": 4,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "2.3.0",
-          "publishedAt": "2026-12-16T19:22:47Z"
-        }
-      },
-      "androidApk": {
-        "tag": "2.3.0",
-        "fileName": "OpenIPTV-android.apk",
-        "apkUrl": "https://github.com/shayanline/OpenIPTV/releases/download/2.3.0/OpenIPTV-android.apk",
-        "size": 27936641,
-        "publishedAt": "2026-12-16T19:22:47Z"
-      },
-      "latestReleaseDate": "2026-12-16T19:22:47Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 22.76,
-      "iconUrl": null,
-      "categories": [
-        "local-media-player",
-        "video-players",
-        "online-media-player",
-        "phone-sms",
-        "remote-controller",
-        "streaming-app",
-        "trending"
       ]
     }
   ]

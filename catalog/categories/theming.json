@@ -4,79 +4,9 @@
   "name": "Theming",
   "stringKey": "cat_name_theming",
   "platform": "android",
-  "lastUpdated": "2026-12-17T13:03:17Z",
-  "totalCount": 28,
+  "lastUpdated": "2026-12-17T14:42:15Z",
+  "totalCount": 20,
   "repositories": [
-    {
-      "id": 1449548089,
-      "name": "phonebox",
-      "fullName": "ersinkoc/phonebox",
-      "owner": {
-        "login": "ersinkoc",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/408479?v=4"
-      },
-      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ersinkoc/phonebox",
-      "stargazersCount": 17572,
-      "forksCount": 1745,
-      "language": "JavaScript",
-      "topics": [
-        "android",
-        "claude-code",
-        "codex",
-        "dashboard",
-        "desk-panel",
-        "dotnet",
-        "home-assistant",
-        "linux",
-        "macos",
-        "old-phone",
-        "smart-stack",
-        "stream-deck",
-        "system-monitor",
-        "tailscale",
-        "webhooks",
-        "widgets",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/ersinkoc/phonebox/releases{/id}",
-      "updatedAt": "2026-12-17T12:35:27Z",
-      "createdAt": "2026-11-07T16:45:16Z",
-      "pushedAt": "2026-12-17T12:07:23Z",
-      "downloadCount": 2004383,
-      "openIssuesCount": 5,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.11.6",
-          "publishedAt": "2026-12-16T03:00:42Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.11.6",
-        "fileName": "PhoneBox-0.11.6.apk",
-        "apkUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.6/PhoneBox-0.11.6.apk",
-        "size": 4705796,
-        "publishedAt": "2026-12-16T03:00:42Z"
-      },
-      "latestReleaseDate": "2026-12-16T03:00:42Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "iconUrl": null,
-      "categories": [
-        "ai-chat",
-        "connectivity",
-        "multimedia",
-        "phone-sms",
-        "remote-controller",
-        "system",
-        "theming",
-        "tools",
-        "vpn"
-      ]
-    },
     {
       "id": 478710402,
       "name": "ImageToolbox",
@@ -141,7 +71,6 @@
       "iconUrl": "https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "ai-chat",
-        "app-store-updater",
         "draw",
         "gallery",
         "graphics",
@@ -259,7 +188,6 @@
       "trendingScore": 127.01,
       "iconUrl": "https://raw.githubusercontent.com/ReadYouApp/ReadYou/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
-        "app-store-updater",
         "internet",
         "news",
         "reading",
@@ -330,7 +258,6 @@
       "trendingScore": 120.49,
       "iconUrl": "https://raw.githubusercontent.com/plainhub/plain-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
-        "app-store-updater",
         "browser",
         "contact",
         "internet",
@@ -342,62 +269,6 @@
         "science-education",
         "theming",
         "productivity",
-        "trending"
-      ]
-    },
-    {
-      "id": 293227683,
-      "name": "ComposeCookBook",
-      "fullName": "Gurupreet/ComposeCookBook",
-      "owner": {
-        "login": "Gurupreet",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/4903762?v=4"
-      },
-      "description": "A Collection on all Jetpack compose UI elements, Layouts, Widgets and Demo screens to see it's potential",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/Gurupreet/ComposeCookBook",
-      "stargazersCount": 6897,
-      "forksCount": 852,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-ui",
-        "compose",
-        "declarative-ui",
-        "jetpack",
-        "jetpack-compose",
-        "jetpackcompose",
-        "kotlin",
-        "kotlin-android"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Gurupreet/ComposeCookBook/releases{/id}",
-      "updatedAt": "2026-12-16T22:10:38Z",
-      "createdAt": "2020-09-06T07:41:44Z",
-      "pushedAt": "2026-12-12T00:02:29Z",
-      "downloadCount": 2648,
-      "openIssuesCount": 38,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "2.0.0",
-          "publishedAt": "2026-09-15T22:32:41Z"
-        }
-      },
-      "androidApk": {
-        "tag": "2.0.0",
-        "fileName": "app-debug.apk",
-        "apkUrl": "https://github.com/Gurupreet/ComposeCookBook/releases/download/2.0.0/app-debug.apk",
-        "size": 44301607,
-        "publishedAt": "2026-09-15T22:32:41Z"
-      },
-      "latestReleaseDate": "2026-09-15T22:32:41Z",
-      "releaseRecency": 92,
-      "releaseRecencyText": "Released 92 days ago",
-      "trendingScore": 120.16,
-      "iconUrl": "https://raw.githubusercontent.com/Gurupreet/ComposeCookBook/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "categories": [
-        "theming",
         "trending"
       ]
     },
@@ -461,53 +332,6 @@
       ]
     },
     {
-      "id": 430492362,
-      "name": "Smartspacer",
-      "fullName": "KieronQuinn/Smartspacer",
-      "owner": {
-        "login": "KieronQuinn",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/3430869?v=4"
-      },
-      "description": "Smartspacer is a customisable widget for Android, but with a difference: It can upgrade the built in At a Glance on Pixels - without root!",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/KieronQuinn/Smartspacer",
-      "stargazersCount": 3650,
-      "forksCount": 130,
-      "language": "Kotlin",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/KieronQuinn/Smartspacer/releases{/id}",
-      "updatedAt": "2026-12-17T11:47:30Z",
-      "createdAt": "2021-11-21T22:10:12Z",
-      "pushedAt": "2026-12-06T02:23:04Z",
-      "downloadCount": 456536,
-      "openIssuesCount": 4,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "1.11.6",
-          "publishedAt": "2026-12-06T02:23:05Z"
-        }
-      },
-      "androidApk": {
-        "tag": "1.11.6",
-        "fileName": "Smartspacer-v1.11.6.apk",
-        "apkUrl": "https://github.com/KieronQuinn/Smartspacer/releases/download/1.11.6/Smartspacer-v1.11.6.apk",
-        "size": 21191323,
-        "publishedAt": "2026-12-06T02:23:05Z"
-      },
-      "latestReleaseDate": "2026-12-06T02:23:05Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 59.44,
-      "iconUrl": null,
-      "categories": [
-        "system",
-        "theming",
-        "trending"
-      ]
-    },
-    {
       "id": 529537665,
       "name": "Iconify",
       "fullName": "Mahmud0808/Iconify",
@@ -557,60 +381,6 @@
       "categories": [
         "icon-pack",
         "theming",
-        "trending"
-      ]
-    },
-    {
-      "id": 492611621,
-      "name": "Calendar",
-      "fullName": "FossifyOrg/Calendar",
-      "owner": {
-        "login": "FossifyOrg",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/152776864?v=4"
-      },
-      "description": "A simple calendar with events, customizable widgets and no ads.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/FossifyOrg/Calendar",
-      "stargazersCount": 2341,
-      "forksCount": 273,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "calendar",
-        "foss",
-        "kotlin",
-        "open-source"
-      ],
-      "releasesUrl": "https://api.github.com/repos/FossifyOrg/Calendar/releases{/id}",
-      "updatedAt": "2026-12-17T05:11:51Z",
-      "createdAt": "2022-05-15T21:47:59Z",
-      "pushedAt": "2026-12-16T00:57:19Z",
-      "downloadCount": 275828,
-      "openIssuesCount": 360,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "1.12.2",
-          "publishedAt": "2026-11-07T16:07:42Z"
-        }
-      },
-      "androidApk": {
-        "tag": "1.12.2",
-        "fileName": "calendar-25-foss-release.apk",
-        "apkUrl": "https://github.com/FossifyOrg/Calendar/releases/download/1.12.2/calendar-25-foss-release.apk",
-        "size": 8228441,
-        "publishedAt": "2026-11-07T16:07:42Z"
-      },
-      "latestReleaseDate": "2026-11-07T16:07:42Z",
-      "releaseRecency": 39,
-      "releaseRecencyText": "Released 39 days ago",
-      "trendingScore": 61.94,
-      "iconUrl": "https://raw.githubusercontent.com/FossifyOrg/Calendar/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "calendar-agenda",
-        "theming",
-        "productivity",
         "trending"
       ]
     },
@@ -668,7 +438,6 @@
         "app-manager",
         "connectivity",
         "development",
-        "system",
         "theming",
         "trending"
       ]
@@ -736,7 +505,6 @@
       "categories": [
         "app-manager",
         "development",
-        "system",
         "theming",
         "tools",
         "trending"
@@ -856,7 +624,6 @@
       "iconUrl": "https://raw.githubusercontent.com/Myzel394/Alibi/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "music-audio",
-        "phone-sms",
         "security",
         "theming",
         "trending"
@@ -917,129 +684,6 @@
         "security",
         "theming",
         "tools"
-      ]
-    },
-    {
-      "id": 588005013,
-      "name": "timeto.me",
-      "fullName": "Medvedev91/timeto.me",
-      "owner": {
-        "login": "Medvedev91",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/100848382?v=4"
-      },
-      "description": "App with goals, checklists, tasks, repetitive tasks, timer, stopwatch, calendar, notes, shortcuts, zen-mode, widgets, pomodoro and 24/7 time tracking. :scream_cat:",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Medvedev91/timeto.me",
-      "stargazersCount": 747,
-      "forksCount": 47,
-      "language": "Kotlin",
-      "topics": [
-        "app",
-        "productivity"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Medvedev91/timeto.me/releases{/id}",
-      "updatedAt": "2026-12-17T07:21:48Z",
-      "createdAt": "2023-01-12T05:01:30Z",
-      "pushedAt": "2026-12-17T08:06:39Z",
-      "downloadCount": 19172,
-      "openIssuesCount": 96,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2026.12.17.630",
-          "publishedAt": "2026-12-17T08:06:40Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2026.12.17.630",
-        "fileName": "fdroid-release.apk",
-        "apkUrl": "https://github.com/Medvedev91/timeto.me/releases/download/v2026.12.17.630/fdroid-release.apk",
-        "size": 8350223,
-        "publishedAt": "2026-12-17T08:06:40Z"
-      },
-      "latestReleaseDate": "2026-12-17T08:06:40Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/Medvedev91/timeto.me/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "calendar-agenda",
-        "clock",
-        "note",
-        "task",
-        "theming",
-        "time",
-        "productivity"
-      ]
-    },
-    {
-      "id": 1281898617,
-      "name": "XGesture",
-      "fullName": "qpst4/XGesture",
-      "owner": {
-        "login": "qpst4",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/108966196?v=4"
-      },
-      "description": "The ultimate open-source Android gesture & one-hand navigation suite. An all-in-one OHO+ (One Hand Operation+), FooView & Quick Cursor alternative with offline OCR and Shizuku.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/qpst4/XGesture",
-      "stargazersCount": 450,
-      "forksCount": 34,
-      "language": "Kotlin",
-      "topics": [
-        "accessibility",
-        "accessibility-service",
-        "android",
-        "edge-gestures",
-        "fooview",
-        "foss",
-        "gesture-navigation",
-        "gestures",
-        "jetpack-compose",
-        "kotlin",
-        "lsposed",
-        "miuix",
-        "no-root",
-        "ocr",
-        "one-hand-operation",
-        "overlay",
-        "productivity",
-        "quick-cursor",
-        "shizuku",
-        "widget"
-      ],
-      "releasesUrl": "https://api.github.com/repos/qpst4/XGesture/releases{/id}",
-      "updatedAt": "2026-12-17T07:26:20Z",
-      "createdAt": "2026-06-27T04:04:34Z",
-      "pushedAt": "2026-12-17T11:01:40Z",
-      "downloadCount": 30178,
-      "openIssuesCount": 19,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.97.0",
-          "publishedAt": "2026-12-15T14:23:29Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.97.0",
-        "fileName": "xgesture-1.97.0-full.apk",
-        "apkUrl": "https://github.com/qpst4/XGesture/releases/download/v1.97.0/xgesture-1.97.0-full.apk",
-        "size": 61232214,
-        "publishedAt": "2026-12-15T14:23:29Z"
-      },
-      "latestReleaseDate": "2026-12-15T14:23:29Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "iconUrl": "https://raw.githubusercontent.com/qpst4/XGesture/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "app-manager",
-        "navigation",
-        "system",
-        "theming",
-        "tools",
-        "productivity"
       ]
     },
     {
@@ -1173,13 +817,11 @@
       "releaseRecencyText": "Released 9 days ago",
       "iconUrl": "https://raw.githubusercontent.com/ItzSkyeYT/InterTune/visionos-fix/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
-        "app-store-updater",
         "connectivity",
         "local-media-player",
         "music-audio",
         "video-players",
         "online-media-player",
-        "phone-sms",
         "theming"
       ]
     },
@@ -1244,7 +886,6 @@
       "iconUrl": "https://raw.githubusercontent.com/kxdebug/Timbre/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "cloud-storage",
-        "local-media-player",
         "music-audio",
         "reading",
         "security",
@@ -1421,115 +1062,6 @@
       "categories": [
         "messaging",
         "multimedia",
-        "theming",
-        "tools"
-      ]
-    },
-    {
-      "id": 1148716659,
-      "name": "Lwidget",
-      "fullName": "LeanBitLab/Lwidget",
-      "owner": {
-        "login": "LeanBitLab",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/245915690?v=4"
-      },
-      "description": "A modern,minimal,lightweight open-source Android dashboard",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/LeanBitLab/Lwidget",
-      "stargazersCount": 83,
-      "forksCount": 6,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "androidwidget",
-        "battery-level",
-        "battery-temperature",
-        "events",
-        "leanbitlab",
-        "lightweight",
-        "minimal",
-        "opensource",
-        "time",
-        "widgets"
-      ],
-      "releasesUrl": "https://api.github.com/repos/LeanBitLab/Lwidget/releases{/id}",
-      "updatedAt": "2026-12-15T18:26:14Z",
-      "createdAt": "2026-02-03T09:32:22Z",
-      "pushedAt": "2026-12-17T04:04:37Z",
-      "downloadCount": 3329,
-      "openIssuesCount": 2,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v3.4",
-          "publishedAt": "2026-12-13T19:13:40Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v3.4",
-        "fileName": "app-release.apk",
-        "apkUrl": "https://github.com/LeanBitLab/Lwidget/releases/download/v3.4/app-release.apk",
-        "size": 2342545,
-        "publishedAt": "2026-12-13T19:13:40Z"
-      },
-      "latestReleaseDate": "2026-12-13T19:13:40Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/LeanBitLab/Lwidget/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "calendar-agenda",
-        "theming",
-        "time"
-      ]
-    },
-    {
-      "id": 1051856627,
-      "name": "ITMO.Widgets",
-      "fullName": "alllexey-dev/ITMO.Widgets",
-      "owner": {
-        "login": "alllexey-dev",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/112746014?v=4"
-      },
-      "description": "Расписание, зачётка, спорт и QR-пропуск ИТМО на Android и iPhone. Неофициальное приложение для студентов",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/alllexey-dev/ITMO.Widgets",
-      "stargazersCount": 68,
-      "forksCount": 5,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "ios",
-        "itmo",
-        "itmo-university",
-        "kotlin-multiplatform"
-      ],
-      "releasesUrl": "https://api.github.com/repos/alllexey-dev/ITMO.Widgets/releases{/id}",
-      "updatedAt": "2026-12-16T17:20:39Z",
-      "createdAt": "2025-09-06T21:37:29Z",
-      "pushedAt": "2026-12-17T12:30:59Z",
-      "downloadCount": 1310,
-      "openIssuesCount": 42,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.3.9",
-          "publishedAt": "2026-12-13T19:55:26Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.3.9",
-        "fileName": "itmo-widgets-v2.3.9-arm64.apk",
-        "apkUrl": "https://github.com/alllexey-dev/ITMO.Widgets/releases/download/v2.3.9/itmo-widgets-v2.3.9-arm64.apk",
-        "size": 21430252,
-        "publishedAt": "2026-12-13T19:55:26Z"
-      },
-      "latestReleaseDate": "2026-12-13T19:55:26Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/alllexey-dev/ITMO.Widgets/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
-      "categories": [
         "theming",
         "tools"
       ]
@@ -1723,8 +1255,6 @@
       "trendingScore": 31.79,
       "iconUrl": "https://raw.githubusercontent.com/Giuig/tvninja/main/metadata/android/en-US/images/icon.png",
       "categories": [
-        "internet",
-        "local-media-player",
         "video-players",
         "online-media-player",
         "streaming-app",

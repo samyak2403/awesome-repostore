@@ -26,9 +26,10 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "debloater", "app-ops", "root-manager", "magisk", "kernelsu", "lsposed",
     )),
     ("app-store-updater", "App Store & Updater", "cat_name_app_store_updater", (
-        "app-store", "appstore", "fdroid", "f-droid", "obtainium", "updater",
-        "apk-downloader", "play-store", "aurora-store", "repo-client", "izzyondroid",
-        "github-store", "repostore",
+        "app-store", "appstore", "app store", "f-droid client", "fdroid client",
+        "apk-updater", "apkupdater", "app-updater", "update-checker", "updater",
+        "apk-downloader", "aurora-store", "orion-store", "neo-store", "droid-ify",
+        "repo-client", "module-manager", "github-store", "repostore",
     )),
     ("battery", "Battery", "cat_name_battery", (
         "battery", "power-saver", "doze", "charging", "battery-monitor", "wakelock",
@@ -62,7 +63,7 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
     )),
     ("development", "Development", "cat_name_development", (
         "developer-tools", "devtools", "terminal", "terminal-emulator", "git", "git-client",
-        "github-app", "ide", "adb", "shell", "ssh", "compiler", "programming", "code", "sdk",
+        "github-app", "ide", "adb", "shell", "ssh", "compiler", "programming", "sdk",
         "api-client", "debugger", "json", "regex", "termux", "ai-coding", "opencode",
     )),
     ("dns-hosts", "DNS & Hosts", "cat_name_dns_hosts", (
@@ -119,7 +120,7 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "icon-pack", "icons", "lawnicons", "adaptive-icons", "monochrome-icons",
     )),
     ("internet", "Internet", "cat_name_internet", (
-        "internet", "web", "http", "rss", "feed-reader", "crawler", "scraper", "yt-dlp",
+        "internet", "web-browser", "rss", "feed-reader", "crawler", "scraper", "yt-dlp",
     )),
     ("inventory", "Inventory", "cat_name_inventory", (
         "inventory", "stock", "warehouse", "barcode", "homebox", "grocy", "pantry",
@@ -131,8 +132,8 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "launcher", "home-screen", "homescreen", "android-launcher", "minimal-launcher",
     )),
     ("local-media-player", "Local Media Player", "cat_name_local_media_player", (
-        "local-player", "offline-player", "music-player", "video-player", "audio-player",
-        "mpv", "vlc", "exoplayer", "media3", "flac", "mp3",
+        "local-player", "offline-player", "music-player", "audio-player",
+        "mpv", "vlc", "flac", "mp3",
     )),
     ("location-tracker", "Location Tracker & Sharing", "cat_name_location_tracker", (
         "location", "gps", "owntracks", "geotracker", "gpx", "geocaching", "location-sharing",
@@ -190,7 +191,8 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "totp", "hotp", "otp", "authenticator", "passkey", "mfa",
     )),
     ("phone-sms", "Phone & SMS", "cat_name_phone_sms", (
-        "phone", "dialer", "sms", "mms", "call-recorder", "caller-id", "spam-blocker",
+        "phone-app", "dialer", "sms", "mms", "call-recorder", "caller-id",
+        "spam-blocker", "call-blocker",
     )),
     ("podcast", "Podcast", "cat_name_podcast", (
         "podcast", "podcasts", "podcast-player", "antennapod", "rss-podcast",
@@ -202,15 +204,15 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "radio", "fm-radio", "internet-radio", "webradio", "sdr", "dab",
     )),
     ("reading", "Reading", "cat_name_reading", (
-        "reading", "reader", "book", "books", "library", "wikipedia", "kiwix",
+        "reading", "reader", "book", "books", "wikipedia", "kiwix",
         "manga", "novel", "light-novel", "tachiyomi", "mihon", "audiobook", "audiobooks",
     )),
     ("recipe-manager", "Recipe Manager", "cat_name_recipe_manager", (
         "recipe", "recipes", "cooking", "mealie", "tandoor", "cookbook", "meal-planner",
     )),
     ("remote-controller", "Remote Controller", "cat_name_remote_controller", (
-        "remote", "remote-control", "ir-remote", "ssh", "vnc", "rdp", "home-assistant",
-        "mqtt", "tv-remote", "kodi-remote",
+        "remote-control", "remote-controller", "remote-desktop", "ir-remote",
+        "ssh", "vnc", "rdp", "home-assistant", "mqtt", "tv-remote", "kodi-remote", "adb-remote",
     )),
     ("science-education", "Science & Education", "cat_name_science_education", (
         "science", "education", "learning", "study", "flashcard", "flashcards", "anki",
@@ -237,7 +239,7 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "live-tv", "livestream", "cast", "hotstar", "primevideo", "anime", "bangumi", "danmaku",
     )),
     ("system", "System", "cat_name_system", (
-        "system", "root", "magisk", "kernelsu", "xposed", "lsposed", "device-info",
+        "system", "root-manager", "magisk", "kernelsu", "xposed", "lsposed", "device-info",
         "cpu", "logcat", "sysadmin", "automation", "accessibility",
     )),
     ("task", "Task", "cat_name_task", (
@@ -248,7 +250,7 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
     )),
     ("theming", "Theming", "cat_name_theming", (
         "theme", "theming", "material-you", "monet", "substratum", "live-wallpaper",
-        "widget", "widgets", "kwgt", "klwp",
+        "home-widget", "kwgt", "klwp",
     )),
     ("time", "Time", "cat_name_time", (
         "time", "time-tracker", "timesheet", "stopwatch", "countdown", "timezone",

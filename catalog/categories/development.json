@@ -4,9 +4,64 @@
   "name": "Development",
   "stringKey": "cat_name_development",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:52:15Z",
-  "totalCount": 65,
+  "lastUpdated": "2026-12-17T14:55:04Z",
+  "totalCount": 66,
   "repositories": [
+    {
+      "id": 15634981,
+      "name": "godot",
+      "fullName": "godotengine/godot",
+      "owner": {
+        "login": "godotengine",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6318500?v=4"
+      },
+      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/godotengine/godot",
+      "stargazersCount": 122324,
+      "forksCount": 27997,
+      "language": "C++",
+      "topics": [
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "godot",
+        "godotengine",
+        "multi-platform",
+        "open-source"
+      ],
+      "releasesUrl": "https://api.github.com/repos/godotengine/godot/releases{/id}",
+      "updatedAt": "2026-12-17T12:23:43Z",
+      "createdAt": "2014-01-04T16:05:36Z",
+      "pushedAt": "2026-12-17T10:22:19Z",
+      "downloadCount": 29626492,
+      "openIssuesCount": 19225,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "4.8-stable",
+          "publishedAt": "2026-12-10T19:16:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "4.8-stable",
+        "fileName": "Godot_v4.8-stable_android_editor.apk",
+        "apkUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor.apk",
+        "size": 627086184,
+        "publishedAt": "2026-12-10T19:16:23Z"
+      },
+      "latestReleaseDate": "2026-12-10T19:16:23Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 532.34,
+      "iconUrl": null,
+      "categories": [
+        "development",
+        "graphics",
+        "trending"
+      ]
+    },
     {
       "id": 44804216,
       "name": "termux-app",
@@ -56,7 +111,6 @@
       "iconUrl": "https://raw.githubusercontent.com/termux/termux-app/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "development",
-        "games",
         "trending"
       ]
     },
@@ -3304,7 +3358,6 @@
       "categories": [
         "ai-chat",
         "development",
-        "games",
         "vpn",
         "new-releases"
       ]

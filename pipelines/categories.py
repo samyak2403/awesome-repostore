@@ -64,7 +64,7 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
     ("development", "Development", "cat_name_development", (
         "developer-tools", "devtools", "terminal", "terminal-emulator", "git", "git-client",
         "github-app", "ide", "adb", "shell", "ssh", "compiler", "programming", "sdk",
-        "api-client", "debugger", "json", "regex", "termux", "ai-coding", "opencode",
+        "api-client", "debugger", "json", "regex", "termux", "ai-coding", "opencode", "godot",
     )),
     ("dns-hosts", "DNS & Hosts", "cat_name_dns_hosts", (
         "dns", "doh", "dot", "dns-over-https", "hosts", "adblock", "ad-blocker",
@@ -106,8 +106,9 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "exif", "album", "pixiv", "pixez",
     )),
     ("games", "Games", "cat_name_games", (
-        "game", "games", "gaming", "emulator", "retroarch", "puzzle", "chess", "rpg",
-        "minecraft", "2048", "sudoku", "arcade", "godot", "libgdx",
+        "game", "games", "gaming", "game-emulator", "retroarch", "lemuroid", "melonds",
+        "ppsspp", "dolphin-emu", "citra", "duckstation", "roguelike", "recomp", "zelda",
+        "rom-library", "romm", "puzzle", "chess", "rpg", "minecraft", "2048", "sudoku", "arcade",
     )),
     ("graphics", "Graphics", "cat_name_graphics", (
         "graphics", "image-editor", "photo-editor", "svg", "vector", "pixel-art",
@@ -315,6 +316,9 @@ def classify_repo(repo: dict, is_trending: bool = False, is_new_release: bool = 
     matched: list[str] = []
     for slug, _, _, keywords in ANDROID_CATEGORIES:
         if not keywords:
+            continue
+        # Game engines (e.g. Godot) mention "game engine", not playable games.
+        if slug == "games" and "game engine" in text:
             continue
         if topic_set.intersection(keywords) or any(_KEYWORD_PATTERNS[kw].search(text) for kw in keywords):
             matched.append(slug)

@@ -347,3 +347,13 @@ def test_classify_avoids_distribution_and_generic_false_positives():
     assert "app-store-updater" not in cats
     assert "phone-sms" not in cats
     assert "system" not in cats
+
+
+def test_games_category_excludes_terminal_emulators_and_engines():
+    termux = {"name": "termux-app", "description": "Termux - a terminal emulator application", "topics": ["terminal"]}
+    godot = {"name": "godot", "description": "Godot Engine - Multi-platform 2D and 3D game engine", "topics": ["godot"]}
+    lemuroid = {"name": "Lemuroid", "description": "All in one emulator on Android!", "topics": ["android"]}
+    assert "games" not in categories.classify_repo(termux)
+    assert "games" not in categories.classify_repo(godot)
+    assert "development" in categories.classify_repo(godot)
+    assert "games" in categories.classify_repo(lemuroid)

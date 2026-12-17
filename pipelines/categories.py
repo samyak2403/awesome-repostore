@@ -48,7 +48,9 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "calendar", "agenda", "caldav", "schedule", "events", "timetable",
     )),
     ("clock", "Clock", "cat_name_clock", (
-        "clock", "alarm", "timer", "stopwatch", "pomodoro", "world-clock", "chronometer",
+        "clock", "alarm-clock", "alarmclock", "analog-clock", "digital-clock",
+        "desk-clock", "deskclock", "world-clock", "timer", "countdown-timer",
+        "stopwatch", "pomodoro-timer", "pomodoro-clock", "chronometer",
     )),
     ("cloud-storage", "Cloud Storage & File Sync", "cat_name_cloud_storage", (
         "cloud-storage", "file-sync", "nextcloud", "owncloud", "syncthing", "webdav",
@@ -115,7 +117,7 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "shader", "3d", "blender",
     )),
     ("habit-tracker", "Habit Tracker", "cat_name_habit_tracker", (
-        "habit", "habit-tracker", "habits", "streak", "routine", "journal", "mood-tracker",
+        "habit", "habit-tracker", "habit-tracking", "goal-tracking", "habits", "streak", "routine", "journal", "mood-tracker",
     )),
     ("icon-pack", "Icon Pack", "cat_name_icon_pack", (
         "icon-pack", "icons", "lawnicons", "adaptive-icons", "monochrome-icons",
@@ -196,7 +198,7 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "spam-blocker", "call-blocker",
     )),
     ("podcast", "Podcast", "cat_name_podcast", (
-        "podcast", "podcasts", "podcast-player", "antennapod", "rss-podcast",
+        "podcast", "podcasts", "podcast-player", "podcast-manager", "podcasting20", "antennapod", "rss-podcast",
     )),
     ("public-transport", "Public Transport", "cat_name_public_transport", (
         "public-transport", "transit", "gtfs", "bus", "train", "metro", "subway", "railway",
@@ -280,7 +282,7 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "lightning", "web3",
     )),
     ("wallpaper", "Wallpaper", "cat_name_wallpaper", (
-        "wallpaper", "wallpapers", "backgrounds", "unsplash", "muzei", "live-wallpaper",
+        "wallpaper", "wallpapers", "backgrounds", "unsplash", "muzei", "live-wallpaper", "livewallpaper",
     )),
     ("weather", "Weather", "cat_name_weather", (
         "weather", "forecast", "meteorology", "openweather", "radar", "air-quality",

@@ -4,8 +4,8 @@
   "name": "Streaming App",
   "stringKey": "cat_name_streaming_app",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 135,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 141,
   "repositories": [
     {
       "id": 338719962,
@@ -1571,6 +1571,82 @@
       ]
     },
     {
+      "id": 1124960339,
+      "name": "OpenTubeX",
+      "fullName": "OpenTubeX/OpenTubeX",
+      "owner": {
+        "login": "OpenTubeX",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/256300908?v=4"
+      },
+      "description": "📺 Highly customizable, privacy-focused YouTube client for power users. Also follows Twitch, SoundCloud, PeerTube, podcasts, RSS, and anything yt-dlp can play.",
+      "defaultBranch": "development",
+      "htmlUrl": "https://github.com/OpenTubeX/OpenTubeX",
+      "stargazersCount": 834,
+      "forksCount": 52,
+      "language": "JavaScript",
+      "topics": [
+        "ad-free",
+        "alternative-frontends",
+        "android",
+        "android-tv",
+        "chromecast",
+        "degoogle",
+        "invidious",
+        "ios",
+        "peertube",
+        "privacy",
+        "rss",
+        "self-hosted",
+        "sponsorblock",
+        "tvos",
+        "twitch",
+        "youtube",
+        "youtube-client",
+        "youtube-downloader",
+        "youtube-frontend",
+        "yt-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/OpenTubeX/OpenTubeX/releases{/id}",
+      "updatedAt": "2026-12-17T13:19:51Z",
+      "createdAt": "2025-12-29T23:15:50Z",
+      "pushedAt": "2026-12-17T15:15:13Z",
+      "downloadCount": 131988,
+      "openIssuesCount": 84,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.38.7-beta",
+          "publishedAt": "2026-12-15T14:12:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.38.7-beta",
+        "fileName": "org.opentubex.app-0.38.7-beta-arm64-v8a.apk",
+        "apkUrl": "https://github.com/OpenTubeX/OpenTubeX/releases/download/v0.38.7-beta/org.opentubex.app-0.38.7-beta-arm64-v8a.apk",
+        "size": 68756733,
+        "publishedAt": "2026-12-15T14:12:23Z"
+      },
+      "latestReleaseDate": "2026-12-15T14:12:23Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 62.39,
+      "iconUrl": "https://raw.githubusercontent.com/OpenTubeX/OpenTubeX/development/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "connectivity",
+        "internet",
+        "music-audio",
+        "video-players",
+        "news",
+        "online-media-player",
+        "podcast",
+        "security",
+        "streaming-app",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1030716792,
       "name": "debrify",
       "fullName": "varunsalian/debrify",
@@ -2968,7 +3044,7 @@
       "updatedAt": "2026-12-16T04:51:33Z",
       "createdAt": "2026-04-06T20:23:13Z",
       "pushedAt": "2026-12-15T22:17:16Z",
-      "downloadCount": 8300,
+      "downloadCount": 8314,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2986,8 +3062,8 @@
         "publishedAt": "2026-12-06T13:14:38Z"
       },
       "latestReleaseDate": "2026-12-06T13:14:38Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
       "trendingScore": 22.4,
       "iconUrl": null,
       "categories": [
@@ -3184,6 +3260,63 @@
         "streaming-app",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 183774201,
+      "name": "PixivforMuzei3",
+      "fullName": "yellowbluesky/PixivforMuzei3",
+      "owner": {
+        "login": "yellowbluesky",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/11283778?v=4"
+      },
+      "description": "Best Pixiv plugin for Muzei 3",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/yellowbluesky/PixivforMuzei3",
+      "stargazersCount": 207,
+      "forksCount": 17,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anime",
+        "muzei",
+        "personalization",
+        "pixiv",
+        "wallpaper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yellowbluesky/PixivforMuzei3/releases{/id}",
+      "updatedAt": "2026-12-10T19:51:16Z",
+      "createdAt": "2019-04-27T13:08:10Z",
+      "pushedAt": "2026-10-01T14:37:19Z",
+      "downloadCount": 3464,
+      "openIssuesCount": 26,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.10.0",
+          "publishedAt": "2026-09-27T09:19:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.10.0",
+        "fileName": "app-prod-release.apk",
+        "apkUrl": "https://github.com/yellowbluesky/PixivforMuzei3/releases/download/v3.10.0/app-prod-release.apk",
+        "size": 3364045,
+        "publishedAt": "2026-09-27T09:19:11Z"
+      },
+      "latestReleaseDate": "2026-09-27T09:19:11Z",
+      "releaseRecency": 81,
+      "releaseRecencyText": "Released 81 days ago",
+      "trendingScore": 36.48,
+      "iconUrl": "https://raw.githubusercontent.com/yellowbluesky/PixivforMuzei3/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "gallery",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "wallpaper",
+        "trending"
       ]
     },
     {
@@ -3531,6 +3664,55 @@
         "video-players",
         "online-media-player",
         "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 338199747,
+      "name": "WaifuPX",
+      "fullName": "WaifuPX-DG/WaifuPX",
+      "owner": {
+        "login": "WaifuPX-DG",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/78942037?v=4"
+      },
+      "description": "Android App Anime Wallpapers Material Design",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/WaifuPX-DG/WaifuPX",
+      "stargazersCount": 146,
+      "forksCount": 6,
+      "language": null,
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/WaifuPX-DG/WaifuPX/releases{/id}",
+      "updatedAt": "2026-10-26T12:59:28Z",
+      "createdAt": "2021-02-12T01:41:13Z",
+      "pushedAt": "2026-05-07T22:49:41Z",
+      "downloadCount": 5287,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "202604",
+          "publishedAt": "2026-05-01T01:49:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "202604",
+        "fileName": "WaifuPX_lowmotion_algae_2026.apk",
+        "apkUrl": "https://github.com/WaifuPX-DG/WaifuPX/releases/download/202604/WaifuPX_lowmotion_algae_2026.apk",
+        "size": 4913154,
+        "publishedAt": "2026-05-01T01:49:35Z"
+      },
+      "latestReleaseDate": "2026-05-01T01:49:35Z",
+      "releaseRecency": 230,
+      "releaseRecencyText": "Released 230 days ago",
+      "trendingScore": 5.82,
+      "iconUrl": null,
+      "categories": [
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "wallpaper",
         "trending"
       ]
     },
@@ -5046,6 +5228,58 @@
       ]
     },
     {
+      "id": 1336796733,
+      "name": "CoreBuildsApps",
+      "fullName": "brevityA/CoreBuildsApps",
+      "owner": {
+        "login": "brevityA",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/65663863?v=4"
+      },
+      "description": "Core Builds apps for Android TV: an icon pack with banners and wallpapers for Projectivy Launcher, room EQ measured with your remote, a sports ticker, motion wallpapers and streaming diagnostics. Sideload with Downloader.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/brevityA/CoreBuildsApps",
+      "stargazersCount": 51,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/brevityA/CoreBuildsApps/releases{/id}",
+      "updatedAt": "2026-12-06T13:18:30Z",
+      "createdAt": "2026-08-17T07:00:00Z",
+      "pushedAt": "2026-12-17T12:58:35Z",
+      "downloadCount": 18572,
+      "openIssuesCount": 56,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.7.1",
+          "publishedAt": "2026-11-27T12:33:10Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.7.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/brevityA/CoreBuildsApps/releases/download/v2.7.1/app-release.apk",
+        "size": 14795139,
+        "publishedAt": "2026-11-27T12:33:10Z"
+      },
+      "latestReleaseDate": "2026-11-27T12:33:10Z",
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 31.27,
+      "iconUrl": "https://raw.githubusercontent.com/brevityA/CoreBuildsApps/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "categories": [
+        "file-transfer",
+        "launcher",
+        "online-media-player",
+        "sports-health",
+        "streaming-app",
+        "wallpaper",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
       "id": 1150682495,
       "name": "m3u-tv",
       "fullName": "m3ue/m3u-tv",
@@ -5300,6 +5534,65 @@
         "multimedia",
         "video-players",
         "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1283792276,
+      "name": "cumu",
+      "fullName": "Wolfiku/cumu",
+      "owner": {
+        "login": "Wolfiku",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/133115430?v=4"
+      },
+      "description": "Lightweight self-hosted music & podcast streaming server with SQLite backend, PWA offline mode and zero telemetry.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Wolfiku/cumu",
+      "stargazersCount": 46,
+      "forksCount": 0,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "api",
+        "music",
+        "music-library",
+        "music-player",
+        "self-hosted",
+        "selfhosted",
+        "webapp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Wolfiku/cumu/releases{/id}",
+      "updatedAt": "2026-12-02T11:17:48Z",
+      "createdAt": "2026-06-29T08:39:29Z",
+      "pushedAt": "2026-12-13T18:02:14Z",
+      "downloadCount": 65,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.7.1-alpha",
+          "publishedAt": "2026-11-16T20:50:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.7.1-alpha",
+        "fileName": "cumu_0.7.1-alpha.apk",
+        "apkUrl": "https://github.com/Wolfiku/cumu/releases/download/v0.7.1-alpha/cumu_0.7.1-alpha.apk",
+        "size": 2893117,
+        "publishedAt": "2026-11-16T20:50:25Z"
+      },
+      "latestReleaseDate": "2026-11-16T20:50:25Z",
+      "releaseRecency": 30,
+      "releaseRecencyText": "Released 30 days ago",
+      "trendingScore": 19.04,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "online-media-player",
+        "podcast",
         "streaming-app",
         "trending"
       ]
@@ -6528,6 +6821,60 @@
         "internet",
         "video-players",
         "online-media-player",
+        "radio",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1125549070,
+      "name": "British-Radio-Player",
+      "fullName": "hyliankid14/British-Radio-Player",
+      "owner": {
+        "login": "hyliankid14",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1757523?v=4"
+      },
+      "description": "Stream 80+ BBC Radio stations and over 1,000 podcasts with Android Auto integration, live show/track metadata, favourites, and a modern Material Design 3 interface.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/hyliankid14/British-Radio-Player",
+      "stargazersCount": 24,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android-application",
+        "android-auto",
+        "bbc-radio",
+        "material-design",
+        "podcast-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/hyliankid14/British-Radio-Player/releases{/id}",
+      "updatedAt": "2026-11-10T13:23:16Z",
+      "createdAt": "2025-12-30T23:41:24Z",
+      "pushedAt": "2026-12-16T22:12:07Z",
+      "downloadCount": 1304,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.6",
+          "publishedAt": "2026-11-15T22:35:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.6",
+        "fileName": "british-radio-player.apk",
+        "apkUrl": "https://github.com/hyliankid14/British-Radio-Player/releases/download/v2.1.6/british-radio-player.apk",
+        "size": 23499150,
+        "publishedAt": "2026-11-15T22:35:51Z"
+      },
+      "latestReleaseDate": "2026-11-15T22:35:51Z",
+      "releaseRecency": 31,
+      "releaseRecencyText": "Released 31 days ago",
+      "trendingScore": 25.82,
+      "iconUrl": null,
+      "categories": [
+        "podcast",
         "radio",
         "streaming-app",
         "trending"

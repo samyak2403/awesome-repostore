@@ -4,8 +4,8 @@
   "name": "Local Media Player",
   "stringKey": "cat_name_local_media_player",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 52,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 58,
   "repositories": [
     {
       "id": 338719962,
@@ -1382,6 +1382,78 @@
       ]
     },
     {
+      "id": 754217830,
+      "name": "PodAura",
+      "fullName": "SkyD666/PodAura",
+      "owner": {
+        "login": "SkyD666",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/32453770?v=4"
+      },
+      "description": "All-in-on podcast app for RSS, media dl & play. MVI arch, Material You style. ⭐️ Star to support!",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/SkyD666/PodAura",
+      "stargazersCount": 1286,
+      "forksCount": 41,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "apple",
+        "compose",
+        "compose-multiplatform",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-coroutines",
+        "kotlin-flow",
+        "material-design",
+        "md3",
+        "media-rss",
+        "mobile",
+        "mpv",
+        "mvi",
+        "mvi-architecture",
+        "paging3",
+        "player",
+        "podcast",
+        "room",
+        "rss"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SkyD666/PodAura/releases{/id}",
+      "updatedAt": "2026-12-17T08:12:08Z",
+      "createdAt": "2024-02-07T16:20:43Z",
+      "pushedAt": "2026-12-14T17:50:44Z",
+      "downloadCount": 13196,
+      "openIssuesCount": 19,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "34",
+          "publishedAt": "2026-11-15T16:36:10Z"
+        }
+      },
+      "androidApk": {
+        "tag": "34",
+        "fileName": "PodAura_3.4_Android_universal_GitHub.apk",
+        "apkUrl": "https://github.com/SkyD666/PodAura/releases/download/34/PodAura_3.4_Android_universal_GitHub.apk",
+        "size": 69489739,
+        "publishedAt": "2026-11-15T16:36:10Z"
+      },
+      "latestReleaseDate": "2026-11-15T16:36:10Z",
+      "releaseRecency": 31,
+      "releaseRecencyText": "Released 31 days ago",
+      "trendingScore": 93.66,
+      "iconUrl": "https://raw.githubusercontent.com/SkyD666/PodAura/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "internet",
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "news",
+        "podcast",
+        "trending"
+      ]
+    },
+    {
       "id": 843422414,
       "name": "super-video-downloader",
       "fullName": "alexch33/super-video-downloader",
@@ -2296,6 +2368,60 @@
       ]
     },
     {
+      "id": 172927874,
+      "name": "AudioAnchor",
+      "fullName": "flackbash/AudioAnchor",
+      "owner": {
+        "login": "flackbash",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5568910?v=4"
+      },
+      "description": "Android audio player that tracks the listening progress of your audio books and podcasts",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/flackbash/AudioAnchor",
+      "stargazersCount": 251,
+      "forksCount": 54,
+      "language": "Java",
+      "topics": [
+        "android",
+        "audio-player",
+        "audiobook",
+        "audiobook-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/flackbash/AudioAnchor/releases{/id}",
+      "updatedAt": "2026-12-11T01:45:04Z",
+      "createdAt": "2019-02-27T14:12:52Z",
+      "pushedAt": "2026-11-18T09:55:42Z",
+      "downloadCount": 5323,
+      "openIssuesCount": 49,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.7.1",
+          "publishedAt": "2026-10-18T15:45:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.7.1",
+        "fileName": "audioanchor_v2.7.1.apk",
+        "apkUrl": "https://github.com/flackbash/AudioAnchor/releases/download/v2.7.1/audioanchor_v2.7.1.apk",
+        "size": 6172097,
+        "publishedAt": "2026-10-18T15:45:26Z"
+      },
+      "latestReleaseDate": "2026-10-18T15:45:26Z",
+      "releaseRecency": 59,
+      "releaseRecencyText": "Released 59 days ago",
+      "trendingScore": 41.76,
+      "iconUrl": "https://raw.githubusercontent.com/flackbash/AudioAnchor/master/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "podcast",
+        "reading",
+        "trending"
+      ]
+    },
+    {
       "id": 949723981,
       "name": "William-Player",
       "fullName": "chenweiliang6/William-Player",
@@ -2385,7 +2511,7 @@
       "updatedAt": "2026-12-16T04:51:33Z",
       "createdAt": "2026-04-06T20:23:13Z",
       "pushedAt": "2026-12-15T22:17:16Z",
-      "downloadCount": 8300,
+      "downloadCount": 8314,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2403,8 +2529,8 @@
         "publishedAt": "2026-12-06T13:14:38Z"
       },
       "latestReleaseDate": "2026-12-06T13:14:38Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
       "trendingScore": 22.4,
       "iconUrl": null,
       "categories": [
@@ -2556,6 +2682,79 @@
         "music-audio",
         "video-players",
         "online-media-player",
+        "trending"
+      ]
+    },
+    {
+      "id": 1450464080,
+      "name": "Spotifeur",
+      "fullName": "jean-voila/Spotifeur",
+      "owner": {
+        "login": "jean-voila",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/47366872?v=4"
+      },
+      "description": "Open-source music player for Android for Spotify, YouTube Music and local files, music only: no podcasts, videos or Canvas. Uses Spotify's own Android protocols, documented in protocol/.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jean-voila/Spotifeur",
+      "stargazersCount": 140,
+      "forksCount": 11,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-music-player",
+        "gpl3",
+        "jetpack-compose",
+        "kotlin",
+        "login5",
+        "material-you",
+        "material3",
+        "media3",
+        "music",
+        "music-player",
+        "no-podcasts",
+        "offline-music",
+        "open-source",
+        "protocol-documentation",
+        "reverse-engineering",
+        "spotify",
+        "spotify-alternative",
+        "spotify-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jean-voila/Spotifeur/releases{/id}",
+      "updatedAt": "2026-12-17T13:27:28Z",
+      "createdAt": "2026-11-08T16:39:57Z",
+      "pushedAt": "2026-12-06T08:11:17Z",
+      "downloadCount": 8066,
+      "openIssuesCount": 33,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7.1",
+          "publishedAt": "2026-11-28T17:05:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7.1",
+        "fileName": "Spotifeur-v1.7.1.apk",
+        "apkUrl": "https://github.com/jean-voila/Spotifeur/releases/download/v1.7.1/Spotifeur-v1.7.1.apk",
+        "size": 80409983,
+        "publishedAt": "2026-11-28T17:05:23Z"
+      },
+      "latestReleaseDate": "2026-11-28T17:05:23Z",
+      "releaseRecency": 18,
+      "releaseRecencyText": "Released 18 days ago",
+      "trendingScore": 139.68,
+      "iconUrl": "https://raw.githubusercontent.com/jean-voila/Spotifeur/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "draw",
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "podcast",
+        "theming",
         "trending"
       ]
     },
@@ -2748,6 +2947,136 @@
         "online-media-player",
         "theming",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1334877458,
+      "name": "MetroVerse",
+      "fullName": "RizkLee/MetroVerse",
+      "owner": {
+        "login": "RizkLee",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/145568762?v=4"
+      },
+      "description": "A lightweight and elegant Android client unifying YouTube Music + open RSS podcasts. Features a dynamic Material 3 Expressive UI. An enhanced fork of Metrolist.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/RizkLee/MetroVerse",
+      "stargazersCount": 67,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "foss",
+        "kotlin",
+        "material-design",
+        "material3-expressive",
+        "metrolist",
+        "music",
+        "music-player",
+        "newpipe",
+        "open-rss-player",
+        "podcast",
+        "podcast-client",
+        "podcast-player",
+        "rss",
+        "rss-feed",
+        "youtube",
+        "youtube-music"
+      ],
+      "releasesUrl": "https://api.github.com/repos/RizkLee/MetroVerse/releases{/id}",
+      "updatedAt": "2026-12-17T07:09:55Z",
+      "createdAt": "2026-08-15T07:16:11Z",
+      "pushedAt": "2026-12-16T04:12:50Z",
+      "downloadCount": 3464,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.5",
+          "publishedAt": "2026-12-16T04:21:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.5",
+        "fileName": "MetroVerse-v1.3.5-foss.apk",
+        "apkUrl": "https://github.com/RizkLee/MetroVerse/releases/download/v1.3.5/MetroVerse-v1.3.5-foss.apk",
+        "size": 35268441,
+        "publishedAt": "2026-12-16T04:21:49Z"
+      },
+      "latestReleaseDate": "2026-12-16T04:21:49Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 58.81,
+      "iconUrl": "https://raw.githubusercontent.com/RizkLee/MetroVerse/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "internet",
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "news",
+        "online-media-player",
+        "podcast",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1035033739,
+      "name": "sound_center",
+      "fullName": "Azare77/sound_center",
+      "owner": {
+        "login": "Azare77",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/68433686?v=4"
+      },
+      "description": "A modern, customizable, open-source music player for Android and Linux.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Azare77/sound_center",
+      "stargazersCount": 67,
+      "forksCount": 6,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "flutter",
+        "internet-radio",
+        "linux",
+        "music-player",
+        "open-source",
+        "podcast",
+        "soundcloud"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Azare77/sound_center/releases{/id}",
+      "updatedAt": "2026-12-13T23:55:56Z",
+      "createdAt": "2025-08-09T14:12:46Z",
+      "pushedAt": "2026-11-18T08:41:38Z",
+      "downloadCount": 1615,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.0",
+          "publishedAt": "2026-11-18T08:51:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.0",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/Azare77/sound_center/releases/download/v1.3.0/app-arm64-v8a-release.apk",
+        "size": 14138036,
+        "publishedAt": "2026-11-18T08:51:41Z"
+      },
+      "latestReleaseDate": "2026-11-18T08:51:41Z",
+      "releaseRecency": 29,
+      "releaseRecencyText": "Released 29 days ago",
+      "trendingScore": 32.71,
+      "iconUrl": "https://raw.githubusercontent.com/Azare77/sound_center/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "online-media-player",
+        "podcast",
+        "radio",
+        "trending"
       ]
     },
     {
@@ -3078,6 +3407,65 @@
         "theming",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1283792276,
+      "name": "cumu",
+      "fullName": "Wolfiku/cumu",
+      "owner": {
+        "login": "Wolfiku",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/133115430?v=4"
+      },
+      "description": "Lightweight self-hosted music & podcast streaming server with SQLite backend, PWA offline mode and zero telemetry.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Wolfiku/cumu",
+      "stargazersCount": 46,
+      "forksCount": 0,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "api",
+        "music",
+        "music-library",
+        "music-player",
+        "self-hosted",
+        "selfhosted",
+        "webapp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Wolfiku/cumu/releases{/id}",
+      "updatedAt": "2026-12-02T11:17:48Z",
+      "createdAt": "2026-06-29T08:39:29Z",
+      "pushedAt": "2026-12-13T18:02:14Z",
+      "downloadCount": 65,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.7.1-alpha",
+          "publishedAt": "2026-11-16T20:50:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.7.1-alpha",
+        "fileName": "cumu_0.7.1-alpha.apk",
+        "apkUrl": "https://github.com/Wolfiku/cumu/releases/download/v0.7.1-alpha/cumu_0.7.1-alpha.apk",
+        "size": 2893117,
+        "publishedAt": "2026-11-16T20:50:25Z"
+      },
+      "latestReleaseDate": "2026-11-16T20:50:25Z",
+      "releaseRecency": 30,
+      "releaseRecencyText": "Released 30 days ago",
+      "trendingScore": 19.04,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "online-media-player",
+        "podcast",
+        "streaming-app",
+        "trending"
       ]
     },
     {

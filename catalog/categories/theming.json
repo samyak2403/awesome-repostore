@@ -4,8 +4,8 @@
   "name": "Theming",
   "stringKey": "cat_name_theming",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 20,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 37,
   "repositories": [
     {
       "id": 478710402,
@@ -632,6 +632,68 @@
       ]
     },
     {
+      "id": 555295333,
+      "name": "flashdim",
+      "fullName": "cyb3rko/flashdim",
+      "owner": {
+        "login": "cyb3rko",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/46033730?v=4"
+      },
+      "description": "Modern flashlight app with dim functionality on Android 13+",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/cyb3rko/flashdim",
+      "stargazersCount": 1507,
+      "forksCount": 72,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "brightness",
+        "brightness-control",
+        "brightness-level",
+        "flashlight",
+        "flashlight-app",
+        "flashlight-application",
+        "kotlin",
+        "material-design",
+        "material-you",
+        "material3",
+        "modern"
+      ],
+      "releasesUrl": "https://api.github.com/repos/cyb3rko/flashdim/releases{/id}",
+      "updatedAt": "2026-12-16T23:19:38Z",
+      "createdAt": "2022-10-21T09:53:33Z",
+      "pushedAt": "2026-12-03T18:17:13Z",
+      "downloadCount": 38283,
+      "openIssuesCount": 41,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.5.3",
+          "publishedAt": "2026-08-28T18:23:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.5.3",
+        "fileName": "FlashDim-2.5.3.apk",
+        "apkUrl": "https://github.com/cyb3rko/flashdim/releases/download/v2.5.3/FlashDim-2.5.3.apk",
+        "size": 2312818,
+        "publishedAt": "2026-08-28T18:23:12Z"
+      },
+      "latestReleaseDate": "2026-08-28T18:23:12Z",
+      "releaseRecency": 110,
+      "releaseRecencyText": "Released 110 days ago",
+      "trendingScore": 67.86,
+      "iconUrl": "https://raw.githubusercontent.com/cyb3rko/flashdim/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "flashlight",
+        "theming",
+        "trending"
+      ]
+    },
+    {
       "id": 1329789617,
       "name": "wmkeyboard",
       "fullName": "wasi-master/wmkeyboard",
@@ -687,6 +749,131 @@
         "theming",
         "tools",
         "new-releases"
+      ]
+    },
+    {
+      "id": 646227237,
+      "name": "Paperize",
+      "fullName": "Anthonyy232/Paperize",
+      "owner": {
+        "login": "Anthonyy232",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/60626873?v=4"
+      },
+      "description": "Android wallpaper changer: rotate your own albums on the home and lock screen on a schedule, with blur, dim and vignette effects",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Anthonyy232/Paperize",
+      "stargazersCount": 1311,
+      "forksCount": 80,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "androidapp",
+        "fdroid",
+        "jetpack-compose",
+        "kotlin",
+        "live-wallpaper",
+        "material-3",
+        "material-design",
+        "material-you",
+        "wallpaper",
+        "wallpaper-app",
+        "wallpaper-changer",
+        "wallpapers"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Anthonyy232/Paperize/releases{/id}",
+      "updatedAt": "2026-12-17T05:23:11Z",
+      "createdAt": "2023-05-27T17:38:36Z",
+      "pushedAt": "2026-12-13T08:11:53Z",
+      "downloadCount": 44819,
+      "openIssuesCount": 17,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.3.1",
+          "publishedAt": "2026-11-17T08:56:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.3.1",
+        "fileName": "paperize-v4.3.1.apk",
+        "apkUrl": "https://github.com/Anthonyy232/Paperize/releases/download/v4.3.1/paperize-v4.3.1.apk",
+        "size": 5324846,
+        "publishedAt": "2026-11-17T08:56:09Z"
+      },
+      "latestReleaseDate": "2026-11-17T08:56:09Z",
+      "releaseRecency": 30,
+      "releaseRecencyText": "Released 30 days ago",
+      "trendingScore": 86.18,
+      "iconUrl": "https://raw.githubusercontent.com/Anthonyy232/Paperize/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "calendar-agenda",
+        "theming",
+        "wallpaper",
+        "trending"
+      ]
+    },
+    {
+      "id": 1168915456,
+      "name": "podium",
+      "fullName": "aimok04/podium",
+      "owner": {
+        "login": "aimok04",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/74149527?v=4"
+      },
+      "description": "A podcast app for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/aimok04/podium",
+      "stargazersCount": 288,
+      "forksCount": 23,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "app",
+        "compose",
+        "feed",
+        "kotlin",
+        "material-3",
+        "material-3-expressive",
+        "material-ui",
+        "material-you",
+        "mobile",
+        "podcast",
+        "podcasts",
+        "rss"
+      ],
+      "releasesUrl": "https://api.github.com/repos/aimok04/podium/releases{/id}",
+      "updatedAt": "2026-12-16T23:55:59Z",
+      "createdAt": "2026-02-28T00:04:37Z",
+      "pushedAt": "2026-09-23T13:56:05Z",
+      "downloadCount": 8460,
+      "openIssuesCount": 55,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0-alpha09",
+          "publishedAt": "2026-09-23T13:56:05Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0-alpha09",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/aimok04/podium/releases/download/v1.0.0-alpha09/app-release.apk",
+        "size": 8512370,
+        "publishedAt": "2026-09-23T13:56:05Z"
+      },
+      "latestReleaseDate": "2026-09-23T13:56:05Z",
+      "releaseRecency": 85,
+      "releaseRecencyText": "Released 85 days ago",
+      "trendingScore": 75.73,
+      "iconUrl": "https://raw.githubusercontent.com/aimok04/podium/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "internet",
+        "news",
+        "podcast",
+        "theming",
+        "trending"
       ]
     },
     {
@@ -831,6 +1018,122 @@
       ]
     },
     {
+      "id": 105049735,
+      "name": "Kuper",
+      "fullName": "jahirfiquitiva/Kuper",
+      "owner": {
+        "login": "jahirfiquitiva",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/10360816?v=4"
+      },
+      "description": "Free, feature-rich, easily customizable Android dashboard for widgets apps with Zooper widgets and/or Kustom assets (Widgets, Wallpapers and Komponents)",
+      "defaultBranch": "sample",
+      "htmlUrl": "https://github.com/jahirfiquitiva/Kuper",
+      "stargazersCount": 250,
+      "forksCount": 39,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-application",
+        "android-library",
+        "dashboard",
+        "hacktoberfest",
+        "klck",
+        "klwp",
+        "kustom",
+        "kwgt",
+        "material",
+        "material-design",
+        "muzei",
+        "template",
+        "wallpapers",
+        "widgets",
+        "zooper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jahirfiquitiva/Kuper/releases{/id}",
+      "updatedAt": "2026-12-12T14:25:02Z",
+      "createdAt": "2017-09-27T17:44:09Z",
+      "pushedAt": "2026-10-10T23:45:10Z",
+      "downloadCount": 5428,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.7.0",
+          "publishedAt": "2026-10-10T23:04:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.7.0",
+        "fileName": "Kuper-2.7.0.apk",
+        "apkUrl": "https://github.com/jahirfiquitiva/Kuper/releases/download/2.7.0/Kuper-2.7.0.apk",
+        "size": 14907510,
+        "publishedAt": "2026-10-10T23:04:49Z"
+      },
+      "latestReleaseDate": "2026-10-10T23:04:49Z",
+      "releaseRecency": 67,
+      "releaseRecencyText": "Released 67 days ago",
+      "trendingScore": 41.49,
+      "iconUrl": "https://raw.githubusercontent.com/jahirfiquitiva/Kuper/sample/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "theming",
+        "wallpaper",
+        "trending"
+      ]
+    },
+    {
+      "id": 334151374,
+      "name": "darkmodewallpaper",
+      "fullName": "cvzi/darkmodewallpaper",
+      "owner": {
+        "login": "cvzi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/8470684?v=4"
+      },
+      "description": "🌓 A live wallpaper for Android that respects dark theme mode 🌇",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/cvzi/darkmodewallpaper",
+      "stargazersCount": 234,
+      "forksCount": 16,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-application",
+        "livewallpaper",
+        "wallpaper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/cvzi/darkmodewallpaper/releases{/id}",
+      "updatedAt": "2026-12-12T09:35:36Z",
+      "createdAt": "2021-01-29T13:19:16Z",
+      "pushedAt": "2026-12-10T14:57:39Z",
+      "downloadCount": 6711,
+      "openIssuesCount": 26,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.9.3",
+          "publishedAt": "2026-11-01T23:22:52Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.9.3",
+        "fileName": "com.github.cvzi.darkmodewallpaper_67.apk",
+        "apkUrl": "https://github.com/cvzi/darkmodewallpaper/releases/download/v1.9.3/com.github.cvzi.darkmodewallpaper_67.apk",
+        "size": 2715148,
+        "publishedAt": "2026-11-01T23:22:52Z"
+      },
+      "latestReleaseDate": "2026-11-01T23:22:52Z",
+      "releaseRecency": 45,
+      "releaseRecencyText": "Released 45 days ago",
+      "trendingScore": 42.18,
+      "iconUrl": "https://raw.githubusercontent.com/cvzi/darkmodewallpaper/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "theming",
+        "wallpaper",
+        "trending"
+      ]
+    },
+    {
       "id": 1370804522,
       "name": "Timbre",
       "fullName": "kxdebug/Timbre",
@@ -899,6 +1202,317 @@
       ]
     },
     {
+      "id": 1039652221,
+      "name": "UndeadWallpaper",
+      "fullName": "maocide/UndeadWallpaper",
+      "owner": {
+        "login": "maocide",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7280496?v=4"
+      },
+      "description": "Turn any video on your phone into a seamless live wallpaper. 100% Free & FOSS. No bullshit",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/maocide/UndeadWallpaper",
+      "stargazersCount": 168,
+      "forksCount": 19,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "customization",
+        "exoplayer",
+        "exoplayer2",
+        "foss",
+        "kotlin",
+        "kotlin-android",
+        "live-wallpaper",
+        "open-source",
+        "video-wallpaper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/maocide/UndeadWallpaper/releases{/id}",
+      "updatedAt": "2026-12-15T15:49:06Z",
+      "createdAt": "2025-08-17T17:38:07Z",
+      "pushedAt": "2026-12-15T16:16:10Z",
+      "downloadCount": 373,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.1",
+          "publishedAt": "2026-12-15T14:50:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.1",
+        "fileName": "UWU-1.5.1-90.apk",
+        "apkUrl": "https://github.com/maocide/UndeadWallpaper/releases/download/v1.5.1/UWU-1.5.1-90.apk",
+        "size": 7055865,
+        "publishedAt": "2026-12-15T14:50:57Z"
+      },
+      "latestReleaseDate": "2026-12-15T14:50:57Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 64.91,
+      "iconUrl": "https://raw.githubusercontent.com/maocide/UndeadWallpaper/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "video-players",
+        "theming",
+        "wallpaper",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 945556397,
+      "name": "karui",
+      "fullName": "ronynn/karui",
+      "owner": {
+        "login": "ronynn",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/82273354?v=4"
+      },
+      "description": "Karui (軽い) is a offline only aesthetically pleasing, sync supported google tasks alternative notes app and floating pomodoro timer, inspired by system-24 theme and windows mobile design system. It's a 200kb apk that allows you to take notes from status bar or from a floating tile anywhere. Made with <3 and Vue.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/ronynn/karui",
+      "stargazersCount": 164,
+      "forksCount": 8,
+      "language": "Vue",
+      "topics": [
+        "alpinejs",
+        "android",
+        "android-app",
+        "easter-egg",
+        "flappy-bird",
+        "flappybird",
+        "local",
+        "notetaking",
+        "petite-vue",
+        "privacy-focused",
+        "productivity",
+        "retro",
+        "rewrite",
+        "snake-game",
+        "svelte",
+        "terminal",
+        "todo",
+        "todolist",
+        "vue",
+        "webview"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ronynn/karui/releases{/id}",
+      "updatedAt": "2026-12-11T09:02:28Z",
+      "createdAt": "2025-03-09T17:43:49Z",
+      "pushedAt": "2026-11-23T19:30:41Z",
+      "downloadCount": 3580,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.3",
+          "publishedAt": "2026-11-20T04:43:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.3",
+        "fileName": "karui-release.apk",
+        "apkUrl": "https://github.com/ronynn/karui/releases/download/2.3/karui-release.apk",
+        "size": 206181,
+        "publishedAt": "2026-11-20T04:43:26Z"
+      },
+      "latestReleaseDate": "2026-11-20T04:43:26Z",
+      "releaseRecency": 27,
+      "releaseRecencyText": "Released 27 days ago",
+      "trendingScore": 23.07,
+      "iconUrl": "https://raw.githubusercontent.com/ronynn/karui/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "browser",
+        "clock",
+        "development",
+        "note",
+        "system",
+        "task",
+        "theming",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 90382572,
+      "name": "h3lwp",
+      "fullName": "IlyaPomaskin/h3lwp",
+      "owner": {
+        "login": "IlyaPomaskin",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6693097?v=4"
+      },
+      "description": "Heroes of Might and Magic 3 live wallpaper for android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/IlyaPomaskin/h3lwp",
+      "stargazersCount": 146,
+      "forksCount": 15,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "heroes-of-might-and-magic",
+        "homm3",
+        "libgdx",
+        "live-wallpaper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/IlyaPomaskin/h3lwp/releases{/id}",
+      "updatedAt": "2026-12-13T18:04:16Z",
+      "createdAt": "2017-05-05T14:09:52Z",
+      "pushedAt": "2026-12-11T19:36:34Z",
+      "downloadCount": 1755,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.0.13",
+          "publishedAt": "2026-11-06T00:13:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.0.13",
+        "fileName": "h3lwp-4.0.13.apk",
+        "apkUrl": "https://github.com/IlyaPomaskin/h3lwp/releases/download/v4.0.13/h3lwp-4.0.13.apk",
+        "size": 6863018,
+        "publishedAt": "2026-11-06T00:13:35Z"
+      },
+      "latestReleaseDate": "2026-11-06T00:13:35Z",
+      "releaseRecency": 41,
+      "releaseRecencyText": "Released 41 days ago",
+      "trendingScore": 40.83,
+      "iconUrl": "https://raw.githubusercontent.com/IlyaPomaskin/h3lwp/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "theming",
+        "wallpaper",
+        "trending"
+      ]
+    },
+    {
+      "id": 1450464080,
+      "name": "Spotifeur",
+      "fullName": "jean-voila/Spotifeur",
+      "owner": {
+        "login": "jean-voila",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/47366872?v=4"
+      },
+      "description": "Open-source music player for Android for Spotify, YouTube Music and local files, music only: no podcasts, videos or Canvas. Uses Spotify's own Android protocols, documented in protocol/.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jean-voila/Spotifeur",
+      "stargazersCount": 140,
+      "forksCount": 11,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-music-player",
+        "gpl3",
+        "jetpack-compose",
+        "kotlin",
+        "login5",
+        "material-you",
+        "material3",
+        "media3",
+        "music",
+        "music-player",
+        "no-podcasts",
+        "offline-music",
+        "open-source",
+        "protocol-documentation",
+        "reverse-engineering",
+        "spotify",
+        "spotify-alternative",
+        "spotify-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jean-voila/Spotifeur/releases{/id}",
+      "updatedAt": "2026-12-17T13:27:28Z",
+      "createdAt": "2026-11-08T16:39:57Z",
+      "pushedAt": "2026-12-06T08:11:17Z",
+      "downloadCount": 8066,
+      "openIssuesCount": 33,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7.1",
+          "publishedAt": "2026-11-28T17:05:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7.1",
+        "fileName": "Spotifeur-v1.7.1.apk",
+        "apkUrl": "https://github.com/jean-voila/Spotifeur/releases/download/v1.7.1/Spotifeur-v1.7.1.apk",
+        "size": 80409983,
+        "publishedAt": "2026-11-28T17:05:23Z"
+      },
+      "latestReleaseDate": "2026-11-28T17:05:23Z",
+      "releaseRecency": 18,
+      "releaseRecencyText": "Released 18 days ago",
+      "trendingScore": 139.68,
+      "iconUrl": "https://raw.githubusercontent.com/jean-voila/Spotifeur/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "draw",
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "podcast",
+        "theming",
+        "trending"
+      ]
+    },
+    {
+      "id": 5555168,
+      "name": "WaveLinesWallpaper",
+      "fullName": "markusfisch/WaveLinesWallpaper",
+      "owner": {
+        "login": "markusfisch",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/485246?v=4"
+      },
+      "description": "A simple, unobstrusive live wallpaper for Android showing slowly moving wave lines",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/markusfisch/WaveLinesWallpaper",
+      "stargazersCount": 128,
+      "forksCount": 14,
+      "language": "Java",
+      "topics": [
+        "android",
+        "live-wallpaper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/markusfisch/WaveLinesWallpaper/releases{/id}",
+      "updatedAt": "2026-12-15T09:53:33Z",
+      "createdAt": "2012-08-25T21:32:02Z",
+      "pushedAt": "2026-05-11T19:38:52Z",
+      "downloadCount": 1481,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.13.7",
+          "publishedAt": "2026-02-14T18:22:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.13.7",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/markusfisch/WaveLinesWallpaper/releases/download/1.13.7/app-release.apk",
+        "size": 1264696,
+        "publishedAt": "2026-02-14T18:22:34Z"
+      },
+      "latestReleaseDate": "2026-02-14T18:22:34Z",
+      "releaseRecency": 305,
+      "releaseRecencyText": "Released 305 days ago",
+      "trendingScore": 40.49,
+      "iconUrl": "https://raw.githubusercontent.com/markusfisch/WaveLinesWallpaper/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "theming",
+        "wallpaper",
+        "trending"
+      ]
+    },
+    {
       "id": 1452005629,
       "name": "RootToolbox",
       "fullName": "p90rushb666/RootToolbox",
@@ -954,6 +1568,59 @@
         "system",
         "theming",
         "new-releases"
+      ]
+    },
+    {
+      "id": 606509903,
+      "name": "Telemone",
+      "fullName": "nxoim/Telemone",
+      "owner": {
+        "login": "nxoim",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/52751853?v=4"
+      },
+      "description": "Make a Telegram theme that matches your wallpaper in a click. Monet theme builder for Telegram (Android). The app has been removed from Google Play on May 6 2025",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/nxoim/Telemone",
+      "stargazersCount": 110,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "jetpack-compose",
+        "material-you",
+        "single-activity",
+        "telegram"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nxoim/Telemone/releases{/id}",
+      "updatedAt": "2026-11-30T07:23:31Z",
+      "createdAt": "2023-02-25T17:54:07Z",
+      "pushedAt": "2026-03-11T20:32:19Z",
+      "downloadCount": 2883,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.6.1",
+          "publishedAt": "2026-03-11T20:32:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.6.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/nxoim/Telemone/releases/download/1.6.1/app-release.apk",
+        "size": 38169093,
+        "publishedAt": "2026-03-11T20:32:19Z"
+      },
+      "latestReleaseDate": "2026-03-11T20:32:19Z",
+      "releaseRecency": 280,
+      "releaseRecencyText": "Released 280 days ago",
+      "trendingScore": 44.19,
+      "iconUrl": "https://raw.githubusercontent.com/nxoim/Telemone/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "messaging",
+        "theming",
+        "wallpaper",
+        "trending"
       ]
     },
     {
@@ -1017,6 +1684,62 @@
       ]
     },
     {
+      "id": 1153192910,
+      "name": "RE-Android-Live-Wallpapers",
+      "fullName": "Reborn-Android-Live-Wallpapers/RE-Android-Live-Wallpapers",
+      "owner": {
+        "login": "Reborn-Android-Live-Wallpapers",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/365401845?v=4"
+      },
+      "description": "An Android live wallpaper collection that ports classic AOSP / MediaTek wallpapers from RenderScript to OpenGL ES 3.2 and Vulkan, allowing them to run on modern Android versions.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Reborn-Android-Live-Wallpapers/RE-Android-Live-Wallpapers",
+      "stargazersCount": 93,
+      "forksCount": 1,
+      "language": "Java",
+      "topics": [
+        "android",
+        "glsl",
+        "live-wallpaper",
+        "opengl",
+        "opengles",
+        "vulkan",
+        "wallpaper-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Reborn-Android-Live-Wallpapers/RE-Android-Live-Wallpapers/releases{/id}",
+      "updatedAt": "2026-12-16T08:58:18Z",
+      "createdAt": "2026-02-09T02:34:13Z",
+      "pushedAt": "2026-12-15T19:55:21Z",
+      "downloadCount": 3183,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.9.1",
+          "publishedAt": "2026-12-12T14:16:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.9.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/Reborn-Android-Live-Wallpapers/RE-Android-Live-Wallpapers/releases/download/v1.9.1/app-release.apk",
+        "size": 61332101,
+        "publishedAt": "2026-12-12T14:16:08Z"
+      },
+      "latestReleaseDate": "2026-12-12T14:16:08Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 45.98,
+      "iconUrl": null,
+      "categories": [
+        "theming",
+        "wallpaper",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1337172341,
       "name": "NimarkoGram",
       "fullName": "Ettacent/NimarkoGram",
@@ -1072,6 +1795,132 @@
         "multimedia",
         "theming",
         "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1229038047,
+      "name": "FloatDeck",
+      "fullName": "kxxoling/FloatDeck",
+      "owner": {
+        "login": "kxxoling",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1227139?v=4"
+      },
+      "description": "Android live wallpaper with gyroscope 3D parallax effect and floating character portraits",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kxxoling/FloatDeck",
+      "stargazersCount": 71,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "3d",
+        "android",
+        "gyroscope",
+        "honkai-star-rail",
+        "honkai3rd",
+        "kotlin",
+        "live-wallpaper",
+        "opengl-es",
+        "parallax",
+        "wallpaper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kxxoling/FloatDeck/releases{/id}",
+      "updatedAt": "2026-12-14T23:16:47Z",
+      "createdAt": "2026-05-04T16:28:11Z",
+      "pushedAt": "2026-12-03T20:06:02Z",
+      "downloadCount": 8581,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.5.3",
+          "publishedAt": "2026-12-03T18:01:10Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.5.3",
+        "fileName": "FloatDeck-v0.5.3.apk",
+        "apkUrl": "https://github.com/kxxoling/FloatDeck/releases/download/v0.5.3/FloatDeck-v0.5.3.apk",
+        "size": 2022514,
+        "publishedAt": "2026-12-03T18:01:10Z"
+      },
+      "latestReleaseDate": "2026-12-03T18:01:10Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 54.28,
+      "iconUrl": "https://raw.githubusercontent.com/kxxoling/FloatDeck/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "graphics",
+        "theming",
+        "wallpaper",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1163722813,
+      "name": "Aura",
+      "fullName": "SysAdminDoc/Aura",
+      "owner": {
+        "login": "SysAdminDoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/54586742?v=4"
+      },
+      "description": "Aura is an open-source Zedge alternative with YouTube and Reddit integration. Wallpapers, video wallpapers, ringtones & sounds. yt-dlp powered. No accounts, no ads.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SysAdminDoc/Aura",
+      "stargazersCount": 64,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "dark-theme",
+        "jetpack-compose",
+        "kotlin",
+        "live-wallpaper",
+        "material3",
+        "newpipe",
+        "open-source",
+        "ringtone",
+        "wallpaper",
+        "youtube",
+        "yt-dlp",
+        "zedge-alternative"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SysAdminDoc/Aura/releases{/id}",
+      "updatedAt": "2026-12-16T19:19:35Z",
+      "createdAt": "2026-02-22T03:23:22Z",
+      "pushedAt": "2026-12-06T16:27:35Z",
+      "downloadCount": 6511,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.47.0",
+          "publishedAt": "2026-12-06T16:27:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.47.0",
+        "fileName": "Aura-v6.47.0-versionCode-152-universal-release.apk",
+        "apkUrl": "https://github.com/SysAdminDoc/Aura/releases/download/v6.47.0/Aura-v6.47.0-versionCode-152-universal-release.apk",
+        "size": 70675025,
+        "publishedAt": "2026-12-06T16:27:48Z"
+      },
+      "latestReleaseDate": "2026-12-06T16:27:48Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 65.3,
+      "iconUrl": "https://raw.githubusercontent.com/SysAdminDoc/Aura/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "forum",
+        "internet",
+        "video-players",
+        "online-media-player",
+        "theming",
+        "wallpaper",
+        "trending",
         "new-releases"
       ]
     },
@@ -1208,6 +2057,193 @@
         "theming",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 711443324,
+      "name": "windy",
+      "fullName": "pgaskin/windy",
+      "owner": {
+        "login": "pgaskin",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/13909717?v=4"
+      },
+      "description": "Android live wallpaper visualizing local wind patterns, inspired by the Pixel 2017 live wallpaper.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/pgaskin/windy",
+      "stargazersCount": 45,
+      "forksCount": 4,
+      "language": "Java",
+      "topics": [
+        "android",
+        "gfs",
+        "golang",
+        "grib2",
+        "java",
+        "live-wallpaper",
+        "pixel",
+        "rust",
+        "webgpu",
+        "wgsl",
+        "wind"
+      ],
+      "releasesUrl": "https://api.github.com/repos/pgaskin/windy/releases{/id}",
+      "updatedAt": "2026-12-17T13:56:48Z",
+      "createdAt": "2023-10-29T09:38:44Z",
+      "pushedAt": "2026-12-16T06:07:23Z",
+      "downloadCount": 3553,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v13",
+          "publishedAt": "2026-12-16T10:15:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v13",
+        "fileName": "WindyLiveWallpaper.apk",
+        "apkUrl": "https://github.com/pgaskin/windy/releases/download/v13/WindyLiveWallpaper.apk",
+        "size": 6938284,
+        "publishedAt": "2026-12-16T10:15:03Z"
+      },
+      "latestReleaseDate": "2026-12-16T10:15:03Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 43.79,
+      "iconUrl": "https://raw.githubusercontent.com/pgaskin/windy/master/metadata/en-US/images/icon.png",
+      "categories": [
+        "theming",
+        "wallpaper",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1196862670,
+      "name": "iOSIconPack",
+      "fullName": "SysAdminDoc/iOSIconPack",
+      "owner": {
+        "login": "SysAdminDoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/54586742?v=4"
+      },
+      "description": "Six eras of iOS-inspired icons for Android launchers, with Material You variants and original wallpapers. Open source and ad-free.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/SysAdminDoc/iOSIconPack",
+      "stargazersCount": 37,
+      "forksCount": 7,
+      "language": "Python",
+      "topics": [
+        "android",
+        "android-icon-pack",
+        "icon-pack",
+        "ios-icons",
+        "kotlin",
+        "material-you",
+        "obtainium",
+        "open-source",
+        "theming",
+        "wallpapers"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SysAdminDoc/iOSIconPack/releases{/id}",
+      "updatedAt": "2026-12-13T09:58:55Z",
+      "createdAt": "2026-03-31T05:40:11Z",
+      "pushedAt": "2026-11-30T16:07:05Z",
+      "downloadCount": 16991,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.6",
+          "publishedAt": "2026-09-07T14:43:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.6",
+        "fileName": "iOSIconPack-v1.2.6-release.apk",
+        "apkUrl": "https://github.com/SysAdminDoc/iOSIconPack/releases/download/v1.2.6/iOSIconPack-v1.2.6-release.apk",
+        "size": 12617333,
+        "publishedAt": "2026-09-07T14:43:17Z"
+      },
+      "latestReleaseDate": "2026-09-07T14:43:17Z",
+      "releaseRecency": 101,
+      "releaseRecencyText": "Released 101 days ago",
+      "trendingScore": 30.84,
+      "iconUrl": "https://raw.githubusercontent.com/SysAdminDoc/iOSIconPack/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+      "categories": [
+        "icon-pack",
+        "theming",
+        "wallpaper",
+        "trending"
+      ]
+    },
+    {
+      "id": 1334116544,
+      "name": "material-clock",
+      "fullName": "rbouaf/material-clock",
+      "owner": {
+        "login": "rbouaf",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/44729925?v=4"
+      },
+      "description": "A Material 3 Expressive clock for Android. Recreation of Google's unshipped research-concept clock, in Jetpack Compose. Real alarms, service-free timers, and a configurable analog widget.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/rbouaf/material-clock",
+      "stargazersCount": 36,
+      "forksCount": 30,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "clock",
+        "google-design",
+        "jetpack-android",
+        "jetpack-compose",
+        "m3-expressive",
+        "material",
+        "material-3",
+        "material-components",
+        "material-design",
+        "material-design-3",
+        "material-icons",
+        "material-ui",
+        "material-you",
+        "material3",
+        "material3-android",
+        "material3-compose-ui",
+        "material3-expressive",
+        "material3expressive",
+        "material3expressvive"
+      ],
+      "releasesUrl": "https://api.github.com/repos/rbouaf/material-clock/releases{/id}",
+      "updatedAt": "2026-12-15T11:55:03Z",
+      "createdAt": "2026-08-14T11:36:20Z",
+      "pushedAt": "2026-08-14T11:52:16Z",
+      "downloadCount": 302,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.0",
+          "publishedAt": "2026-08-14T11:52:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.0",
+        "fileName": "material-clock-0.1.0.apk",
+        "apkUrl": "https://github.com/rbouaf/material-clock/releases/download/v0.1.0/material-clock-0.1.0.apk",
+        "size": 3749609,
+        "publishedAt": "2026-08-14T11:52:18Z"
+      },
+      "latestReleaseDate": "2026-08-14T11:52:18Z",
+      "releaseRecency": 125,
+      "releaseRecencyText": "Released 125 days ago",
+      "trendingScore": 74.76,
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "theming",
+        "trending"
       ]
     },
     {

@@ -4,8 +4,8 @@
   "name": "Reading",
   "stringKey": "cat_name_reading",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 36,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 39,
   "repositories": [
     {
       "id": 1206390571,
@@ -1664,6 +1664,60 @@
       ]
     },
     {
+      "id": 172927874,
+      "name": "AudioAnchor",
+      "fullName": "flackbash/AudioAnchor",
+      "owner": {
+        "login": "flackbash",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5568910?v=4"
+      },
+      "description": "Android audio player that tracks the listening progress of your audio books and podcasts",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/flackbash/AudioAnchor",
+      "stargazersCount": 251,
+      "forksCount": 54,
+      "language": "Java",
+      "topics": [
+        "android",
+        "audio-player",
+        "audiobook",
+        "audiobook-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/flackbash/AudioAnchor/releases{/id}",
+      "updatedAt": "2026-12-11T01:45:04Z",
+      "createdAt": "2019-02-27T14:12:52Z",
+      "pushedAt": "2026-11-18T09:55:42Z",
+      "downloadCount": 5323,
+      "openIssuesCount": 49,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.7.1",
+          "publishedAt": "2026-10-18T15:45:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.7.1",
+        "fileName": "audioanchor_v2.7.1.apk",
+        "apkUrl": "https://github.com/flackbash/AudioAnchor/releases/download/v2.7.1/audioanchor_v2.7.1.apk",
+        "size": 6172097,
+        "publishedAt": "2026-10-18T15:45:26Z"
+      },
+      "latestReleaseDate": "2026-10-18T15:45:26Z",
+      "releaseRecency": 59,
+      "releaseRecencyText": "Released 59 days ago",
+      "trendingScore": 41.76,
+      "iconUrl": "https://raw.githubusercontent.com/flackbash/AudioAnchor/master/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "podcast",
+        "reading",
+        "trending"
+      ]
+    },
+    {
       "id": 1203199624,
       "name": "OpalPlayer",
       "fullName": "OpalPlayer/OpalPlayer",
@@ -1703,7 +1757,7 @@
       "updatedAt": "2026-12-16T04:51:33Z",
       "createdAt": "2026-04-06T20:23:13Z",
       "pushedAt": "2026-12-15T22:17:16Z",
-      "downloadCount": 8300,
+      "downloadCount": 8314,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1721,8 +1775,8 @@
         "publishedAt": "2026-12-06T13:14:38Z"
       },
       "latestReleaseDate": "2026-12-06T13:14:38Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
       "trendingScore": 22.4,
       "iconUrl": null,
       "categories": [
@@ -2007,6 +2061,125 @@
       "categories": [
         "reading",
         "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1341519677,
+      "name": "Enve-Book-Player",
+      "fullName": "opisaac9001/Enve-Book-Player",
+      "owner": {
+        "login": "opisaac9001",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/129433004?v=4"
+      },
+      "description": "Native iOS and Android apps for audiobooks, ebooks, comics, and podcasts from local and self-hosted libraries.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/opisaac9001/Enve-Book-Player",
+      "stargazersCount": 57,
+      "forksCount": 8,
+      "language": "Swift",
+      "topics": [
+        "android",
+        "audiobooks",
+        "ebooks",
+        "ios",
+        "jetpack-compose",
+        "kotlin",
+        "readium",
+        "self-hosted",
+        "swift",
+        "swiftui",
+        "wear-os"
+      ],
+      "releasesUrl": "https://api.github.com/repos/opisaac9001/Enve-Book-Player/releases{/id}",
+      "updatedAt": "2026-12-14T23:35:23Z",
+      "createdAt": "2026-08-21T07:19:58Z",
+      "pushedAt": "2026-12-15T07:34:17Z",
+      "downloadCount": 1056,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.66",
+          "publishedAt": "2026-12-08T21:07:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.66",
+        "fileName": "Enve-Book-Player-1.2.66.apk",
+        "apkUrl": "https://github.com/opisaac9001/Enve-Book-Player/releases/download/v1.2.66/Enve-Book-Player-1.2.66.apk",
+        "size": 208691925,
+        "publishedAt": "2026-12-08T21:07:36Z"
+      },
+      "latestReleaseDate": "2026-12-08T21:07:36Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 55.66,
+      "iconUrl": null,
+      "categories": [
+        "music-audio",
+        "podcast",
+        "reading",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1392510896,
+      "name": "Audiohub",
+      "fullName": "drdilips1/Audiohub",
+      "owner": {
+        "login": "drdilips1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/42408609?v=4"
+      },
+      "description": "Audiobook, ebook & podcast app for Android and the web — plays from your Audiobookshelf server and cloud, with taste-based recommendations, Goodreads ratings and natural read-aloud voices.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/drdilips1/Audiohub",
+      "stargazersCount": 41,
+      "forksCount": 4,
+      "language": "JavaScript",
+      "topics": [
+        "audiobook-creator",
+        "audiobook-downloader",
+        "audiobook-generator",
+        "audiobook-manager",
+        "audiobook-player",
+        "audiobookshelf",
+        "audiobookshelf-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/drdilips1/Audiohub/releases{/id}",
+      "updatedAt": "2026-12-14T21:03:53Z",
+      "createdAt": "2026-09-28T11:19:50Z",
+      "pushedAt": "2026-12-16T15:06:12Z",
+      "downloadCount": 1921,
+      "openIssuesCount": 17,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.83",
+          "publishedAt": "2026-12-16T15:06:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.83",
+        "fileName": "AudioYam-v1.0.83.apk",
+        "apkUrl": "https://github.com/drdilips1/Audiohub/releases/download/v1.0.83/AudioYam-v1.0.83.apk",
+        "size": 26699033,
+        "publishedAt": "2026-12-16T15:06:13Z"
+      },
+      "latestReleaseDate": "2026-12-16T15:06:13Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 15.25,
+      "iconUrl": "https://raw.githubusercontent.com/drdilips1/Audiohub/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "ebook-reader",
+        "music-audio",
+        "podcast",
+        "reading",
+        "trending",
         "new-releases"
       ]
     },

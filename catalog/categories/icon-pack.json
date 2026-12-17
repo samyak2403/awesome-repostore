@@ -4,8 +4,8 @@
   "name": "Icon Pack",
   "stringKey": "cat_name_icon_pack",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 2,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 4,
   "repositories": [
     {
       "id": 529537665,
@@ -107,6 +107,124 @@
       "iconUrl": "https://raw.githubusercontent.com/LawnchairLauncher/lawnicons/develop/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "icon-pack",
+        "trending"
+      ]
+    },
+    {
+      "id": 1344206937,
+      "name": "CleanBar",
+      "fullName": "sachinmandawi/CleanBar",
+      "owner": {
+        "login": "sachinmandawi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/197530811?v=4"
+      },
+      "description": "1-Tap Status Bar & System Icon Hider for Android powered by Shizuku. Hide clock, battery, and icons with zero root.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sachinmandawi/CleanBar",
+      "stargazersCount": 46,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "immersive-mode",
+        "jetpack-compose",
+        "kotlin",
+        "no-root",
+        "shizuku",
+        "status-bar",
+        "systemui"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sachinmandawi/CleanBar/releases{/id}",
+      "updatedAt": "2026-12-16T09:51:45Z",
+      "createdAt": "2026-08-23T20:50:58Z",
+      "pushedAt": "2026-10-17T19:41:24Z",
+      "downloadCount": 6439,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.0",
+          "publishedAt": "2026-10-17T19:37:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.0",
+        "fileName": "CleanBar-v1.4.0.apk",
+        "apkUrl": "https://github.com/sachinmandawi/CleanBar/releases/download/v1.4.0/CleanBar-v1.4.0.apk",
+        "size": 1410893,
+        "publishedAt": "2026-10-17T19:37:43Z"
+      },
+      "latestReleaseDate": "2026-10-17T19:37:43Z",
+      "releaseRecency": 60,
+      "releaseRecencyText": "Released 60 days ago",
+      "trendingScore": 87.0,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "clock",
+        "icon-pack",
+        "system",
+        "trending"
+      ]
+    },
+    {
+      "id": 1196862670,
+      "name": "iOSIconPack",
+      "fullName": "SysAdminDoc/iOSIconPack",
+      "owner": {
+        "login": "SysAdminDoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/54586742?v=4"
+      },
+      "description": "Six eras of iOS-inspired icons for Android launchers, with Material You variants and original wallpapers. Open source and ad-free.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/SysAdminDoc/iOSIconPack",
+      "stargazersCount": 37,
+      "forksCount": 7,
+      "language": "Python",
+      "topics": [
+        "android",
+        "android-icon-pack",
+        "icon-pack",
+        "ios-icons",
+        "kotlin",
+        "material-you",
+        "obtainium",
+        "open-source",
+        "theming",
+        "wallpapers"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SysAdminDoc/iOSIconPack/releases{/id}",
+      "updatedAt": "2026-12-13T09:58:55Z",
+      "createdAt": "2026-03-31T05:40:11Z",
+      "pushedAt": "2026-11-30T16:07:05Z",
+      "downloadCount": 16991,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.6",
+          "publishedAt": "2026-09-07T14:43:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.6",
+        "fileName": "iOSIconPack-v1.2.6-release.apk",
+        "apkUrl": "https://github.com/SysAdminDoc/iOSIconPack/releases/download/v1.2.6/iOSIconPack-v1.2.6-release.apk",
+        "size": 12617333,
+        "publishedAt": "2026-09-07T14:43:17Z"
+      },
+      "latestReleaseDate": "2026-09-07T14:43:17Z",
+      "releaseRecency": 101,
+      "releaseRecencyText": "Released 101 days ago",
+      "trendingScore": 30.84,
+      "iconUrl": "https://raw.githubusercontent.com/SysAdminDoc/iOSIconPack/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+      "categories": [
+        "icon-pack",
+        "theming",
+        "wallpaper",
         "trending"
       ]
     }

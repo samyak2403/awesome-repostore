@@ -357,3 +357,21 @@ def test_games_category_excludes_terminal_emulators_and_engines():
     assert "games" not in categories.classify_repo(godot)
     assert "development" in categories.classify_repo(godot)
     assert "games" in categories.classify_repo(lemuroid)
+
+
+def test_clock_category_excludes_glucose_and_campus_false_positives():
+    wrist = {"name": "LibreWrist", "description": "Samsung Health glucose monitor", "topics": ["alarm", "health"]}
+    campus = {"name": "UPCPocket", "description": "Campus tool", "topics": ["android", "pomodoro"]}
+    chrono = {"name": "chrono", "description": "Modern clock, alarms, timer and stopwatch", "topics": ["clock"]}
+    tomato = {"name": "Tomato", "description": "Pomodoro timer for Android", "topics": ["pomodoro-timer"]}
+    assert "clock" not in categories.classify_repo(wrist)
+    assert "clock" not in categories.classify_repo(campus)
+    assert "clock" in categories.classify_repo(chrono)
+    assert "clock" in categories.classify_repo(tomato)
+
+
+def test_niche_categories_match_flashlight_habit_podcast_wallpaper():
+    assert "flashlight" in categories.classify_repo({"name": "FlashDim", "description": "Flashlight app", "topics": ["android"]})
+    assert "habit-tracker" in categories.classify_repo({"name": "Grit", "description": "Tracker", "topics": ["habit-tracking"]})
+    assert "podcast" in categories.classify_repo({"name": "AntennaPod", "description": "Manager", "topics": ["podcast-manager"]})
+    assert "wallpaper" in categories.classify_repo({"name": "Doodle", "description": "App", "topics": ["livewallpaper"]})

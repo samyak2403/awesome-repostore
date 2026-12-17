@@ -4,8 +4,8 @@
   "name": "File Encryption & Vault",
   "stringKey": "cat_name_file_encryption",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 6,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 7,
   "repositories": [
     {
       "id": 560284721,
@@ -365,6 +365,73 @@
         "file-encryption",
         "password-2fa",
         "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1418395148,
+      "name": "MorseLightCrypt",
+      "fullName": "javimentallab/MorseLightCrypt",
+      "owner": {
+        "login": "javimentallab",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/265758691?v=4"
+      },
+      "description": "Morse code by light and sound: flashlight or beeps out, camera or microphone in, optionally encrypted. Android, no network, 15 languages. On F-Droid.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/javimentallab/MorseLightCrypt",
+      "stargazersCount": 13,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "audio",
+        "camera",
+        "encryption",
+        "f-droid",
+        "flashlight",
+        "goertzel",
+        "i18n",
+        "jetpack-compose",
+        "kotlin",
+        "microphone",
+        "morse",
+        "morse-code",
+        "offline",
+        "sound"
+      ],
+      "releasesUrl": "https://api.github.com/repos/javimentallab/MorseLightCrypt/releases{/id}",
+      "updatedAt": "2026-12-14T13:38:04Z",
+      "createdAt": "2026-10-14T05:08:54Z",
+      "pushedAt": "2026-12-09T10:41:03Z",
+      "downloadCount": 382,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.2",
+          "publishedAt": "2026-12-09T10:53:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.2",
+        "fileName": "MorseLightCrypt-1.2.2.apk",
+        "apkUrl": "https://github.com/javimentallab/MorseLightCrypt/releases/download/v1.2.2/MorseLightCrypt-1.2.2.apk",
+        "size": 2217920,
+        "publishedAt": "2026-12-09T10:53:32Z"
+      },
+      "latestReleaseDate": "2026-12-09T10:53:32Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 70.06,
+      "iconUrl": "https://raw.githubusercontent.com/javimentallab/MorseLightCrypt/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "file-encryption",
+        "flashlight",
+        "multimedia",
+        "music-audio",
+        "network-analyzer",
+        "trending",
         "new-releases"
       ]
     }

@@ -4,8 +4,8 @@
   "name": "Games",
   "stringKey": "cat_name_games",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 15,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 16,
   "repositories": [
     {
       "id": 970046788,
@@ -750,6 +750,53 @@
       "categories": [
         "games",
         "new-releases"
+      ]
+    },
+    {
+      "id": 760385247,
+      "name": "blitz",
+      "fullName": "ldeso/blitz",
+      "owner": {
+        "login": "ldeso",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/43355143?v=4"
+      },
+      "description": "A minimalist Fischer chess clock for Android.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/ldeso/blitz",
+      "stargazersCount": 32,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/ldeso/blitz/releases{/id}",
+      "updatedAt": "2026-12-02T10:35:28Z",
+      "createdAt": "2024-02-20T10:18:39Z",
+      "pushedAt": "2026-11-26T11:14:34Z",
+      "downloadCount": 3724,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.0",
+          "publishedAt": "2026-11-21T17:42:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.0",
+        "fileName": "net.leodesouza.blitz_210.apk",
+        "apkUrl": "https://github.com/ldeso/blitz/releases/download/v2.1.0/net.leodesouza.blitz_210.apk",
+        "size": 774715,
+        "publishedAt": "2026-11-21T17:42:28Z"
+      },
+      "latestReleaseDate": "2026-11-21T17:42:28Z",
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago",
+      "trendingScore": 30.47,
+      "iconUrl": "https://raw.githubusercontent.com/ldeso/blitz/master/metadata/en-US/images/icon.png",
+      "categories": [
+        "clock",
+        "games",
+        "trending"
       ]
     },
     {

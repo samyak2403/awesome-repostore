@@ -4,8 +4,8 @@
   "name": "Network Analyzer",
   "stringKey": "cat_name_network_analyzer",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 5,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 7,
   "repositories": [
     {
       "id": 1088809592,
@@ -283,6 +283,120 @@
         "video-players",
         "network-analyzer",
         "trending"
+      ]
+    },
+    {
+      "id": 1196893187,
+      "name": "HyperOS-AAU",
+      "fullName": "dranehm/HyperOS-AAU",
+      "owner": {
+        "login": "dranehm",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/121412756?v=4"
+      },
+      "description": "HyperOS-AAU is an Android utility that automates the process of securing bootloader unlock slots for Xiaomi/HyperOS devices. It works by syncing with atomic clocks, measuring network delay, and sending precisely timed requests at Beijing Midnight—when unlock slots are released.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dranehm/HyperOS-AAU",
+      "stargazersCount": 33,
+      "forksCount": 7,
+      "language": "HTML",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/dranehm/HyperOS-AAU/releases{/id}",
+      "updatedAt": "2026-12-10T17:58:07Z",
+      "createdAt": "2026-03-31T06:23:04Z",
+      "pushedAt": "2026-04-18T05:37:16Z",
+      "downloadCount": 2522,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.0",
+          "publishedAt": "2026-04-18T01:42:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/dranehm/HyperOS-AAU/releases/download/v1.2.0/app-release.apk",
+        "size": 6926580,
+        "publishedAt": "2026-04-18T01:42:34Z"
+      },
+      "latestReleaseDate": "2026-04-18T01:42:34Z",
+      "releaseRecency": 243,
+      "releaseRecencyText": "Released 243 days ago",
+      "trendingScore": 8.53,
+      "iconUrl": "https://raw.githubusercontent.com/dranehm/HyperOS-AAU/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "network-analyzer",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 1418395148,
+      "name": "MorseLightCrypt",
+      "fullName": "javimentallab/MorseLightCrypt",
+      "owner": {
+        "login": "javimentallab",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/265758691?v=4"
+      },
+      "description": "Morse code by light and sound: flashlight or beeps out, camera or microphone in, optionally encrypted. Android, no network, 15 languages. On F-Droid.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/javimentallab/MorseLightCrypt",
+      "stargazersCount": 13,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "audio",
+        "camera",
+        "encryption",
+        "f-droid",
+        "flashlight",
+        "goertzel",
+        "i18n",
+        "jetpack-compose",
+        "kotlin",
+        "microphone",
+        "morse",
+        "morse-code",
+        "offline",
+        "sound"
+      ],
+      "releasesUrl": "https://api.github.com/repos/javimentallab/MorseLightCrypt/releases{/id}",
+      "updatedAt": "2026-12-14T13:38:04Z",
+      "createdAt": "2026-10-14T05:08:54Z",
+      "pushedAt": "2026-12-09T10:41:03Z",
+      "downloadCount": 382,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.2",
+          "publishedAt": "2026-12-09T10:53:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.2",
+        "fileName": "MorseLightCrypt-1.2.2.apk",
+        "apkUrl": "https://github.com/javimentallab/MorseLightCrypt/releases/download/v1.2.2/MorseLightCrypt-1.2.2.apk",
+        "size": 2217920,
+        "publishedAt": "2026-12-09T10:53:32Z"
+      },
+      "latestReleaseDate": "2026-12-09T10:53:32Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 70.06,
+      "iconUrl": "https://raw.githubusercontent.com/javimentallab/MorseLightCrypt/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "file-encryption",
+        "flashlight",
+        "multimedia",
+        "music-audio",
+        "network-analyzer",
+        "trending",
+        "new-releases"
       ]
     }
   ]

@@ -4,8 +4,8 @@
   "name": "Cloud Storage & File Sync",
   "stringKey": "cat_name_cloud_storage",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 22,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 25,
   "repositories": [
     {
       "id": 430540203,
@@ -482,6 +482,135 @@
         "video-players",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 632693436,
+      "name": "mhabit",
+      "fullName": "FriesI23/mhabit",
+      "owner": {
+        "login": "FriesI23",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/20661034?v=4"
+      },
+      "description": "Open-source Flutter habit tracker with smart scoring, WebDAV sync, local-first storage, privacy-focused design, and support for Android, iOS, Windows, macOS, and Linux.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/FriesI23/mhabit",
+      "stargazersCount": 1763,
+      "forksCount": 104,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "cross-platform",
+        "dart",
+        "flutter",
+        "goal-tracking",
+        "habit-tracker",
+        "habit-tracking",
+        "ios",
+        "linux",
+        "local-first",
+        "macos",
+        "material3",
+        "micro-habit",
+        "offline-first",
+        "open-source",
+        "privacy-focused",
+        "productivity",
+        "self-improvement",
+        "webdav",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/FriesI23/mhabit/releases{/id}",
+      "updatedAt": "2026-12-17T10:25:41Z",
+      "createdAt": "2023-04-26T00:03:15Z",
+      "pushedAt": "2026-12-15T12:09:36Z",
+      "downloadCount": 53975,
+      "openIssuesCount": 101,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.27.27+216",
+          "publishedAt": "2026-12-14T01:22:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.27.27+216",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/FriesI23/mhabit/releases/download/v1.27.27%2B216/app-arm64-v8a-release.apk",
+        "size": 39223309,
+        "publishedAt": "2026-12-14T01:22:28Z"
+      },
+      "latestReleaseDate": "2026-12-14T01:22:28Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 71.49,
+      "iconUrl": "https://raw.githubusercontent.com/FriesI23/mhabit/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "cloud-storage",
+        "habit-tracker",
+        "security",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 280846158,
+      "name": "Habo",
+      "fullName": "xpavle00/Habo",
+      "owner": {
+        "login": "xpavle00",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7284227?v=4"
+      },
+      "description": "Privacy-first habit tracker for iOS and Android. E2EE sync, self-hostable, built with Flutter.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/xpavle00/Habo",
+      "stargazersCount": 1592,
+      "forksCount": 185,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "backup",
+        "e2e-encryption",
+        "flutter",
+        "habit-tracker",
+        "ios",
+        "minimalistic",
+        "simple",
+        "sync"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xpavle00/Habo/releases{/id}",
+      "updatedAt": "2026-12-17T02:54:00Z",
+      "createdAt": "2020-07-19T10:54:24Z",
+      "pushedAt": "2026-11-16T14:50:46Z",
+      "downloadCount": 6224,
+      "openIssuesCount": 31,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.0.0-foss",
+          "publishedAt": "2026-10-02T18:59:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.0.0-foss",
+        "fileName": "app-arm64-v8a-release_signed.apk",
+        "apkUrl": "https://github.com/xpavle00/Habo/releases/download/v4.0.0-foss/app-arm64-v8a-release_signed.apk",
+        "size": 20906051,
+        "publishedAt": "2026-10-02T18:59:29Z"
+      },
+      "latestReleaseDate": "2026-10-02T18:59:29Z",
+      "releaseRecency": 75,
+      "releaseRecencyText": "Released 75 days ago",
+      "trendingScore": 43.6,
+      "iconUrl": "https://raw.githubusercontent.com/xpavle00/Habo/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "cloud-storage",
+        "habit-tracker",
+        "security",
+        "trending"
       ]
     },
     {
@@ -1006,6 +1135,57 @@
         "video-players",
         "online-media-player",
         "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 572968812,
+      "name": "WallpaperExport",
+      "fullName": "cvzi/WallpaperExport",
+      "owner": {
+        "login": "cvzi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/8470684?v=4"
+      },
+      "description": "Export the current and default wallpaper on Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/cvzi/WallpaperExport",
+      "stargazersCount": 185,
+      "forksCount": 10,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "backup",
+        "wallpaper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/cvzi/WallpaperExport/releases{/id}",
+      "updatedAt": "2026-12-09T12:49:35Z",
+      "createdAt": "2022-12-01T12:24:10Z",
+      "pushedAt": "2026-12-17T00:02:33Z",
+      "downloadCount": 22159,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.5",
+          "publishedAt": "2026-11-27T21:06:15Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.5",
+        "fileName": "wallpaperexport_gh_10.apk",
+        "apkUrl": "https://github.com/cvzi/WallpaperExport/releases/download/v1.1.5/wallpaperexport_gh_10.apk",
+        "size": 2440373,
+        "publishedAt": "2026-11-27T21:06:15Z"
+      },
+      "latestReleaseDate": "2026-11-27T21:06:15Z",
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 41.88,
+      "iconUrl": "https://raw.githubusercontent.com/cvzi/WallpaperExport/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "cloud-storage",
+        "wallpaper",
         "trending"
       ]
     },

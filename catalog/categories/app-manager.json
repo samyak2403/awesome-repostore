@@ -4,8 +4,8 @@
   "name": "App Manager",
   "stringKey": "cat_name_app_manager",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 57,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 58,
   "repositories": [
     {
       "id": 67702184,
@@ -3164,6 +3164,65 @@
         "system",
         "tools",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1344206937,
+      "name": "CleanBar",
+      "fullName": "sachinmandawi/CleanBar",
+      "owner": {
+        "login": "sachinmandawi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/197530811?v=4"
+      },
+      "description": "1-Tap Status Bar & System Icon Hider for Android powered by Shizuku. Hide clock, battery, and icons with zero root.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sachinmandawi/CleanBar",
+      "stargazersCount": 46,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "immersive-mode",
+        "jetpack-compose",
+        "kotlin",
+        "no-root",
+        "shizuku",
+        "status-bar",
+        "systemui"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sachinmandawi/CleanBar/releases{/id}",
+      "updatedAt": "2026-12-16T09:51:45Z",
+      "createdAt": "2026-08-23T20:50:58Z",
+      "pushedAt": "2026-10-17T19:41:24Z",
+      "downloadCount": 6439,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.0",
+          "publishedAt": "2026-10-17T19:37:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.0",
+        "fileName": "CleanBar-v1.4.0.apk",
+        "apkUrl": "https://github.com/sachinmandawi/CleanBar/releases/download/v1.4.0/CleanBar-v1.4.0.apk",
+        "size": 1410893,
+        "publishedAt": "2026-10-17T19:37:43Z"
+      },
+      "latestReleaseDate": "2026-10-17T19:37:43Z",
+      "releaseRecency": 60,
+      "releaseRecencyText": "Released 60 days ago",
+      "trendingScore": 87.0,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "clock",
+        "icon-pack",
+        "system",
+        "trending"
       ]
     }
   ]

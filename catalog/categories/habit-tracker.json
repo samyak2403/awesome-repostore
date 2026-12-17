@@ -4,8 +4,8 @@
   "name": "Habit Tracker",
   "stringKey": "cat_name_habit_tracker",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 1,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 16,
   "repositories": [
     {
       "id": 26357991,
@@ -18,7 +18,7 @@
       "description": "Loop Habit Tracker, a mobile app for creating and maintaining long-term positive habits",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/iSoron/uhabits",
-      "stargazersCount": 10523,
+      "stargazersCount": 10524,
       "forksCount": 1314,
       "language": "Kotlin",
       "topics": [
@@ -30,10 +30,10 @@
         "streak"
       ],
       "releasesUrl": "https://api.github.com/repos/iSoron/uhabits/releases{/id}",
-      "updatedAt": "2026-12-17T11:36:20Z",
+      "updatedAt": "2026-12-17T14:39:09Z",
       "createdAt": "2014-11-08T11:07:12Z",
       "pushedAt": "2026-10-22T03:29:33Z",
-      "downloadCount": 54735,
+      "downloadCount": 54749,
       "openIssuesCount": 32,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -53,8 +53,897 @@
       "latestReleaseDate": "2026-10-17T17:14:32Z",
       "releaseRecency": 60,
       "releaseRecencyText": "Released 60 days ago",
-      "trendingScore": 86.59,
+      "trendingScore": 96.6,
       "iconUrl": "https://raw.githubusercontent.com/iSoron/uhabits/dev/uhabits-android/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "habit-tracker",
+        "trending"
+      ]
+    },
+    {
+      "id": 632693436,
+      "name": "mhabit",
+      "fullName": "FriesI23/mhabit",
+      "owner": {
+        "login": "FriesI23",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/20661034?v=4"
+      },
+      "description": "Open-source Flutter habit tracker with smart scoring, WebDAV sync, local-first storage, privacy-focused design, and support for Android, iOS, Windows, macOS, and Linux.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/FriesI23/mhabit",
+      "stargazersCount": 1763,
+      "forksCount": 104,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "cross-platform",
+        "dart",
+        "flutter",
+        "goal-tracking",
+        "habit-tracker",
+        "habit-tracking",
+        "ios",
+        "linux",
+        "local-first",
+        "macos",
+        "material3",
+        "micro-habit",
+        "offline-first",
+        "open-source",
+        "privacy-focused",
+        "productivity",
+        "self-improvement",
+        "webdav",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/FriesI23/mhabit/releases{/id}",
+      "updatedAt": "2026-12-17T10:25:41Z",
+      "createdAt": "2023-04-26T00:03:15Z",
+      "pushedAt": "2026-12-15T12:09:36Z",
+      "downloadCount": 53975,
+      "openIssuesCount": 101,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.27.27+216",
+          "publishedAt": "2026-12-14T01:22:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.27.27+216",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/FriesI23/mhabit/releases/download/v1.27.27%2B216/app-arm64-v8a-release.apk",
+        "size": 39223309,
+        "publishedAt": "2026-12-14T01:22:28Z"
+      },
+      "latestReleaseDate": "2026-12-14T01:22:28Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 71.49,
+      "iconUrl": "https://raw.githubusercontent.com/FriesI23/mhabit/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "cloud-storage",
+        "habit-tracker",
+        "security",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 280846158,
+      "name": "Habo",
+      "fullName": "xpavle00/Habo",
+      "owner": {
+        "login": "xpavle00",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7284227?v=4"
+      },
+      "description": "Privacy-first habit tracker for iOS and Android. E2EE sync, self-hostable, built with Flutter.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/xpavle00/Habo",
+      "stargazersCount": 1592,
+      "forksCount": 185,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "backup",
+        "e2e-encryption",
+        "flutter",
+        "habit-tracker",
+        "ios",
+        "minimalistic",
+        "simple",
+        "sync"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xpavle00/Habo/releases{/id}",
+      "updatedAt": "2026-12-17T02:54:00Z",
+      "createdAt": "2020-07-19T10:54:24Z",
+      "pushedAt": "2026-11-16T14:50:46Z",
+      "downloadCount": 6224,
+      "openIssuesCount": 31,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.0.0-foss",
+          "publishedAt": "2026-10-02T18:59:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.0.0-foss",
+        "fileName": "app-arm64-v8a-release_signed.apk",
+        "apkUrl": "https://github.com/xpavle00/Habo/releases/download/v4.0.0-foss/app-arm64-v8a-release_signed.apk",
+        "size": 20906051,
+        "publishedAt": "2026-10-02T18:59:29Z"
+      },
+      "latestReleaseDate": "2026-10-02T18:59:29Z",
+      "releaseRecency": 75,
+      "releaseRecencyText": "Released 75 days ago",
+      "trendingScore": 43.6,
+      "iconUrl": "https://raw.githubusercontent.com/xpavle00/Habo/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "cloud-storage",
+        "habit-tracker",
+        "security",
+        "trending"
+      ]
+    },
+    {
+      "id": 1262952417,
+      "name": "streak",
+      "fullName": "InlitX/streak",
+      "owner": {
+        "login": "InlitX",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/193412982?v=4"
+      },
+      "description": "Minimal, private, ad-free habit tracker built with Flutter — track habits, build streaks, all offline.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/InlitX/streak",
+      "stargazersCount": 1388,
+      "forksCount": 89,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "dart",
+        "fdroid",
+        "flutter",
+        "google",
+        "habit",
+        "habit-tracker",
+        "habits",
+        "kotlin",
+        "planner",
+        "privacy",
+        "productivity",
+        "todoapp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/InlitX/streak/releases{/id}",
+      "updatedAt": "2026-12-17T15:01:41Z",
+      "createdAt": "2026-06-08T13:30:49Z",
+      "pushedAt": "2026-12-16T07:51:43Z",
+      "downloadCount": 41016,
+      "openIssuesCount": 33,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.13.0",
+          "publishedAt": "2026-12-12T21:03:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.13.0",
+        "fileName": "Streak-arm64-v8a.apk",
+        "apkUrl": "https://github.com/InlitX/streak/releases/download/v2.13.0/Streak-arm64-v8a.apk",
+        "size": 40515986,
+        "publishedAt": "2026-12-12T21:03:42Z"
+      },
+      "latestReleaseDate": "2026-12-12T21:03:42Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 177.58,
+      "iconUrl": "https://raw.githubusercontent.com/InlitX/streak/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "habit-tracker",
+        "security",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 811353065,
+      "name": "Grit",
+      "fullName": "shub39/Grit",
+      "owner": {
+        "login": "shub39",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/143277026?v=4"
+      },
+      "description": "🔨 A Simple todo list and habit tracker for Android ",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/shub39/Grit",
+      "stargazersCount": 1266,
+      "forksCount": 84,
+      "language": "Kotlin",
+      "topics": [
+        "android-application",
+        "habit-tracking",
+        "hacktoberfest",
+        "jetpack",
+        "jetpack-compose",
+        "jetpackcompose",
+        "kotlin-android",
+        "material-ui",
+        "notifications",
+        "todolist"
+      ],
+      "releasesUrl": "https://api.github.com/repos/shub39/Grit/releases{/id}",
+      "updatedAt": "2026-12-17T01:13:54Z",
+      "createdAt": "2024-06-06T12:37:31Z",
+      "pushedAt": "2026-12-17T07:51:17Z",
+      "downloadCount": 39070,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "6.5.4",
+          "publishedAt": "2026-12-11T12:17:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "6.5.4",
+        "fileName": "androidApp-foss-release.apk",
+        "apkUrl": "https://github.com/shub39/Grit/releases/download/6.5.4/androidApp-foss-release.apk",
+        "size": 9797802,
+        "publishedAt": "2026-12-11T12:17:39Z"
+      },
+      "latestReleaseDate": "2026-12-11T12:17:39Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 85.4,
+      "iconUrl": "https://raw.githubusercontent.com/shub39/Grit/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "habit-tracker",
+        "task",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 908358247,
+      "name": "habit-maker",
+      "fullName": "dessalines/habit-maker",
+      "owner": {
+        "login": "dessalines",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/930215?v=4"
+      },
+      "description": "A reward-based habit tracker for android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dessalines/habit-maker",
+      "stargazersCount": 354,
+      "forksCount": 18,
+      "language": "Kotlin",
+      "topics": [
+        "habit-tracking",
+        "habits"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dessalines/habit-maker/releases{/id}",
+      "updatedAt": "2026-12-12T04:13:39Z",
+      "createdAt": "2024-12-25T21:15:13Z",
+      "pushedAt": "2026-12-13T00:58:03Z",
+      "downloadCount": 6904,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.0.2",
+          "publishedAt": "2026-12-07T03:47:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.0.2",
+        "fileName": "habit-maker-fdroid-1.0.2.apk",
+        "apkUrl": "https://github.com/dessalines/habit-maker/releases/download/1.0.2/habit-maker-fdroid-1.0.2.apk",
+        "size": 2884899,
+        "publishedAt": "2026-12-07T03:47:24Z"
+      },
+      "latestReleaseDate": "2026-12-07T03:47:24Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 34.82,
+      "iconUrl": "https://raw.githubusercontent.com/dessalines/habit-maker/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "habit-tracker",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 718796532,
+      "name": "OpenHabitTracker",
+      "fullName": "Jinjinov/OpenHabitTracker",
+      "owner": {
+        "login": "Jinjinov",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/20396198?v=4"
+      },
+      "description": "Free, open source habit tracker with notes and tasks, for Web, Windows, Linux, Android, iOS, macOS and self-hosted. Built with C# .NET 10 Blazor.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Jinjinov/OpenHabitTracker",
+      "stargazersCount": 315,
+      "forksCount": 30,
+      "language": "C#",
+      "topics": [
+        "blazor",
+        "blazor-server",
+        "blazor-webassembly",
+        "efcore",
+        "google-keep",
+        "habit",
+        "habit-tracker",
+        "habit-tracking",
+        "habits",
+        "maui",
+        "maui-blazor",
+        "note-taking",
+        "notes",
+        "photino",
+        "productivity",
+        "pwa",
+        "self-hosted",
+        "selfhosted",
+        "task-manager",
+        "todo"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Jinjinov/OpenHabitTracker/releases{/id}",
+      "updatedAt": "2026-12-13T21:07:27Z",
+      "createdAt": "2023-11-14T20:21:27Z",
+      "pushedAt": "2026-12-17T14:59:25Z",
+      "downloadCount": 1253,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.2.7",
+          "publishedAt": "2026-12-10T13:15:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.2.7",
+        "fileName": "OpenHabitTracker.Android.1.2.7.apk",
+        "apkUrl": "https://github.com/Jinjinov/OpenHabitTracker/releases/download/1.2.7/OpenHabitTracker.Android.1.2.7.apk",
+        "size": 28041302,
+        "publishedAt": "2026-12-10T13:15:03Z"
+      },
+      "latestReleaseDate": "2026-12-10T13:15:03Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 10.59,
+      "iconUrl": "https://raw.githubusercontent.com/Jinjinov/OpenHabitTracker/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "habit-tracker",
+        "note",
+        "task",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 324148039,
+      "name": "HabitBuilder",
+      "fullName": "ofalvai/HabitBuilder",
+      "owner": {
+        "login": "ofalvai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1694986?v=4"
+      },
+      "description": "A simple and clean app with the right tools to keep track of habits and understand progress.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ofalvai/HabitBuilder",
+      "stargazersCount": 296,
+      "forksCount": 16,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "habit-tracking",
+        "habits",
+        "jetpack-compose",
+        "kotlin"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ofalvai/HabitBuilder/releases{/id}",
+      "updatedAt": "2026-12-13T05:33:01Z",
+      "createdAt": "2020-12-24T12:10:12Z",
+      "pushedAt": "2026-12-11T22:07:54Z",
+      "downloadCount": 1526,
+      "openIssuesCount": 43,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.1.4",
+          "publishedAt": "2024-11-11T09:54:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.1.4",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/ofalvai/HabitBuilder/releases/download/1.1.4/app-release.apk",
+        "size": 3114100,
+        "publishedAt": "2024-11-11T09:54:55Z"
+      },
+      "latestReleaseDate": "2024-11-11T09:54:55Z",
+      "releaseRecency": 766,
+      "releaseRecencyText": "Released 766 days ago",
+      "trendingScore": 63.71,
+      "iconUrl": "https://raw.githubusercontent.com/ofalvai/HabitBuilder/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "habit-tracker",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 963138052,
+      "name": "PlugBrain",
+      "fullName": "msbelaid/PlugBrain",
+      "owner": {
+        "login": "msbelaid",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/57816724?v=4"
+      },
+      "description": "Break the doomscroll habit with a quick math challenge. The more you scroll, the harder it gets. Step away and it gets easier. Open source, no ads, no tracking, works offline.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/msbelaid/PlugBrain",
+      "stargazersCount": 115,
+      "forksCount": 39,
+      "language": "Kotlin",
+      "topics": [
+        "addiction",
+        "android",
+        "app-blocker",
+        "app-usage",
+        "digital-detox",
+        "digitalwellbeing",
+        "distraction-blocker",
+        "doomscrolling",
+        "f-droid",
+        "focus",
+        "focus-app",
+        "jetpack-compose",
+        "kotlin",
+        "made-in-algeria",
+        "mental-calculation",
+        "mental-math",
+        "open-source",
+        "privacy",
+        "productivity",
+        "screen-time"
+      ],
+      "releasesUrl": "https://api.github.com/repos/msbelaid/PlugBrain/releases{/id}",
+      "updatedAt": "2026-12-10T11:21:58Z",
+      "createdAt": "2025-04-09T08:05:39Z",
+      "pushedAt": "2026-12-10T10:27:06Z",
+      "downloadCount": 1895,
+      "openIssuesCount": 28,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.5",
+          "publishedAt": "2026-11-19T21:21:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6.5",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/msbelaid/PlugBrain/releases/download/v1.6.5/app-release.apk",
+        "size": 4251104,
+        "publishedAt": "2026-11-19T21:21:42Z"
+      },
+      "latestReleaseDate": "2026-11-19T21:21:42Z",
+      "releaseRecency": 27,
+      "releaseRecencyText": "Released 27 days ago",
+      "trendingScore": 64.73,
+      "iconUrl": "https://raw.githubusercontent.com/msbelaid/PlugBrain/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "habit-tracker",
+        "science-education",
+        "security",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 954900369,
+      "name": "Habitized",
+      "fullName": "codewithdipesh/Habitized",
+      "owner": {
+        "login": "codewithdipesh",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/121967041?v=4"
+      },
+      "description": "Habitized is a modern habit tracker built with Kotlin and Jetpack Compose. It combines powerful routines, Pomodoro support, streak tracking, and offline-first design to help you build better habits and stay productive — all in a clean, ad-free experience.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/codewithdipesh/Habitized",
+      "stargazersCount": 84,
+      "forksCount": 12,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "goal-tracking",
+        "habit-tracker",
+        "jetpack-compose",
+        "kotlin",
+        "mental-health",
+        "mvvm",
+        "pomodoro",
+        "productivity",
+        "self-improvement",
+        "todo"
+      ],
+      "releasesUrl": "https://api.github.com/repos/codewithdipesh/Habitized/releases{/id}",
+      "updatedAt": "2026-12-12T06:17:29Z",
+      "createdAt": "2025-03-25T19:40:06Z",
+      "pushedAt": "2026-07-25T18:38:01Z",
+      "downloadCount": 627,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.0",
+          "publishedAt": "2026-01-01T20:43:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.0",
+        "fileName": "Habitizedv1.2.0.apk",
+        "apkUrl": "https://github.com/codewithdipesh/Habitized/releases/download/v1.2.0/Habitizedv1.2.0.apk",
+        "size": 26959921,
+        "publishedAt": "2026-01-01T20:43:40Z"
+      },
+      "latestReleaseDate": "2026-01-01T20:43:40Z",
+      "releaseRecency": 349,
+      "releaseRecencyText": "Released 349 days ago",
+      "trendingScore": 66.66,
+      "iconUrl": "https://raw.githubusercontent.com/codewithdipesh/Habitized/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "habit-tracker",
+        "task",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1072497256,
+      "name": "norm",
+      "fullName": "tusharonly/norm",
+      "owner": {
+        "login": "tusharonly",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/49338787?v=4"
+      },
+      "description": "Norm is an open-source habit tracker for android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/tusharonly/norm",
+      "stargazersCount": 62,
+      "forksCount": 8,
+      "language": "Dart",
+      "topics": [
+        "habit-tracker",
+        "habit-tracking",
+        "habits",
+        "norm",
+        "tracker",
+        "tracker-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/tusharonly/norm/releases{/id}",
+      "updatedAt": "2026-11-28T15:34:07Z",
+      "createdAt": "2025-10-08T19:57:11Z",
+      "pushedAt": "2026-01-05T13:58:58Z",
+      "downloadCount": 1013,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.1-alpha",
+          "publishedAt": "2025-11-22T10:15:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.1-alpha",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/tusharonly/norm/releases/download/v0.3.1-alpha/app-arm64-v8a-release.apk",
+        "size": 21496402,
+        "publishedAt": "2025-11-22T10:15:12Z"
+      },
+      "latestReleaseDate": "2025-11-22T10:15:12Z",
+      "releaseRecency": 390,
+      "releaseRecencyText": "Released 390 days ago",
+      "trendingScore": 17.14,
+      "iconUrl": "https://raw.githubusercontent.com/tusharonly/norm/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "habit-tracker",
+        "trending"
+      ]
+    },
+    {
+      "id": 1208873748,
+      "name": "Timety",
+      "fullName": "Benji377/Timety",
+      "owner": {
+        "login": "Benji377",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50681275?v=4"
+      },
+      "description": "An offline-first Android app uniting tasks, focus timers, and habit tracking",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Benji377/Timety",
+      "stargazersCount": 49,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "habit-tracker",
+        "offline-first",
+        "productivity",
+        "time-management"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Benji377/Timety/releases{/id}",
+      "updatedAt": "2026-12-12T23:46:40Z",
+      "createdAt": "2026-04-12T21:15:33Z",
+      "pushedAt": "2026-12-16T17:55:28Z",
+      "downloadCount": 2509,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.3.0",
+          "publishedAt": "2026-12-13T15:45:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.3.0",
+        "fileName": "timety-v3.3.0.apk",
+        "apkUrl": "https://github.com/Benji377/Timety/releases/download/v3.3.0/timety-v3.3.0.apk",
+        "size": 3999532,
+        "publishedAt": "2026-12-13T15:45:40Z"
+      },
+      "latestReleaseDate": "2026-12-13T15:45:40Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 43.95,
+      "iconUrl": "https://raw.githubusercontent.com/Benji377/Timety/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "habit-tracker",
+        "task",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1223368036,
+      "name": "Android-Habit-Tracker",
+      "fullName": "reveny/Android-Habit-Tracker",
+      "owner": {
+        "login": "reveny",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/113244907?v=4"
+      },
+      "description": "A minimalist Android habit tracker app",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/reveny/Android-Habit-Tracker",
+      "stargazersCount": 28,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/reveny/Android-Habit-Tracker/releases{/id}",
+      "updatedAt": "2026-08-29T17:18:29Z",
+      "createdAt": "2026-04-28T08:57:16Z",
+      "pushedAt": "2026-06-01T18:18:50Z",
+      "downloadCount": 583,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.0",
+          "publishedAt": "2026-06-01T17:51:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.0",
+        "fileName": "habit-tracker-v1.2.0.apk",
+        "apkUrl": "https://github.com/reveny/Android-Habit-Tracker/releases/download/v1.2.0/habit-tracker-v1.2.0.apk",
+        "size": 18415660,
+        "publishedAt": "2026-06-01T17:51:59Z"
+      },
+      "latestReleaseDate": "2026-06-01T17:51:59Z",
+      "releaseRecency": 198,
+      "releaseRecencyText": "Released 198 days ago",
+      "trendingScore": 26.2,
+      "iconUrl": "https://raw.githubusercontent.com/reveny/Android-Habit-Tracker/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "habit-tracker",
+        "trending"
+      ]
+    },
+    {
+      "id": 1053229424,
+      "name": "SmokingTracker",
+      "fullName": "pintargasper/SmokingTracker",
+      "owner": {
+        "login": "pintargasper",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/92102264?v=4"
+      },
+      "description": "Smoking Tracker is an easy to use smoking tracking app that helps you understand your habits and progress towards quitting. Every cigarette you smoke is clearly recorded, giving you detailed insight into your daily, weekly and monthly patterns",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/pintargasper/SmokingTracker",
+      "stargazersCount": 23,
+      "forksCount": 8,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "f-droid",
+        "fdroid",
+        "izzyondroid",
+        "kotlin",
+        "open-source",
+        "smoking-habit",
+        "smoking-tracker",
+        "statistics",
+        "tracker",
+        "tracker-application"
+      ],
+      "releasesUrl": "https://api.github.com/repos/pintargasper/SmokingTracker/releases{/id}",
+      "updatedAt": "2026-11-15T14:01:15Z",
+      "createdAt": "2025-09-09T06:56:11Z",
+      "pushedAt": "2026-12-17T06:09:21Z",
+      "downloadCount": 611,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.9.2",
+          "publishedAt": "2026-10-18T16:27:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.9.2",
+        "fileName": "smoking-tracker.v1.9.2.apk",
+        "apkUrl": "https://github.com/pintargasper/SmokingTracker/releases/download/v1.9.2/smoking-tracker.v1.9.2.apk",
+        "size": 4148294,
+        "publishedAt": "2026-10-18T16:27:07Z"
+      },
+      "latestReleaseDate": "2026-10-18T16:27:07Z",
+      "releaseRecency": 59,
+      "releaseRecencyText": "Released 59 days ago",
+      "trendingScore": 43.59,
+      "iconUrl": "https://raw.githubusercontent.com/pintargasper/SmokingTracker/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "habit-tracker",
+        "trending"
+      ]
+    },
+    {
+      "id": 1277818112,
+      "name": "Tsuzuku",
+      "fullName": "agupta07505/Tsuzuku",
+      "owner": {
+        "login": "agupta07505",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/228664621?v=4"
+      },
+      "description": "A private, offline-first Android habit tracker, focus timer, and minimal launcher built with Kotlin, Jetpack Compose, Material 3, Room, and DataStore.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/agupta07505/Tsuzuku",
+      "stargazersCount": 22,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "consistency",
+        "daily-habits",
+        "focus-launcher",
+        "focus-management",
+        "focus-timer",
+        "goal-tracker",
+        "habit-building",
+        "habit-tracker",
+        "jetpack-compose",
+        "launcher",
+        "productivity",
+        "reminders",
+        "self-improvement",
+        "self-improvements",
+        "streak-tracker",
+        "tsuzuku",
+        "tsuzuku-focus",
+        "tsuzuku-habit",
+        "tsuzuku-launcher"
+      ],
+      "releasesUrl": "https://api.github.com/repos/agupta07505/Tsuzuku/releases{/id}",
+      "updatedAt": "2026-12-09T00:55:21Z",
+      "createdAt": "2026-06-23T08:04:29Z",
+      "pushedAt": "2026-07-15T18:11:10Z",
+      "downloadCount": 645,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1",
+          "publishedAt": "2026-06-28T09:32:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1",
+        "fileName": "tsuzuku-release.apk",
+        "apkUrl": "https://github.com/agupta07505/Tsuzuku/releases/download/v2.1/tsuzuku-release.apk",
+        "size": 15530916,
+        "publishedAt": "2026-06-28T09:32:28Z"
+      },
+      "latestReleaseDate": "2026-06-28T09:32:28Z",
+      "releaseRecency": 172,
+      "releaseRecencyText": "Released 172 days ago",
+      "trendingScore": 62.86,
+      "iconUrl": "https://raw.githubusercontent.com/agupta07505/Tsuzuku/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "clock",
+        "habit-tracker",
+        "launcher",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1003830852,
+      "name": "again",
+      "fullName": "Arihant25/again",
+      "owner": {
+        "login": "Arihant25",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/22986534?v=4"
+      },
+      "description": "Minimal habit tracking app for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Arihant25/again",
+      "stargazersCount": 22,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "app",
+        "habit-tracking",
+        "kotlin"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Arihant25/again/releases{/id}",
+      "updatedAt": "2026-11-19T05:08:27Z",
+      "createdAt": "2025-06-17T18:23:57Z",
+      "pushedAt": "2026-10-25T13:47:54Z",
+      "downloadCount": 354,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.5.1",
+          "publishedAt": "2026-10-25T13:47:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.5.1",
+        "fileName": "Again-v2.5.1.apk",
+        "apkUrl": "https://github.com/Arihant25/again/releases/download/v2.5.1/Again-v2.5.1.apk",
+        "size": 3427557,
+        "publishedAt": "2026-10-25T13:47:48Z"
+      },
+      "latestReleaseDate": "2026-10-25T13:47:48Z",
+      "releaseRecency": 53,
+      "releaseRecencyText": "Released 53 days ago",
+      "trendingScore": 48.6,
+      "iconUrl": "https://raw.githubusercontent.com/Arihant25/again/main/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "habit-tracker",
         "trending"

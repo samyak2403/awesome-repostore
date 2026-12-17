@@ -4,8 +4,8 @@
   "name": "eBook Reader",
   "stringKey": "cat_name_ebook_reader",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 18,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 19,
   "repositories": [
     {
       "id": 743704912,
@@ -848,7 +848,7 @@
       "updatedAt": "2026-12-16T04:51:33Z",
       "createdAt": "2026-04-06T20:23:13Z",
       "pushedAt": "2026-12-15T22:17:16Z",
-      "downloadCount": 8300,
+      "downloadCount": 8314,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -866,8 +866,8 @@
         "publishedAt": "2026-12-06T13:14:38Z"
       },
       "latestReleaseDate": "2026-12-06T13:14:38Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
       "trendingScore": 22.4,
       "iconUrl": null,
       "categories": [
@@ -1032,6 +1032,64 @@
       "categories": [
         "ebook-reader",
         "reading",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1392510896,
+      "name": "Audiohub",
+      "fullName": "drdilips1/Audiohub",
+      "owner": {
+        "login": "drdilips1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/42408609?v=4"
+      },
+      "description": "Audiobook, ebook & podcast app for Android and the web — plays from your Audiobookshelf server and cloud, with taste-based recommendations, Goodreads ratings and natural read-aloud voices.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/drdilips1/Audiohub",
+      "stargazersCount": 41,
+      "forksCount": 4,
+      "language": "JavaScript",
+      "topics": [
+        "audiobook-creator",
+        "audiobook-downloader",
+        "audiobook-generator",
+        "audiobook-manager",
+        "audiobook-player",
+        "audiobookshelf",
+        "audiobookshelf-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/drdilips1/Audiohub/releases{/id}",
+      "updatedAt": "2026-12-14T21:03:53Z",
+      "createdAt": "2026-09-28T11:19:50Z",
+      "pushedAt": "2026-12-16T15:06:12Z",
+      "downloadCount": 1921,
+      "openIssuesCount": 17,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.83",
+          "publishedAt": "2026-12-16T15:06:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.83",
+        "fileName": "AudioYam-v1.0.83.apk",
+        "apkUrl": "https://github.com/drdilips1/Audiohub/releases/download/v1.0.83/AudioYam-v1.0.83.apk",
+        "size": 26699033,
+        "publishedAt": "2026-12-16T15:06:13Z"
+      },
+      "latestReleaseDate": "2026-12-16T15:06:13Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 15.25,
+      "iconUrl": "https://raw.githubusercontent.com/drdilips1/Audiohub/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "ebook-reader",
+        "music-audio",
+        "podcast",
+        "reading",
+        "trending",
         "new-releases"
       ]
     }

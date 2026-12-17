@@ -4,8 +4,8 @@
   "name": "Graphics",
   "stringKey": "cat_name_graphics",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 10,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 12,
   "repositories": [
     {
       "id": 15634981,
@@ -598,6 +598,136 @@
       "categories": [
         "games",
         "graphics",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 305827642,
+      "name": "Positional",
+      "fullName": "Hamza417/Positional",
+      "owner": {
+        "login": "Hamza417",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/23103729?v=4"
+      },
+      "description": "An elegant and colorful location information app for Android with Compass, Clock, Level, Sun, Moon, Trail Marker and many other features.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Hamza417/Positional",
+      "stargazersCount": 297,
+      "forksCount": 32,
+      "language": "Kotlin",
+      "topics": [
+        "altitude",
+        "android",
+        "android-application",
+        "art",
+        "clock",
+        "compass",
+        "crowdin",
+        "customizable",
+        "elegant",
+        "flexible",
+        "graph",
+        "latitude",
+        "longitude",
+        "mvvm",
+        "position",
+        "speedometer",
+        "timezone",
+        "twilight",
+        "vector"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Hamza417/Positional/releases{/id}",
+      "updatedAt": "2026-11-23T21:29:54Z",
+      "createdAt": "2020-10-20T20:37:08Z",
+      "pushedAt": "2026-05-12T18:34:49Z",
+      "downloadCount": 5626,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v181.0.30",
+          "publishedAt": "2025-07-02T05:34:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v181.0.30",
+        "fileName": "app-full-release.apk",
+        "apkUrl": "https://github.com/Hamza417/Positional/releases/download/v181.0.30/app-full-release.apk",
+        "size": 10742426,
+        "publishedAt": "2025-07-02T05:34:56Z"
+      },
+      "latestReleaseDate": "2025-07-02T05:34:56Z",
+      "releaseRecency": 533,
+      "releaseRecencyText": "Released 533 days ago",
+      "trendingScore": 49.98,
+      "iconUrl": "https://raw.githubusercontent.com/Hamza417/Positional/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "clock",
+        "graphics",
+        "location-tracker",
+        "navigation",
+        "time",
+        "trending"
+      ]
+    },
+    {
+      "id": 1229038047,
+      "name": "FloatDeck",
+      "fullName": "kxxoling/FloatDeck",
+      "owner": {
+        "login": "kxxoling",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1227139?v=4"
+      },
+      "description": "Android live wallpaper with gyroscope 3D parallax effect and floating character portraits",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kxxoling/FloatDeck",
+      "stargazersCount": 71,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "3d",
+        "android",
+        "gyroscope",
+        "honkai-star-rail",
+        "honkai3rd",
+        "kotlin",
+        "live-wallpaper",
+        "opengl-es",
+        "parallax",
+        "wallpaper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kxxoling/FloatDeck/releases{/id}",
+      "updatedAt": "2026-12-14T23:16:47Z",
+      "createdAt": "2026-05-04T16:28:11Z",
+      "pushedAt": "2026-12-03T20:06:02Z",
+      "downloadCount": 8581,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.5.3",
+          "publishedAt": "2026-12-03T18:01:10Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.5.3",
+        "fileName": "FloatDeck-v0.5.3.apk",
+        "apkUrl": "https://github.com/kxxoling/FloatDeck/releases/download/v0.5.3/FloatDeck-v0.5.3.apk",
+        "size": 2022514,
+        "publishedAt": "2026-12-03T18:01:10Z"
+      },
+      "latestReleaseDate": "2026-12-03T18:01:10Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 54.28,
+      "iconUrl": "https://raw.githubusercontent.com/kxxoling/FloatDeck/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "graphics",
+        "theming",
+        "wallpaper",
+        "trending",
         "new-releases"
       ]
     }

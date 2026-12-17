@@ -4,8 +4,8 @@
   "name": "Sports & Health",
   "stringKey": "cat_name_sports_health",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 9,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 11,
   "repositories": [
     {
       "id": 745594494,
@@ -190,7 +190,6 @@
       "releaseRecencyText": "Released today",
       "iconUrl": null,
       "categories": [
-        "clock",
         "sports-health",
         "new-releases"
       ]
@@ -439,6 +438,124 @@
         "sports-health",
         "tools",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1336796733,
+      "name": "CoreBuildsApps",
+      "fullName": "brevityA/CoreBuildsApps",
+      "owner": {
+        "login": "brevityA",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/65663863?v=4"
+      },
+      "description": "Core Builds apps for Android TV: an icon pack with banners and wallpapers for Projectivy Launcher, room EQ measured with your remote, a sports ticker, motion wallpapers and streaming diagnostics. Sideload with Downloader.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/brevityA/CoreBuildsApps",
+      "stargazersCount": 51,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/brevityA/CoreBuildsApps/releases{/id}",
+      "updatedAt": "2026-12-06T13:18:30Z",
+      "createdAt": "2026-08-17T07:00:00Z",
+      "pushedAt": "2026-12-17T12:58:35Z",
+      "downloadCount": 18572,
+      "openIssuesCount": 56,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.7.1",
+          "publishedAt": "2026-11-27T12:33:10Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.7.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/brevityA/CoreBuildsApps/releases/download/v2.7.1/app-release.apk",
+        "size": 14795139,
+        "publishedAt": "2026-11-27T12:33:10Z"
+      },
+      "latestReleaseDate": "2026-11-27T12:33:10Z",
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 31.27,
+      "iconUrl": "https://raw.githubusercontent.com/brevityA/CoreBuildsApps/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "categories": [
+        "file-transfer",
+        "launcher",
+        "online-media-player",
+        "sports-health",
+        "streaming-app",
+        "wallpaper",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1346683510,
+      "name": "lululemon-mirror-repurpose",
+      "fullName": "TimStewartJ/lululemon-mirror-repurpose",
+      "owner": {
+        "login": "TimStewartJ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/37033036?v=4"
+      },
+      "description": "Software-only revival of the discontinued Lululemon MIRROR fitness mirror (aka lululemon Studio Mirror, originally by Mirror.co): replacement Android home app with clock, weather and photo dashboards, phone web controls, Wi-Fi setup, LAN OTA updates with rollback, and FCast casting. Original Qualcomm units; no mainboard swap.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose",
+      "stargazersCount": 38,
+      "forksCount": 3,
+      "language": "Python",
+      "topics": [
+        "android",
+        "e-waste",
+        "fcast",
+        "home-assistant",
+        "ifc6309",
+        "lululemon-mirror",
+        "lululemon-mirror-smartmirror",
+        "lululemon-studio-mirror",
+        "magic-mirror",
+        "mirror-fitness",
+        "msm8916",
+        "repurpose",
+        "right-to-repair",
+        "smart-mirror"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TimStewartJ/lululemon-mirror-repurpose/releases{/id}",
+      "updatedAt": "2026-12-11T23:55:29Z",
+      "createdAt": "2026-08-25T22:30:44Z",
+      "pushedAt": "2026-12-16T17:37:21Z",
+      "downloadCount": 162,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.0",
+          "publishedAt": "2026-10-01T16:04:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.0",
+        "fileName": "mirror-home-2.2.0.apk",
+        "apkUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose/releases/download/v2.2.0/mirror-home-2.2.0.apk",
+        "size": 4435410,
+        "publishedAt": "2026-10-01T16:04:43Z"
+      },
+      "latestReleaseDate": "2026-10-01T16:04:43Z",
+      "releaseRecency": 76,
+      "releaseRecencyText": "Released 76 days ago",
+      "trendingScore": 30.73,
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "connectivity",
+        "remote-controller",
+        "sports-health",
+        "unit-converter",
+        "weather",
+        "trending"
       ]
     },
     {

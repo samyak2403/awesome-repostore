@@ -4,8 +4,8 @@
   "name": "Weather",
   "stringKey": "cat_name_weather",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 4,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 10,
   "repositories": [
     {
       "id": 482265185,
@@ -251,6 +251,366 @@
       "categories": [
         "radio",
         "weather",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1412624649,
+      "name": "htc-weather-flip-clock",
+      "fullName": "neptaligonzalez7-afk/htc-weather-flip-clock",
+      "owner": {
+        "login": "neptaligonzalez7-afk",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/254916010?v=4"
+      },
+      "description": "HTC Sense 4x2 Weather Flip Clock for modern Android (API 36). Open-Meteo weather, working flip animation & time updates. Not affiliated with HTC.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/neptaligonzalez7-afk/htc-weather-flip-clock",
+      "stargazersCount": 65,
+      "forksCount": 6,
+      "language": null,
+      "topics": [
+        "android",
+        "apk",
+        "flip-clock",
+        "htc",
+        "open-meteo",
+        "sense",
+        "weather",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/neptaligonzalez7-afk/htc-weather-flip-clock/releases{/id}",
+      "updatedAt": "2026-12-16T13:54:36Z",
+      "createdAt": "2026-10-10T01:31:05Z",
+      "pushedAt": "2026-11-09T00:25:08Z",
+      "downloadCount": 2230,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.15",
+          "publishedAt": "2026-11-09T00:25:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.15",
+        "fileName": "HTC-WeatherClock-10.10.1059527-android36-v1.2.15.apk",
+        "apkUrl": "https://github.com/neptaligonzalez7-afk/htc-weather-flip-clock/releases/download/v1.2.15/HTC-WeatherClock-10.10.1059527-android36-v1.2.15.apk",
+        "size": 37806324,
+        "publishedAt": "2026-11-09T00:25:09Z"
+      },
+      "latestReleaseDate": "2026-11-09T00:25:09Z",
+      "releaseRecency": 38,
+      "releaseRecencyText": "Released 38 days ago",
+      "trendingScore": 46.12,
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "time",
+        "weather",
+        "trending"
+      ]
+    },
+    {
+      "id": 1163695448,
+      "name": "AlarmClockXtreme",
+      "fullName": "SysAdminDoc/AlarmClockXtreme",
+      "owner": {
+        "login": "SysAdminDoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/54586742?v=4"
+      },
+      "description": "Open-source Android alarm clock for heavy sleepers. Exact scheduling and 30 dismiss challenges help you wake up and stay up. No ads or account. Nothing tracks you.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SysAdminDoc/AlarmClockXtreme",
+      "stargazersCount": 63,
+      "forksCount": 16,
+      "language": "Kotlin",
+      "topics": [
+        "alarm-clock",
+        "android",
+        "android-app",
+        "bedtime",
+        "dismiss-challenges",
+        "exact-alarm",
+        "heavy-sleepers",
+        "jetpack-compose",
+        "kotlin",
+        "no-ads",
+        "open-source",
+        "philips-hue",
+        "privacy",
+        "shift-work",
+        "sleep-tracker",
+        "smart-alarm",
+        "tasker",
+        "wear-os",
+        "weather",
+        "yt-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SysAdminDoc/AlarmClockXtreme/releases{/id}",
+      "updatedAt": "2026-12-13T14:49:43Z",
+      "createdAt": "2026-02-22T02:03:08Z",
+      "pushedAt": "2026-12-16T17:32:02Z",
+      "downloadCount": 3681,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.17.0",
+          "publishedAt": "2026-12-06T05:02:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.17.0",
+        "fileName": "AlarmClockXtreme-v1.17.0-fdroid-release.apk",
+        "apkUrl": "https://github.com/SysAdminDoc/AlarmClockXtreme/releases/download/v1.17.0/AlarmClockXtreme-v1.17.0-fdroid-release.apk",
+        "size": 9810726,
+        "publishedAt": "2026-12-06T05:02:23Z"
+      },
+      "latestReleaseDate": "2026-12-06T05:02:23Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 83.23,
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "internet",
+        "security",
+        "weather",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1315123208,
+      "name": "dashline",
+      "fullName": "metehankaygsz/dashline",
+      "owner": {
+        "login": "metehankaygsz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/64954684?v=4"
+      },
+      "description": "A minimal Android launcher for car head units — clock, weather, media controls and app shortcuts. Works down to Android 4.4, no Google Play Services required.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/metehankaygsz/dashline",
+      "stargazersCount": 53,
+      "forksCount": 12,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-auto-alternative",
+        "android-launcher",
+        "car",
+        "car-audio",
+        "carplay-alternative",
+        "double-din",
+        "head-unit",
+        "kotlin",
+        "launcher"
+      ],
+      "releasesUrl": "https://api.github.com/repos/metehankaygsz/dashline/releases{/id}",
+      "updatedAt": "2026-12-14T18:25:35Z",
+      "createdAt": "2026-07-28T15:13:00Z",
+      "pushedAt": "2026-10-24T07:36:26Z",
+      "downloadCount": 2805,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.2",
+          "publishedAt": "2026-09-07T14:23:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.2",
+        "fileName": "dashline-v0.3.2.apk",
+        "apkUrl": "https://github.com/metehankaygsz/dashline/releases/download/v0.3.2/dashline-v0.3.2.apk",
+        "size": 1319062,
+        "publishedAt": "2026-09-07T14:23:45Z"
+      },
+      "latestReleaseDate": "2026-09-07T14:23:45Z",
+      "releaseRecency": 101,
+      "releaseRecencyText": "Released 101 days ago",
+      "trendingScore": 64.46,
+      "iconUrl": "https://raw.githubusercontent.com/metehankaygsz/dashline/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "clock",
+        "launcher",
+        "multimedia",
+        "unit-converter",
+        "weather",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1448801246,
+      "name": "htc-sense4-weather-app",
+      "fullName": "neptaligonzalez7-afk/htc-sense4-weather-app",
+      "owner": {
+        "login": "neptaligonzalez7-afk",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/254916010?v=4"
+      },
+      "description": "HTC One X (Sense 4) Weather app for modern Android (API 36). Open-Meteo weather, animated Sense 4 scenes and widgets. Companion to the HTC Weather Flip Clock. Not affiliated with HTC.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/neptaligonzalez7-afk/htc-sense4-weather-app",
+      "stargazersCount": 43,
+      "forksCount": 2,
+      "language": null,
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/neptaligonzalez7-afk/htc-sense4-weather-app/releases{/id}",
+      "updatedAt": "2026-12-14T12:45:16Z",
+      "createdAt": "2026-11-06T22:15:36Z",
+      "pushedAt": "2026-11-07T02:05:40Z",
+      "downloadCount": 1364,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.2",
+          "publishedAt": "2026-11-07T02:05:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.2",
+        "fileName": "Sense4-Weather-v0.2.2.apk",
+        "apkUrl": "https://github.com/neptaligonzalez7-afk/htc-sense4-weather-app/releases/download/v0.2.2/Sense4-Weather-v0.2.2.apk",
+        "size": 14442320,
+        "publishedAt": "2026-11-07T02:05:41Z"
+      },
+      "latestReleaseDate": "2026-11-07T02:05:41Z",
+      "releaseRecency": 40,
+      "releaseRecencyText": "Released 40 days ago",
+      "trendingScore": 27.5,
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "weather",
+        "trending"
+      ]
+    },
+    {
+      "id": 1346683510,
+      "name": "lululemon-mirror-repurpose",
+      "fullName": "TimStewartJ/lululemon-mirror-repurpose",
+      "owner": {
+        "login": "TimStewartJ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/37033036?v=4"
+      },
+      "description": "Software-only revival of the discontinued Lululemon MIRROR fitness mirror (aka lululemon Studio Mirror, originally by Mirror.co): replacement Android home app with clock, weather and photo dashboards, phone web controls, Wi-Fi setup, LAN OTA updates with rollback, and FCast casting. Original Qualcomm units; no mainboard swap.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose",
+      "stargazersCount": 38,
+      "forksCount": 3,
+      "language": "Python",
+      "topics": [
+        "android",
+        "e-waste",
+        "fcast",
+        "home-assistant",
+        "ifc6309",
+        "lululemon-mirror",
+        "lululemon-mirror-smartmirror",
+        "lululemon-studio-mirror",
+        "magic-mirror",
+        "mirror-fitness",
+        "msm8916",
+        "repurpose",
+        "right-to-repair",
+        "smart-mirror"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TimStewartJ/lululemon-mirror-repurpose/releases{/id}",
+      "updatedAt": "2026-12-11T23:55:29Z",
+      "createdAt": "2026-08-25T22:30:44Z",
+      "pushedAt": "2026-12-16T17:37:21Z",
+      "downloadCount": 162,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.0",
+          "publishedAt": "2026-10-01T16:04:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.0",
+        "fileName": "mirror-home-2.2.0.apk",
+        "apkUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose/releases/download/v2.2.0/mirror-home-2.2.0.apk",
+        "size": 4435410,
+        "publishedAt": "2026-10-01T16:04:43Z"
+      },
+      "latestReleaseDate": "2026-10-01T16:04:43Z",
+      "releaseRecency": 76,
+      "releaseRecencyText": "Released 76 days ago",
+      "trendingScore": 30.73,
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "connectivity",
+        "remote-controller",
+        "sports-health",
+        "unit-converter",
+        "weather",
+        "trending"
+      ]
+    },
+    {
+      "id": 1469560330,
+      "name": "matchbox-dashboard",
+      "fullName": "taxfraud311/matchbox-dashboard",
+      "owner": {
+        "login": "taxfraud311",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/264880911?v=4"
+      },
+      "description": "Turns an Android tablet into a live info screen for your Mac: system metrics, clock, weather, scores, feeds and more.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/taxfraud311/matchbox-dashboard",
+      "stargazersCount": 32,
+      "forksCount": 3,
+      "language": "Swift",
+      "topics": [
+        "android",
+        "android-tablet",
+        "dashboard",
+        "fire-tablet",
+        "macos",
+        "menu-bar-app",
+        "swift"
+      ],
+      "releasesUrl": "https://api.github.com/repos/taxfraud311/matchbox-dashboard/releases{/id}",
+      "updatedAt": "2026-12-09T16:21:38Z",
+      "createdAt": "2026-11-24T02:35:22Z",
+      "pushedAt": "2026-12-14T02:48:28Z",
+      "downloadCount": 119,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.1",
+          "publishedAt": "2026-12-14T02:48:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6.1",
+        "fileName": "MatchboxDashboard-1.6.1.apk",
+        "apkUrl": "https://github.com/taxfraud311/matchbox-dashboard/releases/download/v1.6.1/MatchboxDashboard-1.6.1.apk",
+        "size": 39656,
+        "publishedAt": "2026-12-14T02:48:36Z"
+      },
+      "latestReleaseDate": "2026-12-14T02:48:36Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 51.83,
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "system",
+        "weather",
+        "trending",
         "new-releases"
       ]
     }

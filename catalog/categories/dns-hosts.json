@@ -4,8 +4,8 @@
   "name": "DNS & Hosts",
   "stringKey": "cat_name_dns_hosts",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 11,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 12,
   "repositories": [
     {
       "id": 270683546,
@@ -519,6 +519,77 @@
         "streaming-app",
         "vpn",
         "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1026534357,
+      "name": "MegaV_Public",
+      "fullName": "Romaxa55/MegaV_Public",
+      "owner": {
+        "login": "Romaxa55",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6898044?v=4"
+      },
+      "description": "MegaV VPN — fast, private VPN on the Xray core: VLESS + Reality, VMess, Trojan, Shadowsocks, Hysteria 2. One tap to connect, servers in dozens of countries checked around the clock. Android, Android TV, iOS, macOS, Windows, Linux. Subscription service.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Romaxa55/MegaV_Public",
+      "stargazersCount": 115,
+      "forksCount": 14,
+      "language": null,
+      "topics": [
+        "ad-blocker",
+        "android",
+        "android-tv",
+        "hysteria2",
+        "ios",
+        "linux",
+        "macos",
+        "no-logs",
+        "privacy",
+        "shadowsocks",
+        "split-tunneling",
+        "subscription",
+        "trojan",
+        "v2ray",
+        "vless",
+        "vless-reality",
+        "vmess",
+        "vpn",
+        "windows",
+        "xray"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Romaxa55/MegaV_Public/releases{/id}",
+      "updatedAt": "2026-12-17T14:03:44Z",
+      "createdAt": "2025-07-26T04:48:56Z",
+      "pushedAt": "2026-12-17T15:01:51Z",
+      "downloadCount": 17162,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.0.17",
+          "publishedAt": "2026-12-05T23:18:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.0.17",
+        "fileName": "MegaV-Stripe-5.0.17-armv7.apk",
+        "apkUrl": "https://github.com/Romaxa55/MegaV_Public/releases/download/v5.0.17/MegaV-Stripe-5.0.17-armv7.apk",
+        "size": 81469196,
+        "publishedAt": "2026-12-05T23:18:53Z"
+      },
+      "latestReleaseDate": "2026-12-05T23:18:53Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 28.52,
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "dns-hosts",
+        "security",
+        "vpn",
         "trending",
         "new-releases"
       ]

@@ -692,8 +692,17 @@ async def fetch_trending(client: GitHubClient, budget: Optional[int] = None) -> 
             "sort": "stars", "pages": 5, "weight": 0.7,
         })
 
-    for kw_query in ("iptv android", "m3u8 android"):
-        specs.append({"query": f"{kw_query} stars:>10 archived:false pushed:>={past}", "sort": "stars", "pages": 2, "weight": 1.0})
+    for kw_query, min_stars, pages in (
+        ("iptv android", 10, 2),
+        ("m3u8 android", 10, 2),
+        ("clock android", 30, 1),
+        ("alarm clock android", 30, 1),
+        ("flashlight android", 5, 1),
+        ("habit tracker android", 20, 1),
+        ("podcast android", 20, 1),
+        ("wallpaper android", 30, 1),
+    ):
+        specs.append({"query": f"{kw_query} stars:>{min_stars} archived:false pushed:>={past}", "sort": "stars", "pages": pages, "weight": 1.0})
 
     candidates = await _collect_candidates(client, specs, seen, compute_velocity=True)
     print(f"  {len(candidates)} candidates from {len(seen)} unique repos")

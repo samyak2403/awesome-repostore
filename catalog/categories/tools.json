@@ -4,8 +4,8 @@
   "name": "Tools",
   "stringKey": "cat_name_tools",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 53,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 58,
   "repositories": [
     {
       "id": 523534328,
@@ -2206,6 +2206,54 @@
       ]
     },
     {
+      "id": 471998778,
+      "name": "qralarm-android",
+      "fullName": "sweakpl/qralarm-android",
+      "owner": {
+        "login": "sweakpl",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/70141120?v=4"
+      },
+      "description": "QRAlarm is an Android alarm clock application that lets the user turn off alarms by scanning the QR Code.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/sweakpl/qralarm-android",
+      "stargazersCount": 362,
+      "forksCount": 32,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/sweakpl/qralarm-android/releases{/id}",
+      "updatedAt": "2026-12-17T11:51:38Z",
+      "createdAt": "2022-03-20T14:07:55Z",
+      "pushedAt": "2026-12-12T07:59:30Z",
+      "downloadCount": 14762,
+      "openIssuesCount": 14,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.11.9",
+          "publishedAt": "2026-12-09T03:30:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.11.9",
+        "fileName": "qralarm-2.11.9.apk",
+        "apkUrl": "https://github.com/sweakpl/qralarm-android/releases/download/2.11.9/qralarm-2.11.9.apk",
+        "size": 19767241,
+        "publishedAt": "2026-12-09T03:30:53Z"
+      },
+      "latestReleaseDate": "2026-12-09T03:30:53Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 34.18,
+      "iconUrl": "https://raw.githubusercontent.com/sweakpl/qralarm-android/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "clock",
+        "tools",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1335559977,
       "name": "Shizako",
       "fullName": "cr1437/Shizako",
@@ -2275,6 +2323,59 @@
         "system",
         "tools",
         "new-releases"
+      ]
+    },
+    {
+      "id": 324148039,
+      "name": "HabitBuilder",
+      "fullName": "ofalvai/HabitBuilder",
+      "owner": {
+        "login": "ofalvai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1694986?v=4"
+      },
+      "description": "A simple and clean app with the right tools to keep track of habits and understand progress.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ofalvai/HabitBuilder",
+      "stargazersCount": 296,
+      "forksCount": 16,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "habit-tracking",
+        "habits",
+        "jetpack-compose",
+        "kotlin"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ofalvai/HabitBuilder/releases{/id}",
+      "updatedAt": "2026-12-13T05:33:01Z",
+      "createdAt": "2020-12-24T12:10:12Z",
+      "pushedAt": "2026-12-11T22:07:54Z",
+      "downloadCount": 1526,
+      "openIssuesCount": 43,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.1.4",
+          "publishedAt": "2024-11-11T09:54:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.1.4",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/ofalvai/HabitBuilder/releases/download/1.1.4/app-release.apk",
+        "size": 3114100,
+        "publishedAt": "2024-11-11T09:54:55Z"
+      },
+      "latestReleaseDate": "2024-11-11T09:54:55Z",
+      "releaseRecency": 766,
+      "releaseRecencyText": "Released 766 days ago",
+      "trendingScore": 63.71,
+      "iconUrl": "https://raw.githubusercontent.com/ofalvai/HabitBuilder/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "habit-tracker",
+        "tools",
+        "trending"
       ]
     },
     {
@@ -2596,6 +2697,63 @@
         "app-store-updater",
         "tools",
         "new-releases"
+      ]
+    },
+    {
+      "id": 233246015,
+      "name": "Flashy",
+      "fullName": "Crazy-Marvin/Flashy",
+      "owner": {
+        "login": "Crazy-Marvin",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/15004275?v=4"
+      },
+      "description": "Simple & Privacy-Friendly Flashlight App",
+      "defaultBranch": "development",
+      "htmlUrl": "https://github.com/Crazy-Marvin/Flashy",
+      "stargazersCount": 128,
+      "forksCount": 29,
+      "language": "Java",
+      "topics": [
+        "android",
+        "brightness",
+        "brightness-control",
+        "flashlight",
+        "hacktoberfest",
+        "java",
+        "privacy-friendly",
+        "tools"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Crazy-Marvin/Flashy/releases{/id}",
+      "updatedAt": "2026-12-16T00:15:40Z",
+      "createdAt": "2020-01-11T14:40:11Z",
+      "pushedAt": "2026-11-30T01:53:17Z",
+      "downloadCount": 2942,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.7",
+          "publishedAt": "2026-10-10T18:53:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.7",
+        "fileName": "Flashy-3.7-fdroid-release.apk",
+        "apkUrl": "https://github.com/Crazy-Marvin/Flashy/releases/download/v3.7/Flashy-3.7-fdroid-release.apk",
+        "size": 2405402,
+        "publishedAt": "2026-10-10T18:53:38Z"
+      },
+      "latestReleaseDate": "2026-10-10T18:53:38Z",
+      "releaseRecency": 67,
+      "releaseRecencyText": "Released 67 days ago",
+      "trendingScore": 39.01,
+      "iconUrl": "https://raw.githubusercontent.com/Crazy-Marvin/Flashy/development/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "flashlight",
+        "security",
+        "tools",
+        "trending"
       ]
     },
     {
@@ -3171,6 +3329,110 @@
         "system",
         "tools",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1196893187,
+      "name": "HyperOS-AAU",
+      "fullName": "dranehm/HyperOS-AAU",
+      "owner": {
+        "login": "dranehm",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/121412756?v=4"
+      },
+      "description": "HyperOS-AAU is an Android utility that automates the process of securing bootloader unlock slots for Xiaomi/HyperOS devices. It works by syncing with atomic clocks, measuring network delay, and sending precisely timed requests at Beijing Midnight—when unlock slots are released.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dranehm/HyperOS-AAU",
+      "stargazersCount": 33,
+      "forksCount": 7,
+      "language": "HTML",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/dranehm/HyperOS-AAU/releases{/id}",
+      "updatedAt": "2026-12-10T17:58:07Z",
+      "createdAt": "2026-03-31T06:23:04Z",
+      "pushedAt": "2026-04-18T05:37:16Z",
+      "downloadCount": 2522,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.0",
+          "publishedAt": "2026-04-18T01:42:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/dranehm/HyperOS-AAU/releases/download/v1.2.0/app-release.apk",
+        "size": 6926580,
+        "publishedAt": "2026-04-18T01:42:34Z"
+      },
+      "latestReleaseDate": "2026-04-18T01:42:34Z",
+      "releaseRecency": 243,
+      "releaseRecencyText": "Released 243 days ago",
+      "trendingScore": 8.53,
+      "iconUrl": "https://raw.githubusercontent.com/dranehm/HyperOS-AAU/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "network-analyzer",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 1031206616,
+      "name": "SOSFlashlightApp",
+      "fullName": "WeilJimmer/SOSFlashlightApp",
+      "owner": {
+        "login": "WeilJimmer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/13175172?v=4"
+      },
+      "description": "SOS Flashlight App turns your phone into a Morse code signaling device, capable of transmitting emergency messages or custom text through multiple channels simultaneously.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/WeilJimmer/SOSFlashlightApp",
+      "stargazersCount": 29,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "flashlight",
+        "flashlight-app",
+        "morse",
+        "morsecode",
+        "screenlight",
+        "sos",
+        "tools"
+      ],
+      "releasesUrl": "https://api.github.com/repos/WeilJimmer/SOSFlashlightApp/releases{/id}",
+      "updatedAt": "2026-12-03T13:10:02Z",
+      "createdAt": "2025-08-03T08:43:53Z",
+      "pushedAt": "2026-01-03T07:35:25Z",
+      "downloadCount": 977,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.3",
+          "publishedAt": "2025-09-04T03:45:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.3",
+        "fileName": "org.wbftw.weil.sos_flashlight_release_1.0.3.apk",
+        "apkUrl": "https://github.com/WeilJimmer/SOSFlashlightApp/releases/download/v1.0.3/org.wbftw.weil.sos_flashlight_release_1.0.3.apk",
+        "size": 10004056,
+        "publishedAt": "2025-09-04T03:45:19Z"
+      },
+      "latestReleaseDate": "2025-09-04T03:45:19Z",
+      "releaseRecency": 469,
+      "releaseRecencyText": "Released 469 days ago",
+      "trendingScore": 35.87,
+      "iconUrl": "https://raw.githubusercontent.com/WeilJimmer/SOSFlashlightApp/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "flashlight",
+        "tools",
+        "trending"
       ]
     }
   ]

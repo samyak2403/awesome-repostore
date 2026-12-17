@@ -4,8 +4,8 @@
   "name": "System",
   "stringKey": "cat_name_system",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 52,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 56,
   "repositories": [
     {
       "id": 67702184,
@@ -2330,6 +2330,80 @@
       ]
     },
     {
+      "id": 945556397,
+      "name": "karui",
+      "fullName": "ronynn/karui",
+      "owner": {
+        "login": "ronynn",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/82273354?v=4"
+      },
+      "description": "Karui (軽い) is a offline only aesthetically pleasing, sync supported google tasks alternative notes app and floating pomodoro timer, inspired by system-24 theme and windows mobile design system. It's a 200kb apk that allows you to take notes from status bar or from a floating tile anywhere. Made with <3 and Vue.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/ronynn/karui",
+      "stargazersCount": 164,
+      "forksCount": 8,
+      "language": "Vue",
+      "topics": [
+        "alpinejs",
+        "android",
+        "android-app",
+        "easter-egg",
+        "flappy-bird",
+        "flappybird",
+        "local",
+        "notetaking",
+        "petite-vue",
+        "privacy-focused",
+        "productivity",
+        "retro",
+        "rewrite",
+        "snake-game",
+        "svelte",
+        "terminal",
+        "todo",
+        "todolist",
+        "vue",
+        "webview"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ronynn/karui/releases{/id}",
+      "updatedAt": "2026-12-11T09:02:28Z",
+      "createdAt": "2025-03-09T17:43:49Z",
+      "pushedAt": "2026-11-23T19:30:41Z",
+      "downloadCount": 3580,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.3",
+          "publishedAt": "2026-11-20T04:43:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.3",
+        "fileName": "karui-release.apk",
+        "apkUrl": "https://github.com/ronynn/karui/releases/download/2.3/karui-release.apk",
+        "size": 206181,
+        "publishedAt": "2026-11-20T04:43:26Z"
+      },
+      "latestReleaseDate": "2026-11-20T04:43:26Z",
+      "releaseRecency": 27,
+      "releaseRecencyText": "Released 27 days ago",
+      "trendingScore": 23.07,
+      "iconUrl": "https://raw.githubusercontent.com/ronynn/karui/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "browser",
+        "clock",
+        "development",
+        "note",
+        "system",
+        "task",
+        "theming",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
       "id": 1362273375,
       "name": "FakeGPS-next",
       "fullName": "Elysia-SHY/FakeGPS-next",
@@ -2484,6 +2558,54 @@
         "system",
         "theming",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1443454983,
+      "name": "XMorphClock",
+      "fullName": "Mahmud0808/XMorphClock",
+      "owner": {
+        "login": "Mahmud0808",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/29881338?v=4"
+      },
+      "description": "Animated, morphing lockscreen clocks you can build yourself. Root + Xposed module for Android 12-17.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Mahmud0808/XMorphClock",
+      "stargazersCount": 83,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "xposed-module"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Mahmud0808/XMorphClock/releases{/id}",
+      "updatedAt": "2026-12-16T10:20:42Z",
+      "createdAt": "2026-11-02T20:31:51Z",
+      "pushedAt": "2026-12-14T10:25:13Z",
+      "downloadCount": 6879,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.7",
+          "publishedAt": "2026-11-29T10:51:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.7",
+        "fileName": "XMorphClock.v1.0.7.apk",
+        "apkUrl": "https://github.com/Mahmud0808/XMorphClock/releases/download/v1.0.7/XMorphClock.v1.0.7.apk",
+        "size": 10480003,
+        "publishedAt": "2026-11-29T10:51:59Z"
+      },
+      "latestReleaseDate": "2026-11-29T10:51:59Z",
+      "releaseRecency": 18,
+      "releaseRecencyText": "Released 18 days ago",
+      "trendingScore": 67.73,
+      "iconUrl": "https://raw.githubusercontent.com/Mahmud0808/XMorphClock/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "system",
+        "trending"
       ]
     },
     {
@@ -2889,6 +3011,122 @@
         "connectivity",
         "system",
         "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1344206937,
+      "name": "CleanBar",
+      "fullName": "sachinmandawi/CleanBar",
+      "owner": {
+        "login": "sachinmandawi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/197530811?v=4"
+      },
+      "description": "1-Tap Status Bar & System Icon Hider for Android powered by Shizuku. Hide clock, battery, and icons with zero root.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sachinmandawi/CleanBar",
+      "stargazersCount": 46,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "immersive-mode",
+        "jetpack-compose",
+        "kotlin",
+        "no-root",
+        "shizuku",
+        "status-bar",
+        "systemui"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sachinmandawi/CleanBar/releases{/id}",
+      "updatedAt": "2026-12-16T09:51:45Z",
+      "createdAt": "2026-08-23T20:50:58Z",
+      "pushedAt": "2026-10-17T19:41:24Z",
+      "downloadCount": 6439,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.0",
+          "publishedAt": "2026-10-17T19:37:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.0",
+        "fileName": "CleanBar-v1.4.0.apk",
+        "apkUrl": "https://github.com/sachinmandawi/CleanBar/releases/download/v1.4.0/CleanBar-v1.4.0.apk",
+        "size": 1410893,
+        "publishedAt": "2026-10-17T19:37:43Z"
+      },
+      "latestReleaseDate": "2026-10-17T19:37:43Z",
+      "releaseRecency": 60,
+      "releaseRecencyText": "Released 60 days ago",
+      "trendingScore": 87.0,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "battery",
+        "clock",
+        "icon-pack",
+        "system",
+        "trending"
+      ]
+    },
+    {
+      "id": 1469560330,
+      "name": "matchbox-dashboard",
+      "fullName": "taxfraud311/matchbox-dashboard",
+      "owner": {
+        "login": "taxfraud311",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/264880911?v=4"
+      },
+      "description": "Turns an Android tablet into a live info screen for your Mac: system metrics, clock, weather, scores, feeds and more.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/taxfraud311/matchbox-dashboard",
+      "stargazersCount": 32,
+      "forksCount": 3,
+      "language": "Swift",
+      "topics": [
+        "android",
+        "android-tablet",
+        "dashboard",
+        "fire-tablet",
+        "macos",
+        "menu-bar-app",
+        "swift"
+      ],
+      "releasesUrl": "https://api.github.com/repos/taxfraud311/matchbox-dashboard/releases{/id}",
+      "updatedAt": "2026-12-09T16:21:38Z",
+      "createdAt": "2026-11-24T02:35:22Z",
+      "pushedAt": "2026-12-14T02:48:28Z",
+      "downloadCount": 119,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.1",
+          "publishedAt": "2026-12-14T02:48:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6.1",
+        "fileName": "MatchboxDashboard-1.6.1.apk",
+        "apkUrl": "https://github.com/taxfraud311/matchbox-dashboard/releases/download/v1.6.1/MatchboxDashboard-1.6.1.apk",
+        "size": 39656,
+        "publishedAt": "2026-12-14T02:48:36Z"
+      },
+      "latestReleaseDate": "2026-12-14T02:48:36Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 51.83,
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "system",
+        "weather",
+        "trending",
         "new-releases"
       ]
     }

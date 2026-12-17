@@ -4,8 +4,8 @@
   "name": "Forum",
   "stringKey": "cat_name_forum",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 2,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 3,
   "repositories": [
     {
       "id": 142456757,
@@ -108,6 +108,72 @@
       "iconUrl": "https://raw.githubusercontent.com/lucaslus/LinDo/main/composeApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "forum",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1163722813,
+      "name": "Aura",
+      "fullName": "SysAdminDoc/Aura",
+      "owner": {
+        "login": "SysAdminDoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/54586742?v=4"
+      },
+      "description": "Aura is an open-source Zedge alternative with YouTube and Reddit integration. Wallpapers, video wallpapers, ringtones & sounds. yt-dlp powered. No accounts, no ads.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SysAdminDoc/Aura",
+      "stargazersCount": 64,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "dark-theme",
+        "jetpack-compose",
+        "kotlin",
+        "live-wallpaper",
+        "material3",
+        "newpipe",
+        "open-source",
+        "ringtone",
+        "wallpaper",
+        "youtube",
+        "yt-dlp",
+        "zedge-alternative"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SysAdminDoc/Aura/releases{/id}",
+      "updatedAt": "2026-12-16T19:19:35Z",
+      "createdAt": "2026-02-22T03:23:22Z",
+      "pushedAt": "2026-12-06T16:27:35Z",
+      "downloadCount": 6511,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.47.0",
+          "publishedAt": "2026-12-06T16:27:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.47.0",
+        "fileName": "Aura-v6.47.0-versionCode-152-universal-release.apk",
+        "apkUrl": "https://github.com/SysAdminDoc/Aura/releases/download/v6.47.0/Aura-v6.47.0-versionCode-152-universal-release.apk",
+        "size": 70675025,
+        "publishedAt": "2026-12-06T16:27:48Z"
+      },
+      "latestReleaseDate": "2026-12-06T16:27:48Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 65.3,
+      "iconUrl": "https://raw.githubusercontent.com/SysAdminDoc/Aura/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "forum",
+        "internet",
+        "video-players",
+        "online-media-player",
+        "theming",
+        "wallpaper",
+        "trending",
         "new-releases"
       ]
     }

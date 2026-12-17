@@ -4,8 +4,8 @@
   "name": "Radio",
   "stringKey": "cat_name_radio",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 9,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 11,
   "repositories": [
     {
       "id": 1283291297,
@@ -280,6 +280,65 @@
       ]
     },
     {
+      "id": 1035033739,
+      "name": "sound_center",
+      "fullName": "Azare77/sound_center",
+      "owner": {
+        "login": "Azare77",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/68433686?v=4"
+      },
+      "description": "A modern, customizable, open-source music player for Android and Linux.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Azare77/sound_center",
+      "stargazersCount": 67,
+      "forksCount": 6,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "flutter",
+        "internet-radio",
+        "linux",
+        "music-player",
+        "open-source",
+        "podcast",
+        "soundcloud"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Azare77/sound_center/releases{/id}",
+      "updatedAt": "2026-12-13T23:55:56Z",
+      "createdAt": "2025-08-09T14:12:46Z",
+      "pushedAt": "2026-11-18T08:41:38Z",
+      "downloadCount": 1615,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.0",
+          "publishedAt": "2026-11-18T08:51:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.0",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/Azare77/sound_center/releases/download/v1.3.0/app-arm64-v8a-release.apk",
+        "size": 14138036,
+        "publishedAt": "2026-11-18T08:51:41Z"
+      },
+      "latestReleaseDate": "2026-11-18T08:51:41Z",
+      "releaseRecency": 29,
+      "releaseRecencyText": "Released 29 days ago",
+      "trendingScore": 32.71,
+      "iconUrl": "https://raw.githubusercontent.com/Azare77/sound_center/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "online-media-player",
+        "podcast",
+        "radio",
+        "trending"
+      ]
+    },
+    {
       "id": 1269147799,
       "name": "headentclient",
       "fullName": "MikrotikExe/headentclient",
@@ -408,6 +467,60 @@
         "internet",
         "video-players",
         "online-media-player",
+        "radio",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1125549070,
+      "name": "British-Radio-Player",
+      "fullName": "hyliankid14/British-Radio-Player",
+      "owner": {
+        "login": "hyliankid14",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1757523?v=4"
+      },
+      "description": "Stream 80+ BBC Radio stations and over 1,000 podcasts with Android Auto integration, live show/track metadata, favourites, and a modern Material Design 3 interface.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/hyliankid14/British-Radio-Player",
+      "stargazersCount": 24,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android-application",
+        "android-auto",
+        "bbc-radio",
+        "material-design",
+        "podcast-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/hyliankid14/British-Radio-Player/releases{/id}",
+      "updatedAt": "2026-11-10T13:23:16Z",
+      "createdAt": "2025-12-30T23:41:24Z",
+      "pushedAt": "2026-12-16T22:12:07Z",
+      "downloadCount": 1304,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.6",
+          "publishedAt": "2026-11-15T22:35:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.6",
+        "fileName": "british-radio-player.apk",
+        "apkUrl": "https://github.com/hyliankid14/British-Radio-Player/releases/download/v2.1.6/british-radio-player.apk",
+        "size": 23499150,
+        "publishedAt": "2026-11-15T22:35:51Z"
+      },
+      "latestReleaseDate": "2026-11-15T22:35:51Z",
+      "releaseRecency": 31,
+      "releaseRecencyText": "Released 31 days ago",
+      "trendingScore": 25.82,
+      "iconUrl": null,
+      "categories": [
+        "podcast",
         "radio",
         "streaming-app",
         "trending"

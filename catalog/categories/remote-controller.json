@@ -4,8 +4,8 @@
   "name": "Remote Controller",
   "stringKey": "cat_name_remote_controller",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 21,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 23,
   "repositories": [
     {
       "id": 299354207,
@@ -1348,6 +1348,144 @@
         "online-media-player",
         "remote-controller",
         "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1346683510,
+      "name": "lululemon-mirror-repurpose",
+      "fullName": "TimStewartJ/lululemon-mirror-repurpose",
+      "owner": {
+        "login": "TimStewartJ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/37033036?v=4"
+      },
+      "description": "Software-only revival of the discontinued Lululemon MIRROR fitness mirror (aka lululemon Studio Mirror, originally by Mirror.co): replacement Android home app with clock, weather and photo dashboards, phone web controls, Wi-Fi setup, LAN OTA updates with rollback, and FCast casting. Original Qualcomm units; no mainboard swap.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose",
+      "stargazersCount": 38,
+      "forksCount": 3,
+      "language": "Python",
+      "topics": [
+        "android",
+        "e-waste",
+        "fcast",
+        "home-assistant",
+        "ifc6309",
+        "lululemon-mirror",
+        "lululemon-mirror-smartmirror",
+        "lululemon-studio-mirror",
+        "magic-mirror",
+        "mirror-fitness",
+        "msm8916",
+        "repurpose",
+        "right-to-repair",
+        "smart-mirror"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TimStewartJ/lululemon-mirror-repurpose/releases{/id}",
+      "updatedAt": "2026-12-11T23:55:29Z",
+      "createdAt": "2026-08-25T22:30:44Z",
+      "pushedAt": "2026-12-16T17:37:21Z",
+      "downloadCount": 162,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.0",
+          "publishedAt": "2026-10-01T16:04:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.0",
+        "fileName": "mirror-home-2.2.0.apk",
+        "apkUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose/releases/download/v2.2.0/mirror-home-2.2.0.apk",
+        "size": 4435410,
+        "publishedAt": "2026-10-01T16:04:43Z"
+      },
+      "latestReleaseDate": "2026-10-01T16:04:43Z",
+      "releaseRecency": 76,
+      "releaseRecencyText": "Released 76 days ago",
+      "trendingScore": 30.73,
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "connectivity",
+        "remote-controller",
+        "sports-health",
+        "unit-converter",
+        "weather",
+        "trending"
+      ]
+    },
+    {
+      "id": 1427179565,
+      "name": "multicam-recorder",
+      "fullName": "dean9703111/multicam-recorder",
+      "owner": {
+        "login": "dean9703111",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/28969684?v=4"
+      },
+      "description": "多機錄影：免費開源的手機多機位錄影工具，用電腦一鍵遙控多支 Android 手機同步錄影。即時畫面、各別變焦、手機原生 4K、臉部優先對焦曝光、直式＋橫式同時錄（長影片＋短影音），邊錄邊傳回電腦，還能一次裁掉每台的頭尾。Free open-source multi-camera recorder: control multiple Android phones from a web dashboard (macOS / Windows) and record synchronized 4K with live view, face priority and lossless trimming over Wi-Fi.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dean9703111/multicam-recorder",
+      "stargazersCount": 22,
+      "forksCount": 7,
+      "language": "TypeScript",
+      "topics": [
+        "4k",
+        "android",
+        "android-camera",
+        "camera2",
+        "content-creation",
+        "kotlin",
+        "live-preview",
+        "macos",
+        "multi-camera",
+        "multicam",
+        "nodejs",
+        "podcast",
+        "remote-control",
+        "remote-recording",
+        "self-hosted",
+        "vertical-video",
+        "video-production",
+        "video-recording",
+        "wifi",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dean9703111/multicam-recorder/releases{/id}",
+      "updatedAt": "2026-12-08T06:41:15Z",
+      "createdAt": "2026-10-20T15:00:38Z",
+      "pushedAt": "2026-12-14T09:07:16Z",
+      "downloadCount": 129,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.6.4",
+          "publishedAt": "2026-12-14T09:07:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.6.4",
+        "fileName": "MultiCamRecorder.apk",
+        "apkUrl": "https://github.com/dean9703111/multicam-recorder/releases/download/v0.6.4/MultiCamRecorder.apk",
+        "size": 16351490,
+        "publishedAt": "2026-12-14T09:07:17Z"
+      },
+      "latestReleaseDate": "2026-12-14T09:07:17Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 33.69,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "multimedia",
+        "music-audio",
+        "podcast",
+        "remote-controller",
+        "trending",
         "new-releases"
       ]
     }

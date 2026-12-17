@@ -4,8 +4,8 @@
   "name": "Security",
   "stringKey": "cat_name_security",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 56,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 68,
   "repositories": [
     {
       "id": 291438522,
@@ -1758,6 +1758,186 @@
       ]
     },
     {
+      "id": 632693436,
+      "name": "mhabit",
+      "fullName": "FriesI23/mhabit",
+      "owner": {
+        "login": "FriesI23",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/20661034?v=4"
+      },
+      "description": "Open-source Flutter habit tracker with smart scoring, WebDAV sync, local-first storage, privacy-focused design, and support for Android, iOS, Windows, macOS, and Linux.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/FriesI23/mhabit",
+      "stargazersCount": 1763,
+      "forksCount": 104,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "cross-platform",
+        "dart",
+        "flutter",
+        "goal-tracking",
+        "habit-tracker",
+        "habit-tracking",
+        "ios",
+        "linux",
+        "local-first",
+        "macos",
+        "material3",
+        "micro-habit",
+        "offline-first",
+        "open-source",
+        "privacy-focused",
+        "productivity",
+        "self-improvement",
+        "webdav",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/FriesI23/mhabit/releases{/id}",
+      "updatedAt": "2026-12-17T10:25:41Z",
+      "createdAt": "2023-04-26T00:03:15Z",
+      "pushedAt": "2026-12-15T12:09:36Z",
+      "downloadCount": 53975,
+      "openIssuesCount": 101,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.27.27+216",
+          "publishedAt": "2026-12-14T01:22:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.27.27+216",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/FriesI23/mhabit/releases/download/v1.27.27%2B216/app-arm64-v8a-release.apk",
+        "size": 39223309,
+        "publishedAt": "2026-12-14T01:22:28Z"
+      },
+      "latestReleaseDate": "2026-12-14T01:22:28Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 71.49,
+      "iconUrl": "https://raw.githubusercontent.com/FriesI23/mhabit/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "cloud-storage",
+        "habit-tracker",
+        "security",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 280846158,
+      "name": "Habo",
+      "fullName": "xpavle00/Habo",
+      "owner": {
+        "login": "xpavle00",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7284227?v=4"
+      },
+      "description": "Privacy-first habit tracker for iOS and Android. E2EE sync, self-hostable, built with Flutter.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/xpavle00/Habo",
+      "stargazersCount": 1592,
+      "forksCount": 185,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "backup",
+        "e2e-encryption",
+        "flutter",
+        "habit-tracker",
+        "ios",
+        "minimalistic",
+        "simple",
+        "sync"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xpavle00/Habo/releases{/id}",
+      "updatedAt": "2026-12-17T02:54:00Z",
+      "createdAt": "2020-07-19T10:54:24Z",
+      "pushedAt": "2026-11-16T14:50:46Z",
+      "downloadCount": 6224,
+      "openIssuesCount": 31,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.0.0-foss",
+          "publishedAt": "2026-10-02T18:59:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.0.0-foss",
+        "fileName": "app-arm64-v8a-release_signed.apk",
+        "apkUrl": "https://github.com/xpavle00/Habo/releases/download/v4.0.0-foss/app-arm64-v8a-release_signed.apk",
+        "size": 20906051,
+        "publishedAt": "2026-10-02T18:59:29Z"
+      },
+      "latestReleaseDate": "2026-10-02T18:59:29Z",
+      "releaseRecency": 75,
+      "releaseRecencyText": "Released 75 days ago",
+      "trendingScore": 43.6,
+      "iconUrl": "https://raw.githubusercontent.com/xpavle00/Habo/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "cloud-storage",
+        "habit-tracker",
+        "security",
+        "trending"
+      ]
+    },
+    {
+      "id": 554870897,
+      "name": "WallYou",
+      "fullName": "you-apps/WallYou",
+      "owner": {
+        "login": "you-apps",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/142103099?v=4"
+      },
+      "description": "Privacy focused wallpaper app built with MD3",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/you-apps/WallYou",
+      "stargazersCount": 1544,
+      "forksCount": 65,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "kotlin",
+        "wallpaper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/you-apps/WallYou/releases{/id}",
+      "updatedAt": "2026-12-17T08:09:55Z",
+      "createdAt": "2022-10-20T14:39:46Z",
+      "pushedAt": "2026-12-06T13:41:58Z",
+      "downloadCount": 77685,
+      "openIssuesCount": 18,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v17.1",
+          "publishedAt": "2026-10-29T18:52:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v17.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/you-apps/WallYou/releases/download/v17.1/app-release.apk",
+        "size": 4146761,
+        "publishedAt": "2026-10-29T18:52:04Z"
+      },
+      "latestReleaseDate": "2026-10-29T18:52:04Z",
+      "releaseRecency": 48,
+      "releaseRecencyText": "Released 48 days ago",
+      "trendingScore": 63.33,
+      "iconUrl": "https://raw.githubusercontent.com/you-apps/WallYou/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "security",
+        "wallpaper",
+        "trending"
+      ]
+    },
+    {
       "id": 1070281089,
       "name": "Monica",
       "fullName": "Monica-Pass/Monica",
@@ -1812,6 +1992,69 @@
       "categories": [
         "password-2fa",
         "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1262952417,
+      "name": "streak",
+      "fullName": "InlitX/streak",
+      "owner": {
+        "login": "InlitX",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/193412982?v=4"
+      },
+      "description": "Minimal, private, ad-free habit tracker built with Flutter — track habits, build streaks, all offline.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/InlitX/streak",
+      "stargazersCount": 1388,
+      "forksCount": 89,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "dart",
+        "fdroid",
+        "flutter",
+        "google",
+        "habit",
+        "habit-tracker",
+        "habits",
+        "kotlin",
+        "planner",
+        "privacy",
+        "productivity",
+        "todoapp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/InlitX/streak/releases{/id}",
+      "updatedAt": "2026-12-17T15:01:41Z",
+      "createdAt": "2026-06-08T13:30:49Z",
+      "pushedAt": "2026-12-16T07:51:43Z",
+      "downloadCount": 41016,
+      "openIssuesCount": 33,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.13.0",
+          "publishedAt": "2026-12-12T21:03:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.13.0",
+        "fileName": "Streak-arm64-v8a.apk",
+        "apkUrl": "https://github.com/InlitX/streak/releases/download/v2.13.0/Streak-arm64-v8a.apk",
+        "size": 40515986,
+        "publishedAt": "2026-12-12T21:03:42Z"
+      },
+      "latestReleaseDate": "2026-12-12T21:03:42Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 177.58,
+      "iconUrl": "https://raw.githubusercontent.com/InlitX/streak/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "habit-tracker",
+        "security",
+        "productivity",
+        "trending",
         "new-releases"
       ]
     },
@@ -2007,6 +2250,75 @@
       ]
     },
     {
+      "id": 450825576,
+      "name": "Clock",
+      "fullName": "BlackyHawky/Clock",
+      "owner": {
+        "login": "BlackyHawky",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/139015663?v=4"
+      },
+      "description": "Customizable, privacy‑first, open-source clock app inspired by AOSP DeskClock",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/BlackyHawky/Clock",
+      "stargazersCount": 1256,
+      "forksCount": 110,
+      "language": "Java",
+      "topics": [
+        "alarm",
+        "analog-clock",
+        "android",
+        "android15",
+        "aosp-clock",
+        "clock",
+        "clock-java",
+        "clockwidget",
+        "digital-clock",
+        "fdroid",
+        "foss",
+        "izzyondroid",
+        "java",
+        "material-design",
+        "material-ui",
+        "material3",
+        "screensaver",
+        "stopwatch",
+        "timer",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/BlackyHawky/Clock/releases{/id}",
+      "updatedAt": "2026-12-17T13:17:30Z",
+      "createdAt": "2022-01-22T13:29:52Z",
+      "pushedAt": "2026-12-16T20:39:22Z",
+      "downloadCount": 114882,
+      "openIssuesCount": 18,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.41",
+          "publishedAt": "2026-12-01T22:05:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.41",
+        "fileName": "Clock_2.41-release.apk",
+        "apkUrl": "https://github.com/BlackyHawky/Clock/releases/download/2.41/Clock_2.41-release.apk",
+        "size": 7358629,
+        "publishedAt": "2026-12-01T22:05:30Z"
+      },
+      "latestReleaseDate": "2026-12-01T22:05:30Z",
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
+      "trendingScore": 59.03,
+      "iconUrl": "https://raw.githubusercontent.com/BlackyHawky/Clock/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "clock",
+        "security",
+        "time",
+        "trending"
+      ]
+    },
+    {
       "id": 1493270971,
       "name": "Opusetta",
       "fullName": "ShintoKosei/Opusetta",
@@ -2185,6 +2497,134 @@
         "remote-controller",
         "security",
         "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1124960339,
+      "name": "OpenTubeX",
+      "fullName": "OpenTubeX/OpenTubeX",
+      "owner": {
+        "login": "OpenTubeX",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/256300908?v=4"
+      },
+      "description": "📺 Highly customizable, privacy-focused YouTube client for power users. Also follows Twitch, SoundCloud, PeerTube, podcasts, RSS, and anything yt-dlp can play.",
+      "defaultBranch": "development",
+      "htmlUrl": "https://github.com/OpenTubeX/OpenTubeX",
+      "stargazersCount": 834,
+      "forksCount": 52,
+      "language": "JavaScript",
+      "topics": [
+        "ad-free",
+        "alternative-frontends",
+        "android",
+        "android-tv",
+        "chromecast",
+        "degoogle",
+        "invidious",
+        "ios",
+        "peertube",
+        "privacy",
+        "rss",
+        "self-hosted",
+        "sponsorblock",
+        "tvos",
+        "twitch",
+        "youtube",
+        "youtube-client",
+        "youtube-downloader",
+        "youtube-frontend",
+        "yt-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/OpenTubeX/OpenTubeX/releases{/id}",
+      "updatedAt": "2026-12-17T13:19:51Z",
+      "createdAt": "2025-12-29T23:15:50Z",
+      "pushedAt": "2026-12-17T15:15:13Z",
+      "downloadCount": 131988,
+      "openIssuesCount": 84,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.38.7-beta",
+          "publishedAt": "2026-12-15T14:12:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.38.7-beta",
+        "fileName": "org.opentubex.app-0.38.7-beta-arm64-v8a.apk",
+        "apkUrl": "https://github.com/OpenTubeX/OpenTubeX/releases/download/v0.38.7-beta/org.opentubex.app-0.38.7-beta-arm64-v8a.apk",
+        "size": 68756733,
+        "publishedAt": "2026-12-15T14:12:23Z"
+      },
+      "latestReleaseDate": "2026-12-15T14:12:23Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 62.39,
+      "iconUrl": "https://raw.githubusercontent.com/OpenTubeX/OpenTubeX/development/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "connectivity",
+        "internet",
+        "music-audio",
+        "video-players",
+        "news",
+        "online-media-player",
+        "podcast",
+        "security",
+        "streaming-app",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 624368965,
+      "name": "ClockYou",
+      "fullName": "you-apps/ClockYou",
+      "owner": {
+        "login": "you-apps",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/142103099?v=4"
+      },
+      "description": "Privacy focused clock app built with MD3",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/you-apps/ClockYou",
+      "stargazersCount": 721,
+      "forksCount": 45,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "clock",
+        "kotlin"
+      ],
+      "releasesUrl": "https://api.github.com/repos/you-apps/ClockYou/releases{/id}",
+      "updatedAt": "2026-12-15T15:01:23Z",
+      "createdAt": "2023-04-06T10:09:33Z",
+      "pushedAt": "2026-12-14T11:20:29Z",
+      "downloadCount": 33172,
+      "openIssuesCount": 16,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v13.0",
+          "publishedAt": "2026-12-11T10:46:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v13.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/you-apps/ClockYou/releases/download/v13.0/app-release.apk",
+        "size": 4345315,
+        "publishedAt": "2026-12-11T10:46:55Z"
+      },
+      "latestReleaseDate": "2026-12-11T10:46:55Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 61.67,
+      "iconUrl": "https://raw.githubusercontent.com/you-apps/ClockYou/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "clock",
+        "security",
+        "trending",
         "new-releases"
       ]
     },
@@ -2900,6 +3340,204 @@
       ]
     },
     {
+      "id": 233246015,
+      "name": "Flashy",
+      "fullName": "Crazy-Marvin/Flashy",
+      "owner": {
+        "login": "Crazy-Marvin",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/15004275?v=4"
+      },
+      "description": "Simple & Privacy-Friendly Flashlight App",
+      "defaultBranch": "development",
+      "htmlUrl": "https://github.com/Crazy-Marvin/Flashy",
+      "stargazersCount": 128,
+      "forksCount": 29,
+      "language": "Java",
+      "topics": [
+        "android",
+        "brightness",
+        "brightness-control",
+        "flashlight",
+        "hacktoberfest",
+        "java",
+        "privacy-friendly",
+        "tools"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Crazy-Marvin/Flashy/releases{/id}",
+      "updatedAt": "2026-12-16T00:15:40Z",
+      "createdAt": "2020-01-11T14:40:11Z",
+      "pushedAt": "2026-11-30T01:53:17Z",
+      "downloadCount": 2942,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.7",
+          "publishedAt": "2026-10-10T18:53:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.7",
+        "fileName": "Flashy-3.7-fdroid-release.apk",
+        "apkUrl": "https://github.com/Crazy-Marvin/Flashy/releases/download/v3.7/Flashy-3.7-fdroid-release.apk",
+        "size": 2405402,
+        "publishedAt": "2026-10-10T18:53:38Z"
+      },
+      "latestReleaseDate": "2026-10-10T18:53:38Z",
+      "releaseRecency": 67,
+      "releaseRecencyText": "Released 67 days ago",
+      "trendingScore": 39.01,
+      "iconUrl": "https://raw.githubusercontent.com/Crazy-Marvin/Flashy/development/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "flashlight",
+        "security",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 963138052,
+      "name": "PlugBrain",
+      "fullName": "msbelaid/PlugBrain",
+      "owner": {
+        "login": "msbelaid",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/57816724?v=4"
+      },
+      "description": "Break the doomscroll habit with a quick math challenge. The more you scroll, the harder it gets. Step away and it gets easier. Open source, no ads, no tracking, works offline.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/msbelaid/PlugBrain",
+      "stargazersCount": 115,
+      "forksCount": 39,
+      "language": "Kotlin",
+      "topics": [
+        "addiction",
+        "android",
+        "app-blocker",
+        "app-usage",
+        "digital-detox",
+        "digitalwellbeing",
+        "distraction-blocker",
+        "doomscrolling",
+        "f-droid",
+        "focus",
+        "focus-app",
+        "jetpack-compose",
+        "kotlin",
+        "made-in-algeria",
+        "mental-calculation",
+        "mental-math",
+        "open-source",
+        "privacy",
+        "productivity",
+        "screen-time"
+      ],
+      "releasesUrl": "https://api.github.com/repos/msbelaid/PlugBrain/releases{/id}",
+      "updatedAt": "2026-12-10T11:21:58Z",
+      "createdAt": "2025-04-09T08:05:39Z",
+      "pushedAt": "2026-12-10T10:27:06Z",
+      "downloadCount": 1895,
+      "openIssuesCount": 28,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.5",
+          "publishedAt": "2026-11-19T21:21:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6.5",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/msbelaid/PlugBrain/releases/download/v1.6.5/app-release.apk",
+        "size": 4251104,
+        "publishedAt": "2026-11-19T21:21:42Z"
+      },
+      "latestReleaseDate": "2026-11-19T21:21:42Z",
+      "releaseRecency": 27,
+      "releaseRecencyText": "Released 27 days ago",
+      "trendingScore": 64.73,
+      "iconUrl": "https://raw.githubusercontent.com/msbelaid/PlugBrain/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "habit-tracker",
+        "science-education",
+        "security",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1026534357,
+      "name": "MegaV_Public",
+      "fullName": "Romaxa55/MegaV_Public",
+      "owner": {
+        "login": "Romaxa55",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6898044?v=4"
+      },
+      "description": "MegaV VPN — fast, private VPN on the Xray core: VLESS + Reality, VMess, Trojan, Shadowsocks, Hysteria 2. One tap to connect, servers in dozens of countries checked around the clock. Android, Android TV, iOS, macOS, Windows, Linux. Subscription service.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Romaxa55/MegaV_Public",
+      "stargazersCount": 115,
+      "forksCount": 14,
+      "language": null,
+      "topics": [
+        "ad-blocker",
+        "android",
+        "android-tv",
+        "hysteria2",
+        "ios",
+        "linux",
+        "macos",
+        "no-logs",
+        "privacy",
+        "shadowsocks",
+        "split-tunneling",
+        "subscription",
+        "trojan",
+        "v2ray",
+        "vless",
+        "vless-reality",
+        "vmess",
+        "vpn",
+        "windows",
+        "xray"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Romaxa55/MegaV_Public/releases{/id}",
+      "updatedAt": "2026-12-17T14:03:44Z",
+      "createdAt": "2025-07-26T04:48:56Z",
+      "pushedAt": "2026-12-17T15:01:51Z",
+      "downloadCount": 17162,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.0.17",
+          "publishedAt": "2026-12-05T23:18:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.0.17",
+        "fileName": "MegaV-Stripe-5.0.17-armv7.apk",
+        "apkUrl": "https://github.com/Romaxa55/MegaV_Public/releases/download/v5.0.17/MegaV-Stripe-5.0.17-armv7.apk",
+        "size": 81469196,
+        "publishedAt": "2026-12-05T23:18:53Z"
+      },
+      "latestReleaseDate": "2026-12-05T23:18:53Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 28.52,
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "dns-hosts",
+        "security",
+        "vpn",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1249523148,
       "name": "OpenVitals",
       "fullName": "Hale-MTU/OpenVitals",
@@ -3278,6 +3916,77 @@
       ]
     },
     {
+      "id": 1163695448,
+      "name": "AlarmClockXtreme",
+      "fullName": "SysAdminDoc/AlarmClockXtreme",
+      "owner": {
+        "login": "SysAdminDoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/54586742?v=4"
+      },
+      "description": "Open-source Android alarm clock for heavy sleepers. Exact scheduling and 30 dismiss challenges help you wake up and stay up. No ads or account. Nothing tracks you.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SysAdminDoc/AlarmClockXtreme",
+      "stargazersCount": 63,
+      "forksCount": 16,
+      "language": "Kotlin",
+      "topics": [
+        "alarm-clock",
+        "android",
+        "android-app",
+        "bedtime",
+        "dismiss-challenges",
+        "exact-alarm",
+        "heavy-sleepers",
+        "jetpack-compose",
+        "kotlin",
+        "no-ads",
+        "open-source",
+        "philips-hue",
+        "privacy",
+        "shift-work",
+        "sleep-tracker",
+        "smart-alarm",
+        "tasker",
+        "wear-os",
+        "weather",
+        "yt-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SysAdminDoc/AlarmClockXtreme/releases{/id}",
+      "updatedAt": "2026-12-13T14:49:43Z",
+      "createdAt": "2026-02-22T02:03:08Z",
+      "pushedAt": "2026-12-16T17:32:02Z",
+      "downloadCount": 3681,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.17.0",
+          "publishedAt": "2026-12-06T05:02:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.17.0",
+        "fileName": "AlarmClockXtreme-v1.17.0-fdroid-release.apk",
+        "apkUrl": "https://github.com/SysAdminDoc/AlarmClockXtreme/releases/download/v1.17.0/AlarmClockXtreme-v1.17.0-fdroid-release.apk",
+        "size": 9810726,
+        "publishedAt": "2026-12-06T05:02:23Z"
+      },
+      "latestReleaseDate": "2026-12-06T05:02:23Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 83.23,
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "internet",
+        "security",
+        "weather",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 586677516,
       "name": "IndicatorsWhitelist",
       "fullName": "gilbsgilbs/IndicatorsWhitelist",
@@ -3381,6 +4090,52 @@
         "task",
         "productivity",
         "new-releases"
+      ]
+    },
+    {
+      "id": 43291217,
+      "name": "privacy-friendly-torchlight",
+      "fullName": "SecUSo/privacy-friendly-torchlight",
+      "owner": {
+        "login": "SecUSo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5667328?v=4"
+      },
+      "description": "Privacy Friendly App that \"turns\" the Android devices into flashlights.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/SecUSo/privacy-friendly-torchlight",
+      "stargazersCount": 33,
+      "forksCount": 8,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/SecUSo/privacy-friendly-torchlight/releases{/id}",
+      "updatedAt": "2026-08-16T00:49:59Z",
+      "createdAt": "2015-09-28T09:12:10Z",
+      "pushedAt": "2026-05-29T10:57:39Z",
+      "downloadCount": 616,
+      "openIssuesCount": 14,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.5",
+          "publishedAt": "2025-07-14T19:48:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.5",
+        "fileName": "pfa-torchlight-release-v1.3.5.apk",
+        "apkUrl": "https://github.com/SecUSo/privacy-friendly-torchlight/releases/download/v1.3.5/pfa-torchlight-release-v1.3.5.apk",
+        "size": 2721653,
+        "publishedAt": "2025-07-14T19:48:29Z"
+      },
+      "latestReleaseDate": "2025-07-14T19:48:29Z",
+      "releaseRecency": 520,
+      "releaseRecencyText": "Released 520 days ago",
+      "trendingScore": 25.08,
+      "iconUrl": "https://raw.githubusercontent.com/SecUSo/privacy-friendly-torchlight/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "security",
+        "trending"
       ]
     }
   ]

@@ -4,8 +4,8 @@
   "name": "Time",
   "stringKey": "cat_name_time",
   "platform": "android",
-  "lastUpdated": "2026-12-17T14:55:04Z",
-  "totalCount": 10,
+  "lastUpdated": "2026-12-17T15:21:56Z",
+  "totalCount": 16,
   "repositories": [
     {
       "id": 251396732,
@@ -80,7 +80,7 @@
       "description": "Minimal AF Launcher for Android. Reduce your screen time. Daily wallpapers.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/tanujnotes/Olauncher",
-      "stargazersCount": 4069,
+      "stargazersCount": 4070,
       "forksCount": 581,
       "language": "Kotlin",
       "topics": [
@@ -97,10 +97,10 @@
         "wallpaper"
       ],
       "releasesUrl": "https://api.github.com/repos/tanujnotes/Olauncher/releases{/id}",
-      "updatedAt": "2026-12-17T10:24:15Z",
+      "updatedAt": "2026-12-17T12:52:19Z",
       "createdAt": "2020-07-10T13:16:58Z",
       "pushedAt": "2026-11-26T10:04:23Z",
-      "downloadCount": 60622,
+      "downloadCount": 60651,
       "openIssuesCount": 21,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -120,7 +120,7 @@
       "latestReleaseDate": "2026-09-17T10:29:29Z",
       "releaseRecency": 91,
       "releaseRecencyText": "Released 91 days ago",
-      "trendingScore": 72.63,
+      "trendingScore": 82.62,
       "iconUrl": "https://raw.githubusercontent.com/tanujnotes/Olauncher/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "launcher",
@@ -260,6 +260,75 @@
       ]
     },
     {
+      "id": 450825576,
+      "name": "Clock",
+      "fullName": "BlackyHawky/Clock",
+      "owner": {
+        "login": "BlackyHawky",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/139015663?v=4"
+      },
+      "description": "Customizable, privacy‑first, open-source clock app inspired by AOSP DeskClock",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/BlackyHawky/Clock",
+      "stargazersCount": 1256,
+      "forksCount": 110,
+      "language": "Java",
+      "topics": [
+        "alarm",
+        "analog-clock",
+        "android",
+        "android15",
+        "aosp-clock",
+        "clock",
+        "clock-java",
+        "clockwidget",
+        "digital-clock",
+        "fdroid",
+        "foss",
+        "izzyondroid",
+        "java",
+        "material-design",
+        "material-ui",
+        "material3",
+        "screensaver",
+        "stopwatch",
+        "timer",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/BlackyHawky/Clock/releases{/id}",
+      "updatedAt": "2026-12-17T13:17:30Z",
+      "createdAt": "2022-01-22T13:29:52Z",
+      "pushedAt": "2026-12-16T20:39:22Z",
+      "downloadCount": 114882,
+      "openIssuesCount": 18,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.41",
+          "publishedAt": "2026-12-01T22:05:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.41",
+        "fileName": "Clock_2.41-release.apk",
+        "apkUrl": "https://github.com/BlackyHawky/Clock/releases/download/2.41/Clock_2.41-release.apk",
+        "size": 7358629,
+        "publishedAt": "2026-12-01T22:05:30Z"
+      },
+      "latestReleaseDate": "2026-12-01T22:05:30Z",
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
+      "trendingScore": 59.03,
+      "iconUrl": "https://raw.githubusercontent.com/BlackyHawky/Clock/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "clock",
+        "security",
+        "time",
+        "trending"
+      ]
+    },
+    {
       "id": 1463549410,
       "name": "MicMask",
       "fullName": "Taocrypt/MicMask",
@@ -373,6 +442,129 @@
       ]
     },
     {
+      "id": 508176392,
+      "name": "Clock",
+      "fullName": "FossifyOrg/Clock",
+      "owner": {
+        "login": "FossifyOrg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/152776864?v=4"
+      },
+      "description": "Combination of a beautiful clock with widget, alarm, stopwatch & timer, no ads",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/FossifyOrg/Clock",
+      "stargazersCount": 746,
+      "forksCount": 86,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "clock",
+        "foss",
+        "kotlin",
+        "open-source"
+      ],
+      "releasesUrl": "https://api.github.com/repos/FossifyOrg/Clock/releases{/id}",
+      "updatedAt": "2026-12-15T10:56:55Z",
+      "createdAt": "2022-06-28T06:09:40Z",
+      "pushedAt": "2026-12-16T00:57:21Z",
+      "downloadCount": 48016,
+      "openIssuesCount": 106,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.6.0",
+          "publishedAt": "2026-01-30T20:47:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.6.0",
+        "fileName": "clock-10-foss-release.apk",
+        "apkUrl": "https://github.com/FossifyOrg/Clock/releases/download/1.6.0/clock-10-foss-release.apk",
+        "size": 9110265,
+        "publishedAt": "2026-01-30T20:47:19Z"
+      },
+      "latestReleaseDate": "2026-01-30T20:47:19Z",
+      "releaseRecency": 320,
+      "releaseRecencyText": "Released 320 days ago",
+      "trendingScore": 60.14,
+      "iconUrl": "https://raw.githubusercontent.com/FossifyOrg/Clock/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "clock",
+        "time",
+        "trending"
+      ]
+    },
+    {
+      "id": 305827642,
+      "name": "Positional",
+      "fullName": "Hamza417/Positional",
+      "owner": {
+        "login": "Hamza417",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/23103729?v=4"
+      },
+      "description": "An elegant and colorful location information app for Android with Compass, Clock, Level, Sun, Moon, Trail Marker and many other features.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Hamza417/Positional",
+      "stargazersCount": 297,
+      "forksCount": 32,
+      "language": "Kotlin",
+      "topics": [
+        "altitude",
+        "android",
+        "android-application",
+        "art",
+        "clock",
+        "compass",
+        "crowdin",
+        "customizable",
+        "elegant",
+        "flexible",
+        "graph",
+        "latitude",
+        "longitude",
+        "mvvm",
+        "position",
+        "speedometer",
+        "timezone",
+        "twilight",
+        "vector"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Hamza417/Positional/releases{/id}",
+      "updatedAt": "2026-11-23T21:29:54Z",
+      "createdAt": "2020-10-20T20:37:08Z",
+      "pushedAt": "2026-05-12T18:34:49Z",
+      "downloadCount": 5626,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v181.0.30",
+          "publishedAt": "2025-07-02T05:34:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v181.0.30",
+        "fileName": "app-full-release.apk",
+        "apkUrl": "https://github.com/Hamza417/Positional/releases/download/v181.0.30/app-full-release.apk",
+        "size": 10742426,
+        "publishedAt": "2025-07-02T05:34:56Z"
+      },
+      "latestReleaseDate": "2025-07-02T05:34:56Z",
+      "releaseRecency": 533,
+      "releaseRecencyText": "Released 533 days ago",
+      "trendingScore": 49.98,
+      "iconUrl": "https://raw.githubusercontent.com/Hamza417/Positional/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "clock",
+        "graphics",
+        "location-tracker",
+        "navigation",
+        "time",
+        "trending"
+      ]
+    },
+    {
       "id": 1414845281,
       "name": "expressive-clock",
       "fullName": "samuelbeckman/expressive-clock",
@@ -391,7 +583,7 @@
       "updatedAt": "2026-12-16T05:41:10Z",
       "createdAt": "2026-10-11T23:11:01Z",
       "pushedAt": "2026-12-17T09:12:52Z",
-      "downloadCount": 4660,
+      "downloadCount": 4704,
       "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -411,10 +603,12 @@
       "latestReleaseDate": "2026-12-17T09:12:57Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
+      "trendingScore": 61.21,
       "iconUrl": null,
       "categories": [
         "clock",
         "time",
+        "trending",
         "new-releases"
       ]
     },
@@ -533,6 +727,186 @@
         "calendar-agenda",
         "time",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1412624649,
+      "name": "htc-weather-flip-clock",
+      "fullName": "neptaligonzalez7-afk/htc-weather-flip-clock",
+      "owner": {
+        "login": "neptaligonzalez7-afk",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/254916010?v=4"
+      },
+      "description": "HTC Sense 4x2 Weather Flip Clock for modern Android (API 36). Open-Meteo weather, working flip animation & time updates. Not affiliated with HTC.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/neptaligonzalez7-afk/htc-weather-flip-clock",
+      "stargazersCount": 65,
+      "forksCount": 6,
+      "language": null,
+      "topics": [
+        "android",
+        "apk",
+        "flip-clock",
+        "htc",
+        "open-meteo",
+        "sense",
+        "weather",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/neptaligonzalez7-afk/htc-weather-flip-clock/releases{/id}",
+      "updatedAt": "2026-12-16T13:54:36Z",
+      "createdAt": "2026-10-10T01:31:05Z",
+      "pushedAt": "2026-11-09T00:25:08Z",
+      "downloadCount": 2230,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.15",
+          "publishedAt": "2026-11-09T00:25:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.15",
+        "fileName": "HTC-WeatherClock-10.10.1059527-android36-v1.2.15.apk",
+        "apkUrl": "https://github.com/neptaligonzalez7-afk/htc-weather-flip-clock/releases/download/v1.2.15/HTC-WeatherClock-10.10.1059527-android36-v1.2.15.apk",
+        "size": 37806324,
+        "publishedAt": "2026-11-09T00:25:09Z"
+      },
+      "latestReleaseDate": "2026-11-09T00:25:09Z",
+      "releaseRecency": 38,
+      "releaseRecencyText": "Released 38 days ago",
+      "trendingScore": 46.12,
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "time",
+        "weather",
+        "trending"
+      ]
+    },
+    {
+      "id": 94356112,
+      "name": "10-bitClockWidget",
+      "fullName": "ashutoshgngwr/10-bitClockWidget",
+      "owner": {
+        "login": "ashutoshgngwr",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7106123?v=4"
+      },
+      "description": "10-bit Clock Widget uses 10 binary dots and their color to represent current time in 12-hour format.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/ashutoshgngwr/10-bitClockWidget",
+      "stargazersCount": 61,
+      "forksCount": 12,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-widgets",
+        "clock",
+        "foss",
+        "java",
+        "material",
+        "personalization"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ashutoshgngwr/10-bitClockWidget/releases{/id}",
+      "updatedAt": "2026-11-17T13:57:30Z",
+      "createdAt": "2017-06-14T17:25:56Z",
+      "pushedAt": "2026-06-05T10:20:54Z",
+      "downloadCount": 1673,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2-1",
+          "publishedAt": "2023-10-02T11:11:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2-1",
+        "fileName": "10-bitClockWidget-release.apk",
+        "apkUrl": "https://github.com/ashutoshgngwr/10-bitClockWidget/releases/download/v2.2-1/10-bitClockWidget-release.apk",
+        "size": 1286664,
+        "publishedAt": "2023-10-02T11:11:06Z"
+      },
+      "latestReleaseDate": "2023-10-02T11:11:06Z",
+      "releaseRecency": 1172,
+      "releaseRecencyText": "Released 1172 days ago",
+      "trendingScore": 45.26,
+      "iconUrl": "https://raw.githubusercontent.com/ashutoshgngwr/10-bitClockWidget/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "clock",
+        "time",
+        "trending"
+      ]
+    },
+    {
+      "id": 1434811281,
+      "name": "Lucid-Alarm",
+      "fullName": "DarkAspect1/Lucid-Alarm",
+      "owner": {
+        "login": "DarkAspect1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/207188420?v=4"
+      },
+      "description": "One UI-inspired alarm app for Android. Focuses on deep customization and feature rich",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/DarkAspect1/Lucid-Alarm",
+      "stargazersCount": 38,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "alarm",
+        "alarm-clock",
+        "alarm-manager",
+        "alarm-system",
+        "alarmclock",
+        "android",
+        "android-app",
+        "android-application",
+        "clock",
+        "customization",
+        "jetpack-compose",
+        "kotlin",
+        "material-design",
+        "material-design-3",
+        "one-ui",
+        "open-source",
+        "open-source-project",
+        "stopwatch",
+        "timer",
+        "world-clock"
+      ],
+      "releasesUrl": "https://api.github.com/repos/DarkAspect1/Lucid-Alarm/releases{/id}",
+      "updatedAt": "2026-12-16T16:09:31Z",
+      "createdAt": "2026-10-26T18:59:47Z",
+      "pushedAt": "2026-11-11T16:09:00Z",
+      "downloadCount": 1603,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.5.1",
+          "publishedAt": "2026-11-11T15:36:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.5.1",
+        "fileName": "lucid.apk",
+        "apkUrl": "https://github.com/DarkAspect1/Lucid-Alarm/releases/download/1.5.1/lucid.apk",
+        "size": 8129871,
+        "publishedAt": "2026-11-11T15:36:47Z"
+      },
+      "latestReleaseDate": "2026-11-11T15:36:47Z",
+      "releaseRecency": 35,
+      "releaseRecencyText": "Released 35 days ago",
+      "trendingScore": 93.9,
+      "iconUrl": "https://raw.githubusercontent.com/DarkAspect1/Lucid-Alarm/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "clock",
+        "time",
+        "trending"
       ]
     },
     {

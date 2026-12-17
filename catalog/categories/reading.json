@@ -4,9 +4,80 @@
   "name": "Reading",
   "stringKey": "cat_name_reading",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 39,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 46,
   "repositories": [
+    {
+      "id": 1206390571,
+      "name": "VoiceStudio",
+      "fullName": "debpalash/VoiceStudio",
+      "owner": {
+        "login": "debpalash",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/4178343?v=4"
+      },
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/debpalash/VoiceStudio",
+      "stargazersCount": 129307,
+      "forksCount": 14553,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
+      ],
+      "releasesUrl": "https://api.github.com/repos/debpalash/VoiceStudio/releases{/id}",
+      "updatedAt": "2026-12-17T12:37:37Z",
+      "createdAt": "2026-04-09T21:40:26Z",
+      "pushedAt": "2026-12-17T07:49:55Z",
+      "downloadCount": 5353366,
+      "openIssuesCount": 74,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.6.1",
+          "publishedAt": "2026-12-12T18:17:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.6.1",
+        "fileName": "VoiceStudio-0.6.1-android.apk",
+        "apkUrl": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.1/VoiceStudio-0.6.1-android.apk",
+        "size": 140875772,
+        "publishedAt": "2026-12-12T18:17:55Z"
+      },
+      "latestReleaseDate": "2026-12-12T18:17:55Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "popularityScore": 158413,
+      "iconUrl": "https://raw.githubusercontent.com/debpalash/VoiceStudio/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "ai-chat",
+        "music-audio",
+        "video-players",
+        "reading",
+        "translation-dictionary",
+        "productivity",
+        "trending"
+      ]
+    },
     {
       "id": 743704912,
       "name": "mihon",
@@ -710,6 +781,62 @@
       "iconUrl": "https://raw.githubusercontent.com/hegaojian/JetpackMvvm/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "navigation",
+        "reading",
+        "trending"
+      ]
+    },
+    {
+      "id": 22558387,
+      "name": "Voice",
+      "fullName": "PaulWoitaschek/Voice",
+      "owner": {
+        "login": "PaulWoitaschek",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/743462?v=4"
+      },
+      "description": "A clean user focused audiobook player for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/PaulWoitaschek/Voice",
+      "stargazersCount": 3405,
+      "forksCount": 525,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "audiobook-player",
+        "compose",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "material-design",
+        "minimal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/PaulWoitaschek/Voice/releases{/id}",
+      "updatedAt": "2026-12-16T09:59:17Z",
+      "createdAt": "2014-08-02T22:01:39Z",
+      "pushedAt": "2026-12-17T02:45:52Z",
+      "downloadCount": 101480,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "26.12.5-5449966",
+          "publishedAt": "2026-12-10T21:44:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "26.12.5-5449966",
+        "fileName": "voice-foss-release.apk",
+        "apkUrl": "https://github.com/PaulWoitaschek/Voice/releases/download/26.12.5-5449966/voice-foss-release.apk",
+        "size": 11717467,
+        "publishedAt": "2026-12-10T21:44:57Z"
+      },
+      "latestReleaseDate": "2026-12-10T21:44:57Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 79.07,
+      "iconUrl": "https://raw.githubusercontent.com/PaulWoitaschek/Voice/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "music-audio",
         "reading",
         "trending"
       ]
@@ -1596,6 +1723,54 @@
       ]
     },
     {
+      "id": 859536477,
+      "name": "lissen-android",
+      "fullName": "GrakovNe/lissen-android",
+      "owner": {
+        "login": "GrakovNe",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/3668830?v=4"
+      },
+      "description": "Minimalistic Android client app for Audiobookshelf",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/GrakovNe/lissen-android",
+      "stargazersCount": 763,
+      "forksCount": 83,
+      "language": "Kotlin",
+      "topics": [
+        "audiobooks",
+        "audiobookshelf"
+      ],
+      "releasesUrl": "https://api.github.com/repos/GrakovNe/lissen-android/releases{/id}",
+      "updatedAt": "2026-12-15T03:23:20Z",
+      "createdAt": "2024-09-18T20:42:29Z",
+      "pushedAt": "2026-12-17T09:43:32Z",
+      "downloadCount": 80435,
+      "openIssuesCount": 11,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.13.12-release",
+          "publishedAt": "2026-12-17T09:41:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.13.12-release",
+        "fileName": "lissen-1.13.12-release.apk",
+        "apkUrl": "https://github.com/GrakovNe/lissen-android/releases/download/1.13.12-release/lissen-1.13.12-release.apk",
+        "size": 15379440,
+        "publishedAt": "2026-12-17T09:41:23Z"
+      },
+      "latestReleaseDate": "2026-12-17T09:41:23Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/GrakovNe/lissen-android/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "music-audio",
+        "reading"
+      ]
+    },
+    {
       "id": 1316127843,
       "name": "Ciallo-Reader",
       "fullName": "roxycon-dev/Ciallo-Reader",
@@ -1958,6 +2133,150 @@
       ]
     },
     {
+      "id": 1203199624,
+      "name": "OpalPlayer",
+      "fullName": "OpalPlayer/OpalPlayer",
+      "owner": {
+        "login": "OpalPlayer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/364944193?v=4"
+      },
+      "description": "Open-source media player and streaming hub: a Stremio & Kodi alternative and a Plex/Jellyfin/Emby client in one native app. Movies, TV, anime, live TV, YouTube, torrents, manga, music, podcasts and local AI. macOS, Linux, Windows, iOS & Android (preview).",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/OpalPlayer/OpalPlayer",
+      "stargazersCount": 221,
+      "forksCount": 31,
+      "language": "Zig",
+      "topics": [
+        "anime",
+        "iptv",
+        "jellyfin",
+        "kodi",
+        "live-tv",
+        "local-ai",
+        "manga-reader",
+        "mcp",
+        "media-player",
+        "mihon",
+        "mpv",
+        "plex",
+        "self-hosted",
+        "stremio",
+        "tachiyomi",
+        "torrent-streaming",
+        "video-player",
+        "video-streaming",
+        "youtube",
+        "zig"
+      ],
+      "releasesUrl": "https://api.github.com/repos/OpalPlayer/OpalPlayer/releases{/id}",
+      "updatedAt": "2026-12-16T04:51:33Z",
+      "createdAt": "2026-04-06T20:23:13Z",
+      "pushedAt": "2026-12-15T22:17:16Z",
+      "downloadCount": 8300,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.10",
+          "publishedAt": "2026-12-06T13:14:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.10",
+        "fileName": "Opal-0.9.10-android.apk",
+        "apkUrl": "https://github.com/OpalPlayer/OpalPlayer/releases/download/v0.9.10/Opal-0.9.10-android.apk",
+        "size": 82760807,
+        "publishedAt": "2026-12-06T13:14:38Z"
+      },
+      "latestReleaseDate": "2026-12-06T13:14:38Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 22.4,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "ebook-reader",
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "podcast",
+        "reading",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1370804522,
+      "name": "Timbre",
+      "fullName": "kxdebug/Timbre",
+      "owner": {
+        "login": "kxdebug",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/105488660?v=4"
+      },
+      "description": "提莫听书 Timbre - 免费开源的 Android 听书 App / 有声书播放器：本地书、WebDAV/NAS、在线书源与 .jdr 接口源，长音频稳定、息屏不断播，无广告无追踪。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kxdebug/Timbre",
+      "stargazersCount": 169,
+      "forksCount": 24,
+      "language": "Kotlin",
+      "topics": [
+        "ad-free",
+        "android",
+        "audiobook",
+        "audiobook-player",
+        "chinese-audiobook",
+        "jdr",
+        "jetpack-compose",
+        "kotlin",
+        "material-you",
+        "media3",
+        "nas",
+        "offline-first",
+        "privacy",
+        "quickjs",
+        "self-hosted",
+        "timbre",
+        "ting-shu",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kxdebug/Timbre/releases{/id}",
+      "updatedAt": "2026-12-17T06:44:39Z",
+      "createdAt": "2026-09-15T03:08:04Z",
+      "pushedAt": "2026-12-17T04:12:37Z",
+      "downloadCount": 6054,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.0",
+          "publishedAt": "2026-12-12T03:32:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.0",
+        "fileName": "timbre-v5.0.apk",
+        "apkUrl": "https://github.com/kxdebug/Timbre/releases/download/v5.0/timbre-v5.0.apk",
+        "size": 9641322,
+        "publishedAt": "2026-12-12T03:32:51Z"
+      },
+      "latestReleaseDate": "2026-12-12T03:32:51Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/kxdebug/Timbre/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "cloud-storage",
+        "local-media-player",
+        "music-audio",
+        "reading",
+        "security",
+        "theming"
+      ]
+    },
+    {
       "id": 1290619933,
       "name": "lagrange-reader",
       "fullName": "van-geaux/lagrange-reader",
@@ -2010,6 +2329,7 @@
       "iconUrl": null,
       "categories": [
         "ebook-reader",
+        "music-audio",
         "reading"
       ]
     },
@@ -2197,6 +2517,149 @@
       "categories": [
         "reading",
         "tools"
+      ]
+    },
+    {
+      "id": 1442731666,
+      "name": "WBTV",
+      "fullName": "WB2024/WBTV",
+      "owner": {
+        "login": "WB2024",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/160482577?v=4"
+      },
+      "description": "Turn your own media library into live TV: an EPG-style guide, auto-built channels from NFO tags, retro ad breaks, 'coming up next' announcements, and a native Android TV app. Self-hosted, Docker.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/WB2024/WBTV",
+      "stargazersCount": 26,
+      "forksCount": 1,
+      "language": "JavaScript",
+      "topics": [
+        "android-tv",
+        "docker",
+        "epg",
+        "fake-tv",
+        "ffmpeg",
+        "fire-tv",
+        "hls",
+        "homelab",
+        "iptv",
+        "jellyfin",
+        "kotlin",
+        "live-tv",
+        "media-server",
+        "nodejs",
+        "nostalgia",
+        "plex",
+        "retro-tv",
+        "self-hosted",
+        "tv-guide",
+        "virtual-channels"
+      ],
+      "releasesUrl": "https://api.github.com/repos/WB2024/WBTV/releases{/id}",
+      "updatedAt": "2026-12-10T21:24:50Z",
+      "createdAt": "2026-11-02T09:00:33Z",
+      "pushedAt": "2026-11-09T08:18:50Z",
+      "downloadCount": 113,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.3",
+          "publishedAt": "2026-11-07T08:41:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.3",
+        "fileName": "WBTV-AndroidTV-v0.9.1.apk",
+        "apkUrl": "https://github.com/WB2024/WBTV/releases/download/v0.9.3/WBTV-AndroidTV-v0.9.1.apk",
+        "size": 14090296,
+        "publishedAt": "2026-11-07T08:41:07Z"
+      },
+      "latestReleaseDate": "2026-11-07T08:41:07Z",
+      "releaseRecency": 40,
+      "releaseRecencyText": "Released 40 days ago",
+      "trendingScore": 24.56,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "reading",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1071825985,
+      "name": "airo",
+      "fullName": "DevelopersCoffee/airo",
+      "owner": {
+        "login": "DevelopersCoffee",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/68541615?v=4"
+      },
+      "description": "Airo - open-source super app: AI chat, personal finance, TV & music, games, reading. Local-first, Flutter. Includes Airo TV for Android TV.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/DevelopersCoffee/airo",
+      "stargazersCount": 20,
+      "forksCount": 2,
+      "language": "Dart",
+      "topics": [
+        "android-tv",
+        "community",
+        "dart",
+        "developers-coffee",
+        "discord",
+        "flutter",
+        "iptv",
+        "iptv-player",
+        "local-first",
+        "m3u",
+        "monorepo",
+        "on-device-ai",
+        "open-source",
+        "personal-finance",
+        "rust",
+        "super-app",
+        "superapp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/DevelopersCoffee/airo/releases{/id}",
+      "updatedAt": "2026-12-04T12:57:26Z",
+      "createdAt": "2025-10-07T21:36:54Z",
+      "pushedAt": "2026-12-15T11:12:54Z",
+      "downloadCount": 1409,
+      "openIssuesCount": 308,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "aika-stream-v0.0.2",
+          "publishedAt": "2026-09-22T03:15:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "aika-stream-v0.0.2",
+        "fileName": "Airo-TV-0.0.2-universal.apk",
+        "apkUrl": "https://github.com/DevelopersCoffee/airo/releases/download/aika-stream-v0.0.2/Airo-TV-0.0.2-universal.apk",
+        "size": 62017328,
+        "publishedAt": "2026-09-22T03:15:19Z"
+      },
+      "latestReleaseDate": "2026-09-22T03:15:19Z",
+      "releaseRecency": 86,
+      "releaseRecencyText": "Released 86 days ago",
+      "trendingScore": 15.69,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "finance-manager",
+        "games",
+        "messaging",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "reading",
+        "streaming-app",
+        "trending"
       ]
     }
   ]

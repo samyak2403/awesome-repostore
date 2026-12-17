@@ -4,8 +4,8 @@
   "name": "Gallery",
   "stringKey": "cat_name_gallery",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 15,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 18,
   "repositories": [
     {
       "id": 455229168,
@@ -253,6 +253,108 @@
         "graphics",
         "theming",
         "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 219118618,
+      "name": "pixez-flutter",
+      "fullName": "Notsfsssf/pixez-flutter",
+      "owner": {
+        "login": "Notsfsssf",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/16934707?v=4"
+      },
+      "description": "一个支持免代理直连及查看动图的第三方Pixiv flutter客户端",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Notsfsssf/pixez-flutter",
+      "stargazersCount": 13723,
+      "forksCount": 538,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "flutter",
+        "ios",
+        "pixez",
+        "pixiv"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Notsfsssf/pixez-flutter/releases{/id}",
+      "updatedAt": "2026-12-17T12:23:08Z",
+      "createdAt": "2019-11-02T07:19:12Z",
+      "pushedAt": "2026-12-13T15:24:48Z",
+      "downloadCount": 2584222,
+      "openIssuesCount": 535,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.9.115",
+          "publishedAt": "2026-12-13T13:28:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.9.115",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/Notsfsssf/pixez-flutter/releases/download/0.9.115/app-arm64-v8a-release.apk",
+        "size": 20120197,
+        "publishedAt": "2026-12-13T13:28:58Z"
+      },
+      "latestReleaseDate": "2026-12-13T13:28:58Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "popularityScore": 14799,
+      "iconUrl": "https://raw.githubusercontent.com/Notsfsssf/pixez-flutter/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "gallery"
+      ]
+    },
+    {
+      "id": 178835117,
+      "name": "Pixiv-Shaft",
+      "fullName": "CeuiLiSA/Pixiv-Shaft",
+      "owner": {
+        "login": "CeuiLiSA",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/32817377?v=4"
+      },
+      "description": "Pixiv第三方Android客户端",
+      "defaultBranch": "classic",
+      "htmlUrl": "https://github.com/CeuiLiSA/Pixiv-Shaft",
+      "stargazersCount": 8667,
+      "forksCount": 283,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "google-play",
+        "material-ui",
+        "pixiv"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CeuiLiSA/Pixiv-Shaft/releases{/id}",
+      "updatedAt": "2026-12-17T12:18:15Z",
+      "createdAt": "2019-04-01T09:59:09Z",
+      "pushedAt": "2026-12-17T10:25:12Z",
+      "downloadCount": 852459,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.9.15",
+          "publishedAt": "2026-12-16T06:44:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.9.15",
+        "fileName": "PixShaft_4.9.15_classic.apk",
+        "apkUrl": "https://github.com/CeuiLiSA/Pixiv-Shaft/releases/download/v4.9.15/PixShaft_4.9.15_classic.apk",
+        "size": 29992808,
+        "publishedAt": "2026-12-16T06:44:26Z"
+      },
+      "latestReleaseDate": "2026-12-16T06:44:26Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 81.53,
+      "iconUrl": "https://raw.githubusercontent.com/CeuiLiSA/Pixiv-Shaft/classic/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "gallery",
         "trending"
       ]
     },
@@ -843,6 +945,70 @@
       "iconUrl": null,
       "categories": [
         "cloud-storage",
+        "gallery"
+      ]
+    },
+    {
+      "id": 656227310,
+      "name": "PiPixiv",
+      "fullName": "darriousliu/PiPixiv",
+      "owner": {
+        "login": "darriousliu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/60057825?v=4"
+      },
+      "description": "Cross-platform Pixiv client (Compose Multiplatform) | 全平台第三方 Pixiv 客户端，支持免代理直连、AI 翻译小说与动图导出",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/darriousliu/PiPixiv",
+      "stargazersCount": 355,
+      "forksCount": 15,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "app",
+        "compose",
+        "compose-multiplatform",
+        "desktop",
+        "desktop-app",
+        "illustration",
+        "image",
+        "ios",
+        "jetpack-compose",
+        "linux-app",
+        "macos-app",
+        "open-source",
+        "picture",
+        "pixiv",
+        "third-party",
+        "windows-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/darriousliu/PiPixiv/releases{/id}",
+      "updatedAt": "2026-12-17T09:24:49Z",
+      "createdAt": "2023-06-20T14:04:44Z",
+      "pushedAt": "2026-12-17T06:05:29Z",
+      "downloadCount": 25312,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.9.1",
+          "publishedAt": "2026-12-15T02:51:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.9.1",
+        "fileName": "PiPixiv-v2.9.1-android-default.apk",
+        "apkUrl": "https://github.com/darriousliu/PiPixiv/releases/download/v2.9.1/PiPixiv-v2.9.1-android-default.apk",
+        "size": 11776840,
+        "publishedAt": "2026-12-15T02:51:51Z"
+      },
+      "latestReleaseDate": "2026-12-15T02:51:51Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/darriousliu/PiPixiv/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "ai-chat",
+        "draw",
         "gallery"
       ]
     },

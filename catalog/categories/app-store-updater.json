@@ -4,8 +4,8 @@
   "name": "App Store & Updater",
   "stringKey": "cat_name_app_store_updater",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 34,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 35,
   "repositories": [
     {
       "id": 338719962,
@@ -1076,6 +1076,65 @@
         "app-store-updater",
         "reading",
         "security",
+        "trending"
+      ]
+    },
+    {
+      "id": 1133357548,
+      "name": "RepoStore",
+      "fullName": "samyak2403/RepoStore",
+      "owner": {
+        "login": "samyak2403",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/126759819?v=4"
+      },
+      "description": "Explore apps published on GitHub, view release details, and install APKs instantly — all in one place. Developed using pure Kotlin, optimized for modern Android devices.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/samyak2403/RepoStore",
+      "stargazersCount": 1450,
+      "forksCount": 101,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-studio",
+        "api",
+        "app-store",
+        "foss",
+        "github",
+        "github-app",
+        "github-store",
+        "kotlin",
+        "open-source-project"
+      ],
+      "releasesUrl": "https://api.github.com/repos/samyak2403/RepoStore/releases{/id}",
+      "updatedAt": "2026-12-17T12:09:03Z",
+      "createdAt": "2026-01-13T08:34:46Z",
+      "pushedAt": "2026-12-17T07:40:49Z",
+      "downloadCount": 46344,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.22",
+          "publishedAt": "2026-10-29T13:06:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.22",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/samyak2403/RepoStore/releases/download/v1.0.22/app-release.apk",
+        "size": 13939280,
+        "publishedAt": "2026-10-29T13:06:00Z"
+      },
+      "latestReleaseDate": "2026-10-29T13:06:00Z",
+      "releaseRecency": 48,
+      "releaseRecencyText": "Released 48 days ago",
+      "trendingScore": 340.8,
+      "iconUrl": "https://raw.githubusercontent.com/samyak2403/RepoStore/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-store-updater",
+        "development",
         "trending"
       ]
     },

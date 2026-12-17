@@ -4,8 +4,8 @@
   "name": "Tools",
   "stringKey": "cat_name_tools",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 52,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 53,
   "repositories": [
     {
       "id": 523534328,
@@ -2269,6 +2269,9 @@
       "categories": [
         "app-manager",
         "development",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
         "system",
         "tools"
       ]
@@ -2942,6 +2945,79 @@
         "development",
         "system",
         "tools"
+      ]
+    },
+    {
+      "id": 1126077119,
+      "name": "orangeplayer",
+      "fullName": "706412584/orangeplayer",
+      "owner": {
+        "login": "706412584",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/113168461?v=4"
+      },
+      "description": "橘子视频播放器（IJKplayer、ExoPlayer、MediaPlayer、AliPlayer），HTTPS，支持弹幕，外挂字幕（SRT/ASS/VTT），OCR硬字幕识别翻译，gif截图，支持基本的拖动，声音、亮度调节，支持边播边缓存，支持视频自带rotation的旋转（90,270之类），重力旋转与手动旋转的同步支持，支持列表播放，列表全屏动画，视频加载速度显示，列表小窗口支持拖动，调整比例，多分辨率切换，支持运行时切换播放器内核，倍速播放（0.35x-10x），长按倍速，定时关闭，跳过片头片尾，DLNA投屏，画中画模式，播放历史记忆，进度记忆，语言包在线下载管理。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/706412584/orangeplayer",
+      "stargazersCount": 63,
+      "forksCount": 15,
+      "language": "Java",
+      "topics": [
+        "16k",
+        "aliplayer",
+        "android",
+        "exoplayer",
+        "ffmpeg",
+        "gsy",
+        "ijkplayer",
+        "m3u8",
+        "m3u8-downloader",
+        "m3u8-player",
+        "m3u8download",
+        "mp4",
+        "mp4-player",
+        "orange",
+        "orangeplayer",
+        "player",
+        "rtmp",
+        "rtsp-player",
+        "video",
+        "videocache"
+      ],
+      "releasesUrl": "https://api.github.com/repos/706412584/orangeplayer/releases{/id}",
+      "updatedAt": "2026-12-11T23:20:05Z",
+      "createdAt": "2026-01-01T03:30:21Z",
+      "pushedAt": "2026-10-10T19:07:45Z",
+      "downloadCount": 2993,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.7",
+          "publishedAt": "2026-10-10T19:13:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.7",
+        "fileName": "OrangePlayer-v1.5.7-full-arm64-v8a.apk",
+        "apkUrl": "https://github.com/706412584/orangeplayer/releases/download/v1.5.7/OrangePlayer-v1.5.7-full-arm64-v8a.apk",
+        "size": 120151188,
+        "publishedAt": "2026-10-10T19:13:48Z"
+      },
+      "latestReleaseDate": "2026-10-10T19:13:48Z",
+      "releaseRecency": 67,
+      "releaseRecencyText": "Released 67 days ago",
+      "trendingScore": 38.6,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "tools",
+        "trending"
       ]
     },
     {

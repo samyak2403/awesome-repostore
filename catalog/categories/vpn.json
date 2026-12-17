@@ -4,8 +4,8 @@
   "name": "VPN & Proxy",
   "stringKey": "cat_name_vpn",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 36,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 40,
   "repositories": [
     {
       "id": 678716433,
@@ -1398,6 +1398,81 @@
       ]
     },
     {
+      "id": 843422414,
+      "name": "super-video-downloader",
+      "fullName": "alexch33/super-video-downloader",
+      "owner": {
+        "login": "alexch33",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/33638165?v=4"
+      },
+      "description": "Video & Audio downloader for Android with web browser and player. M3U8 and MPD supported, live stream supported, using youtube-dlp and custom mp4/mp3/m3u8/mpd downloader, cookies supported, HTTP & SOCKS proxy chains supported, encrypted DNS, Adblocker with lists managenment",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/alexch33/super-video-downloader",
+      "stargazersCount": 1056,
+      "forksCount": 140,
+      "language": "Kotlin",
+      "topics": [
+        "ad-block",
+        "all-in-one-video-downloader",
+        "all-video-downloader",
+        "android",
+        "android-video-downloader",
+        "audio",
+        "audio-downloader",
+        "download-manager",
+        "downloader-for-youtube",
+        "livestream",
+        "m3u8-downloader",
+        "mpd-downloader",
+        "video",
+        "video-download",
+        "video-download-tool",
+        "video-downloader",
+        "videoplayer",
+        "web-browser",
+        "youtube-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/alexch33/super-video-downloader/releases{/id}",
+      "updatedAt": "2026-12-17T12:18:20Z",
+      "createdAt": "2024-08-16T13:33:09Z",
+      "pushedAt": "2026-12-16T10:41:10Z",
+      "downloadCount": 127172,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.2.2.1",
+          "publishedAt": "2026-12-06T07:59:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.2.2.1",
+        "fileName": "app-universal-release.apk",
+        "apkUrl": "https://github.com/alexch33/super-video-downloader/releases/download/v0.9.2.2.1/app-universal-release.apk",
+        "size": 375140912,
+        "publishedAt": "2026-12-06T07:59:18Z"
+      },
+      "latestReleaseDate": "2026-12-06T07:59:18Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 64.79,
+      "iconUrl": "https://raw.githubusercontent.com/alexch33/super-video-downloader/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "browser",
+        "dns-hosts",
+        "file-transfer",
+        "internet",
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
       "id": 1490733056,
       "name": "droidpod",
       "fullName": "HyunSeob/droidpod",
@@ -1620,6 +1695,50 @@
         "publishedAt": "2026-12-14T22:32:06Z"
       },
       "latestReleaseDate": "2026-12-14T22:32:06Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "categories": [
+        "vpn"
+      ]
+    },
+    {
+      "id": 1262202400,
+      "name": "AsteriskMETA",
+      "fullName": "Asterisk4Magisk/AsteriskMETA",
+      "owner": {
+        "login": "Asterisk4Magisk",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/85885147?v=4"
+      },
+      "description": "Android Mihomo/Meow GUI client.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Asterisk4Magisk/AsteriskMETA",
+      "stargazersCount": 316,
+      "forksCount": 23,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Asterisk4Magisk/AsteriskMETA/releases{/id}",
+      "updatedAt": "2026-12-17T10:36:54Z",
+      "createdAt": "2026-06-07T17:46:45Z",
+      "pushedAt": "2026-12-17T03:48:39Z",
+      "downloadCount": 10793,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.5",
+          "publishedAt": "2026-12-14T22:34:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.5",
+        "fileName": "AsteriskMETA_1.3.5-660-universal.apk",
+        "apkUrl": "https://github.com/Asterisk4Magisk/AsteriskMETA/releases/download/v1.3.5/AsteriskMETA_1.3.5-660-universal.apk",
+        "size": 114408485,
+        "publishedAt": "2026-12-14T22:34:34Z"
+      },
+      "latestReleaseDate": "2026-12-14T22:34:34Z",
       "releaseRecency": 2,
       "releaseRecencyText": "Released 2 days ago",
       "iconUrl": null,
@@ -1879,7 +1998,7 @@
       "updatedAt": "2026-12-16T19:09:12Z",
       "createdAt": "2026-10-12T17:00:54Z",
       "pushedAt": "2026-12-17T11:54:34Z",
-      "downloadCount": 1195789,
+      "downloadCount": 1196123,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1899,6 +2018,7 @@
       "latestReleaseDate": "2026-12-16T10:56:06Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
+      "trendingScore": 91.69,
       "iconUrl": null,
       "categories": [
         "browser",
@@ -1913,7 +2033,8 @@
         "streaming-app",
         "system",
         "vpn",
-        "productivity"
+        "productivity",
+        "trending"
       ]
     },
     {
@@ -1981,6 +2102,75 @@
       ]
     },
     {
+      "id": 1442970655,
+      "name": "Nuvio-One-M",
+      "fullName": "zoga2o3-ops/Nuvio-One-M",
+      "owner": {
+        "login": "zoga2o3-ops",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/341071070?v=4"
+      },
+      "description": "Nuvio One M: movies, shows, music, Live TV with SMB recordings, sports, OneTube, YouTube Continue Watching and WireGuard VPN on Android phones and tablets. An unofficial fork of NuvioMedia/NuvioMobile.",
+      "defaultBranch": "livetv-nownext-sports",
+      "htmlUrl": "https://github.com/zoga2o3-ops/Nuvio-One-M",
+      "stargazersCount": 97,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "chromecast",
+        "compose-multiplatform",
+        "iptv",
+        "kotlin-multiplatform",
+        "livetv",
+        "music",
+        "nuvio",
+        "plex",
+        "silo",
+        "smb",
+        "sports",
+        "wireguard",
+        "youtube"
+      ],
+      "releasesUrl": "https://api.github.com/repos/zoga2o3-ops/Nuvio-One-M/releases{/id}",
+      "updatedAt": "2026-12-16T10:54:33Z",
+      "createdAt": "2026-11-02T13:00:28Z",
+      "pushedAt": "2026-12-17T10:52:47Z",
+      "downloadCount": 18396,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.1.0-beta9",
+          "publishedAt": "2026-12-16T16:57:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.1.0-beta9",
+        "fileName": "Nuvio-One-M-1.1.0-beta9-arm64-v8a.apk",
+        "apkUrl": "https://github.com/zoga2o3-ops/Nuvio-One-M/releases/download/1.1.0-beta9/Nuvio-One-M-1.1.0-beta9-arm64-v8a.apk",
+        "size": 86991531,
+        "publishedAt": "2026-12-16T16:57:42Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:57:42Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 87.09,
+      "iconUrl": "https://raw.githubusercontent.com/zoga2o3-ops/Nuvio-One-M/livetv-nownext-sports/composeApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "connectivity",
+        "file-transfer",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "sports-health",
+        "streaming-app",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
       "id": 1427605451,
       "name": "unbraid",
       "fullName": "Quiet-Crafts/unbraid",
@@ -2036,6 +2226,78 @@
         "security",
         "time",
         "vpn"
+      ]
+    },
+    {
+      "id": 1438167264,
+      "name": "VodMax",
+      "fullName": "silirim/VodMax",
+      "owner": {
+        "login": "silirim",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/175448662?v=4"
+      },
+      "description": "Self-hosted media center for live TV, a Jellyfin and Plex alternative: M3U and Xtream Codes (IPTV) playlists you are entitled to use, EPG guide, timeshift, DVR, movies and series. Apps for Android, Android TV, Fire TV and LG webOS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/silirim/VodMax",
+      "stargazersCount": 87,
+      "forksCount": 11,
+      "language": "Go",
+      "topics": [
+        "ai-assistant",
+        "android-tv",
+        "dvr",
+        "epg",
+        "fire-tv",
+        "iptv",
+        "iptv-player",
+        "jellyfin-alternative",
+        "live-tv",
+        "llama-cpp",
+        "llm",
+        "m3u",
+        "media-server",
+        "ollama",
+        "plex-alternative",
+        "self-hosted",
+        "webos",
+        "wireguard",
+        "xmltv",
+        "xtream-codes"
+      ],
+      "releasesUrl": "https://api.github.com/repos/silirim/VodMax/releases{/id}",
+      "updatedAt": "2026-12-13T23:38:51Z",
+      "createdAt": "2026-10-29T08:52:49Z",
+      "pushedAt": "2026-12-17T08:49:25Z",
+      "downloadCount": 4632,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.6.24",
+          "publishedAt": "2026-12-17T08:49:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.6.24",
+        "fileName": "VodMax.apk",
+        "apkUrl": "https://github.com/silirim/VodMax/releases/download/v0.6.24/VodMax.apk",
+        "size": 32816932,
+        "publishedAt": "2026-12-17T08:49:26Z"
+      },
+      "latestReleaseDate": "2026-12-17T08:49:26Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 40.51,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "vpn",
+        "trending"
       ]
     }
   ]

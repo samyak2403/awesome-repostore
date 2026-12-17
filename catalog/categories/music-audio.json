@@ -4,9 +4,80 @@
   "name": "Music & Audio",
   "stringKey": "cat_name_music_audio",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 60,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 75,
   "repositories": [
+    {
+      "id": 1206390571,
+      "name": "VoiceStudio",
+      "fullName": "debpalash/VoiceStudio",
+      "owner": {
+        "login": "debpalash",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/4178343?v=4"
+      },
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/debpalash/VoiceStudio",
+      "stargazersCount": 129307,
+      "forksCount": 14553,
+      "language": "Python",
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
+      ],
+      "releasesUrl": "https://api.github.com/repos/debpalash/VoiceStudio/releases{/id}",
+      "updatedAt": "2026-12-17T12:37:37Z",
+      "createdAt": "2026-04-09T21:40:26Z",
+      "pushedAt": "2026-12-17T07:49:55Z",
+      "downloadCount": 5353366,
+      "openIssuesCount": 74,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.6.1",
+          "publishedAt": "2026-12-12T18:17:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.6.1",
+        "fileName": "VoiceStudio-0.6.1-android.apk",
+        "apkUrl": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.1/VoiceStudio-0.6.1-android.apk",
+        "size": 140875772,
+        "publishedAt": "2026-12-12T18:17:55Z"
+      },
+      "latestReleaseDate": "2026-12-12T18:17:55Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "popularityScore": 158413,
+      "iconUrl": "https://raw.githubusercontent.com/debpalash/VoiceStudio/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "ai-chat",
+        "music-audio",
+        "video-players",
+        "reading",
+        "translation-dictionary",
+        "productivity",
+        "trending"
+      ]
+    },
     {
       "id": 338719962,
       "name": "spotube",
@@ -1276,6 +1347,62 @@
       ]
     },
     {
+      "id": 22558387,
+      "name": "Voice",
+      "fullName": "PaulWoitaschek/Voice",
+      "owner": {
+        "login": "PaulWoitaschek",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/743462?v=4"
+      },
+      "description": "A clean user focused audiobook player for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/PaulWoitaschek/Voice",
+      "stargazersCount": 3405,
+      "forksCount": 525,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "audiobook-player",
+        "compose",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "material-design",
+        "minimal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/PaulWoitaschek/Voice/releases{/id}",
+      "updatedAt": "2026-12-16T09:59:17Z",
+      "createdAt": "2014-08-02T22:01:39Z",
+      "pushedAt": "2026-12-17T02:45:52Z",
+      "downloadCount": 101480,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "26.12.5-5449966",
+          "publishedAt": "2026-12-10T21:44:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "26.12.5-5449966",
+        "fileName": "voice-foss-release.apk",
+        "apkUrl": "https://github.com/PaulWoitaschek/Voice/releases/download/26.12.5-5449966/voice-foss-release.apk",
+        "size": 11717467,
+        "publishedAt": "2026-12-10T21:44:57Z"
+      },
+      "latestReleaseDate": "2026-12-10T21:44:57Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 79.07,
+      "iconUrl": "https://raw.githubusercontent.com/PaulWoitaschek/Voice/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "music-audio",
+        "reading",
+        "trending"
+      ]
+    },
+    {
       "id": 1334903895,
       "name": "Echo-Music",
       "fullName": "EchoMusicApp/Echo-Music",
@@ -1946,6 +2073,129 @@
       "iconUrl": "https://raw.githubusercontent.com/justshivv/Opentune/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "music-audio"
+      ]
+    },
+    {
+      "id": 843422414,
+      "name": "super-video-downloader",
+      "fullName": "alexch33/super-video-downloader",
+      "owner": {
+        "login": "alexch33",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/33638165?v=4"
+      },
+      "description": "Video & Audio downloader for Android with web browser and player. M3U8 and MPD supported, live stream supported, using youtube-dlp and custom mp4/mp3/m3u8/mpd downloader, cookies supported, HTTP & SOCKS proxy chains supported, encrypted DNS, Adblocker with lists managenment",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/alexch33/super-video-downloader",
+      "stargazersCount": 1056,
+      "forksCount": 140,
+      "language": "Kotlin",
+      "topics": [
+        "ad-block",
+        "all-in-one-video-downloader",
+        "all-video-downloader",
+        "android",
+        "android-video-downloader",
+        "audio",
+        "audio-downloader",
+        "download-manager",
+        "downloader-for-youtube",
+        "livestream",
+        "m3u8-downloader",
+        "mpd-downloader",
+        "video",
+        "video-download",
+        "video-download-tool",
+        "video-downloader",
+        "videoplayer",
+        "web-browser",
+        "youtube-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/alexch33/super-video-downloader/releases{/id}",
+      "updatedAt": "2026-12-17T12:18:20Z",
+      "createdAt": "2024-08-16T13:33:09Z",
+      "pushedAt": "2026-12-16T10:41:10Z",
+      "downloadCount": 127172,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.2.2.1",
+          "publishedAt": "2026-12-06T07:59:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.2.2.1",
+        "fileName": "app-universal-release.apk",
+        "apkUrl": "https://github.com/alexch33/super-video-downloader/releases/download/v0.9.2.2.1/app-universal-release.apk",
+        "size": 375140912,
+        "publishedAt": "2026-12-06T07:59:18Z"
+      },
+      "latestReleaseDate": "2026-12-06T07:59:18Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 64.79,
+      "iconUrl": "https://raw.githubusercontent.com/alexch33/super-video-downloader/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "browser",
+        "dns-hosts",
+        "file-transfer",
+        "internet",
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
+      "id": 859536477,
+      "name": "lissen-android",
+      "fullName": "GrakovNe/lissen-android",
+      "owner": {
+        "login": "GrakovNe",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/3668830?v=4"
+      },
+      "description": "Minimalistic Android client app for Audiobookshelf",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/GrakovNe/lissen-android",
+      "stargazersCount": 763,
+      "forksCount": 83,
+      "language": "Kotlin",
+      "topics": [
+        "audiobooks",
+        "audiobookshelf"
+      ],
+      "releasesUrl": "https://api.github.com/repos/GrakovNe/lissen-android/releases{/id}",
+      "updatedAt": "2026-12-15T03:23:20Z",
+      "createdAt": "2024-09-18T20:42:29Z",
+      "pushedAt": "2026-12-17T09:43:32Z",
+      "downloadCount": 80435,
+      "openIssuesCount": 11,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.13.12-release",
+          "publishedAt": "2026-12-17T09:41:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.13.12-release",
+        "fileName": "lissen-1.13.12-release.apk",
+        "apkUrl": "https://github.com/GrakovNe/lissen-android/releases/download/1.13.12-release/lissen-1.13.12-release.apk",
+        "size": 15379440,
+        "publishedAt": "2026-12-17T09:41:23Z"
+      },
+      "latestReleaseDate": "2026-12-17T09:41:23Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/GrakovNe/lissen-android/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "music-audio",
+        "reading"
       ]
     },
     {
@@ -2735,6 +2985,75 @@
       ]
     },
     {
+      "id": 1067758672,
+      "name": "AFinity",
+      "fullName": "MakD/AFinity",
+      "owner": {
+        "login": "MakD",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/8217200?v=4"
+      },
+      "description": "A modern, native Android Jellyfin client built with Kotlin, Jetpack Compose, Material 3, and LibMPV.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/MakD/AFinity",
+      "stargazersCount": 292,
+      "forksCount": 23,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "audiobookshelf",
+        "audiobookshelf-app",
+        "jellyfin",
+        "jellyfin-client",
+        "jellyfin-server",
+        "jellyfin-web",
+        "jellyseerr",
+        "jetpack-android",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "libmpv",
+        "material3",
+        "material3-android",
+        "mediaplayer",
+        "mpv",
+        "seerr"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MakD/AFinity/releases{/id}",
+      "updatedAt": "2026-12-17T06:17:44Z",
+      "createdAt": "2025-10-01T10:50:36Z",
+      "pushedAt": "2026-12-17T09:16:32Z",
+      "downloadCount": 32180,
+      "openIssuesCount": 16,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.12.12-beta",
+          "publishedAt": "2026-12-13T17:03:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.12.12-beta",
+        "fileName": "afinity-v0.12.12-beta-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/MakD/AFinity/releases/download/v0.12.12-beta/afinity-v0.12.12-beta-arm64-v8a-release.apk",
+        "size": 36681465,
+        "publishedAt": "2026-12-13T17:03:26Z"
+      },
+      "latestReleaseDate": "2026-12-13T17:03:26Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/MakD/AFinity/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player"
+      ]
+    },
+    {
       "id": 1279786714,
       "name": "FuoEvolve",
       "fullName": "feeluown/FuoEvolve",
@@ -3059,6 +3378,207 @@
       ]
     },
     {
+      "id": 1203199624,
+      "name": "OpalPlayer",
+      "fullName": "OpalPlayer/OpalPlayer",
+      "owner": {
+        "login": "OpalPlayer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/364944193?v=4"
+      },
+      "description": "Open-source media player and streaming hub: a Stremio & Kodi alternative and a Plex/Jellyfin/Emby client in one native app. Movies, TV, anime, live TV, YouTube, torrents, manga, music, podcasts and local AI. macOS, Linux, Windows, iOS & Android (preview).",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/OpalPlayer/OpalPlayer",
+      "stargazersCount": 221,
+      "forksCount": 31,
+      "language": "Zig",
+      "topics": [
+        "anime",
+        "iptv",
+        "jellyfin",
+        "kodi",
+        "live-tv",
+        "local-ai",
+        "manga-reader",
+        "mcp",
+        "media-player",
+        "mihon",
+        "mpv",
+        "plex",
+        "self-hosted",
+        "stremio",
+        "tachiyomi",
+        "torrent-streaming",
+        "video-player",
+        "video-streaming",
+        "youtube",
+        "zig"
+      ],
+      "releasesUrl": "https://api.github.com/repos/OpalPlayer/OpalPlayer/releases{/id}",
+      "updatedAt": "2026-12-16T04:51:33Z",
+      "createdAt": "2026-04-06T20:23:13Z",
+      "pushedAt": "2026-12-15T22:17:16Z",
+      "downloadCount": 8300,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.10",
+          "publishedAt": "2026-12-06T13:14:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.10",
+        "fileName": "Opal-0.9.10-android.apk",
+        "apkUrl": "https://github.com/OpalPlayer/OpalPlayer/releases/download/v0.9.10/Opal-0.9.10-android.apk",
+        "size": 82760807,
+        "publishedAt": "2026-12-06T13:14:38Z"
+      },
+      "latestReleaseDate": "2026-12-06T13:14:38Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 22.4,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "ebook-reader",
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "podcast",
+        "reading",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1194488868,
+      "name": "Entryway_Release",
+      "fullName": "YuSheng-Jack/Entryway_Release",
+      "owner": {
+        "login": "YuSheng-Jack",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/24296046?v=4"
+      },
+      "description": "Entryway 发布仓库：Android 手机、Android TV、Windows 的安装包与更新检测。聚合 Emby、Jellyfin、Plex、飞牛影视、极影视、音乐服务器、IPTV 与点播、网盘与 NAS 的影音客户端。官网 entryway.top · Official Entryway releases.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/YuSheng-Jack/Entryway_Release",
+      "stargazersCount": 211,
+      "forksCount": 5,
+      "language": null,
+      "topics": [
+        "android",
+        "android-tv",
+        "apk",
+        "emby",
+        "fnos",
+        "jellyfin",
+        "media-player",
+        "navidrome",
+        "plex",
+        "releases"
+      ],
+      "releasesUrl": "https://api.github.com/repos/YuSheng-Jack/Entryway_Release/releases{/id}",
+      "updatedAt": "2026-12-17T03:01:38Z",
+      "createdAt": "2026-03-28T12:31:57Z",
+      "pushedAt": "2026-12-17T09:29:12Z",
+      "downloadCount": 9681,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android-tv-v1.0.22",
+          "publishedAt": "2026-12-14T02:43:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android-tv-v1.0.22",
+        "fileName": "Entryway-tv-release-1.0.22-arm64-v8a.apk",
+        "apkUrl": "https://github.com/YuSheng-Jack/Entryway_Release/releases/download/android-tv-v1.0.22/Entryway-tv-release-1.0.22-arm64-v8a.apk",
+        "size": 58631951,
+        "publishedAt": "2026-12-14T02:43:34Z"
+      },
+      "latestReleaseDate": "2026-12-14T02:43:34Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 38.98,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 915546179,
+      "name": "Simple-Tube",
+      "fullName": "samyak2403/Simple-Tube",
+      "owner": {
+        "login": "samyak2403",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/126759819?v=4"
+      },
+      "description": "A Material 3 YouTube Music Client for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/samyak2403/Simple-Tube",
+      "stargazersCount": 171,
+      "forksCount": 8,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "androidstudio",
+        "app",
+        "application",
+        "kotlin",
+        "kotlin-android",
+        "music",
+        "music-player",
+        "samyakkamble",
+        "spotify",
+        "spotify-free",
+        "youtube",
+        "youtube-music",
+        "youtubemusic"
+      ],
+      "releasesUrl": "https://api.github.com/repos/samyak2403/Simple-Tube/releases{/id}",
+      "updatedAt": "2026-11-29T22:57:48Z",
+      "createdAt": "2025-01-12T06:10:28Z",
+      "pushedAt": "2026-11-01T01:58:30Z",
+      "downloadCount": 28106,
+      "openIssuesCount": 19,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.2.3",
+          "publishedAt": "2026-09-01T12:55:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.2.3",
+        "fileName": "SimpleTune-0.2.2.3-universal-release.apk",
+        "apkUrl": "https://github.com/samyak2403/Simple-Tube/releases/download/v0.2.2.3/SimpleTune-0.2.2.3-universal-release.apk",
+        "size": 9267778,
+        "publishedAt": "2026-09-01T12:55:47Z"
+      },
+      "latestReleaseDate": "2026-09-01T12:55:47Z",
+      "releaseRecency": 107,
+      "releaseRecencyText": "Released 107 days ago",
+      "trendingScore": 318.64,
+      "iconUrl": "https://raw.githubusercontent.com/samyak2403/Simple-Tube/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "trending"
+      ]
+    },
+    {
       "id": 1404973977,
       "name": "CurrentMusicX",
       "fullName": "bileizhen/CurrentMusicX",
@@ -3101,6 +3621,74 @@
       "categories": [
         "music-audio",
         "online-media-player"
+      ]
+    },
+    {
+      "id": 1370804522,
+      "name": "Timbre",
+      "fullName": "kxdebug/Timbre",
+      "owner": {
+        "login": "kxdebug",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/105488660?v=4"
+      },
+      "description": "提莫听书 Timbre - 免费开源的 Android 听书 App / 有声书播放器：本地书、WebDAV/NAS、在线书源与 .jdr 接口源，长音频稳定、息屏不断播，无广告无追踪。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kxdebug/Timbre",
+      "stargazersCount": 169,
+      "forksCount": 24,
+      "language": "Kotlin",
+      "topics": [
+        "ad-free",
+        "android",
+        "audiobook",
+        "audiobook-player",
+        "chinese-audiobook",
+        "jdr",
+        "jetpack-compose",
+        "kotlin",
+        "material-you",
+        "media3",
+        "nas",
+        "offline-first",
+        "privacy",
+        "quickjs",
+        "self-hosted",
+        "timbre",
+        "ting-shu",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kxdebug/Timbre/releases{/id}",
+      "updatedAt": "2026-12-17T06:44:39Z",
+      "createdAt": "2026-09-15T03:08:04Z",
+      "pushedAt": "2026-12-17T04:12:37Z",
+      "downloadCount": 6054,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.0",
+          "publishedAt": "2026-12-12T03:32:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.0",
+        "fileName": "timbre-v5.0.apk",
+        "apkUrl": "https://github.com/kxdebug/Timbre/releases/download/v5.0/timbre-v5.0.apk",
+        "size": 9641322,
+        "publishedAt": "2026-12-12T03:32:51Z"
+      },
+      "latestReleaseDate": "2026-12-12T03:32:51Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/kxdebug/Timbre/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "cloud-storage",
+        "local-media-player",
+        "music-audio",
+        "reading",
+        "security",
+        "theming"
       ]
     },
     {
@@ -3173,6 +3761,63 @@
       ]
     },
     {
+      "id": 1290619933,
+      "name": "lagrange-reader",
+      "fullName": "van-geaux/lagrange-reader",
+      "owner": {
+        "login": "van-geaux",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/101698922?v=4"
+      },
+      "description": "Offline-first Android reader for self-hosted book servers. EPUB, PDF, comics, audiobooks, offline downloads, and reading progress sync.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/van-geaux/lagrange-reader",
+      "stargazersCount": 165,
+      "forksCount": 19,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "audiobook",
+        "bookorbit",
+        "comic",
+        "ebook",
+        "epub",
+        "kavita",
+        "komga",
+        "pdf",
+        "reader"
+      ],
+      "releasesUrl": "https://api.github.com/repos/van-geaux/lagrange-reader/releases{/id}",
+      "updatedAt": "2026-12-17T11:49:55Z",
+      "createdAt": "2026-07-06T05:14:30Z",
+      "pushedAt": "2026-12-17T07:13:05Z",
+      "downloadCount": 5129,
+      "openIssuesCount": 24,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.3.1",
+          "publishedAt": "2026-12-16T16:50:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.3.1",
+        "fileName": "Lagrange-2.3.1-arm.apk",
+        "apkUrl": "https://github.com/van-geaux/lagrange-reader/releases/download/v2.3.1/Lagrange-2.3.1-arm.apk",
+        "size": 16342620,
+        "publishedAt": "2026-12-16T16:50:03Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:50:03Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "categories": [
+        "ebook-reader",
+        "music-audio",
+        "reading"
+      ]
+    },
+    {
       "id": 1329358978,
       "name": "dual-sub-replay",
       "fullName": "hoangkien1703/dual-sub-replay",
@@ -3241,6 +3886,7 @@
         "online-media-player",
         "phone-sms",
         "science-education",
+        "streaming-app",
         "translation-dictionary"
       ]
     },
@@ -3363,6 +4009,75 @@
         "video-players",
         "online-media-player",
         "theming"
+      ]
+    },
+    {
+      "id": 1442970655,
+      "name": "Nuvio-One-M",
+      "fullName": "zoga2o3-ops/Nuvio-One-M",
+      "owner": {
+        "login": "zoga2o3-ops",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/341071070?v=4"
+      },
+      "description": "Nuvio One M: movies, shows, music, Live TV with SMB recordings, sports, OneTube, YouTube Continue Watching and WireGuard VPN on Android phones and tablets. An unofficial fork of NuvioMedia/NuvioMobile.",
+      "defaultBranch": "livetv-nownext-sports",
+      "htmlUrl": "https://github.com/zoga2o3-ops/Nuvio-One-M",
+      "stargazersCount": 97,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "chromecast",
+        "compose-multiplatform",
+        "iptv",
+        "kotlin-multiplatform",
+        "livetv",
+        "music",
+        "nuvio",
+        "plex",
+        "silo",
+        "smb",
+        "sports",
+        "wireguard",
+        "youtube"
+      ],
+      "releasesUrl": "https://api.github.com/repos/zoga2o3-ops/Nuvio-One-M/releases{/id}",
+      "updatedAt": "2026-12-16T10:54:33Z",
+      "createdAt": "2026-11-02T13:00:28Z",
+      "pushedAt": "2026-12-17T10:52:47Z",
+      "downloadCount": 18396,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.1.0-beta9",
+          "publishedAt": "2026-12-16T16:57:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.1.0-beta9",
+        "fileName": "Nuvio-One-M-1.1.0-beta9-arm64-v8a.apk",
+        "apkUrl": "https://github.com/zoga2o3-ops/Nuvio-One-M/releases/download/1.1.0-beta9/Nuvio-One-M-1.1.0-beta9-arm64-v8a.apk",
+        "size": 86991531,
+        "publishedAt": "2026-12-16T16:57:42Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:57:42Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 87.09,
+      "iconUrl": "https://raw.githubusercontent.com/zoga2o3-ops/Nuvio-One-M/livetv-nownext-sports/composeApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "connectivity",
+        "file-transfer",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "sports-health",
+        "streaming-app",
+        "vpn",
+        "trending"
       ]
     },
     {
@@ -3602,6 +4317,265 @@
       "categories": [
         "local-media-player",
         "music-audio"
+      ]
+    },
+    {
+      "id": 1227884704,
+      "name": "jellyplay",
+      "fullName": "raulshma/jellyplay",
+      "owner": {
+        "login": "raulshma",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/23584787?v=4"
+      },
+      "description": "Jellyfin client for Android, Android TV & Fire TV. Native Kotlin/Jetpack Compose app with ExoPlayer, mpv & VLC playback, synced-lyrics music, offline downloads, SyncPlay, IPTV, and Jellyseerr/Overseerr requests. Open-source self-hosted media player.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/raulshma/jellyplay",
+      "stargazersCount": 52,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-tv",
+        "exoplayer",
+        "homelab",
+        "iptv",
+        "jellyfin",
+        "jellyfin-client",
+        "jellyseerr",
+        "jetpack-compose",
+        "kotlin",
+        "media-player",
+        "mpv",
+        "music-player",
+        "open-source",
+        "overseerr",
+        "seerr",
+        "self-hosted",
+        "selfhosted",
+        "video-player",
+        "vlc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/raulshma/jellyplay/releases{/id}",
+      "updatedAt": "2026-12-16T17:42:45Z",
+      "createdAt": "2026-05-03T09:44:49Z",
+      "pushedAt": "2026-12-16T23:04:21Z",
+      "downloadCount": 4511,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.11.18",
+          "publishedAt": "2026-12-08T10:40:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.11.18",
+        "fileName": "jellyplay-v0.11.18-phone-store-universal.apk",
+        "apkUrl": "https://github.com/raulshma/jellyplay/releases/download/v0.11.18/jellyplay-v0.11.18-phone-store-universal.apk",
+        "size": 433460593,
+        "publishedAt": "2026-12-08T10:40:49Z"
+      },
+      "latestReleaseDate": "2026-12-08T10:40:49Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 73.56,
+      "iconUrl": "https://raw.githubusercontent.com/raulshma/jellyplay/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1449549263,
+      "name": "yumeiro",
+      "fullName": "siamform/yumeiro",
+      "owner": {
+        "login": "siamform",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/71690568?v=4"
+      },
+      "description": "Yumeiro (夢色) — a free, open-source Android media hub: local music & video player, IPTV playlists, anime tracking (AniList/MAL) and CloudStream extensions, with signed, verifiable releases.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/siamform/yumeiro",
+      "stargazersCount": 48,
+      "forksCount": 10,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anilist",
+        "anime",
+        "cloudstream",
+        "exoplayer",
+        "iptv",
+        "jetpack-compose",
+        "kotlin",
+        "m3u",
+        "material-you",
+        "media3",
+        "music-player",
+        "myanimelist",
+        "open-source",
+        "video-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/siamform/yumeiro/releases{/id}",
+      "updatedAt": "2026-12-15T16:45:21Z",
+      "createdAt": "2026-11-07T16:46:45Z",
+      "pushedAt": "2026-12-17T12:58:16Z",
+      "downloadCount": 15157,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.6.4",
+          "publishedAt": "2026-12-13T05:37:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.6.4",
+        "fileName": "Yumeiro-TV-v2.6.4-arm64-v8a.tv.apk",
+        "apkUrl": "https://github.com/siamform/yumeiro/releases/download/v2.6.4/Yumeiro-TV-v2.6.4-arm64-v8a.tv.apk",
+        "size": 61025128,
+        "publishedAt": "2026-12-13T05:37:30Z"
+      },
+      "latestReleaseDate": "2026-12-13T05:37:30Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 90.62,
+      "iconUrl": "https://raw.githubusercontent.com/siamform/yumeiro/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "theming",
+        "trending"
+      ]
+    },
+    {
+      "id": 1071825985,
+      "name": "airo",
+      "fullName": "DevelopersCoffee/airo",
+      "owner": {
+        "login": "DevelopersCoffee",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/68541615?v=4"
+      },
+      "description": "Airo - open-source super app: AI chat, personal finance, TV & music, games, reading. Local-first, Flutter. Includes Airo TV for Android TV.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/DevelopersCoffee/airo",
+      "stargazersCount": 20,
+      "forksCount": 2,
+      "language": "Dart",
+      "topics": [
+        "android-tv",
+        "community",
+        "dart",
+        "developers-coffee",
+        "discord",
+        "flutter",
+        "iptv",
+        "iptv-player",
+        "local-first",
+        "m3u",
+        "monorepo",
+        "on-device-ai",
+        "open-source",
+        "personal-finance",
+        "rust",
+        "super-app",
+        "superapp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/DevelopersCoffee/airo/releases{/id}",
+      "updatedAt": "2026-12-04T12:57:26Z",
+      "createdAt": "2025-10-07T21:36:54Z",
+      "pushedAt": "2026-12-15T11:12:54Z",
+      "downloadCount": 1409,
+      "openIssuesCount": 308,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "aika-stream-v0.0.2",
+          "publishedAt": "2026-09-22T03:15:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "aika-stream-v0.0.2",
+        "fileName": "Airo-TV-0.0.2-universal.apk",
+        "apkUrl": "https://github.com/DevelopersCoffee/airo/releases/download/aika-stream-v0.0.2/Airo-TV-0.0.2-universal.apk",
+        "size": 62017328,
+        "publishedAt": "2026-09-22T03:15:19Z"
+      },
+      "latestReleaseDate": "2026-09-22T03:15:19Z",
+      "releaseRecency": 86,
+      "releaseRecencyText": "Released 86 days ago",
+      "trendingScore": 15.69,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "finance-manager",
+        "games",
+        "messaging",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "reading",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 984776592,
+      "name": "SaavnMp3-Android",
+      "fullName": "samyak2403/SaavnMp3-Android",
+      "owner": {
+        "login": "samyak2403",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/126759819?v=4"
+      },
+      "description": "A simple music player inspired by spotify and developed using the unofficial JioSaavn API. Has an lot of features like Search for an Artist, Song, Playlist, Albums. Not just search this app also provides you functionality to play the songs and view the artist info and much more.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/samyak2403/SaavnMp3-Android",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/samyak2403/SaavnMp3-Android/releases{/id}",
+      "updatedAt": "2026-03-25T15:39:55Z",
+      "createdAt": "2025-05-16T13:43:05Z",
+      "pushedAt": "2026-12-01T04:07:41Z",
+      "downloadCount": 14,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.0.1",
+          "publishedAt": "2025-05-16T16:04:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.0.1",
+        "fileName": "Melotune-1.0.1-release.apk",
+        "apkUrl": "https://github.com/samyak2403/SaavnMp3-Android/releases/download/1.0.1/Melotune-1.0.1-release.apk",
+        "size": 28552485,
+        "publishedAt": "2025-05-16T16:04:46Z"
+      },
+      "latestReleaseDate": "2025-05-16T16:04:46Z",
+      "releaseRecency": 579,
+      "releaseRecencyText": "Released 579 days ago",
+      "trendingScore": 100.02,
+      "iconUrl": "https://raw.githubusercontent.com/samyak2403/SaavnMp3-Android/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "music-audio",
+        "online-media-player",
+        "trending"
       ]
     }
   ]

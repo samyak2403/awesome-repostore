@@ -4,8 +4,8 @@
   "name": "File Transfer",
   "stringKey": "cat_name_file_transfer",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 20,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 27,
   "repositories": [
     {
       "id": 578822531,
@@ -118,6 +118,77 @@
       ]
     },
     {
+      "id": 182502850,
+      "name": "gopeed",
+      "fullName": "GopeedLab/gopeed",
+      "owner": {
+        "login": "GopeedLab",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/125134399?v=4"
+      },
+      "description": "  A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/GopeedLab/gopeed",
+      "stargazersCount": 30082,
+      "forksCount": 1977,
+      "language": "Go",
+      "topics": [
+        "android",
+        "bittorrent",
+        "cross-platform",
+        "download-manger",
+        "downloader",
+        "downloadmanager",
+        "ed2k",
+        "flutter",
+        "ftp",
+        "golang",
+        "hls-downloader",
+        "http",
+        "https",
+        "ios",
+        "m3u8-downloader",
+        "macos",
+        "magnet",
+        "torrent",
+        "ubuntu",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/GopeedLab/gopeed/releases{/id}",
+      "updatedAt": "2026-12-17T12:59:00Z",
+      "createdAt": "2019-04-21T07:23:32Z",
+      "pushedAt": "2026-12-17T12:44:28Z",
+      "downloadCount": 3199774,
+      "openIssuesCount": 391,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.0",
+          "publishedAt": "2026-11-25T23:38:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.0",
+        "fileName": "Gopeed-v2.0.0-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/GopeedLab/gopeed/releases/download/v2.0.0/Gopeed-v2.0.0-android-arm64-v8a.apk",
+        "size": 36116327,
+        "publishedAt": "2026-11-25T23:38:28Z"
+      },
+      "latestReleaseDate": "2026-11-25T23:38:28Z",
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 245.1,
+      "iconUrl": null,
+      "categories": [
+        "file-transfer",
+        "internet",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
       "id": 519845229,
       "name": "animeko",
       "fullName": "open-ani/animeko",
@@ -181,6 +252,8 @@
       "categories": [
         "file-transfer",
         "video-players",
+        "online-media-player",
+        "streaming-app",
         "trending"
       ]
     },
@@ -723,6 +796,81 @@
       ]
     },
     {
+      "id": 843422414,
+      "name": "super-video-downloader",
+      "fullName": "alexch33/super-video-downloader",
+      "owner": {
+        "login": "alexch33",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/33638165?v=4"
+      },
+      "description": "Video & Audio downloader for Android with web browser and player. M3U8 and MPD supported, live stream supported, using youtube-dlp and custom mp4/mp3/m3u8/mpd downloader, cookies supported, HTTP & SOCKS proxy chains supported, encrypted DNS, Adblocker with lists managenment",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/alexch33/super-video-downloader",
+      "stargazersCount": 1056,
+      "forksCount": 140,
+      "language": "Kotlin",
+      "topics": [
+        "ad-block",
+        "all-in-one-video-downloader",
+        "all-video-downloader",
+        "android",
+        "android-video-downloader",
+        "audio",
+        "audio-downloader",
+        "download-manager",
+        "downloader-for-youtube",
+        "livestream",
+        "m3u8-downloader",
+        "mpd-downloader",
+        "video",
+        "video-download",
+        "video-download-tool",
+        "video-downloader",
+        "videoplayer",
+        "web-browser",
+        "youtube-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/alexch33/super-video-downloader/releases{/id}",
+      "updatedAt": "2026-12-17T12:18:20Z",
+      "createdAt": "2024-08-16T13:33:09Z",
+      "pushedAt": "2026-12-16T10:41:10Z",
+      "downloadCount": 127172,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.2.2.1",
+          "publishedAt": "2026-12-06T07:59:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.2.2.1",
+        "fileName": "app-universal-release.apk",
+        "apkUrl": "https://github.com/alexch33/super-video-downloader/releases/download/v0.9.2.2.1/app-universal-release.apk",
+        "size": 375140912,
+        "publishedAt": "2026-12-06T07:59:18Z"
+      },
+      "latestReleaseDate": "2026-12-06T07:59:18Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 64.79,
+      "iconUrl": "https://raw.githubusercontent.com/alexch33/super-video-downloader/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "browser",
+        "dns-hosts",
+        "file-transfer",
+        "internet",
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
       "id": 1304650010,
       "name": "LocalViewer",
       "fullName": "zmz125000/LocalViewer",
@@ -1026,6 +1174,75 @@
       ]
     },
     {
+      "id": 1442970655,
+      "name": "Nuvio-One-M",
+      "fullName": "zoga2o3-ops/Nuvio-One-M",
+      "owner": {
+        "login": "zoga2o3-ops",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/341071070?v=4"
+      },
+      "description": "Nuvio One M: movies, shows, music, Live TV with SMB recordings, sports, OneTube, YouTube Continue Watching and WireGuard VPN on Android phones and tablets. An unofficial fork of NuvioMedia/NuvioMobile.",
+      "defaultBranch": "livetv-nownext-sports",
+      "htmlUrl": "https://github.com/zoga2o3-ops/Nuvio-One-M",
+      "stargazersCount": 97,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "chromecast",
+        "compose-multiplatform",
+        "iptv",
+        "kotlin-multiplatform",
+        "livetv",
+        "music",
+        "nuvio",
+        "plex",
+        "silo",
+        "smb",
+        "sports",
+        "wireguard",
+        "youtube"
+      ],
+      "releasesUrl": "https://api.github.com/repos/zoga2o3-ops/Nuvio-One-M/releases{/id}",
+      "updatedAt": "2026-12-16T10:54:33Z",
+      "createdAt": "2026-11-02T13:00:28Z",
+      "pushedAt": "2026-12-17T10:52:47Z",
+      "downloadCount": 18396,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.1.0-beta9",
+          "publishedAt": "2026-12-16T16:57:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.1.0-beta9",
+        "fileName": "Nuvio-One-M-1.1.0-beta9-arm64-v8a.apk",
+        "apkUrl": "https://github.com/zoga2o3-ops/Nuvio-One-M/releases/download/1.1.0-beta9/Nuvio-One-M-1.1.0-beta9-arm64-v8a.apk",
+        "size": 86991531,
+        "publishedAt": "2026-12-16T16:57:42Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:57:42Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 87.09,
+      "iconUrl": "https://raw.githubusercontent.com/zoga2o3-ops/Nuvio-One-M/livetv-nownext-sports/composeApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "connectivity",
+        "file-transfer",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "sports-health",
+        "streaming-app",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
       "id": 1083299533,
       "name": "ferrot",
       "fullName": "strigate/ferrot",
@@ -1152,6 +1369,67 @@
       ]
     },
     {
+      "id": 1071944329,
+      "name": "Titan-Downloader",
+      "fullName": "dhs964057117/Titan-Downloader",
+      "owner": {
+        "login": "dhs964057117",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/34617909?v=4"
+      },
+      "description": "A Download Engine Support Multitask、Breakpoint-resume、High-concurrency、Simple to use、Single/NotSingle-process,and multiple protocols such as HTTP/HTTPS and HLS. It also supports File Path/Content URI/Document URI.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dhs964057117/Titan-Downloader",
+      "stargazersCount": 63,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "breakpoint",
+        "download",
+        "downloader",
+        "file-downloader",
+        "high-concurrency",
+        "hls-stream",
+        "m3u8",
+        "m3u8-downloader",
+        "multitasking"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dhs964057117/Titan-Downloader/releases{/id}",
+      "updatedAt": "2026-12-07T10:36:49Z",
+      "createdAt": "2025-10-08T03:31:43Z",
+      "pushedAt": "2026-04-11T02:16:02Z",
+      "downloadCount": 291,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.0.0-beta03",
+          "publishedAt": "2026-04-11T02:22:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.0.0-beta03",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/dhs964057117/Titan-Downloader/releases/download/1.0.0-beta03/app-release.apk",
+        "size": 2537488,
+        "publishedAt": "2026-04-11T02:22:41Z"
+      },
+      "latestReleaseDate": "2026-04-11T02:22:41Z",
+      "releaseRecency": 250,
+      "releaseRecencyText": "Released 250 days ago",
+      "trendingScore": 37.17,
+      "iconUrl": "https://raw.githubusercontent.com/dhs964057117/Titan-Downloader/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "file-transfer",
+        "internet",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
       "id": 1220289343,
       "name": "firedown",
       "fullName": "solarizeddev/firedown",
@@ -1195,6 +1473,179 @@
         "browser",
         "file-transfer",
         "multimedia"
+      ]
+    },
+    {
+      "id": 1112421266,
+      "name": "Lerxu",
+      "fullName": "MochengCK/Lerxu",
+      "owner": {
+        "login": "MochengCK",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/209340552?v=4"
+      },
+      "description": "Cross-platform download manager for Windows, macOS, Linux and Android — HTTP(S), BitTorrent, HLS, SFTP and LAN transfer on an in-house Rust engine.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MochengCK/Lerxu",
+      "stargazersCount": 37,
+      "forksCount": 4,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "bittorrent",
+        "bt",
+        "desktop-app",
+        "download",
+        "download-manager",
+        "electron",
+        "kotlin",
+        "linux",
+        "m3u8",
+        "macos",
+        "magnet",
+        "motrix",
+        "open-source",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MochengCK/Lerxu/releases{/id}",
+      "updatedAt": "2026-11-16T03:34:26Z",
+      "createdAt": "2025-12-08T15:48:46Z",
+      "pushedAt": "2026-12-16T18:46:47Z",
+      "downloadCount": 26208,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.3.3",
+          "publishedAt": "2026-12-16T19:12:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.3.3",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/MochengCK/Lerxu/releases/download/v3.3.3/app-release.apk",
+        "size": 15204739,
+        "publishedAt": "2026-12-16T19:12:36Z"
+      },
+      "latestReleaseDate": "2026-12-16T19:12:36Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 44.19,
+      "iconUrl": null,
+      "categories": [
+        "file-transfer",
+        "internet",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1431533772,
+      "name": "Kinotrek-TV",
+      "fullName": "dncdante911/Kinotrek-TV",
+      "owner": {
+        "login": "dncdante911",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/199214969?v=4"
+      },
+      "description": "Кинотрек — бесплатный торрент-кинотеатр для Android TV: поиск по трекерам и просмотр без скачивания, ТВ-каналы, аниме, синхронизация устройств",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dncdante911/Kinotrek-TV",
+      "stargazersCount": 32,
+      "forksCount": 0,
+      "language": "Python",
+      "topics": [
+        "android-tv",
+        "iptv",
+        "jetpack-compose",
+        "media3",
+        "torrent",
+        "torrserver"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dncdante911/Kinotrek-TV/releases{/id}",
+      "updatedAt": "2026-12-13T22:35:29Z",
+      "createdAt": "2026-10-23T20:46:27Z",
+      "pushedAt": "2026-11-21T14:29:37Z",
+      "downloadCount": 95356,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.8.8.7",
+          "publishedAt": "2026-11-21T14:29:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.8.8.7",
+        "fileName": "2.8.8.7.apk",
+        "apkUrl": "https://github.com/dncdante911/Kinotrek-TV/releases/download/2.8.8.7/2.8.8.7.apk",
+        "size": 78172113,
+        "publishedAt": "2026-11-21T14:29:37Z"
+      },
+      "latestReleaseDate": "2026-11-21T14:29:37Z",
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago",
+      "trendingScore": 34.85,
+      "iconUrl": null,
+      "categories": [
+        "file-transfer",
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1446350028,
+      "name": "AxTV",
+      "fullName": "polite0803/AxTV",
+      "owner": {
+        "login": "polite0803",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/22996228?v=4"
+      },
+      "description": "遥控器优先的 Android TV / 电视盒子客户端（Compose for TV，Android 8+）：抖音 / 哔哩 / 影视（含 SMB、WebDAV、AList、阿里云盘、百度网盘）/ IPTV / 虎牙斗鱼快手小红书直播；支持扫码/推送登录、画质与弹幕、直播互动、手机面板、桌面小组件。仅发布 APK 与更新日志，源码不公开。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/polite0803/AxTV",
+      "stargazersCount": 15,
+      "forksCount": 0,
+      "language": null,
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/polite0803/AxTV/releases{/id}",
+      "updatedAt": "2026-12-16T09:34:37Z",
+      "createdAt": "2026-11-05T00:26:55Z",
+      "pushedAt": "2026-12-16T13:29:29Z",
+      "downloadCount": 1253,
+      "openIssuesCount": 17,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.36",
+          "publishedAt": "2026-12-16T13:29:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.36",
+        "fileName": "AxTV-0.3.36-universal.apk",
+        "apkUrl": "https://github.com/polite0803/AxTV/releases/download/v0.3.36/AxTV-0.3.36-universal.apk",
+        "size": 9363642,
+        "publishedAt": "2026-12-16T13:29:30Z"
+      },
+      "latestReleaseDate": "2026-12-16T13:29:30Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 12.14,
+      "iconUrl": null,
+      "categories": [
+        "cloud-storage",
+        "file-transfer",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
       ]
     }
   ]

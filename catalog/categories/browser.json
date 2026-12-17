@@ -4,8 +4,8 @@
   "name": "Browser",
   "stringKey": "cat_name_browser",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 19,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 23,
   "repositories": [
     {
       "id": 110178895,
@@ -417,6 +417,75 @@
       ]
     },
     {
+      "id": 935880908,
+      "name": "mytv-android",
+      "fullName": "mytv-android/mytv-android",
+      "owner": {
+        "login": "mytv-android",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/205516765?v=4"
+      },
+      "description": "Material 3 Expressive 风格的Android/Android TV IPTV播放器，内建Media3,IJKplayer和 VLC。A Material 3 Expressive style Android/Android TV IPTV player with built-in Media3, IJKplayer and VLC.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mytv-android/mytv-android",
+      "stargazersCount": 3466,
+      "forksCount": 326,
+      "language": null,
+      "topics": [
+        "android",
+        "android-tv",
+        "app",
+        "iptv",
+        "kotlin",
+        "m3u",
+        "material-3-expressive",
+        "material-design",
+        "material3",
+        "material3expressive",
+        "player",
+        "stalker-portal",
+        "television",
+        "tv",
+        "tvbox",
+        "video-player",
+        "webview",
+        "xtream"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mytv-android/mytv-android/releases{/id}",
+      "updatedAt": "2026-12-17T12:06:27Z",
+      "createdAt": "2025-02-20T07:04:45Z",
+      "pushedAt": "2026-12-17T03:22:16Z",
+      "downloadCount": 192001,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "V3.0.0.252",
+          "publishedAt": "2026-12-08T02:17:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "V3.0.0.252",
+        "fileName": "mytv-android-tv-3.0.0.252-arm64-v8a-sdk23-original.apk",
+        "apkUrl": "https://github.com/mytv-android/mytv-android/releases/download/V3.0.0.252/mytv-android-tv-3.0.0.252-arm64-v8a-sdk23-original.apk",
+        "size": 21179748,
+        "publishedAt": "2026-12-08T02:17:12Z"
+      },
+      "latestReleaseDate": "2026-12-08T02:17:12Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 132.24,
+      "iconUrl": null,
+      "categories": [
+        "browser",
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
       "id": 815899373,
       "name": "WeatherMaster",
       "fullName": "PranshulGG/WeatherMaster",
@@ -634,6 +703,56 @@
       ]
     },
     {
+      "id": 964473113,
+      "name": "yourtv",
+      "fullName": "horsemail/yourtv",
+      "owner": {
+        "login": "horsemail",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/91647741?v=4"
+      },
+      "description": "安卓电视直播APK：IPTV/網頁視頻支持X5，可自定義源(支持webview://格式)，IPTV支持畫中畫和熄屏播放。 Android TV Live APK: IPTV/web video supports X5, customizable sources (support webview:// format), IPTV supports picture-in-picture and off-screen playback.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/horsemail/yourtv",
+      "stargazersCount": 1366,
+      "forksCount": 159,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/horsemail/yourtv/releases{/id}",
+      "updatedAt": "2026-12-17T04:37:18Z",
+      "createdAt": "2025-04-11T09:12:13Z",
+      "pushedAt": "2026-08-25T11:18:07Z",
+      "downloadCount": 42182,
+      "openIssuesCount": 19,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.3",
+          "publishedAt": "2026-07-03T04:32:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.3",
+        "fileName": "yourtv_v2.4.3.apk",
+        "apkUrl": "https://github.com/horsemail/yourtv/releases/download/v2.4.3/yourtv_v2.4.3.apk",
+        "size": 14639062,
+        "publishedAt": "2026-07-03T04:32:35Z"
+      },
+      "latestReleaseDate": "2026-07-03T04:32:35Z",
+      "releaseRecency": 167,
+      "releaseRecencyText": "Released 167 days ago",
+      "trendingScore": 69.42,
+      "iconUrl": "https://raw.githubusercontent.com/horsemail/yourtv/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "browser",
+        "internet",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
       "id": 1333629201,
       "name": "dsh-mobile-apk",
       "fullName": "kelai141/dsh-mobile-apk",
@@ -682,6 +801,81 @@
       "categories": [
         "browser",
         "development"
+      ]
+    },
+    {
+      "id": 843422414,
+      "name": "super-video-downloader",
+      "fullName": "alexch33/super-video-downloader",
+      "owner": {
+        "login": "alexch33",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/33638165?v=4"
+      },
+      "description": "Video & Audio downloader for Android with web browser and player. M3U8 and MPD supported, live stream supported, using youtube-dlp and custom mp4/mp3/m3u8/mpd downloader, cookies supported, HTTP & SOCKS proxy chains supported, encrypted DNS, Adblocker with lists managenment",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/alexch33/super-video-downloader",
+      "stargazersCount": 1056,
+      "forksCount": 140,
+      "language": "Kotlin",
+      "topics": [
+        "ad-block",
+        "all-in-one-video-downloader",
+        "all-video-downloader",
+        "android",
+        "android-video-downloader",
+        "audio",
+        "audio-downloader",
+        "download-manager",
+        "downloader-for-youtube",
+        "livestream",
+        "m3u8-downloader",
+        "mpd-downloader",
+        "video",
+        "video-download",
+        "video-download-tool",
+        "video-downloader",
+        "videoplayer",
+        "web-browser",
+        "youtube-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/alexch33/super-video-downloader/releases{/id}",
+      "updatedAt": "2026-12-17T12:18:20Z",
+      "createdAt": "2024-08-16T13:33:09Z",
+      "pushedAt": "2026-12-16T10:41:10Z",
+      "downloadCount": 127172,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.2.2.1",
+          "publishedAt": "2026-12-06T07:59:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.2.2.1",
+        "fileName": "app-universal-release.apk",
+        "apkUrl": "https://github.com/alexch33/super-video-downloader/releases/download/v0.9.2.2.1/app-universal-release.apk",
+        "size": 375140912,
+        "publishedAt": "2026-12-06T07:59:18Z"
+      },
+      "latestReleaseDate": "2026-12-06T07:59:18Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 64.79,
+      "iconUrl": "https://raw.githubusercontent.com/alexch33/super-video-downloader/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "browser",
+        "dns-hosts",
+        "file-transfer",
+        "internet",
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "vpn",
+        "trending"
       ]
     },
     {
@@ -778,7 +972,7 @@
       "updatedAt": "2026-12-16T19:09:12Z",
       "createdAt": "2026-10-12T17:00:54Z",
       "pushedAt": "2026-12-17T11:54:34Z",
-      "downloadCount": 1195789,
+      "downloadCount": 1196123,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -798,6 +992,7 @@
       "latestReleaseDate": "2026-12-16T10:56:06Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
+      "trendingScore": 91.69,
       "iconUrl": null,
       "categories": [
         "browser",
@@ -812,7 +1007,8 @@
         "streaming-app",
         "system",
         "vpn",
-        "productivity"
+        "productivity",
+        "trending"
       ]
     },
     {
@@ -926,6 +1122,64 @@
       "iconUrl": "https://raw.githubusercontent.com/Kjell6/Tara-Browser/main/docs/icon.png",
       "categories": [
         "browser"
+      ]
+    },
+    {
+      "id": 989575926,
+      "name": "TVAuto",
+      "fullName": "ymlyyy/TVAuto",
+      "owner": {
+        "login": "ymlyyy",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/207886510?v=4"
+      },
+      "description": "TV Auto 是一款使用 WebView 的轻量级电视直播软件。操作超级简单，将网络视频直播资源整合为频道列表，在 Android TV、手机和平板上提供一致的沉浸式播放体验。",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/ymlyyy/TVAuto",
+      "stargazersCount": 126,
+      "forksCount": 9,
+      "language": "Java",
+      "topics": [
+        "android",
+        "http",
+        "iptv",
+        "java",
+        "live",
+        "m3u",
+        "tv"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ymlyyy/TVAuto/releases{/id}",
+      "updatedAt": "2026-12-16T03:30:47Z",
+      "createdAt": "2025-05-24T11:35:49Z",
+      "pushedAt": "2026-06-10T04:53:29Z",
+      "downloadCount": 5034,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "6.0",
+          "publishedAt": "2026-05-17T12:50:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "6.0",
+        "fileName": "TV.Auto.6.0.apk",
+        "apkUrl": "https://github.com/ymlyyy/TVAuto/releases/download/6.0/TV.Auto.6.0.apk",
+        "size": 5222568,
+        "publishedAt": "2026-05-17T12:50:34Z"
+      },
+      "latestReleaseDate": "2026-05-17T12:50:34Z",
+      "releaseRecency": 214,
+      "releaseRecencyText": "Released 214 days ago",
+      "trendingScore": 47.41,
+      "iconUrl": "https://raw.githubusercontent.com/ymlyyy/TVAuto/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "browser",
+        "internet",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
       ]
     },
     {

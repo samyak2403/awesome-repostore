@@ -37,6 +37,7 @@ CATEGORY_TOKENS = {
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(SCRIPT_DIR)
 CATALOG_DIR = os.path.join(REPO_ROOT, "catalog")
+SEEDS_FILE = os.path.join(SCRIPT_DIR, "seeds.json")
 CACHE_VALIDITY_HOURS = 23
 
 # Concurrency & rate-limit settings
@@ -534,17 +535,58 @@ def make_candidate(repo: dict, velocity: float = 0.0, score_weight: float = 1.0)
     )
 
 
+def _load_seeds() -> dict[str, list[str]]:
+    if not os.path.exists(SEEDS_FILE):
+        return {"owners": [], "repos": []}
+    try:
+        with open(SEEDS_FILE, encoding="utf-8") as f:
+            data = json.load(f)
+        return {
+            "owners": [o.strip() for o in data.get("owners", []) if o and o.strip()],
+            "repos": [r.strip() for r in data.get("repos", []) if r and r.strip()],
+        }
+    except Exception:
+        return {"owners": [], "repos": []}
+
+
 def _build_query(
     base_filters: str,
-    topics: Optional[list[str]] = None,
+    topic: Optional[str] = None,
     language: Optional[str] = None,
 ) -> str:
+    # GitHub Search returns 0 for parenthesized `(topic:a OR topic:b)` queries; use one topic per query.
     parts = [base_filters]
-    if topics:
-        parts.append("(" + " OR ".join(f"topic:{t}" for t in topics) + ")")
+    if topic:
+        parts.append(f"topic:{topic}")
     if language:
         parts.append(f"language:{language}")
     return " ".join(parts)
+
+
+def _build_topic_specs(
+    base_filters: str,
+    topics: list[str],
+    sort: str = "stars",
+    pages: int = 5,
+    weight: float = 1.0,
+) -> list[dict]:
+    return [
+        {"query": _build_query(base_filters, topic=t), "sort": sort, "pages": pages, "weight": weight}
+        for t in topics
+    ]
+
+
+def _build_seed_specs(base_filters: str = "archived:false", weight: float = 5.0) -> list[dict]:
+    seeds = _load_seeds()
+    specs = [
+        {"query": f"user:{owner} {base_filters}", "sort": "updated", "pages": 2, "weight": weight}
+        for owner in seeds["owners"]
+    ]
+    specs.extend(
+        {"query": f"repo:{repo} {base_filters}", "sort": "stars", "pages": 1, "weight": weight}
+        for repo in seeds["repos"]
+    )
+    return specs
 
 
 async def _collect_candidates(
@@ -631,24 +673,27 @@ async def fetch_trending(client: GitHubClient, budget: Optional[int] = None) -> 
     print("=" * 60)
 
     seen: set[str] = set()
-    specs = []
+    specs = _build_seed_specs()
 
-    for days, min_stars, weight in [(30, 100, 1.5), (90, 50, 1.2), (180, 200, 1.0), (365, 200, 0.9), (365, 50, 0.8), (730, 200, 0.8)]:
+    for days, min_stars, weight in [(30, 100, 1.5), (180, 100, 1.0), (365, 20, 0.8)]:
         past = (_utcnow() - timedelta(days=days)).strftime("%Y-%m-%d")
         base = f"stars:>{min_stars} archived:false pushed:>={past}"
-        specs.append({"query": _build_query(base, topics=ANDROID_TOPICS), "sort": "stars", "pages": 5, "weight": weight})
+        specs.extend(_build_topic_specs(base, ANDROID_TOPICS, sort="stars", pages=5, weight=weight))
 
     past = (_utcnow() - timedelta(days=365)).strftime("%Y-%m-%d")
-    for lang in ANDROID_PRIMARY_LANGUAGES:
-        specs.append({"query": _build_query(f"stars:>1000 archived:false pushed:>={past}", language=lang), "sort": "stars", "pages": 5, "weight": 0.8})
+    for lang, min_stars in (("kotlin", 500), ("java", 1000)):
+        specs.append({"query": _build_query(f"stars:>{min_stars} archived:false pushed:>={past}", language=lang), "sort": "stars", "pages": 5, "weight": 0.8})
 
     specs.append({"query": f"stars:>5000 archived:false pushed:>={past}", "sort": "stars", "pages": 5, "weight": 0.6})
 
     for framework_topic in ("flutter", "react-native", "cross-platform"):
         specs.append({
-            "query": _build_query(f"stars:>100 archived:false pushed:>={past}", topics=[framework_topic]),
+            "query": _build_query(f"stars:>100 archived:false pushed:>={past}", topic=framework_topic),
             "sort": "stars", "pages": 5, "weight": 0.7,
         })
+
+    for kw_query in ("iptv android", "m3u8 android"):
+        specs.append({"query": f"{kw_query} stars:>10 archived:false pushed:>={past}", "sort": "stars", "pages": 2, "weight": 1.0})
 
     candidates = await _collect_candidates(client, specs, seen, compute_velocity=True)
     print(f"  {len(candidates)} candidates from {len(seen)} unique repos")
@@ -663,22 +708,25 @@ async def fetch_new_releases(client: GitHubClient, budget: Optional[int] = None)
     print("NEW RELEASES — ANDROID")
     print("=" * 60)
 
+    past14 = (_utcnow() - timedelta(days=NEW_RELEASE_MAX_DAYS)).strftime("%Y-%m-%d")
     seen: set[str] = set()
-    specs = []
+    specs = _build_seed_specs(f"archived:false pushed:>={past14}")
 
-    for days, min_stars, sort in [(7, 5, "updated"), (14, 10, "updated"), (21, 50, "stars"), (14, 0, "updated"), (21, 0, "updated")]:
+    for days, min_stars, sort in [(7, 5, "updated"), (14, 0, "updated")]:
         past = (_utcnow() - timedelta(days=days)).strftime("%Y-%m-%d")
         base = f"stars:>{min_stars} archived:false pushed:>={past}"
-        specs.append({"query": _build_query(base, topics=ANDROID_TOPICS), "sort": sort, "pages": 5})
+        specs.extend(_build_topic_specs(base, ANDROID_TOPICS, sort=sort, pages=5))
 
-    past14 = (_utcnow() - timedelta(days=NEW_RELEASE_MAX_DAYS)).strftime("%Y-%m-%d")
-    for lang in ANDROID_PRIMARY_LANGUAGES:
-        specs.append({"query": _build_query(f"stars:>50 archived:false pushed:>={past14}", language=lang), "sort": "updated", "pages": 5})
+    for lang, min_stars in (("kotlin", 20), ("java", 50)):
+        specs.append({"query": _build_query(f"stars:>{min_stars} archived:false pushed:>={past14}", language=lang), "sort": "updated", "pages": 5})
 
     specs.append({"query": f"stars:>1000 archived:false pushed:>={past14}", "sort": "updated", "pages": 5})
 
     for framework_topic in ("flutter", "react-native"):
-        specs.append({"query": _build_query(f"stars:>10 archived:false pushed:>={past14}", topics=[framework_topic]), "sort": "updated", "pages": 5})
+        specs.append({"query": _build_query(f"stars:>10 archived:false pushed:>={past14}", topic=framework_topic), "sort": "updated", "pages": 5})
+
+    for kw_query in ("iptv android", "m3u8"):
+        specs.append({"query": f"{kw_query} stars:>10 archived:false pushed:>={past14}", "sort": "updated", "pages": 2})
 
     candidates = await _collect_candidates(client, specs, seen)
     print(f"  {len(candidates)} candidates")
@@ -698,14 +746,11 @@ async def fetch_most_popular(client: GitHubClient, budget: Optional[int] = None)
 
     seen: set[str] = set()
     one_year = (_utcnow() - timedelta(days=365)).strftime("%Y-%m-%d")
-    two_years = (_utcnow() - timedelta(days=730)).strftime("%Y-%m-%d")
     specs = []
 
-    for pushed_since in (one_year, two_years):
-        base = f"stars:>{MOST_POPULAR_MIN_STARS} archived:false pushed:>={pushed_since}"
-        specs.append({"query": _build_query(base, topics=ANDROID_TOPICS), "sort": "stars", "pages": 5})
-
     base = f"stars:>{MOST_POPULAR_MIN_STARS} archived:false pushed:>={one_year}"
+    specs.extend(_build_topic_specs(base, ANDROID_TOPICS, sort="stars", pages=5))
+
     for lang in ANDROID_PRIMARY_LANGUAGES + ANDROID_SECONDARY_LANGUAGES[:1]:
         specs.append({"query": _build_query(base, language=lang), "sort": "stars", "pages": 5})
 
@@ -713,7 +758,7 @@ async def fetch_most_popular(client: GitHubClient, budget: Optional[int] = None)
         specs.append({"query": f"stars:>{min_stars} archived:false pushed:>={one_year}", "sort": "stars", "pages": 5})
 
     for framework_topic in ("flutter", "react-native", "cross-platform"):
-        specs.append({"query": _build_query(base, topics=[framework_topic]), "sort": "stars", "pages": 5})
+        specs.append({"query": _build_query(base, topic=framework_topic), "sort": "stars", "pages": 5})
 
     candidates = await _collect_candidates(client, specs, seen)
     print(f"  {len(candidates)} candidates from {len(seen)} unique repos")

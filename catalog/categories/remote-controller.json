@@ -4,8 +4,8 @@
   "name": "Remote Controller",
   "stringKey": "cat_name_remote_controller",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 29,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 34,
   "repositories": [
     {
       "id": 299354207,
@@ -1261,6 +1261,76 @@
       ]
     },
     {
+      "id": 1043941814,
+      "name": "Extreme-InfiniTV",
+      "fullName": "infinitel8p/Extreme-InfiniTV",
+      "owner": {
+        "login": "infinitel8p",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50703696?v=4"
+      },
+      "description": "Cross-platform IPTV player for Xtream Codes and M3U/M3U8 playlists. TV remote support, EPG, and offline downloads. Windows, macOS, Linux, Android and TV - on Microsoft Store, Google Play and Snap Store.  ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/infinitel8p/Extreme-InfiniTV",
+      "stargazersCount": 231,
+      "forksCount": 33,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "cross-platform",
+        "epg",
+        "iptv",
+        "iptv-application",
+        "iptv-m3u",
+        "iptv-player",
+        "iptv-player-application",
+        "linux",
+        "m3u",
+        "m3u8",
+        "macos",
+        "player",
+        "playlist",
+        "streaming",
+        "tv",
+        "video",
+        "windows",
+        "xmltv",
+        "xtream-codes"
+      ],
+      "releasesUrl": "https://api.github.com/repos/infinitel8p/Extreme-InfiniTV/releases{/id}",
+      "updatedAt": "2026-12-13T02:46:21Z",
+      "createdAt": "2025-08-25T00:00:49Z",
+      "pushedAt": "2026-12-16T19:59:22Z",
+      "downloadCount": 695565,
+      "openIssuesCount": 41,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.9.0",
+          "publishedAt": "2026-08-31T18:17:31Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.9.0",
+        "fileName": "Extreme-InfiniTV-receiver.apk",
+        "apkUrl": "https://github.com/infinitel8p/Extreme-InfiniTV/releases/download/v1.9.0/Extreme-InfiniTV-receiver.apk",
+        "size": 46594508,
+        "publishedAt": "2026-08-31T18:17:31Z"
+      },
+      "latestReleaseDate": "2026-08-31T18:17:31Z",
+      "releaseRecency": 107,
+      "releaseRecencyText": "Released 107 days ago",
+      "trendingScore": 44.65,
+      "iconUrl": null,
+      "categories": [
+        "video-players",
+        "online-media-player",
+        "remote-controller",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
       "id": 1431351984,
       "name": "tiviate",
       "fullName": "Amitk2108/tiviate",
@@ -1300,7 +1370,7 @@
       "updatedAt": "2026-12-17T09:28:33Z",
       "createdAt": "2026-10-23T17:30:09Z",
       "pushedAt": "2026-12-17T06:15:52Z",
-      "downloadCount": 34985,
+      "downloadCount": 35025,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1320,13 +1390,15 @@
       "latestReleaseDate": "2026-12-17T06:03:19Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
+      "trendingScore": 125.44,
       "iconUrl": "https://raw.githubusercontent.com/Amitk2108/tiviate/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
         "video-players",
         "online-media-player",
         "remote-controller",
-        "streaming-app"
+        "streaming-app",
+        "trending"
       ]
     },
     {
@@ -1370,6 +1442,8 @@
       "releaseRecencyText": "Released today",
       "iconUrl": "https://raw.githubusercontent.com/crim50n/oc-remote/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
+        "ai-chat",
+        "development",
         "remote-controller"
       ]
     },
@@ -1470,7 +1544,7 @@
       "updatedAt": "2026-12-16T19:09:12Z",
       "createdAt": "2026-10-12T17:00:54Z",
       "pushedAt": "2026-12-17T11:54:34Z",
-      "downloadCount": 1195789,
+      "downloadCount": 1196123,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1490,6 +1564,7 @@
       "latestReleaseDate": "2026-12-16T10:56:06Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
+      "trendingScore": 91.69,
       "iconUrl": null,
       "categories": [
         "browser",
@@ -1504,7 +1579,8 @@
         "streaming-app",
         "system",
         "vpn",
-        "productivity"
+        "productivity",
+        "trending"
       ]
     },
     {
@@ -1623,6 +1699,76 @@
       "iconUrl": null,
       "categories": [
         "remote-controller"
+      ]
+    },
+    {
+      "id": 1400770413,
+      "name": "omp",
+      "fullName": "spacesarmat/omp",
+      "owner": {
+        "login": "spacesarmat",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/47109571?v=4"
+      },
+      "description": "OMP - медиаплеер для LG webOS, Android TV, Android, Windows, macOS и Linux: фильмы и сериалы из TorrServer, телефон как пульт, поиск раздач и подписки на сериалы.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/spacesarmat/omp",
+      "stargazersCount": 90,
+      "forksCount": 0,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "android-tv",
+        "google-tv",
+        "home-theater",
+        "lg-webos",
+        "linux",
+        "m3u8",
+        "macos",
+        "media-player",
+        "open-movie-player",
+        "preactjs",
+        "remote-control",
+        "torrent-streaming",
+        "torrserver",
+        "torrserver-client",
+        "video-player",
+        "webos",
+        "webos-tv",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/spacesarmat/omp/releases{/id}",
+      "updatedAt": "2026-12-16T04:46:12Z",
+      "createdAt": "2026-10-01T22:10:41Z",
+      "pushedAt": "2026-12-16T13:38:04Z",
+      "downloadCount": 2258,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.30.7",
+          "publishedAt": "2026-12-16T13:37:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.30.7",
+        "fileName": "OMP-0.30.7-arm64-v8a.apk",
+        "apkUrl": "https://github.com/spacesarmat/omp/releases/download/v0.30.7/OMP-0.30.7-arm64-v8a.apk",
+        "size": 59528396,
+        "publishedAt": "2026-12-16T13:37:59Z"
+      },
+      "latestReleaseDate": "2026-12-16T13:37:59Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 43.68,
+      "iconUrl": "https://raw.githubusercontent.com/spacesarmat/omp/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "remote-controller",
+        "streaming-app",
+        "trending"
       ]
     },
     {
@@ -1770,6 +1916,198 @@
         "phone-sms",
         "remote-controller",
         "streaming-app"
+      ]
+    },
+    {
+      "id": 1432054800,
+      "name": "PITV",
+      "fullName": "jn950/PITV",
+      "owner": {
+        "login": "jn950",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/163558143?v=4"
+      },
+      "description": "📺 High-performance IPTV player for Android TV & TV Box. Features hardware acceleration, low-latency live streaming, sports schedule hub, local Web remote control, and custom M3U playlist management.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jn950/PITV",
+      "stargazersCount": 36,
+      "forksCount": 6,
+      "language": null,
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/jn950/PITV/releases{/id}",
+      "updatedAt": "2026-12-10T10:13:18Z",
+      "createdAt": "2026-10-24T10:13:36Z",
+      "pushedAt": "2026-11-22T03:53:41Z",
+      "downloadCount": 155,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "pitv",
+          "publishedAt": "2026-10-24T11:40:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "pitv",
+        "fileName": "TV-v1.3.5.0.apk",
+        "apkUrl": "https://github.com/jn950/PITV/releases/download/pitv/TV-v1.3.5.0.apk",
+        "size": 2935424,
+        "publishedAt": "2026-10-24T11:40:22Z"
+      },
+      "latestReleaseDate": "2026-10-24T11:40:22Z",
+      "releaseRecency": 54,
+      "releaseRecencyText": "Released 54 days ago",
+      "trendingScore": 18.33,
+      "iconUrl": null,
+      "categories": [
+        "calendar-agenda",
+        "internet",
+        "video-players",
+        "online-media-player",
+        "remote-controller",
+        "sports-health",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1435508214,
+      "name": "Zerk-Play-2.0",
+      "fullName": "florinp93/Zerk-Play-2.0",
+      "owner": {
+        "login": "florinp93",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/84400002?v=4"
+      },
+      "description": "Free, open-source Emby and Jellyfin client for Windows, Linux and Android TV / Google TV. mpv-powered HDR player, Seerr requests, Live TV with IPTV and EPG guide, TMDB metadata, trailers and a remote-friendly 10-foot UI.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/florinp93/Zerk-Play-2.0",
+      "stargazersCount": 22,
+      "forksCount": 3,
+      "language": "Dart",
+      "topics": [
+        "android-tv",
+        "emby",
+        "emby-client",
+        "flutter",
+        "google-tv",
+        "hdr",
+        "home-theater",
+        "htpc",
+        "iptv",
+        "jellyfin",
+        "jellyfin-client",
+        "libmpv",
+        "linux",
+        "media-center",
+        "media-player",
+        "mpv",
+        "seerr",
+        "self-hosted",
+        "tmdb",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/florinp93/Zerk-Play-2.0/releases{/id}",
+      "updatedAt": "2026-12-16T13:07:51Z",
+      "createdAt": "2026-10-27T09:22:46Z",
+      "pushedAt": "2026-12-17T07:31:17Z",
+      "downloadCount": 1352,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2-beta.32",
+          "publishedAt": "2026-12-16T20:01:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2-beta.32",
+        "fileName": "ZerkPlay-Public-Android.apk",
+        "apkUrl": "https://github.com/florinp93/Zerk-Play-2.0/releases/download/v2-beta.32/ZerkPlay-Public-Android.apk",
+        "size": 75386711,
+        "publishedAt": "2026-12-16T20:01:17Z"
+      },
+      "latestReleaseDate": "2026-12-16T20:01:17Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 23.63,
+      "iconUrl": "https://raw.githubusercontent.com/florinp93/Zerk-Play-2.0/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "remote-controller",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1335215772,
+      "name": "OpenIPTV",
+      "fullName": "shayanline/OpenIPTV",
+      "owner": {
+        "login": "shayanline",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6969424?v=4"
+      },
+      "description": "Open source IPTV player for Samsung Tizen TVs and Android TV. Watch live TV, movies and series with M3U playlists or Xtream Codes, with subtitles and phone remote control.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/shayanline/OpenIPTV",
+      "stargazersCount": 17,
+      "forksCount": 6,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "android-tv",
+        "hls",
+        "iptv",
+        "iptv-player",
+        "live-tv",
+        "m3u",
+        "m3u-player",
+        "media-player",
+        "player",
+        "samsung-tv",
+        "smart-tv",
+        "television",
+        "tizen",
+        "video-player",
+        "xtream-codes"
+      ],
+      "releasesUrl": "https://api.github.com/repos/shayanline/OpenIPTV/releases{/id}",
+      "updatedAt": "2026-12-16T13:31:34Z",
+      "createdAt": "2026-08-15T15:53:11Z",
+      "pushedAt": "2026-12-17T12:15:43Z",
+      "downloadCount": 1642,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.3.0",
+          "publishedAt": "2026-12-16T19:22:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.3.0",
+        "fileName": "OpenIPTV-android.apk",
+        "apkUrl": "https://github.com/shayanline/OpenIPTV/releases/download/2.3.0/OpenIPTV-android.apk",
+        "size": 27936641,
+        "publishedAt": "2026-12-16T19:22:47Z"
+      },
+      "latestReleaseDate": "2026-12-16T19:22:47Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 22.76,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "phone-sms",
+        "remote-controller",
+        "streaming-app",
+        "trending"
       ]
     }
   ]

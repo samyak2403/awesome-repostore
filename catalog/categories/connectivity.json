@@ -4,9 +4,67 @@
   "name": "Connectivity",
   "stringKey": "cat_name_connectivity",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 22,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 33,
   "repositories": [
+    {
+      "id": 863717537,
+      "name": "librepods",
+      "fullName": "librepods-org/librepods",
+      "owner": {
+        "login": "librepods-org",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/296429189?v=4"
+      },
+      "description": "AirPods liberated from Apple's ecosystem.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/librepods-org/librepods",
+      "stargazersCount": 31302,
+      "forksCount": 1962,
+      "language": "Kotlin",
+      "topics": [
+        "accessiblity",
+        "airpods",
+        "android",
+        "battery-monitor",
+        "conversational-awareness",
+        "ear-detection",
+        "hearing-aid",
+        "hearing-aids",
+        "linux",
+        "reverse-engineering"
+      ],
+      "releasesUrl": "https://api.github.com/repos/librepods-org/librepods/releases{/id}",
+      "updatedAt": "2026-12-17T11:44:39Z",
+      "createdAt": "2024-09-26T19:31:11Z",
+      "pushedAt": "2026-12-07T18:48:59Z",
+      "downloadCount": 271339,
+      "openIssuesCount": 408,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.4",
+          "publishedAt": "2026-10-16T17:32:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.4",
+        "fileName": "LibrePods-FOSS-v1.0.4-100040301-release.apk",
+        "apkUrl": "https://github.com/librepods-org/librepods/releases/download/v1.0.4/LibrePods-FOSS-v1.0.4-100040301-release.apk",
+        "size": 13608565,
+        "publishedAt": "2026-10-16T17:32:45Z"
+      },
+      "latestReleaseDate": "2026-10-16T17:32:45Z",
+      "releaseRecency": 61,
+      "releaseRecencyText": "Released 61 days ago",
+      "trendingScore": 799.94,
+      "iconUrl": null,
+      "categories": [
+        "battery",
+        "connectivity",
+        "trending"
+      ]
+    },
     {
       "id": 1449548089,
       "name": "phonebox",
@@ -630,6 +688,121 @@
       ]
     },
     {
+      "id": 235221262,
+      "name": "Meshtastic-Android",
+      "fullName": "meshtastic/Meshtastic-Android",
+      "owner": {
+        "login": "meshtastic",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/61627050?v=4"
+      },
+      "description": "Android application for Meshtastic",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/meshtastic/Meshtastic-Android",
+      "stargazersCount": 1984,
+      "forksCount": 562,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "bluetooth-low-energy",
+        "encrypted-messaging",
+        "esp32",
+        "gps",
+        "iot",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-multiplatform",
+        "lora",
+        "mapping",
+        "mesh-networking",
+        "meshtastic",
+        "off-grid",
+        "protobuf",
+        "radio"
+      ],
+      "releasesUrl": "https://api.github.com/repos/meshtastic/Meshtastic-Android/releases{/id}",
+      "updatedAt": "2026-12-16T16:45:22Z",
+      "createdAt": "2020-01-20T23:55:32Z",
+      "pushedAt": "2026-12-17T12:29:26Z",
+      "downloadCount": 469058,
+      "openIssuesCount": 32,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.8.5",
+          "publishedAt": "2026-11-27T16:20:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.8.5",
+        "fileName": "androidApp-fdroid-universal-release.apk",
+        "apkUrl": "https://github.com/meshtastic/Meshtastic-Android/releases/download/v2.8.5/androidApp-fdroid-universal-release.apk",
+        "size": 41830761,
+        "publishedAt": "2026-11-27T16:20:53Z"
+      },
+      "latestReleaseDate": "2026-11-27T16:20:53Z",
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 67.73,
+      "iconUrl": "https://raw.githubusercontent.com/meshtastic/Meshtastic-Android/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "connectivity",
+        "location-tracker",
+        "radio",
+        "trending"
+      ]
+    },
+    {
+      "id": 450050245,
+      "name": "capod",
+      "fullName": "d4rken-org/capod",
+      "owner": {
+        "login": "d4rken-org",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/109539113?v=4"
+      },
+      "description": "A companion app for AirPods on Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/d4rken-org/capod",
+      "stargazersCount": 1278,
+      "forksCount": 281,
+      "language": "Kotlin",
+      "topics": [
+        "airpods",
+        "airpods-battery",
+        "android",
+        "bluetooth-low-energy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/d4rken-org/capod/releases{/id}",
+      "updatedAt": "2026-12-16T17:13:49Z",
+      "createdAt": "2022-01-20T10:25:38Z",
+      "pushedAt": "2026-12-17T12:19:34Z",
+      "downloadCount": 63292,
+      "openIssuesCount": 16,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.8.0-rc1",
+          "publishedAt": "2026-12-11T19:57:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.8.0-rc1",
+        "fileName": "eu.darken.capod-v5.8.0-rc1-50800010-FOSS-RELEASE.apk",
+        "apkUrl": "https://github.com/d4rken-org/capod/releases/download/v5.8.0-rc1/eu.darken.capod-v5.8.0-rc1-50800010-FOSS-RELEASE.apk",
+        "size": 9690395,
+        "publishedAt": "2026-12-11T19:57:24Z"
+      },
+      "latestReleaseDate": "2026-12-11T19:57:24Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/d4rken-org/capod/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "battery",
+        "connectivity"
+      ]
+    },
+    {
       "id": 1416344047,
       "name": "PairFree",
       "fullName": "Omega-Destroyer/PairFree",
@@ -695,6 +868,77 @@
         "connectivity",
         "internet",
         "music-audio"
+      ]
+    },
+    {
+      "id": 1432126971,
+      "name": "hongguo-android-cast",
+      "fullName": "skydeadpeng/hongguo-android-cast",
+      "owner": {
+        "login": "skydeadpeng",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/45809304?v=4"
+      },
+      "description": "红果短剧 Android 客户端（手机 / TV / DLNA 投屏 + IPTV 电视直播）：支持红果短剧后台连播/无损合并/云同步；内置 IPTV 直播（默认源/智能测速/M3U/TXT/4K 原画投屏与切线）及 21 个影视来源（爱看机器人/韩小圈/苹果CMS/黄果等，支持多清晰度与线路切换及投屏）。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/skydeadpeng/hongguo-android-cast",
+      "stargazersCount": 415,
+      "forksCount": 51,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-tv",
+        "apple-tv",
+        "cast",
+        "dlna",
+        "duanju",
+        "hanxiaoquan",
+        "hls",
+        "hongguo",
+        "huangguo",
+        "ikanbot",
+        "iptv",
+        "live-tv",
+        "m3u",
+        "m3u8",
+        "maccms",
+        "short-drama",
+        "tvbox",
+        "video-player",
+        "webos"
+      ],
+      "releasesUrl": "https://api.github.com/repos/skydeadpeng/hongguo-android-cast/releases{/id}",
+      "updatedAt": "2026-12-17T12:28:42Z",
+      "createdAt": "2026-10-24T11:47:38Z",
+      "pushedAt": "2026-12-16T09:35:05Z",
+      "downloadCount": 44845,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.13.33",
+          "publishedAt": "2026-12-16T09:34:33Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.13.33",
+        "fileName": "Hongguo-0.13.33-phone-release-compatible-arm64-v8a.apk",
+        "apkUrl": "https://github.com/skydeadpeng/hongguo-android-cast/releases/download/v0.13.33/Hongguo-0.13.33-phone-release-compatible-arm64-v8a.apk",
+        "size": 7060975,
+        "publishedAt": "2026-12-16T09:34:33Z"
+      },
+      "latestReleaseDate": "2026-12-16T09:34:33Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 193.7,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
       ]
     },
     {
@@ -941,6 +1185,78 @@
       ]
     },
     {
+      "id": 1427067642,
+      "name": "vlc-redesign",
+      "fullName": "KuchiSofts/vlc-redesign",
+      "owner": {
+        "login": "KuchiSofts",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/32385966?v=4"
+      },
+      "description": "VLC Media Player Redesign (unofficial): VLC 4 with the interface designed by Juxtopposed (CC BY 4.0), for Windows, Linux, macOS and Android, and Juxto Media Player for Samsung TVs. The real VLC engine and codecs. Not affiliated with VideoLAN.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/KuchiSofts/vlc-redesign",
+      "stargazersCount": 175,
+      "forksCount": 12,
+      "language": "C",
+      "topics": [
+        "android",
+        "android-tv",
+        "chromecast",
+        "dlna",
+        "figma",
+        "iptv",
+        "juxtopposed",
+        "linux",
+        "macos",
+        "media-player",
+        "qml",
+        "qt",
+        "qt6",
+        "redesign",
+        "samsung-tv",
+        "subtitles",
+        "tizen",
+        "video-player",
+        "vlc",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/KuchiSofts/vlc-redesign/releases{/id}",
+      "updatedAt": "2026-12-17T04:28:21Z",
+      "createdAt": "2026-10-20T13:30:49Z",
+      "pushedAt": "2026-12-17T12:47:45Z",
+      "downloadCount": 24732,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.8",
+          "publishedAt": "2026-12-14T13:14:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.8",
+        "fileName": "vlc-redesign-0.9.8-android.apk",
+        "apkUrl": "https://github.com/KuchiSofts/vlc-redesign/releases/download/v0.9.8/vlc-redesign-0.9.8-android.apk",
+        "size": 127217088,
+        "publishedAt": "2026-12-14T13:14:17Z"
+      },
+      "latestReleaseDate": "2026-12-14T13:14:17Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 81.4,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
       "id": 1469944654,
       "name": "EZcall",
       "fullName": "ehsatn/EZcall",
@@ -1035,6 +1351,142 @@
       "iconUrl": null,
       "categories": [
         "connectivity"
+      ]
+    },
+    {
+      "id": 1236062278,
+      "name": "ultra-tv",
+      "fullName": "vantaflow/ultra-tv",
+      "owner": {
+        "login": "vantaflow",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/76207730?v=4"
+      },
+      "description": "IPTV player for Android TV / Google TV, smartphone, tablet, Windows and Mac — Xtream Codes and M3U. TV guide, replay, live pause, profiles, Google TV, multilingual.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/vantaflow/ultra-tv",
+      "stargazersCount": 117,
+      "forksCount": 29,
+      "language": "Kotlin",
+      "topics": [
+        "android-tv",
+        "capacitor",
+        "chromecast",
+        "dash",
+        "electron",
+        "epg",
+        "google-tv",
+        "hls",
+        "iptv",
+        "iptv-player",
+        "m3u",
+        "react",
+        "stalker-portal",
+        "typescript",
+        "vlc",
+        "xtream-codes"
+      ],
+      "releasesUrl": "https://api.github.com/repos/vantaflow/ultra-tv/releases{/id}",
+      "updatedAt": "2026-12-16T22:37:07Z",
+      "createdAt": "2026-05-11T23:14:02Z",
+      "pushedAt": "2026-12-14T16:32:01Z",
+      "downloadCount": 36802,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.86",
+          "publishedAt": "2026-12-05T20:49:31Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.86",
+        "fileName": "UltraTV-1.3.86-arm64-v8a.apk",
+        "apkUrl": "https://github.com/vantaflow/ultra-tv/releases/download/v1.3.86/UltraTV-1.3.86-arm64-v8a.apk",
+        "size": 36780373,
+        "publishedAt": "2026-12-05T20:49:31Z"
+      },
+      "latestReleaseDate": "2026-12-05T20:49:31Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 35.68,
+      "iconUrl": "https://raw.githubusercontent.com/vantaflow/ultra-tv/main/docs/logo.png",
+      "categories": [
+        "connectivity",
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1442970655,
+      "name": "Nuvio-One-M",
+      "fullName": "zoga2o3-ops/Nuvio-One-M",
+      "owner": {
+        "login": "zoga2o3-ops",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/341071070?v=4"
+      },
+      "description": "Nuvio One M: movies, shows, music, Live TV with SMB recordings, sports, OneTube, YouTube Continue Watching and WireGuard VPN on Android phones and tablets. An unofficial fork of NuvioMedia/NuvioMobile.",
+      "defaultBranch": "livetv-nownext-sports",
+      "htmlUrl": "https://github.com/zoga2o3-ops/Nuvio-One-M",
+      "stargazersCount": 97,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "chromecast",
+        "compose-multiplatform",
+        "iptv",
+        "kotlin-multiplatform",
+        "livetv",
+        "music",
+        "nuvio",
+        "plex",
+        "silo",
+        "smb",
+        "sports",
+        "wireguard",
+        "youtube"
+      ],
+      "releasesUrl": "https://api.github.com/repos/zoga2o3-ops/Nuvio-One-M/releases{/id}",
+      "updatedAt": "2026-12-16T10:54:33Z",
+      "createdAt": "2026-11-02T13:00:28Z",
+      "pushedAt": "2026-12-17T10:52:47Z",
+      "downloadCount": 18396,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.1.0-beta9",
+          "publishedAt": "2026-12-16T16:57:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.1.0-beta9",
+        "fileName": "Nuvio-One-M-1.1.0-beta9-arm64-v8a.apk",
+        "apkUrl": "https://github.com/zoga2o3-ops/Nuvio-One-M/releases/download/1.1.0-beta9/Nuvio-One-M-1.1.0-beta9-arm64-v8a.apk",
+        "size": 86991531,
+        "publishedAt": "2026-12-16T16:57:42Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:57:42Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 87.09,
+      "iconUrl": "https://raw.githubusercontent.com/zoga2o3-ops/Nuvio-One-M/livetv-nownext-sports/composeApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "connectivity",
+        "file-transfer",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "sports-health",
+        "streaming-app",
+        "vpn",
+        "trending"
       ]
     },
     {
@@ -1229,6 +1681,79 @@
       ]
     },
     {
+      "id": 1126077119,
+      "name": "orangeplayer",
+      "fullName": "706412584/orangeplayer",
+      "owner": {
+        "login": "706412584",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/113168461?v=4"
+      },
+      "description": "橘子视频播放器（IJKplayer、ExoPlayer、MediaPlayer、AliPlayer），HTTPS，支持弹幕，外挂字幕（SRT/ASS/VTT），OCR硬字幕识别翻译，gif截图，支持基本的拖动，声音、亮度调节，支持边播边缓存，支持视频自带rotation的旋转（90,270之类），重力旋转与手动旋转的同步支持，支持列表播放，列表全屏动画，视频加载速度显示，列表小窗口支持拖动，调整比例，多分辨率切换，支持运行时切换播放器内核，倍速播放（0.35x-10x），长按倍速，定时关闭，跳过片头片尾，DLNA投屏，画中画模式，播放历史记忆，进度记忆，语言包在线下载管理。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/706412584/orangeplayer",
+      "stargazersCount": 63,
+      "forksCount": 15,
+      "language": "Java",
+      "topics": [
+        "16k",
+        "aliplayer",
+        "android",
+        "exoplayer",
+        "ffmpeg",
+        "gsy",
+        "ijkplayer",
+        "m3u8",
+        "m3u8-downloader",
+        "m3u8-player",
+        "m3u8download",
+        "mp4",
+        "mp4-player",
+        "orange",
+        "orangeplayer",
+        "player",
+        "rtmp",
+        "rtsp-player",
+        "video",
+        "videocache"
+      ],
+      "releasesUrl": "https://api.github.com/repos/706412584/orangeplayer/releases{/id}",
+      "updatedAt": "2026-12-11T23:20:05Z",
+      "createdAt": "2026-01-01T03:30:21Z",
+      "pushedAt": "2026-10-10T19:07:45Z",
+      "downloadCount": 2993,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.7",
+          "publishedAt": "2026-10-10T19:13:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.7",
+        "fileName": "OrangePlayer-v1.5.7-full-arm64-v8a.apk",
+        "apkUrl": "https://github.com/706412584/orangeplayer/releases/download/v1.5.7/OrangePlayer-v1.5.7-full-arm64-v8a.apk",
+        "size": 120151188,
+        "publishedAt": "2026-10-10T19:13:48Z"
+      },
+      "latestReleaseDate": "2026-10-10T19:13:48Z",
+      "releaseRecency": 67,
+      "releaseRecencyText": "Released 67 days ago",
+      "trendingScore": 38.6,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "tools",
+        "trending"
+      ]
+    },
+    {
       "id": 1339943709,
       "name": "FxxkMoondrop",
       "fullName": "bqj6666/FxxkMoondrop",
@@ -1273,6 +1798,201 @@
         "connectivity",
         "system",
         "tools"
+      ]
+    },
+    {
+      "id": 1236398700,
+      "name": "IPTV-Plugin-HaP",
+      "fullName": "jopsis/IPTV-Plugin-HaP",
+      "owner": {
+        "login": "jopsis",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2316320?v=4"
+      },
+      "description": "HaP packages AceServe, HTTPAceProxy and IPFS Gateway into an Android APK for StreamVault and standalone IPTV players, exposing AceStream M3U/EPG playlists for local, LAN, and Cast playback.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jopsis/IPTV-Plugin-HaP",
+      "stargazersCount": 37,
+      "forksCount": 4,
+      "language": "Java",
+      "topics": [
+        "aceserve",
+        "acestream",
+        "android",
+        "android-plugin",
+        "chromecast",
+        "hap",
+        "httpaceproxy",
+        "ipfs",
+        "ipfs-api",
+        "ipfs-gateway",
+        "ipns",
+        "ipns-ipfs",
+        "iptv",
+        "m3u",
+        "streamvault"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jopsis/IPTV-Plugin-HaP/releases{/id}",
+      "updatedAt": "2026-11-18T02:23:41Z",
+      "createdAt": "2026-05-12T07:59:32Z",
+      "pushedAt": "2026-09-09T07:28:45Z",
+      "downloadCount": 6551,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.3.3",
+          "publishedAt": "2026-09-09T07:32:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.3.3",
+        "fileName": "IPTV-Plugin-HaP-1.3.3-arm64-v8a.apk",
+        "apkUrl": "https://github.com/jopsis/IPTV-Plugin-HaP/releases/download/1.3.3/IPTV-Plugin-HaP-1.3.3-arm64-v8a.apk",
+        "size": 69068924,
+        "publishedAt": "2026-09-09T07:32:36Z"
+      },
+      "latestReleaseDate": "2026-09-09T07:32:36Z",
+      "releaseRecency": 99,
+      "releaseRecencyText": "Released 99 days ago",
+      "trendingScore": 42.53,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1377837179,
+      "name": "YingShiCang",
+      "fullName": "LuckyWDGS/YingShiCang",
+      "owner": {
+        "login": "LuckyWDGS",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/65641870?v=4"
+      },
+      "description": "影视仓：为电视和电视盒子遥控器设计的 Android 影视播放器，兼容 TVBox 配置，支持点播、直播、弹幕、网盘、DLNA 投屏。Android TV / TV box media player.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/LuckyWDGS/YingShiCang",
+      "stargazersCount": 17,
+      "forksCount": 8,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-tv",
+        "catvod",
+        "danmaku",
+        "dlna",
+        "exoplayer",
+        "fongmi",
+        "iptv",
+        "leanback",
+        "live-tv",
+        "media-player",
+        "media3",
+        "mpv",
+        "tv-box",
+        "tvbox",
+        "video-player",
+        "yingshicang"
+      ],
+      "releasesUrl": "https://api.github.com/repos/LuckyWDGS/YingShiCang/releases{/id}",
+      "updatedAt": "2026-12-16T05:39:24Z",
+      "createdAt": "2026-09-20T02:57:24Z",
+      "pushedAt": "2026-12-16T01:58:03Z",
+      "downloadCount": 4823,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.7.4",
+          "publishedAt": "2026-12-16T01:59:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.7.4",
+        "fileName": "YingShiCang-3.7.4-tv-arm64-v8a.apk",
+        "apkUrl": "https://github.com/LuckyWDGS/YingShiCang/releases/download/v3.7.4/YingShiCang-3.7.4-tv-arm64-v8a.apk",
+        "size": 52049785,
+        "publishedAt": "2026-12-16T01:59:35Z"
+      },
+      "latestReleaseDate": "2026-12-16T01:59:35Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 43.86,
+      "iconUrl": "https://raw.githubusercontent.com/LuckyWDGS/YingShiCang/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "connectivity",
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 936494314,
+      "name": "Cast-App",
+      "fullName": "samyak2403/Cast-App",
+      "owner": {
+        "login": "samyak2403",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/126759819?v=4"
+      },
+      "description": "Chrome Cast App ->",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/samyak2403/Cast-App",
+      "stargazersCount": 5,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "androidstudio",
+        "app",
+        "application",
+        "cast",
+        "chrome-extension",
+        "chromecast",
+        "chromecast-device",
+        "kotlin",
+        "livestream",
+        "samyak2403",
+        "samyakkamble",
+        "videocast"
+      ],
+      "releasesUrl": "https://api.github.com/repos/samyak2403/Cast-App/releases{/id}",
+      "updatedAt": "2026-12-06T18:24:42Z",
+      "createdAt": "2025-02-21T07:22:38Z",
+      "pushedAt": "2025-03-08T15:30:33Z",
+      "downloadCount": 373,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.0",
+          "publishedAt": "2025-03-08T06:38:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/samyak2403/Cast-App/releases/download/1.0/app-release.apk",
+        "size": 9187307,
+        "publishedAt": "2025-03-08T06:38:50Z"
+      },
+      "latestReleaseDate": "2025-03-08T06:38:50Z",
+      "releaseRecency": 649,
+      "releaseRecencyText": "Released 649 days ago",
+      "trendingScore": 215.11,
+      "iconUrl": "https://raw.githubusercontent.com/samyak2403/Cast-App/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "connectivity",
+        "streaming-app",
+        "trending"
       ]
     }
   ]

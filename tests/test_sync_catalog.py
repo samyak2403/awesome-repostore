@@ -308,3 +308,26 @@ def test_icon_resolver_ecosystem_priority_and_paths():
 
     # Dynamic paths use clean repo name
     assert any(u.endswith("/my-app-android/src/main/res/mipmap-xxxhdpi/ic_launcher.png") for u in android_urls)
+
+
+def test_topic_queries_avoid_broken_or_syntax_and_load_seeds():
+    specs = sync_catalog._build_topic_specs("stars:>100 archived:false", ["android", "android-app"])
+    assert len(specs) == 2
+    assert specs[0]["query"] == "stars:>100 archived:false topic:android"
+    assert specs[1]["query"] == "stars:>100 archived:false topic:android-app"
+    assert all(" OR " not in s["query"] for s in specs)
+
+    seed_specs = sync_catalog._build_seed_specs()
+    assert any(s["query"].startswith("user:samyak2403 ") for s in seed_specs)
+
+
+def test_classify_iptv_repo():
+    iptv_repo = {
+        "name": "IPTVMine-Pro",
+        "description": "Ad-free M3U8 live TV streaming app",
+        "topics": ["m3u8", "m3u8-player", "online-streaming", "video-player"],
+    }
+    cats = categories.classify_repo(iptv_repo)
+    assert "video-players" in cats
+    assert "online-media-player" in cats
+    assert "streaming-app" in cats

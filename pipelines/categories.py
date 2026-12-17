@@ -19,6 +19,7 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
     ("ai-chat", "AI Chat", "cat_name_ai_chat", (
         "ai", "llm", "chatgpt", "openai", "claude", "gemini", "ollama", "copilot",
         "chatbot", "ai-chat", "ai-assistant", "artificial-intelligence", "local-llm",
+        "ai-coding", "ai-coding-agent", "opencode", "claude-code", "codex",
     )),
     ("app-manager", "App Manager", "cat_name_app_manager", (
         "app-manager", "package-manager", "apk-installer", "split-apk", "shizuku",
@@ -27,9 +28,11 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
     ("app-store-updater", "App Store & Updater", "cat_name_app_store_updater", (
         "app-store", "appstore", "fdroid", "f-droid", "obtainium", "updater",
         "apk-downloader", "play-store", "aurora-store", "repo-client", "izzyondroid",
+        "github-store", "repostore",
     )),
     ("battery", "Battery", "cat_name_battery", (
         "battery", "power-saver", "doze", "charging", "battery-monitor", "wakelock",
+        "airpods-battery",
     )),
     ("bookmark", "Bookmark", "cat_name_bookmark", (
         "bookmark", "bookmarks", "read-later", "linkding", "wallabag", "pinboard", "raindrop",
@@ -48,19 +51,19 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
     )),
     ("cloud-storage", "Cloud Storage & File Sync", "cat_name_cloud_storage", (
         "cloud-storage", "file-sync", "nextcloud", "owncloud", "syncthing", "webdav",
-        "s3", "google-drive", "dropbox", "rclone", "backup",
+        "s3", "google-drive", "dropbox", "rclone", "backup", "protondrive", "android-drive",
     )),
     ("connectivity", "Connectivity", "cat_name_connectivity", (
-        "bluetooth", "wifi", "wi-fi", "nfc", "usb", "otg", "hotspot", "tethering",
-        "miracast", "chromecast", "dlna", "kdeconnect", "connectivity",
+        "bluetooth", "bluetooth-low-energy", "airpods", "wifi", "wi-fi", "nfc", "usb", "otg",
+        "hotspot", "tethering", "miracast", "chromecast", "dlna", "kdeconnect", "connectivity",
     )),
     ("contact", "Contact", "cat_name_contact", (
         "contact", "contacts", "address-book", "carddav", "vcard",
     )),
     ("development", "Development", "cat_name_development", (
         "developer-tools", "devtools", "terminal", "terminal-emulator", "git", "git-client",
-        "ide", "adb", "shell", "ssh", "compiler", "programming", "code", "sdk", "api-client",
-        "debugger", "json", "regex", "termux",
+        "github-app", "ide", "adb", "shell", "ssh", "compiler", "programming", "code", "sdk",
+        "api-client", "debugger", "json", "regex", "termux", "ai-coding", "opencode",
     )),
     ("dns-hosts", "DNS & Hosts", "cat_name_dns_hosts", (
         "dns", "doh", "dot", "dns-over-https", "hosts", "adblock", "ad-blocker",
@@ -99,7 +102,7 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
     )),
     ("gallery", "Gallery", "cat_name_gallery", (
         "gallery", "photo-gallery", "photos", "image-viewer", "immich", "photoprism",
-        "exif", "album",
+        "exif", "album", "pixiv", "pixez",
     )),
     ("games", "Games", "cat_name_games", (
         "game", "games", "gaming", "emulator", "retroarch", "puzzle", "chess", "rpg",
@@ -149,10 +152,11 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
     ("music-audio", "Music & Audio", "cat_name_music_audio", (
         "music", "audio", "equalizer", "recorder", "voice-recorder", "soundcloud",
         "spotify", "youtube-music", "subsonic", "navidrome", "lyrics", "tagger",
+        "audiobook", "audiobooks", "audiobookshelf",
     )),
     ("video-players", "Video Players", "cat_name_video_players", (
-        "video", "video-player", "mpv", "vlc", "iptv", "m3u", "hls", "youtube",
-        "piped", "invidious", "newpipe", "aniyomi",
+        "video", "video-player", "mpv", "vlc", "iptv", "m3u", "m3u8", "m3u8-player", "hls",
+        "youtube", "piped", "invidious", "newpipe", "aniyomi", "movie", "movies", "anime", "bilibili",
     )),
     ("music-practice", "Music Practice Tool", "cat_name_music_practice", (
         "metronome", "tuner", "guitar-tuner", "piano", "synth", "synthesizer",
@@ -175,7 +179,8 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
     )),
     ("online-media-player", "Online Media Player", "cat_name_online_media_player", (
         "streaming", "youtube", "twitch", "spotify", "piped", "invidious", "jellyfin",
-        "subsonic", "navidrome", "iptv", "dlna", "soundcloud",
+        "subsonic", "navidrome", "iptv", "m3u8", "m3u8-player", "movies-streaming",
+        "online-streaming", "dlna", "soundcloud", "bilibili", "bangumi", "anime",
     )),
     ("pass-wallet", "Pass Wallet", "cat_name_pass_wallet", (
         "pass-wallet", "pkpass", "boarding-pass", "loyalty-card", "catima", "qr-card",
@@ -198,7 +203,7 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
     )),
     ("reading", "Reading", "cat_name_reading", (
         "reading", "reader", "book", "books", "library", "wikipedia", "kiwix",
-        "manga", "novel", "light-novel", "tachiyomi", "mihon",
+        "manga", "novel", "light-novel", "tachiyomi", "mihon", "audiobook", "audiobooks",
     )),
     ("recipe-manager", "Recipe Manager", "cat_name_recipe_manager", (
         "recipe", "recipes", "cooking", "mealie", "tandoor", "cookbook", "meal-planner",
@@ -216,7 +221,7 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "cryptography", "zero-trust", "hardening",
     )),
     ("shopping-list", "Shopping List", "cat_name_shopping_list", (
-        "shopping", "shopping-list", "grocery", "groceries", "checklist",
+        "shopping", "shopping-list", "grocery", "groceries", "checklist", "woocommerce", "ecommerce",
     )),
     ("social-network", "Social Network", "cat_name_social_network", (
         "social", "social-network", "mastodon", "fediverse", "activitypub", "bluesky",
@@ -227,8 +232,9 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "period-tracker", "medical", "nutrition", "calories",
     )),
     ("streaming-app", "Streaming App", "cat_name_streaming_app", (
-        "streaming", "stream", "stremio", "torrent-streaming", "cloudstream", "twitch",
-        "iptv", "live-tv", "cast",
+        "streaming", "stream", "online-streaming", "movies-streaming", "stremio",
+        "torrent-streaming", "cloudstream", "twitch", "iptv", "m3u8", "m3u8-player",
+        "live-tv", "livestream", "cast", "hotstar", "primevideo", "anime", "bangumi", "danmaku",
     )),
     ("system", "System", "cat_name_system", (
         "system", "root", "magisk", "kernelsu", "xposed", "lsposed", "device-info",
@@ -263,8 +269,8 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "voice-chat", "video-chat", "conference",
     )),
     ("vpn", "VPN & Proxy", "cat_name_vpn", (
-        "vpn", "proxy", "wireguard", "openvpn", "xray", "v2ray", "sing-box", "clash",
-        "shadowsocks", "tor", "orbot", "socks5", "tailscale", "amnezia",
+        "vpn", "proxy", "wireguard", "openvpn", "xray", "v2ray", "sing-box", "singbox",
+        "clash", "mihomo", "nekobox", "shadowsocks", "tor", "orbot", "socks5", "tailscale", "amnezia",
     )),
     ("wallet", "Wallet", "cat_name_wallet", (
         "wallet", "crypto-wallet", "bitcoin-wallet", "ethereum", "monero", "nfc-wallet",

@@ -4,8 +4,8 @@
   "name": "Radio",
   "stringKey": "cat_name_radio",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 4,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 9,
   "repositories": [
     {
       "id": 1283291297,
@@ -136,6 +136,7 @@
       "trendingScore": 67.73,
       "iconUrl": "https://raw.githubusercontent.com/meshtastic/Meshtastic-Android/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
+        "connectivity",
         "location-tracker",
         "radio",
         "trending"
@@ -273,6 +274,331 @@
         "radio",
         "unit-converter",
         "productivity"
+      ]
+    },
+    {
+      "id": 1269147799,
+      "name": "headentclient",
+      "fullName": "MikrotikExe/headentclient",
+      "owner": {
+        "login": "MikrotikExe",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/232650936?v=4"
+      },
+      "description": "Android client for Tvheadend — live TV, EPG, DVR and radio, for Android TV boxes and phones. Kotlin / Jetpack Compose.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MikrotikExe/headentclient",
+      "stargazersCount": 40,
+      "forksCount": 10,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-tv",
+        "dvr",
+        "epg",
+        "htsp",
+        "iptv",
+        "jetpack-compose",
+        "kotlin",
+        "libvlc",
+        "live-tv",
+        "media-player",
+        "pvr",
+        "tv-client",
+        "tvheadend"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MikrotikExe/headentclient/releases{/id}",
+      "updatedAt": "2026-12-17T08:48:20Z",
+      "createdAt": "2026-06-14T11:09:42Z",
+      "pushedAt": "2026-12-17T12:07:58Z",
+      "downloadCount": 1029,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.8",
+          "publishedAt": "2026-12-11T07:18:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.8",
+        "fileName": "HeadentClient-1.0.8-universal.apk",
+        "apkUrl": "https://github.com/MikrotikExe/headentclient/releases/download/v1.0.8/HeadentClient-1.0.8-universal.apk",
+        "size": 99728334,
+        "publishedAt": "2026-12-11T07:18:13Z"
+      },
+      "latestReleaseDate": "2026-12-11T07:18:13Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 73.3,
+      "iconUrl": "https://raw.githubusercontent.com/MikrotikExe/headentclient/main/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "video-players",
+        "online-media-player",
+        "radio",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1234895843,
+      "name": "omnibeat",
+      "fullName": "Vikindor/omnibeat",
+      "owner": {
+        "login": "Vikindor",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/4300982?v=4"
+      },
+      "description": "An open-source Android internet radio player built to support all modern online stations",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Vikindor/omnibeat",
+      "stargazersCount": 24,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "asx",
+        "dash",
+        "direct-stream",
+        "hls",
+        "internet-radio-player",
+        "kotlin",
+        "m3u",
+        "m3u8",
+        "mpd",
+        "online-radio",
+        "open-source",
+        "pls",
+        "wax",
+        "wmx",
+        "xspf"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Vikindor/omnibeat/releases{/id}",
+      "updatedAt": "2026-12-13T22:44:04Z",
+      "createdAt": "2026-05-10T19:27:33Z",
+      "pushedAt": "2026-11-22T18:31:32Z",
+      "downloadCount": 1049,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.22.1",
+          "publishedAt": "2026-11-22T18:31:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.22.1",
+        "fileName": "OmniBeat_v1.22.1_b155.apk",
+        "apkUrl": "https://github.com/Vikindor/omnibeat/releases/download/v1.22.1/OmniBeat_v1.22.1_b155.apk",
+        "size": 6365460,
+        "publishedAt": "2026-11-22T18:31:32Z"
+      },
+      "latestReleaseDate": "2026-11-22T18:31:32Z",
+      "releaseRecency": 24,
+      "releaseRecencyText": "Released 24 days ago",
+      "trendingScore": 50.18,
+      "iconUrl": "https://raw.githubusercontent.com/Vikindor/omnibeat/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "internet",
+        "video-players",
+        "online-media-player",
+        "radio",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1137055614,
+      "name": "freqcast",
+      "fullName": "z0rats/freqcast",
+      "owner": {
+        "login": "z0rats",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/32142853?v=4"
+      },
+      "description": "A modern open-source Android internet radio player that finds streams from station websites.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/z0rats/freqcast",
+      "stargazersCount": 22,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-auto",
+        "hls",
+        "internet-radio",
+        "kotlin",
+        "m3u8",
+        "open-source",
+        "radio",
+        "radio-app",
+        "radio-browser-api",
+        "radio-player",
+        "radio-streaming",
+        "url-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/z0rats/freqcast/releases{/id}",
+      "updatedAt": "2026-12-15T13:44:19Z",
+      "createdAt": "2026-01-18T20:42:03Z",
+      "pushedAt": "2026-12-11T18:42:03Z",
+      "downloadCount": 1048,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.21.0",
+          "publishedAt": "2026-12-11T18:46:21Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.21.0",
+        "fileName": "freqcast-3.21.0.apk",
+        "apkUrl": "https://github.com/z0rats/freqcast/releases/download/v3.21.0/freqcast-3.21.0.apk",
+        "size": 7969907,
+        "publishedAt": "2026-12-11T18:46:21Z"
+      },
+      "latestReleaseDate": "2026-12-11T18:46:21Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 49.33,
+      "iconUrl": "https://raw.githubusercontent.com/z0rats/freqcast/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "internet",
+        "video-players",
+        "online-media-player",
+        "radio",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1430783275,
+      "name": "israel-tv-plus",
+      "fullName": "dor2500/israel-tv-plus",
+      "owner": {
+        "login": "dor2500",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50528935?v=4"
+      },
+      "description": "ישראל TV+ – ערוצי טלוויזיה ורדיו ישראליים בשידור חי ללוח LG/סמסונג/Android TV, אנדרואיד, Windows, Mac/Linux, דפדפן ו-Stremio, עם דיבוב לעברית",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/dor2500/israel-tv-plus",
+      "stargazersCount": 18,
+      "forksCount": 7,
+      "language": "JavaScript",
+      "topics": [
+        "android-tv",
+        "hebrew",
+        "iptv",
+        "israel",
+        "lg-webos",
+        "live-tv",
+        "radio",
+        "stremio-addon",
+        "tizen",
+        "webos"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dor2500/israel-tv-plus/releases{/id}",
+      "updatedAt": "2026-12-16T13:01:08Z",
+      "createdAt": "2026-10-23T08:32:40Z",
+      "pushedAt": "2026-12-15T22:02:02Z",
+      "downloadCount": 4741,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.9.8",
+          "publishedAt": "2026-12-15T22:02:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.9.8",
+        "fileName": "IsraelTVPlus-android.apk",
+        "apkUrl": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/IsraelTVPlus-android.apk",
+        "size": 36850272,
+        "publishedAt": "2026-12-15T22:02:34Z"
+      },
+      "latestReleaseDate": "2026-12-15T22:02:34Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 11.55,
+      "iconUrl": "https://raw.githubusercontent.com/dor2500/israel-tv-plus/master/icon.png",
+      "categories": [
+        "video-players",
+        "online-media-player",
+        "radio",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1492408262,
+      "name": "dayi-player",
+      "fullName": "ozdek/dayi-player",
+      "owner": {
+        "login": "ozdek",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/65017832?v=4"
+      },
+      "description": "Ücretsiz ve açık kaynaklı IPTV oynatıcı · tüm özelliklerin ücretsiz olduğu bir TiviMate alternatifi. A fast, modern live-TV player for Android TV, Fire TV, phones and tablets — for your own IPTV subscription.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ozdek/dayi-player",
+      "stargazersCount": 13,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-tv",
+        "android-tv-app",
+        "android-tv-box",
+        "epg",
+        "iptv",
+        "iptv-client",
+        "iptv-player",
+        "iptv-player-application",
+        "open-source",
+        "radio",
+        "tablet",
+        "tivimate-alternative",
+        "tivimate-android-tv",
+        "tivimate-firestick",
+        "tv-guide",
+        "xtream-codes",
+        "xtreamcode"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ozdek/dayi-player/releases{/id}",
+      "updatedAt": "2026-12-16T05:28:44Z",
+      "createdAt": "2026-12-11T08:43:15Z",
+      "pushedAt": "2026-12-17T01:42:33Z",
+      "downloadCount": 760,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.41",
+          "publishedAt": "2026-12-16T22:20:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.41",
+        "fileName": "Dayi-Player-0.9.41-fdroid.apk",
+        "apkUrl": "https://github.com/ozdek/dayi-player/releases/download/v0.9.41/Dayi-Player-0.9.41-fdroid.apk",
+        "size": 119803173,
+        "publishedAt": "2026-12-16T22:20:24Z"
+      },
+      "latestReleaseDate": "2026-12-16T22:20:24Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 83.33,
+      "iconUrl": "https://raw.githubusercontent.com/ozdek/dayi-player/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "video-players",
+        "online-media-player",
+        "radio",
+        "streaming-app",
+        "trending"
       ]
     }
   ]

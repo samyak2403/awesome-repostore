@@ -4,8 +4,8 @@
   "name": "AI Chat",
   "stringKey": "cat_name_ai_chat",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 63,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 72,
   "repositories": [
     {
       "id": 1103012935,
@@ -124,7 +124,9 @@
       "iconUrl": "https://raw.githubusercontent.com/debpalash/VoiceStudio/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "ai-chat",
+        "music-audio",
         "video-players",
+        "reading",
         "translation-dictionary",
         "productivity",
         "trending"
@@ -1064,6 +1066,66 @@
       ]
     },
     {
+      "id": 1426080579,
+      "name": "free-my-tv",
+      "fullName": "simbasjungles/free-my-tv",
+      "owner": {
+        "login": "simbasjungles",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/192837953?v=4"
+      },
+      "description": "A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/simbasjungles/free-my-tv",
+      "stargazersCount": 7208,
+      "forksCount": 1303,
+      "language": "Java",
+      "topics": [
+        "android-tv",
+        "claude-code",
+        "google-tv",
+        "home-screen",
+        "launcher",
+        "no-ads",
+        "open-source",
+        "samsung-tizen",
+        "tizen",
+        "tmdb",
+        "webos"
+      ],
+      "releasesUrl": "https://api.github.com/repos/simbasjungles/free-my-tv/releases{/id}",
+      "updatedAt": "2026-12-17T12:12:57Z",
+      "createdAt": "2026-10-19T19:29:01Z",
+      "pushedAt": "2026-12-07T10:02:10Z",
+      "downloadCount": 74471,
+      "openIssuesCount": 129,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.0",
+          "publishedAt": "2026-12-03T06:13:52Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.0",
+        "fileName": "FreeMyTV.apk",
+        "apkUrl": "https://github.com/simbasjungles/free-my-tv/releases/download/v2.0.0/FreeMyTV.apk",
+        "size": 1812724,
+        "publishedAt": "2026-12-03T06:13:52Z"
+      },
+      "latestReleaseDate": "2026-12-03T06:13:52Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 2501.52,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "launcher",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
       "id": 684881338,
       "name": "aidea",
       "fullName": "mylxsw/aidea",
@@ -1587,6 +1649,64 @@
         "phone-sms",
         "system",
         "trending"
+      ]
+    },
+    {
+      "id": 1310791404,
+      "name": "codex-host",
+      "fullName": "BytePioneer-AI/codex-host",
+      "owner": {
+        "login": "BytePioneer-AI",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/61337845?v=4"
+      },
+      "description": "Codex-grade GUI for multi-agent coding — seamless cross-harness delegation, multi-agent group chats, and cross-machine agent collaboration. Codex 级简洁体验：跨 Harness 委派 · 多 Agent 群聊 · 跨机器协作。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/BytePioneer-AI/codex-host",
+      "stargazersCount": 4220,
+      "forksCount": 435,
+      "language": "TypeScript",
+      "topics": [
+        "agent-orchestration",
+        "ai-coding",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "codex-desktop",
+        "codex-host",
+        "codexhost",
+        "coding-agent",
+        "group-chat",
+        "multi-agent",
+        "pi-agent"
+      ],
+      "releasesUrl": "https://api.github.com/repos/BytePioneer-AI/codex-host/releases{/id}",
+      "updatedAt": "2026-12-17T12:34:59Z",
+      "createdAt": "2026-07-24T08:06:43Z",
+      "pushedAt": "2026-12-17T12:35:36Z",
+      "downloadCount": 109867,
+      "openIssuesCount": 111,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.48.1",
+          "publishedAt": "2026-12-16T17:37:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.48.1",
+        "fileName": "codexhost-0.48.1-android.apk",
+        "apkUrl": "https://github.com/BytePioneer-AI/codex-host/releases/download/v0.48.1/codexhost-0.48.1-android.apk",
+        "size": 7777807,
+        "publishedAt": "2026-12-16T17:37:00Z"
+      },
+      "latestReleaseDate": "2026-12-16T17:37:00Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "development"
       ]
     },
     {
@@ -2169,8 +2289,8 @@
       "releasesUrl": "https://api.github.com/repos/Emrodev/IPVIO-Stream/releases{/id}",
       "updatedAt": "2026-12-17T07:34:13Z",
       "createdAt": "2026-11-05T14:06:48Z",
-      "pushedAt": "2026-12-17T12:35:47Z",
-      "downloadCount": 101606,
+      "pushedAt": "2026-12-17T12:37:07Z",
+      "downloadCount": 101630,
       "openIssuesCount": 30,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2190,12 +2310,14 @@
       "latestReleaseDate": "2026-12-10T16:16:43Z",
       "releaseRecency": 6,
       "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 513.29,
       "iconUrl": "https://raw.githubusercontent.com/Emrodev/IPVIO-Stream/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
       "categories": [
         "ai-chat",
         "video-players",
         "online-media-player",
-        "streaming-app"
+        "streaming-app",
+        "trending"
       ]
     },
     {
@@ -3142,7 +3264,8 @@
       "iconUrl": "https://raw.githubusercontent.com/darriousliu/PiPixiv/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "ai-chat",
-        "draw"
+        "draw",
+        "gallery"
       ]
     },
     {
@@ -3256,6 +3379,59 @@
         "online-media-player",
         "streaming-app",
         "tools"
+      ]
+    },
+    {
+      "id": 1422363644,
+      "name": "opencode-mobile",
+      "fullName": "beppe2880/opencode-mobile",
+      "owner": {
+        "login": "beppe2880",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/55625685?v=4"
+      },
+      "description": "OpenCode in your pocket. Community-built for Android and iOS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/beppe2880/opencode-mobile",
+      "stargazersCount": 288,
+      "forksCount": 37,
+      "language": "Kotlin",
+      "topics": [
+        "ai-coding-agent",
+        "android",
+        "android-app",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "opencode"
+      ],
+      "releasesUrl": "https://api.github.com/repos/beppe2880/opencode-mobile/releases{/id}",
+      "updatedAt": "2026-12-17T05:47:23Z",
+      "createdAt": "2026-10-16T15:51:32Z",
+      "pushedAt": "2026-12-17T08:06:40Z",
+      "downloadCount": 3263,
+      "openIssuesCount": 60,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.26.0",
+          "publishedAt": "2026-12-17T08:06:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.26.0",
+        "fileName": "OpenCode-Mobile-v0.26.0.apk",
+        "apkUrl": "https://github.com/beppe2880/opencode-mobile/releases/download/v0.26.0/OpenCode-Mobile-v0.26.0.apk",
+        "size": 10579126,
+        "publishedAt": "2026-12-17T08:06:41Z"
+      },
+      "latestReleaseDate": "2026-12-17T08:06:41Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "development"
       ]
     },
     {
@@ -3428,6 +3604,128 @@
       "iconUrl": null,
       "categories": [
         "ai-chat"
+      ]
+    },
+    {
+      "id": 1203199624,
+      "name": "OpalPlayer",
+      "fullName": "OpalPlayer/OpalPlayer",
+      "owner": {
+        "login": "OpalPlayer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/364944193?v=4"
+      },
+      "description": "Open-source media player and streaming hub: a Stremio & Kodi alternative and a Plex/Jellyfin/Emby client in one native app. Movies, TV, anime, live TV, YouTube, torrents, manga, music, podcasts and local AI. macOS, Linux, Windows, iOS & Android (preview).",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/OpalPlayer/OpalPlayer",
+      "stargazersCount": 221,
+      "forksCount": 31,
+      "language": "Zig",
+      "topics": [
+        "anime",
+        "iptv",
+        "jellyfin",
+        "kodi",
+        "live-tv",
+        "local-ai",
+        "manga-reader",
+        "mcp",
+        "media-player",
+        "mihon",
+        "mpv",
+        "plex",
+        "self-hosted",
+        "stremio",
+        "tachiyomi",
+        "torrent-streaming",
+        "video-player",
+        "video-streaming",
+        "youtube",
+        "zig"
+      ],
+      "releasesUrl": "https://api.github.com/repos/OpalPlayer/OpalPlayer/releases{/id}",
+      "updatedAt": "2026-12-16T04:51:33Z",
+      "createdAt": "2026-04-06T20:23:13Z",
+      "pushedAt": "2026-12-15T22:17:16Z",
+      "downloadCount": 8300,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.10",
+          "publishedAt": "2026-12-06T13:14:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.10",
+        "fileName": "Opal-0.9.10-android.apk",
+        "apkUrl": "https://github.com/OpalPlayer/OpalPlayer/releases/download/v0.9.10/Opal-0.9.10-android.apk",
+        "size": 82760807,
+        "publishedAt": "2026-12-06T13:14:38Z"
+      },
+      "latestReleaseDate": "2026-12-06T13:14:38Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 22.4,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "ebook-reader",
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "podcast",
+        "reading",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1158795643,
+      "name": "oc-remote",
+      "fullName": "crim50n/oc-remote",
+      "owner": {
+        "login": "crim50n",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/16401199?v=4"
+      },
+      "description": "Android client for OpenCode servers",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/crim50n/oc-remote",
+      "stargazersCount": 189,
+      "forksCount": 38,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/crim50n/oc-remote/releases{/id}",
+      "updatedAt": "2026-12-17T12:07:54Z",
+      "createdAt": "2026-02-15T23:17:16Z",
+      "pushedAt": "2026-12-17T08:18:15Z",
+      "downloadCount": 13291,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.0",
+          "publishedAt": "2026-12-17T08:18:27Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.0",
+        "fileName": "oc-remote-2.1.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/crim50n/oc-remote/releases/download/v2.1.0/oc-remote-2.1.0-arm64-v8a.apk",
+        "size": 22997322,
+        "publishedAt": "2026-12-17T08:18:27Z"
+      },
+      "latestReleaseDate": "2026-12-17T08:18:27Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/crim50n/oc-remote/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "ai-chat",
+        "development",
+        "remote-controller"
       ]
     },
     {
@@ -3634,6 +3932,7 @@
         "online-media-player",
         "phone-sms",
         "science-education",
+        "streaming-app",
         "translation-dictionary"
       ]
     },
@@ -3680,6 +3979,78 @@
       "categories": [
         "ai-chat",
         "system"
+      ]
+    },
+    {
+      "id": 1438167264,
+      "name": "VodMax",
+      "fullName": "silirim/VodMax",
+      "owner": {
+        "login": "silirim",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/175448662?v=4"
+      },
+      "description": "Self-hosted media center for live TV, a Jellyfin and Plex alternative: M3U and Xtream Codes (IPTV) playlists you are entitled to use, EPG guide, timeshift, DVR, movies and series. Apps for Android, Android TV, Fire TV and LG webOS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/silirim/VodMax",
+      "stargazersCount": 87,
+      "forksCount": 11,
+      "language": "Go",
+      "topics": [
+        "ai-assistant",
+        "android-tv",
+        "dvr",
+        "epg",
+        "fire-tv",
+        "iptv",
+        "iptv-player",
+        "jellyfin-alternative",
+        "live-tv",
+        "llama-cpp",
+        "llm",
+        "m3u",
+        "media-server",
+        "ollama",
+        "plex-alternative",
+        "self-hosted",
+        "webos",
+        "wireguard",
+        "xmltv",
+        "xtream-codes"
+      ],
+      "releasesUrl": "https://api.github.com/repos/silirim/VodMax/releases{/id}",
+      "updatedAt": "2026-12-13T23:38:51Z",
+      "createdAt": "2026-10-29T08:52:49Z",
+      "pushedAt": "2026-12-17T08:49:25Z",
+      "downloadCount": 4632,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.6.24",
+          "publishedAt": "2026-12-17T08:49:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.6.24",
+        "fileName": "VodMax.apk",
+        "apkUrl": "https://github.com/silirim/VodMax/releases/download/v0.6.24/VodMax.apk",
+        "size": 32816932,
+        "publishedAt": "2026-12-17T08:49:26Z"
+      },
+      "latestReleaseDate": "2026-12-17T08:49:26Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 40.51,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "vpn",
+        "trending"
       ]
     },
     {
@@ -3808,6 +4179,192 @@
         "development",
         "system",
         "tools"
+      ]
+    },
+    {
+      "id": 1471807203,
+      "name": "Onefilm",
+      "fullName": "Viciy2023/Onefilm",
+      "owner": {
+        "login": "Viciy2023",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/129881994?v=4"
+      },
+      "description": "壹影 OneFilm · 兼容 TVBOX / CatVod 接口的 Android 播放器，为电视遥控器重新设计。差异点：① 焦点与卡片动效可预测，遥控器不会「按一下跳两行」；② 内置 m3u8 贴片广告过滤，规则没覆盖也能靠 URL 特征 + PTS 连续性兜底，少误杀；③ AI 实时字幕翻译，9 语种本机识别、音频不上传。TV / 手机 / LITE（Android 5.0+）三端同源，简繁英越泰五语，接口由用户自行提供。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Viciy2023/Onefilm",
+      "stargazersCount": 35,
+      "forksCount": 5,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Viciy2023/Onefilm/releases{/id}",
+      "updatedAt": "2026-12-13T02:20:25Z",
+      "createdAt": "2026-11-25T13:18:56Z",
+      "pushedAt": "2026-12-14T06:51:52Z",
+      "downloadCount": 1502,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.62",
+          "publishedAt": "2026-12-14T07:01:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.62",
+        "fileName": "OneFilm-Mobile-v0.1.62-arm64-v8a.apk",
+        "apkUrl": "https://github.com/Viciy2023/Onefilm/releases/download/v0.1.62/OneFilm-Mobile-v0.1.62-arm64-v8a.apk",
+        "size": 103786678,
+        "publishedAt": "2026-12-14T07:01:51Z"
+      },
+      "latestReleaseDate": "2026-12-14T07:01:51Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 58.33,
+      "iconUrl": "https://raw.githubusercontent.com/Viciy2023/Onefilm/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "ai-chat",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1071825985,
+      "name": "airo",
+      "fullName": "DevelopersCoffee/airo",
+      "owner": {
+        "login": "DevelopersCoffee",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/68541615?v=4"
+      },
+      "description": "Airo - open-source super app: AI chat, personal finance, TV & music, games, reading. Local-first, Flutter. Includes Airo TV for Android TV.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/DevelopersCoffee/airo",
+      "stargazersCount": 20,
+      "forksCount": 2,
+      "language": "Dart",
+      "topics": [
+        "android-tv",
+        "community",
+        "dart",
+        "developers-coffee",
+        "discord",
+        "flutter",
+        "iptv",
+        "iptv-player",
+        "local-first",
+        "m3u",
+        "monorepo",
+        "on-device-ai",
+        "open-source",
+        "personal-finance",
+        "rust",
+        "super-app",
+        "superapp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/DevelopersCoffee/airo/releases{/id}",
+      "updatedAt": "2026-12-04T12:57:26Z",
+      "createdAt": "2025-10-07T21:36:54Z",
+      "pushedAt": "2026-12-15T11:12:54Z",
+      "downloadCount": 1409,
+      "openIssuesCount": 308,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "aika-stream-v0.0.2",
+          "publishedAt": "2026-09-22T03:15:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "aika-stream-v0.0.2",
+        "fileName": "Airo-TV-0.0.2-universal.apk",
+        "apkUrl": "https://github.com/DevelopersCoffee/airo/releases/download/aika-stream-v0.0.2/Airo-TV-0.0.2-universal.apk",
+        "size": 62017328,
+        "publishedAt": "2026-09-22T03:15:19Z"
+      },
+      "latestReleaseDate": "2026-09-22T03:15:19Z",
+      "releaseRecency": 86,
+      "releaseRecencyText": "Released 86 days ago",
+      "trendingScore": 15.69,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "finance-manager",
+        "games",
+        "messaging",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "reading",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1217948680,
+      "name": "CommunityIPTVPlayer",
+      "fullName": "orel56000/CommunityIPTVPlayer",
+      "owner": {
+        "login": "orel56000",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/54208288?v=4"
+      },
+      "description": "Community IPTV Player is a free, open-source IPTV web app for the public. Built entirely by AI, it aims to offer a   polished alternative to paid players like Televizo and Vu Player Pro.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/orel56000/CommunityIPTVPlayer",
+      "stargazersCount": 12,
+      "forksCount": 1,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "free-software",
+        "hls",
+        "iptv",
+        "iptv-player",
+        "m3u",
+        "m3u8",
+        "open-source",
+        "react",
+        "tauri",
+        "typescript",
+        "video-player",
+        "xtream-codes"
+      ],
+      "releasesUrl": "https://api.github.com/repos/orel56000/CommunityIPTVPlayer/releases{/id}",
+      "updatedAt": "2026-11-23T01:14:40Z",
+      "createdAt": "2026-04-22T11:35:13Z",
+      "pushedAt": "2026-10-25T20:27:48Z",
+      "downloadCount": 1088,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.17",
+          "publishedAt": "2026-10-25T20:34:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.17",
+        "fileName": "ctv_0.9.17_android-arm64.apk",
+        "apkUrl": "https://github.com/orel56000/CommunityIPTVPlayer/releases/download/v0.9.17/ctv_0.9.17_android-arm64.apk",
+        "size": 41680066,
+        "publishedAt": "2026-10-25T20:34:58Z"
+      },
+      "latestReleaseDate": "2026-10-25T20:34:58Z",
+      "releaseRecency": 52,
+      "releaseRecencyText": "Released 52 days ago",
+      "trendingScore": 15.75,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "internet",
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
       ]
     }
   ]

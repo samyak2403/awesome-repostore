@@ -4,8 +4,8 @@
   "name": "Cloud Storage & File Sync",
   "stringKey": "cat_name_cloud_storage",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 16,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 22,
   "repositories": [
     {
       "id": 430540203,
@@ -586,6 +586,185 @@
       ]
     },
     {
+      "id": 1030716792,
+      "name": "debrify",
+      "fullName": "varunsalian/debrify",
+      "owner": {
+        "login": "varunsalian",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/66877842?v=4"
+      },
+      "description": "Your personal media hub — browse, stream, and organize media from your own services and servers, with a cinematic built-in player. Android, Android TV, iOS, Windows, macOS, and Linux.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/varunsalian/debrify",
+      "stargazersCount": 688,
+      "forksCount": 47,
+      "language": "Dart",
+      "topics": [
+        "android-tv",
+        "cross-platform",
+        "download-manager",
+        "flutter",
+        "iptv",
+        "media-hub",
+        "media-player",
+        "streaming",
+        "trakt",
+        "video-player",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/varunsalian/debrify/releases{/id}",
+      "updatedAt": "2026-12-17T09:56:34Z",
+      "createdAt": "2025-08-02T07:02:06Z",
+      "pushedAt": "2026-11-28T06:35:43Z",
+      "downloadCount": 98439,
+      "openIssuesCount": 48,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.11.0-beta.1",
+          "publishedAt": "2026-11-18T07:50:05Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.11.0-beta.1",
+        "fileName": "debrify-v0.11.0-beta.1.apk",
+        "apkUrl": "https://github.com/varunsalian/debrify/releases/download/v0.11.0-beta.1/debrify-v0.11.0-beta.1.apk",
+        "size": 106103661,
+        "publishedAt": "2026-11-18T07:50:05Z"
+      },
+      "latestReleaseDate": "2026-11-18T07:50:05Z",
+      "releaseRecency": 29,
+      "releaseRecencyText": "Released 29 days ago",
+      "trendingScore": 57.41,
+      "iconUrl": "https://raw.githubusercontent.com/varunsalian/debrify/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "cloud-storage",
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 604683358,
+      "name": "android-drive",
+      "fullName": "ProtonDriveApps/android-drive",
+      "owner": {
+        "login": "ProtonDriveApps",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/125974612?v=4"
+      },
+      "description": null,
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ProtonDriveApps/android-drive",
+      "stargazersCount": 444,
+      "forksCount": 45,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/ProtonDriveApps/android-drive/releases{/id}",
+      "updatedAt": "2026-12-14T10:16:00Z",
+      "createdAt": "2023-02-21T15:19:15Z",
+      "pushedAt": "2026-12-17T09:11:49Z",
+      "downloadCount": 13303,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "3.5.0",
+          "publishedAt": "2026-12-17T09:26:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "3.5.0",
+        "fileName": "ProtonDrive-3.5.0.5052.apk",
+        "apkUrl": "https://github.com/ProtonDriveApps/android-drive/releases/download/3.5.0/ProtonDrive-3.5.0.5052.apk",
+        "size": 223467909,
+        "publishedAt": "2026-12-17T09:26:39Z"
+      },
+      "latestReleaseDate": "2026-12-17T09:26:39Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/ProtonDriveApps/android-drive/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "cloud-storage"
+      ]
+    },
+    {
+      "id": 1464456367,
+      "name": "VisionMPV",
+      "fullName": "sunweike/VisionMPV",
+      "owner": {
+        "login": "sunweike",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/21160314?v=4"
+      },
+      "description": "视界 MPV · 全平台杜比视界播放器：Windows、macOS（Apple 芯片 / Intel）、Apple TV、iPhone / iPad、Android、Android TV、Linux，Xbox 版上架审核中。双层 FEL 本机合成与单层直通、HDR 与全景声、海报墙片库、蓝光原盘、网盘 / NAS / Emby / Jellyfin、电视直播、手机遥控",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sunweike/VisionMPV",
+      "stargazersCount": 310,
+      "forksCount": 13,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-tv",
+        "apple-tv",
+        "blu-ray",
+        "dolby-vision",
+        "emby",
+        "hdr",
+        "home-theater",
+        "ios",
+        "iptv",
+        "jellyfin",
+        "linux",
+        "macos",
+        "media-player",
+        "mpv",
+        "nas",
+        "tvos",
+        "webdav",
+        "windows",
+        "xbox"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sunweike/VisionMPV/releases{/id}",
+      "updatedAt": "2026-12-17T12:43:58Z",
+      "createdAt": "2026-11-19T17:26:22Z",
+      "pushedAt": "2026-12-17T12:20:53Z",
+      "downloadCount": 40772,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.38.27",
+          "publishedAt": "2026-12-17T12:20:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.38.27",
+        "fileName": "VisionMPV-Android-v1.38.27.apk",
+        "apkUrl": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.27/VisionMPV-Android-v1.38.27.apk",
+        "size": 98611609,
+        "publishedAt": "2026-12-17T12:20:53Z"
+      },
+      "latestReleaseDate": "2026-12-17T12:20:53Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 269.63,
+      "iconUrl": null,
+      "categories": [
+        "cloud-storage",
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
       "id": 1304650010,
       "name": "LocalViewer",
       "fullName": "zmz125000/LocalViewer",
@@ -776,6 +955,57 @@
       ]
     },
     {
+      "id": 949723981,
+      "name": "William-Player",
+      "fullName": "chenweiliang6/William-Player",
+      "owner": {
+        "login": "chenweiliang6",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/152827141?v=4"
+      },
+      "description": "一款适配📱 Android Phone 📺Android TV以及Windows的视频播放器，功能页面使用uniapp+vue3开发，播放器使用安卓原生kotlin以及mpv开发，支持云播放(天翼云盘、夸克网盘和Webdav)，支持刮削影视元信息，支持IPTV播放，优雅打造私人影视库。界面简洁纯净，操作简单。",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/chenweiliang6/William-Player",
+      "stargazersCount": 238,
+      "forksCount": 19,
+      "language": "Vue",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/chenweiliang6/William-Player/releases{/id}",
+      "updatedAt": "2026-12-15T08:41:00Z",
+      "createdAt": "2025-03-17T03:13:41Z",
+      "pushedAt": "2026-11-17T02:16:00Z",
+      "downloadCount": 1060,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.5.0",
+          "publishedAt": "2026-03-19T08:48:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.5.0",
+        "fileName": "app-mobile.apk",
+        "apkUrl": "https://github.com/chenweiliang6/William-Player/releases/download/1.5.0/app-mobile.apk",
+        "size": 22778000,
+        "publishedAt": "2026-03-19T08:48:40Z"
+      },
+      "latestReleaseDate": "2026-03-19T08:48:40Z",
+      "releaseRecency": 273,
+      "releaseRecencyText": "Released 273 days ago",
+      "trendingScore": 15.44,
+      "iconUrl": null,
+      "categories": [
+        "cloud-storage",
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "phone-sms",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
       "id": 1370804522,
       "name": "Timbre",
       "fullName": "kxdebug/Timbre",
@@ -837,6 +1067,8 @@
       "categories": [
         "cloud-storage",
         "local-media-player",
+        "music-audio",
+        "reading",
         "security",
         "theming"
       ]
@@ -949,6 +1181,105 @@
       "categories": [
         "cloud-storage",
         "vpn"
+      ]
+    },
+    {
+      "id": 1360038553,
+      "name": "HDBYvv",
+      "fullName": "leonwu85/HDBYvv",
+      "owner": {
+        "login": "leonwu85",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/8167832?v=4"
+      },
+      "description": "支持手机、平板、Android TV 与 Android 车机的直播聚合（虎牙、斗鱼、Bilibili、抖音、YY、快手、Twitch、IPTV）、 红果与 WebDAV 媒体客户端",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/leonwu85/HDBYvv",
+      "stargazersCount": 81,
+      "forksCount": 6,
+      "language": null,
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/leonwu85/HDBYvv/releases{/id}",
+      "updatedAt": "2026-12-14T11:33:41Z",
+      "createdAt": "2026-09-07T09:39:21Z",
+      "pushedAt": "2026-12-14T08:22:57Z",
+      "downloadCount": 170,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "hdbyvv",
+          "publishedAt": "2026-12-14T08:28:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "hdbyvv",
+        "fileName": "HDBYvv-1.0.3-release-261214.apk",
+        "apkUrl": "https://github.com/leonwu85/HDBYvv/releases/download/hdbyvv/HDBYvv-1.0.3-release-261214.apk",
+        "size": 29485293,
+        "publishedAt": "2026-12-14T08:28:34Z"
+      },
+      "latestReleaseDate": "2026-12-14T08:28:34Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 21.04,
+      "iconUrl": null,
+      "categories": [
+        "cloud-storage",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1446350028,
+      "name": "AxTV",
+      "fullName": "polite0803/AxTV",
+      "owner": {
+        "login": "polite0803",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/22996228?v=4"
+      },
+      "description": "遥控器优先的 Android TV / 电视盒子客户端（Compose for TV，Android 8+）：抖音 / 哔哩 / 影视（含 SMB、WebDAV、AList、阿里云盘、百度网盘）/ IPTV / 虎牙斗鱼快手小红书直播；支持扫码/推送登录、画质与弹幕、直播互动、手机面板、桌面小组件。仅发布 APK 与更新日志，源码不公开。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/polite0803/AxTV",
+      "stargazersCount": 15,
+      "forksCount": 0,
+      "language": null,
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/polite0803/AxTV/releases{/id}",
+      "updatedAt": "2026-12-16T09:34:37Z",
+      "createdAt": "2026-11-05T00:26:55Z",
+      "pushedAt": "2026-12-16T13:29:29Z",
+      "downloadCount": 1253,
+      "openIssuesCount": 17,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.36",
+          "publishedAt": "2026-12-16T13:29:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.36",
+        "fileName": "AxTV-0.3.36-universal.apk",
+        "apkUrl": "https://github.com/polite0803/AxTV/releases/download/v0.3.36/AxTV-0.3.36-universal.apk",
+        "size": 9363642,
+        "publishedAt": "2026-12-16T13:29:30Z"
+      },
+      "latestReleaseDate": "2026-12-16T13:29:30Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 12.14,
+      "iconUrl": null,
+      "categories": [
+        "cloud-storage",
+        "file-transfer",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
       ]
     }
   ]

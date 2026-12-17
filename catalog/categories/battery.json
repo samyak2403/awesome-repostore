@@ -4,8 +4,8 @@
   "name": "Battery",
   "stringKey": "cat_name_battery",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 3,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 4,
   "repositories": [
     {
       "id": 863717537,
@@ -61,7 +61,58 @@
       "iconUrl": null,
       "categories": [
         "battery",
+        "connectivity",
         "trending"
+      ]
+    },
+    {
+      "id": 450050245,
+      "name": "capod",
+      "fullName": "d4rken-org/capod",
+      "owner": {
+        "login": "d4rken-org",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/109539113?v=4"
+      },
+      "description": "A companion app for AirPods on Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/d4rken-org/capod",
+      "stargazersCount": 1278,
+      "forksCount": 281,
+      "language": "Kotlin",
+      "topics": [
+        "airpods",
+        "airpods-battery",
+        "android",
+        "bluetooth-low-energy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/d4rken-org/capod/releases{/id}",
+      "updatedAt": "2026-12-16T17:13:49Z",
+      "createdAt": "2022-01-20T10:25:38Z",
+      "pushedAt": "2026-12-17T12:19:34Z",
+      "downloadCount": 63292,
+      "openIssuesCount": 16,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.8.0-rc1",
+          "publishedAt": "2026-12-11T19:57:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.8.0-rc1",
+        "fileName": "eu.darken.capod-v5.8.0-rc1-50800010-FOSS-RELEASE.apk",
+        "apkUrl": "https://github.com/d4rken-org/capod/releases/download/v5.8.0-rc1/eu.darken.capod-v5.8.0-rc1-50800010-FOSS-RELEASE.apk",
+        "size": 9690395,
+        "publishedAt": "2026-12-11T19:57:24Z"
+      },
+      "latestReleaseDate": "2026-12-11T19:57:24Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/d4rken-org/capod/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "battery",
+        "connectivity"
       ]
     },
     {

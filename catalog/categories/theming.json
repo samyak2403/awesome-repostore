@@ -4,8 +4,8 @@
   "name": "Theming",
   "stringKey": "cat_name_theming",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 25,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 28,
   "repositories": [
     {
       "id": 1449548089,
@@ -1245,6 +1245,8 @@
       "categories": [
         "cloud-storage",
         "local-media-player",
+        "music-audio",
+        "reading",
         "security",
         "theming"
       ]
@@ -1530,6 +1532,204 @@
       "categories": [
         "theming",
         "tools"
+      ]
+    },
+    {
+      "id": 1158339148,
+      "name": "prysm",
+      "fullName": "dereferencex/prysm",
+      "owner": {
+        "login": "dereferencex",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/98878616?v=4"
+      },
+      "description": "Prysm is a modern, lightweight M3U IPTV player for Android and Android TV, built with Expo and React Native. Features EPG (Electronic Program Guide), Material You (Material 3) dynamic colors, ExoPlayer and VLC playback engines, playlist management, and Android TV support.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dereferencex/prysm",
+      "stargazersCount": 57,
+      "forksCount": 8,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "android-tv",
+        "epg",
+        "exoplayer",
+        "expo",
+        "iptv",
+        "iptv-player",
+        "kotlin",
+        "m3u",
+        "material-you",
+        "material3",
+        "react-native",
+        "typescript",
+        "vlc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dereferencex/prysm/releases{/id}",
+      "updatedAt": "2026-12-10T03:58:36Z",
+      "createdAt": "2026-02-15T07:32:30Z",
+      "pushedAt": "2026-12-10T12:17:57Z",
+      "downloadCount": 4695,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.3",
+          "publishedAt": "2026-12-08T05:24:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.3",
+        "fileName": "prysm-1.5.3-universal.apk",
+        "apkUrl": "https://github.com/dereferencex/prysm/releases/download/v1.5.3/prysm-1.5.3-universal.apk",
+        "size": 298671605,
+        "publishedAt": "2026-12-08T05:24:29Z"
+      },
+      "latestReleaseDate": "2026-12-08T05:24:29Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 31.74,
+      "iconUrl": "https://raw.githubusercontent.com/dereferencex/prysm/main/assets/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "theming",
+        "trending"
+      ]
+    },
+    {
+      "id": 1449549263,
+      "name": "yumeiro",
+      "fullName": "siamform/yumeiro",
+      "owner": {
+        "login": "siamform",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/71690568?v=4"
+      },
+      "description": "Yumeiro (夢色) — a free, open-source Android media hub: local music & video player, IPTV playlists, anime tracking (AniList/MAL) and CloudStream extensions, with signed, verifiable releases.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/siamform/yumeiro",
+      "stargazersCount": 48,
+      "forksCount": 10,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anilist",
+        "anime",
+        "cloudstream",
+        "exoplayer",
+        "iptv",
+        "jetpack-compose",
+        "kotlin",
+        "m3u",
+        "material-you",
+        "media3",
+        "music-player",
+        "myanimelist",
+        "open-source",
+        "video-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/siamform/yumeiro/releases{/id}",
+      "updatedAt": "2026-12-15T16:45:21Z",
+      "createdAt": "2026-11-07T16:46:45Z",
+      "pushedAt": "2026-12-17T12:58:16Z",
+      "downloadCount": 15157,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.6.4",
+          "publishedAt": "2026-12-13T05:37:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.6.4",
+        "fileName": "Yumeiro-TV-v2.6.4-arm64-v8a.tv.apk",
+        "apkUrl": "https://github.com/siamform/yumeiro/releases/download/v2.6.4/Yumeiro-TV-v2.6.4-arm64-v8a.tv.apk",
+        "size": 61025128,
+        "publishedAt": "2026-12-13T05:37:30Z"
+      },
+      "latestReleaseDate": "2026-12-13T05:37:30Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 90.62,
+      "iconUrl": "https://raw.githubusercontent.com/siamform/yumeiro/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "theming",
+        "trending"
+      ]
+    },
+    {
+      "id": 1201089555,
+      "name": "tvninja",
+      "fullName": "Giuig/tvninja",
+      "owner": {
+        "login": "Giuig",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/97074844?v=4"
+      },
+      "description": "IPTV and M3U8 player for Android and the web: Xtream Codes, IPTV.org playlists, picture-in-picture and a persistent mini-player. Flutter, FOSS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Giuig/tvninja",
+      "stargazersCount": 23,
+      "forksCount": 2,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "dart",
+        "flutter",
+        "foss",
+        "iptv",
+        "iptv-player",
+        "live-tv",
+        "m3u8",
+        "material-you",
+        "open-source",
+        "picture-in-picture",
+        "video-player",
+        "xtream-codes"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Giuig/tvninja/releases{/id}",
+      "updatedAt": "2026-12-17T04:16:20Z",
+      "createdAt": "2026-04-04T07:37:48Z",
+      "pushedAt": "2026-12-04T11:20:35Z",
+      "downloadCount": 1197,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.9.0",
+          "publishedAt": "2026-11-17T11:29:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.9.0",
+        "fileName": "tvninja-1.9.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/Giuig/tvninja/releases/download/1.9.0/tvninja-1.9.0-arm64-v8a.apk",
+        "size": 17365574,
+        "publishedAt": "2026-11-17T11:29:04Z"
+      },
+      "latestReleaseDate": "2026-11-17T11:29:04Z",
+      "releaseRecency": 30,
+      "releaseRecencyText": "Released 30 days ago",
+      "trendingScore": 31.79,
+      "iconUrl": "https://raw.githubusercontent.com/Giuig/tvninja/main/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "internet",
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "theming",
+        "trending"
       ]
     }
   ]

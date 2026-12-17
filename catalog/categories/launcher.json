@@ -4,8 +4,8 @@
   "name": "Launcher",
   "stringKey": "cat_name_launcher",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 21,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 22,
   "repositories": [
     {
       "id": 1426780056,
@@ -163,6 +163,7 @@
       "trendingScore": 2501.52,
       "iconUrl": null,
       "categories": [
+        "ai-chat",
         "launcher",
         "productivity",
         "trending"
@@ -936,8 +937,8 @@
       "releasesUrl": "https://api.github.com/repos/fk0u/once-home/releases{/id}",
       "updatedAt": "2026-12-15T19:34:04Z",
       "createdAt": "2026-10-23T13:53:20Z",
-      "pushedAt": "2026-12-17T12:34:29Z",
-      "downloadCount": 5551,
+      "pushedAt": "2026-12-17T12:57:51Z",
+      "downloadCount": 5552,
       "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -957,6 +958,7 @@
       "latestReleaseDate": "2026-12-10T15:56:20Z",
       "releaseRecency": 6,
       "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 129.89,
       "iconUrl": "https://raw.githubusercontent.com/fk0u/once-home/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "development",
@@ -965,7 +967,8 @@
         "video-players",
         "online-media-player",
         "streaming-app",
-        "productivity"
+        "productivity",
+        "trending"
       ]
     },
     {
@@ -1007,7 +1010,7 @@
       "updatedAt": "2026-12-16T19:09:12Z",
       "createdAt": "2026-10-12T17:00:54Z",
       "pushedAt": "2026-12-17T11:54:34Z",
-      "downloadCount": 1195789,
+      "downloadCount": 1196123,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1027,6 +1030,7 @@
       "latestReleaseDate": "2026-12-16T10:56:06Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
+      "trendingScore": 91.69,
       "iconUrl": null,
       "categories": [
         "browser",
@@ -1041,7 +1045,8 @@
         "streaming-app",
         "system",
         "vpn",
-        "productivity"
+        "productivity",
+        "trending"
       ]
     },
     {
@@ -1140,6 +1145,77 @@
       "categories": [
         "launcher",
         "productivity"
+      ]
+    },
+    {
+      "id": 1424646803,
+      "name": "lounge",
+      "fullName": "Gingerbreadfork/lounge",
+      "owner": {
+        "login": "Gingerbreadfork",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/42175382?v=4"
+      },
+      "description": "Android TV and Google TV launcher, ad-free and open source. A home screen built around what you watch.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Gingerbreadfork/lounge",
+      "stargazersCount": 121,
+      "forksCount": 12,
+      "language": "Rust",
+      "topics": [
+        "android-launcher",
+        "android-tv",
+        "android-tv-home-screen",
+        "android-tv-launcher",
+        "flauncher-alternative",
+        "google-tv",
+        "google-tv-home-screen",
+        "google-tv-launcher",
+        "iptv",
+        "jellyfin",
+        "kodi",
+        "launcher",
+        "leanback-launcher",
+        "nvidia-shield",
+        "plex",
+        "projectivy-alternative",
+        "rust",
+        "smart-tv",
+        "tv-launcher"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Gingerbreadfork/lounge/releases{/id}",
+      "updatedAt": "2026-12-17T02:09:06Z",
+      "createdAt": "2026-10-18T17:40:34Z",
+      "pushedAt": "2026-12-17T12:08:53Z",
+      "downloadCount": 4936,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.3",
+          "publishedAt": "2026-12-17T03:24:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.3",
+        "fileName": "Lounge-1.0.3.apk",
+        "apkUrl": "https://github.com/Gingerbreadfork/lounge/releases/download/v1.0.3/Lounge-1.0.3.apk",
+        "size": 35069282,
+        "publishedAt": "2026-12-17T03:24:25Z"
+      },
+      "latestReleaseDate": "2026-12-17T03:24:25Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 46.02,
+      "iconUrl": "https://raw.githubusercontent.com/Gingerbreadfork/lounge/main/docs/logo.png",
+      "categories": [
+        "launcher",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "productivity",
+        "trending"
       ]
     },
     {

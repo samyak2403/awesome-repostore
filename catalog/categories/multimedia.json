@@ -4,8 +4,8 @@
   "name": "Multimedia",
   "stringKey": "cat_name_multimedia",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 33,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 53,
   "repositories": [
     {
       "id": 283211901,
@@ -118,6 +118,7 @@
         "messaging",
         "multimedia",
         "video-players",
+        "streaming-app",
         "trending"
       ]
     },
@@ -1062,6 +1063,69 @@
       ]
     },
     {
+      "id": 1030716792,
+      "name": "debrify",
+      "fullName": "varunsalian/debrify",
+      "owner": {
+        "login": "varunsalian",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/66877842?v=4"
+      },
+      "description": "Your personal media hub — browse, stream, and organize media from your own services and servers, with a cinematic built-in player. Android, Android TV, iOS, Windows, macOS, and Linux.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/varunsalian/debrify",
+      "stargazersCount": 688,
+      "forksCount": 47,
+      "language": "Dart",
+      "topics": [
+        "android-tv",
+        "cross-platform",
+        "download-manager",
+        "flutter",
+        "iptv",
+        "media-hub",
+        "media-player",
+        "streaming",
+        "trakt",
+        "video-player",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/varunsalian/debrify/releases{/id}",
+      "updatedAt": "2026-12-17T09:56:34Z",
+      "createdAt": "2025-08-02T07:02:06Z",
+      "pushedAt": "2026-11-28T06:35:43Z",
+      "downloadCount": 98439,
+      "openIssuesCount": 48,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.11.0-beta.1",
+          "publishedAt": "2026-11-18T07:50:05Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.11.0-beta.1",
+        "fileName": "debrify-v0.11.0-beta.1.apk",
+        "apkUrl": "https://github.com/varunsalian/debrify/releases/download/v0.11.0-beta.1/debrify-v0.11.0-beta.1.apk",
+        "size": 106103661,
+        "publishedAt": "2026-11-18T07:50:05Z"
+      },
+      "latestReleaseDate": "2026-11-18T07:50:05Z",
+      "releaseRecency": 29,
+      "releaseRecencyText": "Released 29 days ago",
+      "trendingScore": 57.41,
+      "iconUrl": "https://raw.githubusercontent.com/varunsalian/debrify/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "cloud-storage",
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
       "id": 922474276,
       "name": "android-ip-camera",
       "fullName": "DigitallyRefined/android-ip-camera",
@@ -1299,6 +1363,78 @@
       ]
     },
     {
+      "id": 1464456367,
+      "name": "VisionMPV",
+      "fullName": "sunweike/VisionMPV",
+      "owner": {
+        "login": "sunweike",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/21160314?v=4"
+      },
+      "description": "视界 MPV · 全平台杜比视界播放器：Windows、macOS（Apple 芯片 / Intel）、Apple TV、iPhone / iPad、Android、Android TV、Linux，Xbox 版上架审核中。双层 FEL 本机合成与单层直通、HDR 与全景声、海报墙片库、蓝光原盘、网盘 / NAS / Emby / Jellyfin、电视直播、手机遥控",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sunweike/VisionMPV",
+      "stargazersCount": 310,
+      "forksCount": 13,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-tv",
+        "apple-tv",
+        "blu-ray",
+        "dolby-vision",
+        "emby",
+        "hdr",
+        "home-theater",
+        "ios",
+        "iptv",
+        "jellyfin",
+        "linux",
+        "macos",
+        "media-player",
+        "mpv",
+        "nas",
+        "tvos",
+        "webdav",
+        "windows",
+        "xbox"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sunweike/VisionMPV/releases{/id}",
+      "updatedAt": "2026-12-17T12:43:58Z",
+      "createdAt": "2026-11-19T17:26:22Z",
+      "pushedAt": "2026-12-17T12:20:53Z",
+      "downloadCount": 40772,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.38.27",
+          "publishedAt": "2026-12-17T12:20:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.38.27",
+        "fileName": "VisionMPV-Android-v1.38.27.apk",
+        "apkUrl": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.27/VisionMPV-Android-v1.38.27.apk",
+        "size": 98611609,
+        "publishedAt": "2026-12-17T12:20:53Z"
+      },
+      "latestReleaseDate": "2026-12-17T12:20:53Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 269.63,
+      "iconUrl": null,
+      "categories": [
+        "cloud-storage",
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
       "id": 1326314334,
       "name": "TMPlayer",
       "fullName": "dracu-lah/TMPlayer",
@@ -1432,6 +1568,7 @@
       "categories": [
         "local-media-player",
         "multimedia",
+        "music-audio",
         "video-players",
         "online-media-player"
       ]
@@ -1498,6 +1635,143 @@
         "multimedia",
         "online-media-player",
         "productivity"
+      ]
+    },
+    {
+      "id": 1203199624,
+      "name": "OpalPlayer",
+      "fullName": "OpalPlayer/OpalPlayer",
+      "owner": {
+        "login": "OpalPlayer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/364944193?v=4"
+      },
+      "description": "Open-source media player and streaming hub: a Stremio & Kodi alternative and a Plex/Jellyfin/Emby client in one native app. Movies, TV, anime, live TV, YouTube, torrents, manga, music, podcasts and local AI. macOS, Linux, Windows, iOS & Android (preview).",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/OpalPlayer/OpalPlayer",
+      "stargazersCount": 221,
+      "forksCount": 31,
+      "language": "Zig",
+      "topics": [
+        "anime",
+        "iptv",
+        "jellyfin",
+        "kodi",
+        "live-tv",
+        "local-ai",
+        "manga-reader",
+        "mcp",
+        "media-player",
+        "mihon",
+        "mpv",
+        "plex",
+        "self-hosted",
+        "stremio",
+        "tachiyomi",
+        "torrent-streaming",
+        "video-player",
+        "video-streaming",
+        "youtube",
+        "zig"
+      ],
+      "releasesUrl": "https://api.github.com/repos/OpalPlayer/OpalPlayer/releases{/id}",
+      "updatedAt": "2026-12-16T04:51:33Z",
+      "createdAt": "2026-04-06T20:23:13Z",
+      "pushedAt": "2026-12-15T22:17:16Z",
+      "downloadCount": 8300,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.10",
+          "publishedAt": "2026-12-06T13:14:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.10",
+        "fileName": "Opal-0.9.10-android.apk",
+        "apkUrl": "https://github.com/OpalPlayer/OpalPlayer/releases/download/v0.9.10/Opal-0.9.10-android.apk",
+        "size": 82760807,
+        "publishedAt": "2026-12-06T13:14:38Z"
+      },
+      "latestReleaseDate": "2026-12-06T13:14:38Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 22.4,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "ebook-reader",
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "podcast",
+        "reading",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1194488868,
+      "name": "Entryway_Release",
+      "fullName": "YuSheng-Jack/Entryway_Release",
+      "owner": {
+        "login": "YuSheng-Jack",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/24296046?v=4"
+      },
+      "description": "Entryway 发布仓库：Android 手机、Android TV、Windows 的安装包与更新检测。聚合 Emby、Jellyfin、Plex、飞牛影视、极影视、音乐服务器、IPTV 与点播、网盘与 NAS 的影音客户端。官网 entryway.top · Official Entryway releases.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/YuSheng-Jack/Entryway_Release",
+      "stargazersCount": 211,
+      "forksCount": 5,
+      "language": null,
+      "topics": [
+        "android",
+        "android-tv",
+        "apk",
+        "emby",
+        "fnos",
+        "jellyfin",
+        "media-player",
+        "navidrome",
+        "plex",
+        "releases"
+      ],
+      "releasesUrl": "https://api.github.com/repos/YuSheng-Jack/Entryway_Release/releases{/id}",
+      "updatedAt": "2026-12-17T03:01:38Z",
+      "createdAt": "2026-03-28T12:31:57Z",
+      "pushedAt": "2026-12-17T09:29:12Z",
+      "downloadCount": 9681,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android-tv-v1.0.22",
+          "publishedAt": "2026-12-14T02:43:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android-tv-v1.0.22",
+        "fileName": "Entryway-tv-release-1.0.22-arm64-v8a.apk",
+        "apkUrl": "https://github.com/YuSheng-Jack/Entryway_Release/releases/download/android-tv-v1.0.22/Entryway-tv-release-1.0.22-arm64-v8a.apk",
+        "size": 58631951,
+        "publishedAt": "2026-12-14T02:43:34Z"
+      },
+      "latestReleaseDate": "2026-12-14T02:43:34Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 38.98,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
       ]
     },
     {
@@ -1572,6 +1846,337 @@
       ]
     },
     {
+      "id": 1427067642,
+      "name": "vlc-redesign",
+      "fullName": "KuchiSofts/vlc-redesign",
+      "owner": {
+        "login": "KuchiSofts",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/32385966?v=4"
+      },
+      "description": "VLC Media Player Redesign (unofficial): VLC 4 with the interface designed by Juxtopposed (CC BY 4.0), for Windows, Linux, macOS and Android, and Juxto Media Player for Samsung TVs. The real VLC engine and codecs. Not affiliated with VideoLAN.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/KuchiSofts/vlc-redesign",
+      "stargazersCount": 175,
+      "forksCount": 12,
+      "language": "C",
+      "topics": [
+        "android",
+        "android-tv",
+        "chromecast",
+        "dlna",
+        "figma",
+        "iptv",
+        "juxtopposed",
+        "linux",
+        "macos",
+        "media-player",
+        "qml",
+        "qt",
+        "qt6",
+        "redesign",
+        "samsung-tv",
+        "subtitles",
+        "tizen",
+        "video-player",
+        "vlc",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/KuchiSofts/vlc-redesign/releases{/id}",
+      "updatedAt": "2026-12-17T04:28:21Z",
+      "createdAt": "2026-10-20T13:30:49Z",
+      "pushedAt": "2026-12-17T12:47:45Z",
+      "downloadCount": 24732,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.8",
+          "publishedAt": "2026-12-14T13:14:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.8",
+        "fileName": "vlc-redesign-0.9.8-android.apk",
+        "apkUrl": "https://github.com/KuchiSofts/vlc-redesign/releases/download/v0.9.8/vlc-redesign-0.9.8-android.apk",
+        "size": 127217088,
+        "publishedAt": "2026-12-14T13:14:17Z"
+      },
+      "latestReleaseDate": "2026-12-14T13:14:17Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 81.4,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1448377326,
+      "name": "APL-TV",
+      "fullName": "Knikt/APL-TV",
+      "owner": {
+        "login": "Knikt",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/64802253?v=4"
+      },
+      "description": "An Apple TV style player for your own playlists (M3U, Xtream, Stalker), Plex, Jellyfin, Emby and Stremio addons. On Samsung, LG, Android TV, Fire TV, iPhone, iPad, Android, Windows, Mac, Linux and Steam Deck.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Knikt/APL-TV",
+      "stargazersCount": 127,
+      "forksCount": 25,
+      "language": "JavaScript",
+      "topics": [
+        "android-tv",
+        "apple-tv",
+        "epg",
+        "fire-tv",
+        "google-tv",
+        "ios",
+        "ipad",
+        "iptv",
+        "iptv-player",
+        "lg-webos",
+        "linux",
+        "m3u",
+        "macos",
+        "samsung-tv",
+        "smart-tv",
+        "steam-deck",
+        "tizen",
+        "windows",
+        "xmltv",
+        "xtream"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Knikt/APL-TV/releases{/id}",
+      "updatedAt": "2026-12-16T07:16:42Z",
+      "createdAt": "2026-11-06T14:43:10Z",
+      "pushedAt": "2026-12-16T19:15:56Z",
+      "downloadCount": 2214,
+      "openIssuesCount": 11,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.3.3",
+          "publishedAt": "2026-12-16T18:22:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.3.3",
+        "fileName": "apl-tv-android.apk",
+        "apkUrl": "https://github.com/Knikt/APL-TV/releases/download/v2.3.3/apl-tv-android.apk",
+        "size": 6163241,
+        "publishedAt": "2026-12-16T18:22:29Z"
+      },
+      "latestReleaseDate": "2026-12-16T18:22:29Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 68.5,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1424646803,
+      "name": "lounge",
+      "fullName": "Gingerbreadfork/lounge",
+      "owner": {
+        "login": "Gingerbreadfork",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/42175382?v=4"
+      },
+      "description": "Android TV and Google TV launcher, ad-free and open source. A home screen built around what you watch.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Gingerbreadfork/lounge",
+      "stargazersCount": 121,
+      "forksCount": 12,
+      "language": "Rust",
+      "topics": [
+        "android-launcher",
+        "android-tv",
+        "android-tv-home-screen",
+        "android-tv-launcher",
+        "flauncher-alternative",
+        "google-tv",
+        "google-tv-home-screen",
+        "google-tv-launcher",
+        "iptv",
+        "jellyfin",
+        "kodi",
+        "launcher",
+        "leanback-launcher",
+        "nvidia-shield",
+        "plex",
+        "projectivy-alternative",
+        "rust",
+        "smart-tv",
+        "tv-launcher"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Gingerbreadfork/lounge/releases{/id}",
+      "updatedAt": "2026-12-17T02:09:06Z",
+      "createdAt": "2026-10-18T17:40:34Z",
+      "pushedAt": "2026-12-17T12:08:53Z",
+      "downloadCount": 4936,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.3",
+          "publishedAt": "2026-12-17T03:24:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.3",
+        "fileName": "Lounge-1.0.3.apk",
+        "apkUrl": "https://github.com/Gingerbreadfork/lounge/releases/download/v1.0.3/Lounge-1.0.3.apk",
+        "size": 35069282,
+        "publishedAt": "2026-12-17T03:24:25Z"
+      },
+      "latestReleaseDate": "2026-12-17T03:24:25Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 46.02,
+      "iconUrl": "https://raw.githubusercontent.com/Gingerbreadfork/lounge/main/docs/logo.png",
+      "categories": [
+        "launcher",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1365948101,
+      "name": "VesperTV",
+      "fullName": "NoXqc/VesperTV",
+      "owner": {
+        "login": "NoXqc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/123478141?v=4"
+      },
+      "description": "Free, open-source universal media player for Android TV, Fire TV, phones and Windows: live IPTV (M3U / Xtream Codes) with a real TV guide, custom add-ons and your own Jellyfin or Emby server. No ads, no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/NoXqc/VesperTV",
+      "stargazersCount": 121,
+      "forksCount": 27,
+      "language": "Dart",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/NoXqc/VesperTV/releases{/id}",
+      "updatedAt": "2026-12-17T00:40:50Z",
+      "createdAt": "2026-09-11T11:24:15Z",
+      "pushedAt": "2026-12-16T18:10:25Z",
+      "downloadCount": 23773,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.0.76",
+          "publishedAt": "2026-12-13T17:59:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.0.76",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/NoXqc/VesperTV/releases/download/1.0.76/app-release.apk",
+        "size": 83283035,
+        "publishedAt": "2026-12-13T17:59:19Z"
+      },
+      "latestReleaseDate": "2026-12-13T17:59:19Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 39.95,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1442970655,
+      "name": "Nuvio-One-M",
+      "fullName": "zoga2o3-ops/Nuvio-One-M",
+      "owner": {
+        "login": "zoga2o3-ops",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/341071070?v=4"
+      },
+      "description": "Nuvio One M: movies, shows, music, Live TV with SMB recordings, sports, OneTube, YouTube Continue Watching and WireGuard VPN on Android phones and tablets. An unofficial fork of NuvioMedia/NuvioMobile.",
+      "defaultBranch": "livetv-nownext-sports",
+      "htmlUrl": "https://github.com/zoga2o3-ops/Nuvio-One-M",
+      "stargazersCount": 97,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "chromecast",
+        "compose-multiplatform",
+        "iptv",
+        "kotlin-multiplatform",
+        "livetv",
+        "music",
+        "nuvio",
+        "plex",
+        "silo",
+        "smb",
+        "sports",
+        "wireguard",
+        "youtube"
+      ],
+      "releasesUrl": "https://api.github.com/repos/zoga2o3-ops/Nuvio-One-M/releases{/id}",
+      "updatedAt": "2026-12-16T10:54:33Z",
+      "createdAt": "2026-11-02T13:00:28Z",
+      "pushedAt": "2026-12-17T10:52:47Z",
+      "downloadCount": 18396,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.1.0-beta9",
+          "publishedAt": "2026-12-16T16:57:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.1.0-beta9",
+        "fileName": "Nuvio-One-M-1.1.0-beta9-arm64-v8a.apk",
+        "apkUrl": "https://github.com/zoga2o3-ops/Nuvio-One-M/releases/download/1.1.0-beta9/Nuvio-One-M-1.1.0-beta9-arm64-v8a.apk",
+        "size": 86991531,
+        "publishedAt": "2026-12-16T16:57:42Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:57:42Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 87.09,
+      "iconUrl": "https://raw.githubusercontent.com/zoga2o3-ops/Nuvio-One-M/livetv-nownext-sports/composeApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "connectivity",
+        "file-transfer",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "sports-health",
+        "streaming-app",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
       "id": 1337172341,
       "name": "NimarkoGram",
       "fullName": "Ettacent/NimarkoGram",
@@ -1630,6 +2235,78 @@
       ]
     },
     {
+      "id": 1438167264,
+      "name": "VodMax",
+      "fullName": "silirim/VodMax",
+      "owner": {
+        "login": "silirim",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/175448662?v=4"
+      },
+      "description": "Self-hosted media center for live TV, a Jellyfin and Plex alternative: M3U and Xtream Codes (IPTV) playlists you are entitled to use, EPG guide, timeshift, DVR, movies and series. Apps for Android, Android TV, Fire TV and LG webOS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/silirim/VodMax",
+      "stargazersCount": 87,
+      "forksCount": 11,
+      "language": "Go",
+      "topics": [
+        "ai-assistant",
+        "android-tv",
+        "dvr",
+        "epg",
+        "fire-tv",
+        "iptv",
+        "iptv-player",
+        "jellyfin-alternative",
+        "live-tv",
+        "llama-cpp",
+        "llm",
+        "m3u",
+        "media-server",
+        "ollama",
+        "plex-alternative",
+        "self-hosted",
+        "webos",
+        "wireguard",
+        "xmltv",
+        "xtream-codes"
+      ],
+      "releasesUrl": "https://api.github.com/repos/silirim/VodMax/releases{/id}",
+      "updatedAt": "2026-12-13T23:38:51Z",
+      "createdAt": "2026-10-29T08:52:49Z",
+      "pushedAt": "2026-12-17T08:49:25Z",
+      "downloadCount": 4632,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.6.24",
+          "publishedAt": "2026-12-17T08:49:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.6.24",
+        "fileName": "VodMax.apk",
+        "apkUrl": "https://github.com/silirim/VodMax/releases/download/v0.6.24/VodMax.apk",
+        "size": 32816932,
+        "publishedAt": "2026-12-17T08:49:26Z"
+      },
+      "latestReleaseDate": "2026-12-17T08:49:26Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 40.51,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
       "id": 1463512713,
       "name": "verge-tv",
       "fullName": "fennyshi-creator/verge-tv",
@@ -1672,6 +2349,77 @@
       "categories": [
         "multimedia",
         "online-media-player"
+      ]
+    },
+    {
+      "id": 1415365729,
+      "name": "Lumora",
+      "fullName": "LumoraPlayer/Lumora",
+      "owner": {
+        "login": "LumoraPlayer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/341359563?v=4"
+      },
+      "description": "Native Kotlin IPTV & media client for Android, Android TV, Fire TV and Android Auto (parked). Xtream Codes, M3U, Stalker Portal, Jellyfin and Plex merged into one D-pad UI, extended by plugins and Stremio addons. Views/XML, no Compose.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/LumoraPlayer/Lumora",
+      "stargazersCount": 78,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-auto",
+        "androidtv",
+        "debrid",
+        "epg",
+        "exoplayer",
+        "firetv",
+        "iptv",
+        "iptv-player",
+        "jellyfin",
+        "kotlin",
+        "m3u",
+        "media3",
+        "plex",
+        "simkl",
+        "stalker-portal",
+        "stremio",
+        "stremio-addon",
+        "trakt",
+        "xtream-codes"
+      ],
+      "releasesUrl": "https://api.github.com/repos/LumoraPlayer/Lumora/releases{/id}",
+      "updatedAt": "2026-12-17T10:38:26Z",
+      "createdAt": "2026-10-12T09:25:03Z",
+      "pushedAt": "2026-12-14T14:45:44Z",
+      "downloadCount": 9158,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v8.2",
+          "publishedAt": "2026-12-13T16:32:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v8.2",
+        "fileName": "Lumora.apk",
+        "apkUrl": "https://github.com/LumoraPlayer/Lumora/releases/download/v8.2/Lumora.apk",
+        "size": 33421679,
+        "publishedAt": "2026-12-13T16:32:02Z"
+      },
+      "latestReleaseDate": "2026-12-13T16:32:02Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 74.64,
+      "iconUrl": "https://raw.githubusercontent.com/LumoraPlayer/Lumora/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
       ]
     },
     {
@@ -1822,6 +2570,79 @@
       ]
     },
     {
+      "id": 1126077119,
+      "name": "orangeplayer",
+      "fullName": "706412584/orangeplayer",
+      "owner": {
+        "login": "706412584",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/113168461?v=4"
+      },
+      "description": "橘子视频播放器（IJKplayer、ExoPlayer、MediaPlayer、AliPlayer），HTTPS，支持弹幕，外挂字幕（SRT/ASS/VTT），OCR硬字幕识别翻译，gif截图，支持基本的拖动，声音、亮度调节，支持边播边缓存，支持视频自带rotation的旋转（90,270之类），重力旋转与手动旋转的同步支持，支持列表播放，列表全屏动画，视频加载速度显示，列表小窗口支持拖动，调整比例，多分辨率切换，支持运行时切换播放器内核，倍速播放（0.35x-10x），长按倍速，定时关闭，跳过片头片尾，DLNA投屏，画中画模式，播放历史记忆，进度记忆，语言包在线下载管理。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/706412584/orangeplayer",
+      "stargazersCount": 63,
+      "forksCount": 15,
+      "language": "Java",
+      "topics": [
+        "16k",
+        "aliplayer",
+        "android",
+        "exoplayer",
+        "ffmpeg",
+        "gsy",
+        "ijkplayer",
+        "m3u8",
+        "m3u8-downloader",
+        "m3u8-player",
+        "m3u8download",
+        "mp4",
+        "mp4-player",
+        "orange",
+        "orangeplayer",
+        "player",
+        "rtmp",
+        "rtsp-player",
+        "video",
+        "videocache"
+      ],
+      "releasesUrl": "https://api.github.com/repos/706412584/orangeplayer/releases{/id}",
+      "updatedAt": "2026-12-11T23:20:05Z",
+      "createdAt": "2026-01-01T03:30:21Z",
+      "pushedAt": "2026-10-10T19:07:45Z",
+      "downloadCount": 2993,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.7",
+          "publishedAt": "2026-10-10T19:13:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.7",
+        "fileName": "OrangePlayer-v1.5.7-full-arm64-v8a.apk",
+        "apkUrl": "https://github.com/706412584/orangeplayer/releases/download/v1.5.7/OrangePlayer-v1.5.7-full-arm64-v8a.apk",
+        "size": 120151188,
+        "publishedAt": "2026-10-10T19:13:48Z"
+      },
+      "latestReleaseDate": "2026-10-10T19:13:48Z",
+      "releaseRecency": 67,
+      "releaseRecencyText": "Released 67 days ago",
+      "trendingScore": 38.6,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "tools",
+        "trending"
+      ]
+    },
+    {
       "id": 1199899696,
       "name": "mpvFlux",
       "fullName": "MpvFlux/mpvFlux",
@@ -1969,6 +2790,560 @@
         "browser",
         "file-transfer",
         "multimedia"
+      ]
+    },
+    {
+      "id": 1227884704,
+      "name": "jellyplay",
+      "fullName": "raulshma/jellyplay",
+      "owner": {
+        "login": "raulshma",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/23584787?v=4"
+      },
+      "description": "Jellyfin client for Android, Android TV & Fire TV. Native Kotlin/Jetpack Compose app with ExoPlayer, mpv & VLC playback, synced-lyrics music, offline downloads, SyncPlay, IPTV, and Jellyseerr/Overseerr requests. Open-source self-hosted media player.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/raulshma/jellyplay",
+      "stargazersCount": 52,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-tv",
+        "exoplayer",
+        "homelab",
+        "iptv",
+        "jellyfin",
+        "jellyfin-client",
+        "jellyseerr",
+        "jetpack-compose",
+        "kotlin",
+        "media-player",
+        "mpv",
+        "music-player",
+        "open-source",
+        "overseerr",
+        "seerr",
+        "self-hosted",
+        "selfhosted",
+        "video-player",
+        "vlc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/raulshma/jellyplay/releases{/id}",
+      "updatedAt": "2026-12-16T17:42:45Z",
+      "createdAt": "2026-05-03T09:44:49Z",
+      "pushedAt": "2026-12-16T23:04:21Z",
+      "downloadCount": 4511,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.11.18",
+          "publishedAt": "2026-12-08T10:40:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.11.18",
+        "fileName": "jellyplay-v0.11.18-phone-store-universal.apk",
+        "apkUrl": "https://github.com/raulshma/jellyplay/releases/download/v0.11.18/jellyplay-v0.11.18-phone-store-universal.apk",
+        "size": 433460593,
+        "publishedAt": "2026-12-08T10:40:49Z"
+      },
+      "latestReleaseDate": "2026-12-08T10:40:49Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 73.56,
+      "iconUrl": "https://raw.githubusercontent.com/raulshma/jellyplay/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1449549263,
+      "name": "yumeiro",
+      "fullName": "siamform/yumeiro",
+      "owner": {
+        "login": "siamform",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/71690568?v=4"
+      },
+      "description": "Yumeiro (夢色) — a free, open-source Android media hub: local music & video player, IPTV playlists, anime tracking (AniList/MAL) and CloudStream extensions, with signed, verifiable releases.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/siamform/yumeiro",
+      "stargazersCount": 48,
+      "forksCount": 10,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anilist",
+        "anime",
+        "cloudstream",
+        "exoplayer",
+        "iptv",
+        "jetpack-compose",
+        "kotlin",
+        "m3u",
+        "material-you",
+        "media3",
+        "music-player",
+        "myanimelist",
+        "open-source",
+        "video-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/siamform/yumeiro/releases{/id}",
+      "updatedAt": "2026-12-15T16:45:21Z",
+      "createdAt": "2026-11-07T16:46:45Z",
+      "pushedAt": "2026-12-17T12:58:16Z",
+      "downloadCount": 15157,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.6.4",
+          "publishedAt": "2026-12-13T05:37:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.6.4",
+        "fileName": "Yumeiro-TV-v2.6.4-arm64-v8a.tv.apk",
+        "apkUrl": "https://github.com/siamform/yumeiro/releases/download/v2.6.4/Yumeiro-TV-v2.6.4-arm64-v8a.tv.apk",
+        "size": 61025128,
+        "publishedAt": "2026-12-13T05:37:30Z"
+      },
+      "latestReleaseDate": "2026-12-13T05:37:30Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 90.62,
+      "iconUrl": "https://raw.githubusercontent.com/siamform/yumeiro/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "theming",
+        "trending"
+      ]
+    },
+    {
+      "id": 766298538,
+      "name": "uiptv",
+      "fullName": "xixogo5105/uiptv",
+      "owner": {
+        "login": "xixogo5105",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/161976171?v=4"
+      },
+      "description": "UIPTV - A Universal IPTV Player",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/xixogo5105/uiptv",
+      "stargazersCount": 46,
+      "forksCount": 7,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "iptv",
+        "iptv-player",
+        "java",
+        "javafx",
+        "kotlin-android",
+        "linux",
+        "m3u8",
+        "m3u8-playlist",
+        "macos",
+        "media",
+        "player-video",
+        "stalker-portal",
+        "windows",
+        "xtreme"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xixogo5105/uiptv/releases{/id}",
+      "updatedAt": "2026-12-08T08:50:42Z",
+      "createdAt": "2024-03-02T21:47:15Z",
+      "pushedAt": "2026-12-16T20:05:06Z",
+      "downloadCount": 6150,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.5",
+          "publishedAt": "2026-11-26T20:57:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.5",
+        "fileName": "UIPTV-android-universal.apk",
+        "apkUrl": "https://github.com/xixogo5105/uiptv/releases/download/v1.1.5/UIPTV-android-universal.apk",
+        "size": 128699466,
+        "publishedAt": "2026-11-26T20:57:48Z"
+      },
+      "latestReleaseDate": "2026-11-26T20:57:48Z",
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 53.68,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1442731666,
+      "name": "WBTV",
+      "fullName": "WB2024/WBTV",
+      "owner": {
+        "login": "WB2024",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/160482577?v=4"
+      },
+      "description": "Turn your own media library into live TV: an EPG-style guide, auto-built channels from NFO tags, retro ad breaks, 'coming up next' announcements, and a native Android TV app. Self-hosted, Docker.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/WB2024/WBTV",
+      "stargazersCount": 26,
+      "forksCount": 1,
+      "language": "JavaScript",
+      "topics": [
+        "android-tv",
+        "docker",
+        "epg",
+        "fake-tv",
+        "ffmpeg",
+        "fire-tv",
+        "hls",
+        "homelab",
+        "iptv",
+        "jellyfin",
+        "kotlin",
+        "live-tv",
+        "media-server",
+        "nodejs",
+        "nostalgia",
+        "plex",
+        "retro-tv",
+        "self-hosted",
+        "tv-guide",
+        "virtual-channels"
+      ],
+      "releasesUrl": "https://api.github.com/repos/WB2024/WBTV/releases{/id}",
+      "updatedAt": "2026-12-10T21:24:50Z",
+      "createdAt": "2026-11-02T09:00:33Z",
+      "pushedAt": "2026-11-09T08:18:50Z",
+      "downloadCount": 113,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.3",
+          "publishedAt": "2026-11-07T08:41:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.3",
+        "fileName": "WBTV-AndroidTV-v0.9.1.apk",
+        "apkUrl": "https://github.com/WB2024/WBTV/releases/download/v0.9.3/WBTV-AndroidTV-v0.9.1.apk",
+        "size": 14090296,
+        "publishedAt": "2026-11-07T08:41:07Z"
+      },
+      "latestReleaseDate": "2026-11-07T08:41:07Z",
+      "releaseRecency": 40,
+      "releaseRecencyText": "Released 40 days ago",
+      "trendingScore": 24.56,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "reading",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1454520917,
+      "name": "AuroraTV-Public",
+      "fullName": "heavenke/AuroraTV-Public",
+      "owner": {
+        "login": "heavenke",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/12881625?v=4"
+      },
+      "description": "基于原生 Android TV 开发的多媒体聚合播放平台, 采用Material Design 3视觉风格设计, 兼容 Android TV、机顶盒、手机、平板、车机, 支持遥控器、PC键盘与触屏操作。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/heavenke/AuroraTV-Public",
+      "stargazersCount": 25,
+      "forksCount": 3,
+      "language": null,
+      "topics": [
+        "aurora-tv",
+        "emby",
+        "emby-client",
+        "fnos",
+        "fnos-app",
+        "fnos-nas",
+        "fongmi",
+        "iptv",
+        "iptv-player",
+        "iptv-player-application",
+        "jellyfin",
+        "jellyfin-client",
+        "m3u",
+        "m3u-player",
+        "player",
+        "television",
+        "tv",
+        "tvbox",
+        "tvbox-client",
+        "video-players"
+      ],
+      "releasesUrl": "https://api.github.com/repos/heavenke/AuroraTV-Public/releases{/id}",
+      "updatedAt": "2026-12-17T03:44:48Z",
+      "createdAt": "2026-11-11T21:32:24Z",
+      "pushedAt": "2026-12-16T05:38:19Z",
+      "downloadCount": 491,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.19.261216",
+          "publishedAt": "2026-12-16T05:38:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.19.261216",
+        "fileName": "AuroraTV-v1.0.19.261216-release-signed.apk",
+        "apkUrl": "https://github.com/heavenke/AuroraTV-Public/releases/download/v1.0.19.261216/AuroraTV-v1.0.19.261216-release-signed.apk",
+        "size": 104146080,
+        "publishedAt": "2026-12-16T05:38:20Z"
+      },
+      "latestReleaseDate": "2026-12-16T05:38:20Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 19.29,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1435508214,
+      "name": "Zerk-Play-2.0",
+      "fullName": "florinp93/Zerk-Play-2.0",
+      "owner": {
+        "login": "florinp93",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/84400002?v=4"
+      },
+      "description": "Free, open-source Emby and Jellyfin client for Windows, Linux and Android TV / Google TV. mpv-powered HDR player, Seerr requests, Live TV with IPTV and EPG guide, TMDB metadata, trailers and a remote-friendly 10-foot UI.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/florinp93/Zerk-Play-2.0",
+      "stargazersCount": 22,
+      "forksCount": 3,
+      "language": "Dart",
+      "topics": [
+        "android-tv",
+        "emby",
+        "emby-client",
+        "flutter",
+        "google-tv",
+        "hdr",
+        "home-theater",
+        "htpc",
+        "iptv",
+        "jellyfin",
+        "jellyfin-client",
+        "libmpv",
+        "linux",
+        "media-center",
+        "media-player",
+        "mpv",
+        "seerr",
+        "self-hosted",
+        "tmdb",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/florinp93/Zerk-Play-2.0/releases{/id}",
+      "updatedAt": "2026-12-16T13:07:51Z",
+      "createdAt": "2026-10-27T09:22:46Z",
+      "pushedAt": "2026-12-17T07:31:17Z",
+      "downloadCount": 1352,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2-beta.32",
+          "publishedAt": "2026-12-16T20:01:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2-beta.32",
+        "fileName": "ZerkPlay-Public-Android.apk",
+        "apkUrl": "https://github.com/florinp93/Zerk-Play-2.0/releases/download/v2-beta.32/ZerkPlay-Public-Android.apk",
+        "size": 75386711,
+        "publishedAt": "2026-12-16T20:01:17Z"
+      },
+      "latestReleaseDate": "2026-12-16T20:01:17Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 23.63,
+      "iconUrl": "https://raw.githubusercontent.com/florinp93/Zerk-Play-2.0/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "remote-controller",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1377837179,
+      "name": "YingShiCang",
+      "fullName": "LuckyWDGS/YingShiCang",
+      "owner": {
+        "login": "LuckyWDGS",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/65641870?v=4"
+      },
+      "description": "影视仓：为电视和电视盒子遥控器设计的 Android 影视播放器，兼容 TVBox 配置，支持点播、直播、弹幕、网盘、DLNA 投屏。Android TV / TV box media player.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/LuckyWDGS/YingShiCang",
+      "stargazersCount": 17,
+      "forksCount": 8,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-tv",
+        "catvod",
+        "danmaku",
+        "dlna",
+        "exoplayer",
+        "fongmi",
+        "iptv",
+        "leanback",
+        "live-tv",
+        "media-player",
+        "media3",
+        "mpv",
+        "tv-box",
+        "tvbox",
+        "video-player",
+        "yingshicang"
+      ],
+      "releasesUrl": "https://api.github.com/repos/LuckyWDGS/YingShiCang/releases{/id}",
+      "updatedAt": "2026-12-16T05:39:24Z",
+      "createdAt": "2026-09-20T02:57:24Z",
+      "pushedAt": "2026-12-16T01:58:03Z",
+      "downloadCount": 4823,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.7.4",
+          "publishedAt": "2026-12-16T01:59:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.7.4",
+        "fileName": "YingShiCang-3.7.4-tv-arm64-v8a.apk",
+        "apkUrl": "https://github.com/LuckyWDGS/YingShiCang/releases/download/v3.7.4/YingShiCang-3.7.4-tv-arm64-v8a.apk",
+        "size": 52049785,
+        "publishedAt": "2026-12-16T01:59:35Z"
+      },
+      "latestReleaseDate": "2026-12-16T01:59:35Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 43.86,
+      "iconUrl": "https://raw.githubusercontent.com/LuckyWDGS/YingShiCang/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "connectivity",
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1426589082,
+      "name": "StreamX-Public",
+      "fullName": "varunmyneni/StreamX-Public",
+      "owner": {
+        "login": "varunmyneni",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/74002498?v=4"
+      },
+      "description": "StreamX: premium media player for Android TV and Google TV (IPTV player, M3U, Xtream Codes, Stalker/MAG, XMLTV EPG). No content included.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/varunmyneni/StreamX-Public",
+      "stargazersCount": 14,
+      "forksCount": 2,
+      "language": "HTML",
+      "topics": [
+        "android-tv",
+        "android-tv-app",
+        "epg",
+        "google-tv",
+        "iptv",
+        "iptv-player",
+        "m3u",
+        "m3u8",
+        "mag-portal",
+        "media-player",
+        "stalker-portal",
+        "video-player",
+        "xmltv",
+        "xtream-codes"
+      ],
+      "releasesUrl": "https://api.github.com/repos/varunmyneni/StreamX-Public/releases{/id}",
+      "updatedAt": "2026-11-26T22:57:03Z",
+      "createdAt": "2026-10-20T06:19:13Z",
+      "pushedAt": "2026-10-22T03:46:04Z",
+      "downloadCount": 1957,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-10-20T06:20:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "StreamX-1.0.0.apk",
+        "apkUrl": "https://github.com/varunmyneni/StreamX-Public/releases/download/v1.0.0/StreamX-1.0.0.apk",
+        "size": 6912901,
+        "publishedAt": "2026-10-20T06:20:47Z"
+      },
+      "latestReleaseDate": "2026-10-20T06:20:47Z",
+      "releaseRecency": 58,
+      "releaseRecencyText": "Released 58 days ago",
+      "trendingScore": 8.62,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
       ]
     }
   ]

@@ -4,8 +4,8 @@
   "name": "Phone & SMS",
   "stringKey": "cat_name_phone_sms",
   "platform": "android",
-  "lastUpdated": "2026-12-17T12:31:20.743380Z",
-  "totalCount": 42,
+  "lastUpdated": "2026-12-17T13:03:17Z",
+  "totalCount": 45,
   "repositories": [
     {
       "id": 337594329,
@@ -1540,6 +1540,57 @@
       ]
     },
     {
+      "id": 949723981,
+      "name": "William-Player",
+      "fullName": "chenweiliang6/William-Player",
+      "owner": {
+        "login": "chenweiliang6",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/152827141?v=4"
+      },
+      "description": "一款适配📱 Android Phone 📺Android TV以及Windows的视频播放器，功能页面使用uniapp+vue3开发，播放器使用安卓原生kotlin以及mpv开发，支持云播放(天翼云盘、夸克网盘和Webdav)，支持刮削影视元信息，支持IPTV播放，优雅打造私人影视库。界面简洁纯净，操作简单。",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/chenweiliang6/William-Player",
+      "stargazersCount": 238,
+      "forksCount": 19,
+      "language": "Vue",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/chenweiliang6/William-Player/releases{/id}",
+      "updatedAt": "2026-12-15T08:41:00Z",
+      "createdAt": "2025-03-17T03:13:41Z",
+      "pushedAt": "2026-11-17T02:16:00Z",
+      "downloadCount": 1060,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.5.0",
+          "publishedAt": "2026-03-19T08:48:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.5.0",
+        "fileName": "app-mobile.apk",
+        "apkUrl": "https://github.com/chenweiliang6/William-Player/releases/download/1.5.0/app-mobile.apk",
+        "size": 22778000,
+        "publishedAt": "2026-03-19T08:48:40Z"
+      },
+      "latestReleaseDate": "2026-03-19T08:48:40Z",
+      "releaseRecency": 273,
+      "releaseRecencyText": "Released 273 days ago",
+      "trendingScore": 15.44,
+      "iconUrl": null,
+      "categories": [
+        "cloud-storage",
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "phone-sms",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
       "id": 1121701878,
       "name": "SMS2Email",
       "fullName": "SMS2Email/SMS2Email",
@@ -1841,6 +1892,84 @@
       ]
     },
     {
+      "id": 1415893183,
+      "name": "tv-remote",
+      "fullName": "HoangTran0410/tv-remote",
+      "owner": {
+        "login": "HoangTran0410",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/36368107?v=4"
+      },
+      "description": "Take back your Android TV / Google TV: a home screen with no ads, debloat with undo, and a remote on your phone, computer or any browser. No root, no cloud, no account.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/HoangTran0410/tv-remote",
+      "stargazersCount": 168,
+      "forksCount": 37,
+      "language": "Kotlin",
+      "topics": [
+        "adb",
+        "adblock",
+        "android-tv",
+        "android-tv-launcher",
+        "cross-platform",
+        "debloat",
+        "google-tv",
+        "iptv",
+        "launcher",
+        "lg-webos",
+        "privacy",
+        "remote-control",
+        "retro-games",
+        "samsung-tizen",
+        "scrcpy",
+        "smart-tv",
+        "sony-bravia",
+        "tailscale",
+        "tcl"
+      ],
+      "releasesUrl": "https://api.github.com/repos/HoangTran0410/tv-remote/releases{/id}",
+      "updatedAt": "2026-12-16T19:09:12Z",
+      "createdAt": "2026-10-12T17:00:54Z",
+      "pushedAt": "2026-12-17T11:54:34Z",
+      "downloadCount": 1196123,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.63.3",
+          "publishedAt": "2026-12-16T10:56:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.63.3",
+        "fileName": "tv-apps.apk",
+        "apkUrl": "https://github.com/HoangTran0410/tv-remote/releases/download/v0.63.3/tv-apps.apk",
+        "size": 139531,
+        "publishedAt": "2026-12-16T10:56:06Z"
+      },
+      "latestReleaseDate": "2026-12-16T10:56:06Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 91.69,
+      "iconUrl": null,
+      "categories": [
+        "browser",
+        "development",
+        "dns-hosts",
+        "launcher",
+        "video-players",
+        "online-media-player",
+        "phone-sms",
+        "remote-controller",
+        "security",
+        "streaming-app",
+        "system",
+        "vpn",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
       "id": 1364785248,
       "name": "JemRec",
       "fullName": "jemcik/JemRec",
@@ -1907,82 +2036,6 @@
         "security",
         "system",
         "voice-video-chat"
-      ]
-    },
-    {
-      "id": 1415893183,
-      "name": "tv-remote",
-      "fullName": "HoangTran0410/tv-remote",
-      "owner": {
-        "login": "HoangTran0410",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/36368107?v=4"
-      },
-      "description": "Take back your Android TV / Google TV: a home screen with no ads, debloat with undo, and a remote on your phone, computer or any browser. No root, no cloud, no account.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/HoangTran0410/tv-remote",
-      "stargazersCount": 168,
-      "forksCount": 37,
-      "language": "Kotlin",
-      "topics": [
-        "adb",
-        "adblock",
-        "android-tv",
-        "android-tv-launcher",
-        "cross-platform",
-        "debloat",
-        "google-tv",
-        "iptv",
-        "launcher",
-        "lg-webos",
-        "privacy",
-        "remote-control",
-        "retro-games",
-        "samsung-tizen",
-        "scrcpy",
-        "smart-tv",
-        "sony-bravia",
-        "tailscale",
-        "tcl"
-      ],
-      "releasesUrl": "https://api.github.com/repos/HoangTran0410/tv-remote/releases{/id}",
-      "updatedAt": "2026-12-16T19:09:12Z",
-      "createdAt": "2026-10-12T17:00:54Z",
-      "pushedAt": "2026-12-17T11:54:34Z",
-      "downloadCount": 1195789,
-      "openIssuesCount": 5,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.63.3",
-          "publishedAt": "2026-12-16T10:56:06Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.63.3",
-        "fileName": "tv-apps.apk",
-        "apkUrl": "https://github.com/HoangTran0410/tv-remote/releases/download/v0.63.3/tv-apps.apk",
-        "size": 139531,
-        "publishedAt": "2026-12-16T10:56:06Z"
-      },
-      "latestReleaseDate": "2026-12-16T10:56:06Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "iconUrl": null,
-      "categories": [
-        "browser",
-        "development",
-        "dns-hosts",
-        "launcher",
-        "video-players",
-        "online-media-player",
-        "phone-sms",
-        "remote-controller",
-        "security",
-        "streaming-app",
-        "system",
-        "vpn",
-        "productivity"
       ]
     },
     {
@@ -2275,6 +2328,7 @@
         "online-media-player",
         "phone-sms",
         "science-education",
+        "streaming-app",
         "translation-dictionary"
       ]
     },
@@ -2611,6 +2665,145 @@
         "phone-sms",
         "remote-controller",
         "streaming-app"
+      ]
+    },
+    {
+      "id": 1335215772,
+      "name": "OpenIPTV",
+      "fullName": "shayanline/OpenIPTV",
+      "owner": {
+        "login": "shayanline",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6969424?v=4"
+      },
+      "description": "Open source IPTV player for Samsung Tizen TVs and Android TV. Watch live TV, movies and series with M3U playlists or Xtream Codes, with subtitles and phone remote control.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/shayanline/OpenIPTV",
+      "stargazersCount": 17,
+      "forksCount": 6,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "android-tv",
+        "hls",
+        "iptv",
+        "iptv-player",
+        "live-tv",
+        "m3u",
+        "m3u-player",
+        "media-player",
+        "player",
+        "samsung-tv",
+        "smart-tv",
+        "television",
+        "tizen",
+        "video-player",
+        "xtream-codes"
+      ],
+      "releasesUrl": "https://api.github.com/repos/shayanline/OpenIPTV/releases{/id}",
+      "updatedAt": "2026-12-16T13:31:34Z",
+      "createdAt": "2026-08-15T15:53:11Z",
+      "pushedAt": "2026-12-17T12:15:43Z",
+      "downloadCount": 1642,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.3.0",
+          "publishedAt": "2026-12-16T19:22:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.3.0",
+        "fileName": "OpenIPTV-android.apk",
+        "apkUrl": "https://github.com/shayanline/OpenIPTV/releases/download/2.3.0/OpenIPTV-android.apk",
+        "size": 27936641,
+        "publishedAt": "2026-12-16T19:22:47Z"
+      },
+      "latestReleaseDate": "2026-12-16T19:22:47Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 22.76,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "phone-sms",
+        "remote-controller",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1323567304,
+      "name": "quiblo-app",
+      "fullName": "quiblo-iptv/quiblo-app",
+      "owner": {
+        "login": "quiblo-iptv",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/313229862?v=4"
+      },
+      "description": "A free, open source, vibe coded IPTV player for Android phone and TV. Bring your own playlist - no ads, no accounts, no tracking, no backend.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/quiblo-iptv/quiblo-app",
+      "stargazersCount": 13,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-tv",
+        "exoplayer",
+        "free-software",
+        "gplv3",
+        "iptv",
+        "iptv-client",
+        "iptv-player",
+        "jetpack-compose",
+        "kotlin",
+        "m3u",
+        "m3u-player",
+        "m3u8",
+        "media3",
+        "open-source",
+        "playlist",
+        "streaming",
+        "video-player",
+        "xtream-codes"
+      ],
+      "releasesUrl": "https://api.github.com/repos/quiblo-iptv/quiblo-app/releases{/id}",
+      "updatedAt": "2026-12-13T11:28:28Z",
+      "createdAt": "2026-08-05T02:55:27Z",
+      "pushedAt": "2026-12-14T00:24:56Z",
+      "downloadCount": 3313,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.37.0",
+          "publishedAt": "2026-12-13T15:30:31Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.37.0",
+        "fileName": "quiblo-tv-v0.37.0.apk",
+        "apkUrl": "https://github.com/quiblo-iptv/quiblo-app/releases/download/v0.37.0/quiblo-tv-v0.37.0.apk",
+        "size": 6588534,
+        "publishedAt": "2026-12-13T15:30:31Z"
+      },
+      "latestReleaseDate": "2026-12-13T15:30:31Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 67.94,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "phone-sms",
+        "streaming-app",
+        "trending"
       ]
     }
   ]

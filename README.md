@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.jpg" alt="Awesome RepoStore Logo" width="140" />
+  <img src="assets/logo.png" alt="Awesome RepoStore Logo" width="140" />
 </p>
 
 <h1 align="center">Awesome RepoStore (Android Catalog)</h1>

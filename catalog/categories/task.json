@@ -4,8 +4,8 @@
   "name": "Task",
   "stringKey": "cat_name_task",
   "platform": "android",
-  "lastUpdated": "2026-12-17T17:29:54Z",
-  "totalCount": 20,
+  "lastUpdated": "2026-12-17T17:38:12Z",
+  "totalCount": 22,
   "repositories": [
     {
       "id": 101451042,
@@ -602,6 +602,76 @@
       ]
     },
     {
+      "id": 783414650,
+      "name": "Calculator-You",
+      "fullName": "forzzzzz/Calculator-You",
+      "owner": {
+        "login": "forzzzzz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/73713286?v=4"
+      },
+      "description": "Calculator You is a beautiful calculator for solving simple tasks",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/forzzzzz/Calculator-You",
+      "stargazersCount": 336,
+      "forksCount": 14,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "app",
+        "application",
+        "calculator",
+        "calculator-android",
+        "calculator-app",
+        "calculator-application",
+        "f-droid",
+        "fdroid",
+        "izzyondroid",
+        "kotlin",
+        "kotlin-android",
+        "material-3",
+        "math",
+        "translating",
+        "unit-converter",
+        "unitconverter",
+        "xml"
+      ],
+      "releasesUrl": "https://api.github.com/repos/forzzzzz/Calculator-You/releases{/id}",
+      "updatedAt": "2026-12-12T11:46:43Z",
+      "createdAt": "2024-04-07T20:22:09Z",
+      "pushedAt": "2025-10-23T15:56:00Z",
+      "downloadCount": 6967,
+      "openIssuesCount": 40,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.1.2",
+          "publishedAt": "2025-01-18T19:29:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.1.2",
+        "fileName": "CalculatorYou-v3.1.2.apk",
+        "apkUrl": "https://github.com/forzzzzz/Calculator-You/releases/download/v3.1.2/CalculatorYou-v3.1.2.apk",
+        "size": 3201715,
+        "publishedAt": "2025-01-18T19:29:01Z"
+      },
+      "latestReleaseDate": "2025-01-18T19:29:01Z",
+      "releaseRecency": 697,
+      "releaseRecencyText": "Released 697 days ago",
+      "trendingScore": 64.84,
+      "iconUrl": "https://raw.githubusercontent.com/forzzzzz/Calculator-You/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "science-education",
+        "task",
+        "unit-converter",
+        "trending"
+      ]
+    },
+    {
       "id": 718796532,
       "name": "OpenHabitTracker",
       "fullName": "Jinjinov/OpenHabitTracker",
@@ -799,7 +869,7 @@
       "releaseRecency": 6,
       "releaseRecencyText": "Released 6 days ago",
       "trendingScore": 56.72,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/xP3ta/hermes-console/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "ai-chat",
         "development",
@@ -1031,6 +1101,59 @@
         "calendar-agenda",
         "gallery",
         "messaging",
+        "task",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1376828231,
+      "name": "DayCalcy",
+      "fullName": "Veevek1/DayCalcy",
+      "owner": {
+        "login": "Veevek1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/103533042?v=4"
+      },
+      "description": "Simple date calculator with reminder and to-dos.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Veevek1/DayCalcy",
+      "stargazersCount": 29,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "date-calculator",
+        "date-reminder",
+        "reminder"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Veevek1/DayCalcy/releases{/id}",
+      "updatedAt": "2026-12-16T17:19:17Z",
+      "createdAt": "2026-09-19T06:44:09Z",
+      "pushedAt": "2026-12-13T18:04:26Z",
+      "downloadCount": 1272,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.44.5",
+          "publishedAt": "2026-12-13T18:04:27Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.44.5",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/Veevek1/DayCalcy/releases/download/v3.44.5/app-release.apk",
+        "size": 2025105,
+        "publishedAt": "2026-12-13T18:04:27Z"
+      },
+      "latestReleaseDate": "2026-12-13T18:04:27Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 41.52,
+      "iconUrl": "https://raw.githubusercontent.com/Veevek1/DayCalcy/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
         "task",
         "trending",
         "new-releases"

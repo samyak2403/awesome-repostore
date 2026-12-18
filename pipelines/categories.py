@@ -42,7 +42,7 @@ ANDROID_CATEGORIES: tuple[tuple[str, str, str, tuple[str, ...]], ...] = (
         "browser", "web-browser", "webview", "chromium", "gecko", "firefox", "adblock-browser",
     )),
     ("calculator", "Calculator", "cat_name_calculator", (
-        "calculator", "scientific-calculator", "graphing-calculator", "math-solver",
+        "calculator", "android-calculator", "scientific-calculator", "graphing-calculator", "math-solver",
     )),
     ("calendar-agenda", "Calendar & Agenda", "cat_name_calendar_agenda", (
         "calendar", "agenda", "caldav", "schedule", "events", "timetable",
@@ -336,6 +336,9 @@ def classify_repo(repo: dict, is_trending: bool = False, is_new_release: bool = 
             continue
         # Remote desktop / call-recorder tools are not voice/video chat clients.
         if slug == "voice-video-chat" and ({"remote-desktop", "call-recorder"} & topic_set):
+            continue
+        # Security suites, vaults, and ML pipelines are not calculator apps.
+        if slug == "calculator" and ({"cybersecurity", "file-vault", "computer-vision"} & topic_set):
             continue
         if topic_set.intersection(keywords) or any(_KEYWORD_PATTERNS[kw].search(text) for kw in keywords):
             matched.append(slug)

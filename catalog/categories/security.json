@@ -4,8 +4,8 @@
   "name": "Security",
   "stringKey": "cat_name_security",
   "platform": "android",
-  "lastUpdated": "2026-12-17T17:29:54Z",
-  "totalCount": 82,
+  "lastUpdated": "2026-12-17T17:38:12Z",
+  "totalCount": 85,
   "repositories": [
     {
       "id": 291438522,
@@ -3062,7 +3062,7 @@
       "releaseRecency": 35,
       "releaseRecencyText": "Released 35 days ago",
       "trendingScore": 155.65,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/MeshLive/meshlive-android/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "connectivity",
         "internet",
@@ -3071,6 +3071,73 @@
         "security",
         "voice-video-chat",
         "trending"
+      ]
+    },
+    {
+      "id": 903001486,
+      "name": "Calculator-Hide-Files",
+      "fullName": "Binondi/Calculator-Hide-Files",
+      "owner": {
+        "login": "Binondi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/141143315?v=4"
+      },
+      "description": "Open-source Android vault app to hide photos, videos, audio, notes & documents securely with AES-256-GCM encryption",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Binondi/Calculator-Hide-Files",
+      "stargazersCount": 238,
+      "forksCount": 29,
+      "language": "Kotlin",
+      "topics": [
+        "aes-encryption",
+        "android",
+        "android-apps",
+        "encryption",
+        "file-vault",
+        "hide-files",
+        "hide-photos",
+        "kotlin",
+        "material-you",
+        "notes-app",
+        "open-source",
+        "privacy",
+        "secure-storage"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Binondi/Calculator-Hide-Files/releases{/id}",
+      "updatedAt": "2026-12-17T01:00:01Z",
+      "createdAt": "2024-12-13T18:03:32Z",
+      "pushedAt": "2026-12-17T16:22:19Z",
+      "downloadCount": 13084,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.9",
+          "publishedAt": "2026-12-13T12:51:10Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.9",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/Binondi/Calculator-Hide-Files/releases/download/v2.1.9/app-release.apk",
+        "size": 5662560,
+        "publishedAt": "2026-12-13T12:51:10Z"
+      },
+      "latestReleaseDate": "2026-12-13T12:51:10Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 54.49,
+      "iconUrl": "https://raw.githubusercontent.com/Binondi/Calculator-Hide-Files/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "file-encryption",
+        "gallery",
+        "music-audio",
+        "note",
+        "security",
+        "theming",
+        "productivity",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -3596,7 +3663,7 @@
       "releaseRecency": 6,
       "releaseRecencyText": "Released 6 days ago",
       "trendingScore": 56.72,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/xP3ta/hermes-console/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "ai-chat",
         "development",
@@ -4541,6 +4608,76 @@
       ]
     },
     {
+      "id": 1184767035,
+      "name": "CalculatorM3",
+      "fullName": "gergelyvagujhelyi/CalculatorM3",
+      "owner": {
+        "login": "gergelyvagujhelyi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/13369913?v=4"
+      },
+      "description": "A clean, private calculator with an optional on-device AI math solver: photograph, handwrite or type a problem and get step-by-step answers. No tracking, no ads, nothing leaves your phone.",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/gergelyvagujhelyi/CalculatorM3",
+      "stargazersCount": 55,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "ai",
+        "android",
+        "android-app",
+        "calculator",
+        "f-droid",
+        "gemma",
+        "handwriting-recognition",
+        "jetpack-compose",
+        "kotlin",
+        "litert",
+        "llm",
+        "material-design",
+        "material3",
+        "math-solver",
+        "mathematics",
+        "offline-first",
+        "on-device-ai",
+        "open-source",
+        "privacy",
+        "scientific-calculator"
+      ],
+      "releasesUrl": "https://api.github.com/repos/gergelyvagujhelyi/CalculatorM3/releases{/id}",
+      "updatedAt": "2026-12-16T09:41:06Z",
+      "createdAt": "2026-03-17T23:08:33Z",
+      "pushedAt": "2026-12-16T21:32:22Z",
+      "downloadCount": 1948,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.8.2",
+          "publishedAt": "2026-11-14T23:31:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.8.2",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/gergelyvagujhelyi/CalculatorM3/releases/download/v1.8.2/app-release.apk",
+        "size": 14779894,
+        "publishedAt": "2026-11-14T23:31:09Z"
+      },
+      "latestReleaseDate": "2026-11-14T23:31:09Z",
+      "releaseRecency": 32,
+      "releaseRecencyText": "Released 32 days ago",
+      "trendingScore": 65.01,
+      "iconUrl": "https://raw.githubusercontent.com/gergelyvagujhelyi/CalculatorM3/develop/metadata/en-US/images/icon.png",
+      "categories": [
+        "ai-chat",
+        "calculator",
+        "science-education",
+        "security",
+        "trending"
+      ]
+    },
+    {
       "id": 1144545031,
       "name": "noty",
       "fullName": "usamaiqb/noty",
@@ -4788,7 +4925,7 @@
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
       "trendingScore": 7.42,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/VitalikPro13/HOLLOW/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "file-encryption",
         "messaging",
@@ -4900,6 +5037,65 @@
         "security",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1342454532,
+      "name": "Buge-Calculator",
+      "fullName": "BugeStudioTeam/Buge-Calculator",
+      "owner": {
+        "login": "BugeStudioTeam",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/183712959?v=4"
+      },
+      "description": "Buge Calculator is a powerful, privacy first Android scientific calculator with expression evaluation, interactive function graphing, 3D formula surfaces, safe local mathematical Python, and Material Design 3 Expressive",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/BugeStudioTeam/Buge-Calculator",
+      "stargazersCount": 23,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "buge",
+        "calculator",
+        "kotlin",
+        "kotlin-android",
+        "material-you",
+        "material3",
+        "maths",
+        "tools"
+      ],
+      "releasesUrl": "https://api.github.com/repos/BugeStudioTeam/Buge-Calculator/releases{/id}",
+      "updatedAt": "2026-12-15T12:00:54Z",
+      "createdAt": "2026-08-22T04:54:48Z",
+      "pushedAt": "2026-12-08T16:38:06Z",
+      "downloadCount": 272,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.3.12",
+          "publishedAt": "2026-10-01T06:58:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.3.12",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/BugeStudioTeam/Buge-Calculator/releases/download/1.3.12/app-release.apk",
+        "size": 47844855,
+        "publishedAt": "2026-10-01T06:58:56Z"
+      },
+      "latestReleaseDate": "2026-10-01T06:58:56Z",
+      "releaseRecency": 77,
+      "releaseRecencyText": "Released 77 days ago",
+      "trendingScore": 51.93,
+      "iconUrl": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Calculator/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+      "categories": [
+        "calculator",
+        "graphics",
+        "security",
+        "theming",
+        "tools",
+        "trending"
       ]
     },
     {

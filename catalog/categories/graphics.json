@@ -4,8 +4,8 @@
   "name": "Graphics",
   "stringKey": "cat_name_graphics",
   "platform": "android",
-  "lastUpdated": "2026-12-17T17:29:54Z",
-  "totalCount": 13,
+  "lastUpdated": "2026-12-17T17:38:12Z",
+  "totalCount": 15,
   "repositories": [
     {
       "id": 15634981,
@@ -732,6 +732,65 @@
       ]
     },
     {
+      "id": 1342454532,
+      "name": "Buge-Calculator",
+      "fullName": "BugeStudioTeam/Buge-Calculator",
+      "owner": {
+        "login": "BugeStudioTeam",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/183712959?v=4"
+      },
+      "description": "Buge Calculator is a powerful, privacy first Android scientific calculator with expression evaluation, interactive function graphing, 3D formula surfaces, safe local mathematical Python, and Material Design 3 Expressive",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/BugeStudioTeam/Buge-Calculator",
+      "stargazersCount": 23,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "buge",
+        "calculator",
+        "kotlin",
+        "kotlin-android",
+        "material-you",
+        "material3",
+        "maths",
+        "tools"
+      ],
+      "releasesUrl": "https://api.github.com/repos/BugeStudioTeam/Buge-Calculator/releases{/id}",
+      "updatedAt": "2026-12-15T12:00:54Z",
+      "createdAt": "2026-08-22T04:54:48Z",
+      "pushedAt": "2026-12-08T16:38:06Z",
+      "downloadCount": 272,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.3.12",
+          "publishedAt": "2026-10-01T06:58:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.3.12",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/BugeStudioTeam/Buge-Calculator/releases/download/1.3.12/app-release.apk",
+        "size": 47844855,
+        "publishedAt": "2026-10-01T06:58:56Z"
+      },
+      "latestReleaseDate": "2026-10-01T06:58:56Z",
+      "releaseRecency": 77,
+      "releaseRecencyText": "Released 77 days ago",
+      "trendingScore": 51.93,
+      "iconUrl": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Calculator/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+      "categories": [
+        "calculator",
+        "graphics",
+        "security",
+        "theming",
+        "tools",
+        "trending"
+      ]
+    },
+    {
       "id": 1452395089,
       "name": "CatfishBattery",
       "fullName": "Antony-12s/CatfishBattery",
@@ -784,6 +843,63 @@
         "graphics",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1382335878,
+      "name": "symvacas",
+      "fullName": "kirinonakar/symvacas",
+      "owner": {
+        "login": "kirinonakar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/198420124?v=4"
+      },
+      "description": "SymvaCAS - All-in-one scientific calculator with CAS, interactive 2D/3D graphing, advanced statistics, and Python. Powered by SymPy for Android, Windows and the web.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kirinonakar/symvacas",
+      "stargazersCount": 12,
+      "forksCount": 2,
+      "language": "Python",
+      "topics": [
+        "android",
+        "cas",
+        "graphing-calculator",
+        "mcp",
+        "probability",
+        "scientific-calculator",
+        "statistics",
+        "sympy",
+        "webassembly"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kirinonakar/symvacas/releases{/id}",
+      "updatedAt": "2026-12-17T14:13:14Z",
+      "createdAt": "2026-09-22T20:43:00Z",
+      "pushedAt": "2026-11-26T09:10:12Z",
+      "downloadCount": 390,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7.3",
+          "publishedAt": "2026-11-26T09:10:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7.3",
+        "fileName": "SymvaCAS-v1.7.3.apk",
+        "apkUrl": "https://github.com/kirinonakar/symvacas/releases/download/v1.7.3/SymvaCAS-v1.7.3.apk",
+        "size": 62325563,
+        "publishedAt": "2026-11-26T09:10:12Z"
+      },
+      "latestReleaseDate": "2026-11-26T09:10:12Z",
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 22.82,
+      "iconUrl": "https://raw.githubusercontent.com/kirinonakar/symvacas/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.webp",
+      "categories": [
+        "calculator",
+        "graphics",
+        "trending"
       ]
     }
   ]

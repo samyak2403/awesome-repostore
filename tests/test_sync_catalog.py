@@ -397,3 +397,6 @@ def test_niche_categories_match_flashlight_habit_podcast_wallpaper():
     assert "voice-video-chat" not in categories.classify_repo({"name": "JemRec", "description": "Call recorder", "topics": ["call-recorder", "voip"]})
     assert "voice-video-chat" in categories.classify_repo({"name": "talk-android", "description": "Video & audio calls through Nextcloud", "topics": ["android"]})
     assert "voice-video-chat" in categories.classify_repo({"name": "baresip-studio", "description": "SIP client", "topics": ["sip-client", "voip"]})
+    assert "calculator" not in categories.classify_repo({"name": "bitscoper_cyberkit", "description": "Cyberkit", "topics": ["calculator", "cybersecurity"]})
+    assert "calculator" not in categories.classify_repo({"name": "Calculator-Hide-Files", "description": "Vault", "topics": ["calculator", "file-vault"]})
+    assert "calculator" in categories.classify_repo({"name": "OpenCalc", "description": "A simple calculator for Android", "topics": ["android-calculator"]})

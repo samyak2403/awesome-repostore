@@ -4,79 +4,1621 @@
   "name": "Calculator",
   "stringKey": "cat_name_calculator",
   "platform": "android",
-  "lastUpdated": "2026-12-17T17:29:54Z",
-  "totalCount": 1,
+  "lastUpdated": "2026-12-17T17:38:12Z",
+  "totalCount": 28,
   "repositories": [
     {
-      "id": 775277201,
-      "name": "bitscoper_cyberkit",
-      "fullName": "bitscoper/bitscoper_cyberkit",
+      "id": 515283840,
+      "name": "OpenCalc",
+      "fullName": "clementwzk/OpenCalc",
       "owner": {
-        "login": "bitscoper",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/124525752?v=4"
+        "login": "clementwzk",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50015928?v=4"
       },
-      "description": "A Flutter Application: Bluetooth Low Energy Scanner, IPv4 Subnet Scanner, mDNS Scanner, UPnP Scanner, Route Tracer, TCP Port Scanner, Pinger, DNS Record Retriever, File Hash Calculator, String Hash Calculator, Base Encoder, Series URI Crawler, OGP Data Extractor, WHOIS Retriever, CVSS Calculator, Morse Code Translator, and Wi-Fi Details Viewer.",
+      "description": "A simple and beautiful calculator for Android downloaded more than 300k times",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/bitscoper/bitscoper_cyberkit",
-      "stargazersCount": 97,
-      "forksCount": 4,
+      "htmlUrl": "https://github.com/clementwzk/OpenCalc",
+      "stargazersCount": 1555,
+      "forksCount": 193,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "android-calculator",
+        "apk",
+        "calculator",
+        "fdroid",
+        "fdroid-repos",
+        "kotlin"
+      ],
+      "releasesUrl": "https://api.github.com/repos/clementwzk/OpenCalc/releases{/id}",
+      "updatedAt": "2026-12-16T14:00:22Z",
+      "createdAt": "2022-07-18T17:42:03Z",
+      "pushedAt": "2026-07-10T14:17:39Z",
+      "downloadCount": 43599,
+      "openIssuesCount": 61,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.2.1",
+          "publishedAt": "2025-09-21T14:45:14Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.2.1",
+        "fileName": "OpenCalc.v3.2.1.apk",
+        "apkUrl": "https://github.com/clementwzk/OpenCalc/releases/download/v3.2.1/OpenCalc.v3.2.1.apk",
+        "size": 2298891,
+        "publishedAt": "2025-09-21T14:45:14Z"
+      },
+      "latestReleaseDate": "2025-09-21T14:45:14Z",
+      "releaseRecency": 452,
+      "releaseRecencyText": "Released 452 days ago",
+      "trendingScore": 70.29,
+      "iconUrl": "https://raw.githubusercontent.com/clementwzk/OpenCalc/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "trending"
+      ]
+    },
+    {
+      "id": 27009923,
+      "name": "firebird",
+      "fullName": "nspire-emus/firebird",
+      "owner": {
+        "login": "nspire-emus",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9783323?v=4"
+      },
+      "description": "Multi-platform emulator of TI Nspire calculators",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/nspire-emus/firebird",
+      "stargazersCount": 866,
+      "forksCount": 124,
+      "language": "C++",
+      "topics": [
+        "android",
+        "arm",
+        "c",
+        "calculator",
+        "cpp",
+        "emulator",
+        "ios",
+        "jit",
+        "qml",
+        "qt",
+        "qt5",
+        "ti-nspire"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nspire-emus/firebird/releases{/id}",
+      "updatedAt": "2026-12-16T10:10:48Z",
+      "createdAt": "2014-11-22T19:31:22Z",
+      "pushedAt": "2026-11-01T14:04:32Z",
+      "downloadCount": 200220,
+      "openIssuesCount": 89,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6",
+          "publishedAt": "2023-03-16T19:13:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6",
+        "fileName": "firebird-android.apk",
+        "apkUrl": "https://github.com/nspire-emus/firebird/releases/download/v1.6/firebird-android.apk",
+        "size": 28782105,
+        "publishedAt": "2023-03-16T19:13:57Z"
+      },
+      "latestReleaseDate": "2023-03-16T19:13:57Z",
+      "releaseRecency": 1371,
+      "releaseRecencyText": "Released 1371 days ago",
+      "trendingScore": 43.93,
+      "iconUrl": null,
+      "categories": [
+        "calculator",
+        "trending"
+      ]
+    },
+    {
+      "id": 653120750,
+      "name": "Multi-Calculator-Android",
+      "fullName": "YangDai2003/Multi-Calculator-Android",
+      "owner": {
+        "login": "YangDai2003",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/107718193?v=4"
+      },
+      "description": "Stylish design, versatile features – the ultimate calculator for Android.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/YangDai2003/Multi-Calculator-Android",
+      "stargazersCount": 765,
+      "forksCount": 54,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "android-calculator",
+        "android-java",
+        "bmi-calculator",
+        "calculator",
+        "calculator-app",
+        "chinese-numerals",
+        "compass",
+        "currency-converter",
+        "date-calculator",
+        "decimal-to-fraction",
+        "discount-calculation",
+        "finance-calculator",
+        "function-calculator",
+        "java",
+        "random-number-generators",
+        "statistics",
+        "unit-converter"
+      ],
+      "releasesUrl": "https://api.github.com/repos/YangDai2003/Multi-Calculator-Android/releases{/id}",
+      "updatedAt": "2026-12-12T12:17:40Z",
+      "createdAt": "2023-06-13T12:51:41Z",
+      "pushedAt": "2025-11-21T08:59:20Z",
+      "downloadCount": 10920,
+      "openIssuesCount": 16,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v7.5",
+          "publishedAt": "2025-11-21T08:59:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v7.5",
+        "fileName": "Multi-Calculator._Release_7.5.apk",
+        "apkUrl": "https://github.com/YangDai2003/Multi-Calculator-Android/releases/download/v7.5/Multi-Calculator._Release_7.5.apk",
+        "size": 7309614,
+        "publishedAt": "2025-11-21T08:59:20Z"
+      },
+      "latestReleaseDate": "2025-11-21T08:59:20Z",
+      "releaseRecency": 391,
+      "releaseRecencyText": "Released 391 days ago",
+      "trendingScore": 54.93,
+      "iconUrl": "https://raw.githubusercontent.com/YangDai2003/Multi-Calculator-Android/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "calculator",
+        "money",
+        "navigation",
+        "unit-converter",
+        "trending"
+      ]
+    },
+    {
+      "id": 479702912,
+      "name": "unitto",
+      "fullName": "sadellie/unitto",
+      "owner": {
+        "login": "sadellie",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/10384356?v=4"
+      },
+      "description": "😎 Superior Calculator and Converter",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/sadellie/unitto",
+      "stargazersCount": 763,
+      "forksCount": 38,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "calculator",
+        "compose",
+        "converter",
+        "kmp",
+        "kotlin",
+        "material-design",
+        "material-design-3-expressive",
+        "multiplatform",
+        "time",
+        "web"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sadellie/unitto/releases{/id}",
+      "updatedAt": "2026-12-16T09:39:35Z",
+      "createdAt": "2022-04-09T11:15:21Z",
+      "pushedAt": "2026-10-17T10:40:01Z",
+      "downloadCount": 37087,
+      "openIssuesCount": 41,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "76",
+          "publishedAt": "2026-03-24T20:58:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "76",
+        "fileName": "androidApp-release.apk",
+        "apkUrl": "https://github.com/sadellie/unitto/releases/download/76/androidApp-release.apk",
+        "size": 5396459,
+        "publishedAt": "2026-03-24T20:58:08Z"
+      },
+      "latestReleaseDate": "2026-03-24T20:58:08Z",
+      "releaseRecency": 267,
+      "releaseRecencyText": "Released 267 days ago",
+      "trendingScore": 66.91,
+      "iconUrl": "https://raw.githubusercontent.com/sadellie/unitto/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "time",
+        "unit-converter",
+        "trending"
+      ]
+    },
+    {
+      "id": 98754395,
+      "name": "microMathematics",
+      "fullName": "mkulesh/microMathematics",
+      "owner": {
+        "login": "mkulesh",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/30557348?v=4"
+      },
+      "description": "microMathematics Plus - Extended visual calculator",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/mkulesh/microMathematics",
+      "stargazersCount": 684,
+      "forksCount": 74,
+      "language": "Java",
+      "topics": [
+        "android",
+        "calculator",
+        "computer-algebra-system",
+        "mathematical-calculations",
+        "mathematical-expressions",
+        "plotting"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mkulesh/microMathematics/releases{/id}",
+      "updatedAt": "2026-12-11T17:52:13Z",
+      "createdAt": "2017-07-29T19:26:37Z",
+      "pushedAt": "2026-10-31T22:25:56Z",
+      "downloadCount": 9258,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.23.3",
+          "publishedAt": "2026-02-27T21:31:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.23.3",
+        "fileName": "microMathematics-v2.23.3-release.apk",
+        "apkUrl": "https://github.com/mkulesh/microMathematics/releases/download/v2.23.3/microMathematics-v2.23.3-release.apk",
+        "size": 8673293,
+        "publishedAt": "2026-02-27T21:31:25Z"
+      },
+      "latestReleaseDate": "2026-02-27T21:31:25Z",
+      "releaseRecency": 292,
+      "releaseRecencyText": "Released 292 days ago",
+      "trendingScore": 38.99,
+      "iconUrl": "https://raw.githubusercontent.com/mkulesh/microMathematics/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "trending"
+      ]
+    },
+    {
+      "id": 273690220,
+      "name": "qalculate-android",
+      "fullName": "jherkenhoff/qalculate-android",
+      "owner": {
+        "login": "jherkenhoff",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/22686781?v=4"
+      },
+      "description": "Powerful and versatile multi-purpose calculator for the Android platform",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jherkenhoff/qalculate-android",
+      "stargazersCount": 541,
+      "forksCount": 30,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "calculator",
+        "jetpack-compose",
+        "qalculate"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jherkenhoff/qalculate-android/releases{/id}",
+      "updatedAt": "2026-12-17T10:26:25Z",
+      "createdAt": "2020-06-20T10:54:27Z",
+      "pushedAt": "2026-12-17T13:53:54Z",
+      "downloadCount": 15852,
+      "openIssuesCount": 44,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.3",
+          "publishedAt": "2026-08-11T22:37:31Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.3",
+        "fileName": "app-universal-release.apk",
+        "apkUrl": "https://github.com/jherkenhoff/qalculate-android/releases/download/v0.2.3/app-universal-release.apk",
+        "size": 52931446,
+        "publishedAt": "2026-08-11T22:37:31Z"
+      },
+      "latestReleaseDate": "2026-08-11T22:37:31Z",
+      "releaseRecency": 127,
+      "releaseRecencyText": "Released 127 days ago",
+      "trendingScore": 62.56,
+      "iconUrl": "https://raw.githubusercontent.com/jherkenhoff/qalculate-android/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "trending"
+      ]
+    },
+    {
+      "id": 498017491,
+      "name": "Calculator",
+      "fullName": "FossifyOrg/Calculator",
+      "owner": {
+        "login": "FossifyOrg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/152776864?v=4"
+      },
+      "description": "A calculator for quick simple calculations with a nice user interface and no ads",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/FossifyOrg/Calculator",
+      "stargazersCount": 479,
+      "forksCount": 67,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "calculator",
+        "foss",
+        "kotlin",
+        "open-source"
+      ],
+      "releasesUrl": "https://api.github.com/repos/FossifyOrg/Calculator/releases{/id}",
+      "updatedAt": "2026-12-15T18:51:29Z",
+      "createdAt": "2022-05-30T16:23:29Z",
+      "pushedAt": "2026-12-16T00:57:13Z",
+      "downloadCount": 62974,
+      "openIssuesCount": 35,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.4.0",
+          "publishedAt": "2026-01-30T20:48:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.4.0",
+        "fileName": "calculator-10-foss-release.apk",
+        "apkUrl": "https://github.com/FossifyOrg/Calculator/releases/download/1.4.0/calculator-10-foss-release.apk",
+        "size": 7047681,
+        "publishedAt": "2026-01-30T20:48:02Z"
+      },
+      "latestReleaseDate": "2026-01-30T20:48:02Z",
+      "releaseRecency": 320,
+      "releaseRecencyText": "Released 320 days ago",
+      "trendingScore": 48.76,
+      "iconUrl": "https://raw.githubusercontent.com/FossifyOrg/Calculator/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "trending"
+      ]
+    },
+    {
+      "id": 564679628,
+      "name": "yetCalc",
+      "fullName": "Yet-Zio/yetCalc",
+      "owner": {
+        "login": "Yet-Zio",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/38321498?v=4"
+      },
+      "description": "Yet another calculator designed and developed for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Yet-Zio/yetCalc",
+      "stargazersCount": 411,
+      "forksCount": 29,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "androidapp",
+        "app",
+        "calculations",
+        "calculator",
+        "darkmode",
+        "fdroid",
+        "features",
+        "google",
+        "java",
+        "kotlin",
+        "kotlin-android",
+        "math",
+        "mathematics",
+        "new",
+        "oss",
+        "software",
+        "ui",
+        "window",
+        "yetcalc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Yet-Zio/yetCalc/releases{/id}",
+      "updatedAt": "2026-12-16T19:54:49Z",
+      "createdAt": "2022-11-11T08:41:03Z",
+      "pushedAt": "2026-12-12T19:49:21Z",
+      "downloadCount": 11975,
+      "openIssuesCount": 44,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.0.8",
+          "publishedAt": "2025-11-01T10:35:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.0.8",
+        "fileName": "yetCalc-v2.0.8.apk",
+        "apkUrl": "https://github.com/Yet-Zio/yetCalc/releases/download/2.0.8/yetCalc-v2.0.8.apk",
+        "size": 18540302,
+        "publishedAt": "2025-11-01T10:35:51Z"
+      },
+      "latestReleaseDate": "2025-11-01T10:35:51Z",
+      "releaseRecency": 411,
+      "releaseRecencyText": "Released 411 days ago",
+      "trendingScore": 71.49,
+      "iconUrl": "https://raw.githubusercontent.com/Yet-Zio/yetCalc/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "science-education",
+        "trending"
+      ]
+    },
+    {
+      "id": 783414650,
+      "name": "Calculator-You",
+      "fullName": "forzzzzz/Calculator-You",
+      "owner": {
+        "login": "forzzzzz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/73713286?v=4"
+      },
+      "description": "Calculator You is a beautiful calculator for solving simple tasks",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/forzzzzz/Calculator-You",
+      "stargazersCount": 336,
+      "forksCount": 14,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "app",
+        "application",
+        "calculator",
+        "calculator-android",
+        "calculator-app",
+        "calculator-application",
+        "f-droid",
+        "fdroid",
+        "izzyondroid",
+        "kotlin",
+        "kotlin-android",
+        "material-3",
+        "math",
+        "translating",
+        "unit-converter",
+        "unitconverter",
+        "xml"
+      ],
+      "releasesUrl": "https://api.github.com/repos/forzzzzz/Calculator-You/releases{/id}",
+      "updatedAt": "2026-12-12T11:46:43Z",
+      "createdAt": "2024-04-07T20:22:09Z",
+      "pushedAt": "2025-10-23T15:56:00Z",
+      "downloadCount": 6967,
+      "openIssuesCount": 40,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.1.2",
+          "publishedAt": "2025-01-18T19:29:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.1.2",
+        "fileName": "CalculatorYou-v3.1.2.apk",
+        "apkUrl": "https://github.com/forzzzzz/Calculator-You/releases/download/v3.1.2/CalculatorYou-v3.1.2.apk",
+        "size": 3201715,
+        "publishedAt": "2025-01-18T19:29:01Z"
+      },
+      "latestReleaseDate": "2025-01-18T19:29:01Z",
+      "releaseRecency": 697,
+      "releaseRecencyText": "Released 697 days ago",
+      "trendingScore": 64.84,
+      "iconUrl": "https://raw.githubusercontent.com/forzzzzz/Calculator-You/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "science-education",
+        "task",
+        "unit-converter",
+        "trending"
+      ]
+    },
+    {
+      "id": 735929292,
+      "name": "Vanilla",
+      "fullName": "sosauce/Vanilla",
+      "owner": {
+        "login": "sosauce",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/98750531?v=4"
+      },
+      "description": "🍨 Vanilla is a cute and elegant calculator app for Android!",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sosauce/Vanilla",
+      "stargazersCount": 324,
+      "forksCount": 27,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "calculator",
+        "jetpack-compose",
+        "kotlin"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sosauce/Vanilla/releases{/id}",
+      "updatedAt": "2026-12-14T16:52:10Z",
+      "createdAt": "2023-12-26T13:41:19Z",
+      "pushedAt": "2026-12-06T11:45:46Z",
+      "downloadCount": 14767,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.2.4",
+          "publishedAt": "2026-12-06T11:45:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.2.4",
+        "fileName": "Vanilla_4.2.4.apk",
+        "apkUrl": "https://github.com/sosauce/Vanilla/releases/download/v4.2.4/Vanilla_4.2.4.apk",
+        "size": 2676919,
+        "publishedAt": "2026-12-06T11:45:53Z"
+      },
+      "latestReleaseDate": "2026-12-06T11:45:53Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 56.96,
+      "iconUrl": "https://raw.githubusercontent.com/sosauce/Vanilla/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1156513842,
+      "name": "NerdCalci",
+      "fullName": "vishaltelangre/NerdCalci",
+      "owner": {
+        "login": "vishaltelangre",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/876195?v=4"
+      },
+      "description": "Fully offline Android calculator app for power users with variable support, syntax highlighting, file-based sessions, and more.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/vishaltelangre/NerdCalci",
+      "stargazersCount": 237,
+      "forksCount": 21,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "calca-alternative",
+        "calca-android",
+        "calculator",
+        "numi-alternative",
+        "numi-android",
+        "offline-app",
+        "offline-first",
+        "programmable-calculator",
+        "soulver-alternative",
+        "soulver-android",
+        "variable-calculator",
+        "variables"
+      ],
+      "releasesUrl": "https://api.github.com/repos/vishaltelangre/NerdCalci/releases{/id}",
+      "updatedAt": "2026-12-12T06:30:10Z",
+      "createdAt": "2026-02-12T18:27:21Z",
+      "pushedAt": "2026-10-11T13:07:03Z",
+      "downloadCount": 12179,
+      "openIssuesCount": 18,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.9.8",
+          "publishedAt": "2026-10-11T13:07:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.9.8",
+        "fileName": "NerdCalci-v4.9.8.apk",
+        "apkUrl": "https://github.com/vishaltelangre/NerdCalci/releases/download/v4.9.8/NerdCalci-v4.9.8.apk",
+        "size": 2202757,
+        "publishedAt": "2026-10-11T13:07:07Z"
+      },
+      "latestReleaseDate": "2026-10-11T13:07:07Z",
+      "releaseRecency": 67,
+      "releaseRecencyText": "Released 67 days ago",
+      "trendingScore": 55.44,
+      "iconUrl": "https://raw.githubusercontent.com/vishaltelangre/NerdCalci/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "trending"
+      ]
+    },
+    {
+      "id": 492686872,
+      "name": "SiliconeCalculator",
+      "fullName": "erfansn/SiliconeCalculator",
+      "owner": {
+        "login": "erfansn",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50053121?v=4"
+      },
+      "description": "🎨 Simple but attractive graphic a calculator built with Jetpack Compose",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/erfansn/SiliconeCalculator",
+      "stargazersCount": 199,
+      "forksCount": 17,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "architecture",
+        "benchmark",
+        "calculator",
+        "hacktoberfest",
+        "jetpack-compose",
+        "kotlin",
+        "mad",
+        "neumorphism",
+        "testing"
+      ],
+      "releasesUrl": "https://api.github.com/repos/erfansn/SiliconeCalculator/releases{/id}",
+      "updatedAt": "2026-11-19T12:42:08Z",
+      "createdAt": "2022-05-16T04:48:30Z",
+      "pushedAt": "2025-12-12T14:25:06Z",
+      "downloadCount": 930,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.3.0",
+          "publishedAt": "2025-12-12T14:44:52Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.3.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/erfansn/SiliconeCalculator/releases/download/v2.3.0/app-release.apk",
+        "size": 2061987,
+        "publishedAt": "2025-12-12T14:44:52Z"
+      },
+      "latestReleaseDate": "2025-12-12T14:44:52Z",
+      "releaseRecency": 370,
+      "releaseRecencyText": "Released 370 days ago",
+      "trendingScore": 62.78,
+      "iconUrl": "https://raw.githubusercontent.com/erfansn/SiliconeCalculator/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "calculator",
+        "trending"
+      ]
+    },
+    {
+      "id": 730960836,
+      "name": "mahjong-utils-app",
+      "fullName": "ssttkkl/mahjong-utils-app",
+      "owner": {
+        "login": "ssttkkl",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/17331698?v=4"
+      },
+      "description": "Riichi Mahjong Calculator App (for Android, iOS, Desktop, Web, based on Compose Multiplatform)",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ssttkkl/mahjong-utils-app",
+      "stargazersCount": 120,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "compose-multiplatform",
+        "desktop-app",
+        "ios-app",
+        "kotlin-multiplatform",
+        "mahjong-algorithm",
+        "riichi-mahjong",
+        "web-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ssttkkl/mahjong-utils-app/releases{/id}",
+      "updatedAt": "2026-12-16T21:31:31Z",
+      "createdAt": "2023-12-13T03:49:43Z",
+      "pushedAt": "2026-10-28T03:18:46Z",
+      "downloadCount": 6681,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.4",
+          "publishedAt": "2026-10-28T03:15:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.4",
+        "fileName": "composeApp-release.apk",
+        "apkUrl": "https://github.com/ssttkkl/mahjong-utils-app/releases/download/v1.1.4/composeApp-release.apk",
+        "size": 32073683,
+        "publishedAt": "2026-10-28T03:15:08Z"
+      },
+      "latestReleaseDate": "2026-10-28T03:15:08Z",
+      "releaseRecency": 50,
+      "releaseRecencyText": "Released 50 days ago",
+      "trendingScore": 42.18,
+      "iconUrl": "https://raw.githubusercontent.com/ssttkkl/mahjong-utils-app/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "trending"
+      ]
+    },
+    {
+      "id": 512217352,
+      "name": "calculator",
+      "fullName": "rajput-hemant/calculator",
+      "owner": {
+        "login": "rajput-hemant",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/68769346?v=4"
+      },
+      "description": "A simple but elegant Calculator app made with Flutter and its own Paper design system, with Currency (Exchange Rate) and Unit Converter.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/rajput-hemant/calculator",
+      "stargazersCount": 76,
+      "forksCount": 21,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "app-development",
+        "calculator",
+        "cross-platform",
+        "dart",
+        "exchange-rates",
+        "flutter",
+        "flutter-apps",
+        "ios",
+        "mobile-app",
+        "unit-converter"
+      ],
+      "releasesUrl": "https://api.github.com/repos/rajput-hemant/calculator/releases{/id}",
+      "updatedAt": "2026-12-10T08:52:05Z",
+      "createdAt": "2022-07-09T15:17:02Z",
+      "pushedAt": "2026-12-14T11:08:21Z",
+      "downloadCount": 4035,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.6",
+          "publishedAt": "2026-12-09T14:29:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.6",
+        "fileName": "Calculator-v0.3.6-universal-release.apk",
+        "apkUrl": "https://github.com/rajput-hemant/calculator/releases/download/v0.3.6/Calculator-v0.3.6-universal-release.apk",
+        "size": 25650680,
+        "publishedAt": "2026-12-09T14:29:30Z"
+      },
+      "latestReleaseDate": "2026-12-09T14:29:30Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 40.94,
+      "iconUrl": "https://raw.githubusercontent.com/rajput-hemant/calculator/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "money",
+        "system",
+        "unit-converter",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 825123377,
+      "name": "Neumorphic-Calculator",
+      "fullName": "mllrr96/Neumorphic-Calculator",
+      "owner": {
+        "login": "mllrr96",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/28247455?v=4"
+      },
+      "description": "A beautifully designed, customizable calculator app with a soft, modern neumorphic style. Built in Flutter for Android and iOS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mllrr96/Neumorphic-Calculator",
+      "stargazersCount": 60,
+      "forksCount": 12,
       "language": "Dart",
       "topics": [
         "android",
         "calculator",
-        "crawler",
-        "cybersecurity",
-        "dart",
-        "decoder",
-        "docker",
-        "encoder",
-        "extractor",
+        "calculator-app",
+        "calculator-application",
         "flutter",
-        "github-action",
-        "ios",
-        "mac",
-        "retriever",
-        "scanner",
-        "tracer",
-        "translator",
-        "web",
-        "windows"
+        "flutter-app",
+        "flutter-apps",
+        "flutter-calculator",
+        "flutter-calculator-app",
+        "flutter-calculator-mathematics-opensource",
+        "ios"
       ],
-      "releasesUrl": "https://api.github.com/repos/bitscoper/bitscoper_cyberkit/releases{/id}",
-      "updatedAt": "2026-12-15T06:23:32Z",
-      "createdAt": "2024-03-21T04:41:32Z",
-      "pushedAt": "2026-12-03T11:43:28Z",
-      "downloadCount": 319,
+      "releasesUrl": "https://api.github.com/repos/mllrr96/Neumorphic-Calculator/releases{/id}",
+      "updatedAt": "2026-11-20T06:43:18Z",
+      "createdAt": "2024-07-06T21:05:39Z",
+      "pushedAt": "2025-08-18T19:57:30Z",
+      "downloadCount": 556,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2026.12.2+20261202",
-          "publishedAt": "2026-12-03T11:43:28Z"
+          "tag": "v1.0.3",
+          "publishedAt": "2025-06-30T15:54:37Z"
         }
       },
       "androidApk": {
-        "tag": "v2026.12.2+20261202",
-        "fileName": "Bitscoper_CyberKit-ARM64_V8A-Signed.apk",
-        "apkUrl": "https://github.com/bitscoper/bitscoper_cyberkit/releases/download/v2026.12.2%2B20261202/Bitscoper_CyberKit-ARM64_V8A-Signed.apk",
-        "size": 27391673,
-        "publishedAt": "2026-12-03T11:43:28Z"
+        "tag": "v1.0.3",
+        "fileName": "Neumorphic-Calculator-v1.0.3-universal.apk",
+        "apkUrl": "https://github.com/mllrr96/Neumorphic-Calculator/releases/download/v1.0.3/Neumorphic-Calculator-v1.0.3-universal.apk",
+        "size": 28176902,
+        "publishedAt": "2025-06-30T15:54:37Z"
       },
-      "latestReleaseDate": "2026-12-03T11:43:28Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago",
-      "trendingScore": 26.94,
-      "iconUrl": "https://raw.githubusercontent.com/bitscoper/bitscoper_cyberkit/main/fastlane/metadata/android/en-US/images/icon.png",
+      "latestReleaseDate": "2025-06-30T15:54:37Z",
+      "releaseRecency": 535,
+      "releaseRecencyText": "Released 535 days ago",
+      "trendingScore": 31.01,
+      "iconUrl": null,
       "categories": [
         "calculator",
-        "connectivity",
-        "dns-hosts",
-        "internet",
+        "trending"
+      ]
+    },
+    {
+      "id": 622162412,
+      "name": "calculator-Compose-MultiPlatform",
+      "fullName": "equationl/calculator-Compose-MultiPlatform",
+      "owner": {
+        "login": "equationl",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6501123?v=4"
+      },
+      "description": "使用 Compose Muiltplatfo 实现的计算器，支持移动端（Android、iOS）端和桌面端（Windows、macOS、Linux），迁移自：https://github.com/equationl/calculatorCompose",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/equationl/calculator-Compose-MultiPlatform",
+      "stargazersCount": 58,
+      "forksCount": 9,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/equationl/calculator-Compose-MultiPlatform/releases{/id}",
+      "updatedAt": "2026-12-04T04:36:27Z",
+      "createdAt": "2023-04-01T10:01:03Z",
+      "pushedAt": "2025-06-25T07:04:48Z",
+      "downloadCount": 822,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.2.4",
+          "publishedAt": "2024-05-13T06:25:31Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.2.4",
+        "fileName": "calculator_compose_1.2.4_android.apk",
+        "apkUrl": "https://github.com/equationl/calculator-Compose-MultiPlatform/releases/download/1.2.4/calculator_compose_1.2.4_android.apk",
+        "size": 1762629,
+        "publishedAt": "2024-05-13T06:25:31Z"
+      },
+      "latestReleaseDate": "2024-05-13T06:25:31Z",
+      "releaseRecency": 948,
+      "releaseRecencyText": "Released 948 days ago",
+      "trendingScore": 25.64,
+      "iconUrl": null,
+      "categories": [
+        "calculator",
+        "trending"
+      ]
+    },
+    {
+      "id": 1184767035,
+      "name": "CalculatorM3",
+      "fullName": "gergelyvagujhelyi/CalculatorM3",
+      "owner": {
+        "login": "gergelyvagujhelyi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/13369913?v=4"
+      },
+      "description": "A clean, private calculator with an optional on-device AI math solver: photograph, handwrite or type a problem and get step-by-step answers. No tracking, no ads, nothing leaves your phone.",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/gergelyvagujhelyi/CalculatorM3",
+      "stargazersCount": 55,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "ai",
+        "android",
+        "android-app",
+        "calculator",
+        "f-droid",
+        "gemma",
+        "handwriting-recognition",
+        "jetpack-compose",
+        "kotlin",
+        "litert",
+        "llm",
+        "material-design",
+        "material3",
+        "math-solver",
+        "mathematics",
+        "offline-first",
+        "on-device-ai",
+        "open-source",
+        "privacy",
+        "scientific-calculator"
+      ],
+      "releasesUrl": "https://api.github.com/repos/gergelyvagujhelyi/CalculatorM3/releases{/id}",
+      "updatedAt": "2026-12-16T09:41:06Z",
+      "createdAt": "2026-03-17T23:08:33Z",
+      "pushedAt": "2026-12-16T21:32:22Z",
+      "downloadCount": 1948,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.8.2",
+          "publishedAt": "2026-11-14T23:31:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.8.2",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/gergelyvagujhelyi/CalculatorM3/releases/download/v1.8.2/app-release.apk",
+        "size": 14779894,
+        "publishedAt": "2026-11-14T23:31:09Z"
+      },
+      "latestReleaseDate": "2026-11-14T23:31:09Z",
+      "releaseRecency": 32,
+      "releaseRecencyText": "Released 32 days ago",
+      "trendingScore": 65.01,
+      "iconUrl": "https://raw.githubusercontent.com/gergelyvagujhelyi/CalculatorM3/develop/metadata/en-US/images/icon.png",
+      "categories": [
+        "ai-chat",
+        "calculator",
+        "science-education",
+        "security",
+        "trending"
+      ]
+    },
+    {
+      "id": 1195127511,
+      "name": "Calc-OS",
+      "fullName": "hyboxteam/Calc-OS",
+      "owner": {
+        "login": "hyboxteam",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/269190284?v=4"
+      },
+      "description": "A feature-packed, Material Design 3 Calculator OS for Android. Includes Standard, Scientific, and Programmer calculators, 15+ unit/live currency converters, deep UI customization, and an intelligent AI Math Assistant with flawless KaTeX rendering.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/hyboxteam/Calc-OS",
+      "stargazersCount": 46,
+      "forksCount": 4,
+      "language": "HTML",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/hyboxteam/Calc-OS/releases{/id}",
+      "updatedAt": "2026-11-25T15:55:19Z",
+      "createdAt": "2026-03-29T09:01:43Z",
+      "pushedAt": "2026-08-15T06:54:26Z",
+      "downloadCount": 2227,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "Version-1",
+          "publishedAt": "2026-03-29T11:32:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "Version-1",
+        "fileName": "CalcOS.apk",
+        "apkUrl": "https://github.com/hyboxteam/Calc-OS/releases/download/Version-1/CalcOS.apk",
+        "size": 32967387,
+        "publishedAt": "2026-03-29T11:32:12Z"
+      },
+      "latestReleaseDate": "2026-03-29T11:32:12Z",
+      "releaseRecency": 263,
+      "releaseRecencyText": "Released 263 days ago",
+      "trendingScore": 7.62,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "calculator",
+        "money",
+        "science-education",
+        "trending"
+      ]
+    },
+    {
+      "id": 1152338721,
+      "name": "AttendMate-Bunk-Calculator-Attendance-Tracker",
+      "fullName": "YTFL/AttendMate-Bunk-Calculator-Attendance-Tracker",
+      "owner": {
+        "login": "YTFL",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/119737921?v=4"
+      },
+      "description": "Attendance tracking app for students - Track classes, calculate bunking capacity, and maintain target attendance percentage",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/YTFL/AttendMate-Bunk-Calculator-Attendance-Tracker",
+      "stargazersCount": 42,
+      "forksCount": 4,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "attendance",
+        "attendance-management",
+        "attendance-tracker",
+        "bunk-calculator",
+        "class-tracker",
+        "college",
+        "dart",
+        "education",
+        "flutter",
+        "material-design",
+        "notifications",
+        "offline-first",
+        "productivity",
+        "schedule-management",
+        "sqlite",
+        "student",
+        "student-tools",
+        "timetable",
+        "university"
+      ],
+      "releasesUrl": "https://api.github.com/repos/YTFL/AttendMate-Bunk-Calculator-Attendance-Tracker/releases{/id}",
+      "updatedAt": "2026-11-22T23:54:10Z",
+      "createdAt": "2026-02-07T18:18:01Z",
+      "pushedAt": "2026-11-21T08:22:03Z",
+      "downloadCount": 1926,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.3.0",
+          "publishedAt": "2026-10-25T17:39:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.3.0",
+        "fileName": "AttendMate-v2.3.0.apk",
+        "apkUrl": "https://github.com/YTFL/AttendMate-Bunk-Calculator-Attendance-Tracker/releases/download/v2.3.0/AttendMate-v2.3.0.apk",
+        "size": 26822216,
+        "publishedAt": "2026-10-25T17:39:44Z"
+      },
+      "latestReleaseDate": "2026-10-25T17:39:44Z",
+      "releaseRecency": 52,
+      "releaseRecencyText": "Released 52 days ago",
+      "trendingScore": 27.02,
+      "iconUrl": "https://raw.githubusercontent.com/YTFL/AttendMate-Bunk-Calculator-Attendance-Tracker/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "calculator",
+        "calendar-agenda",
+        "science-education",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 972328506,
+      "name": "calculator",
+      "fullName": "metzger100/calculator",
+      "owner": {
+        "login": "metzger100",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/62517154?v=4"
+      },
+      "description": "Android Calculator with built-in, extensible unit converter (length, volume, energy, data, and more) powered by Jetpack Compose.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/metzger100/calculator",
+      "stargazersCount": 41,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/metzger100/calculator/releases{/id}",
+      "updatedAt": "2026-12-13T09:38:35Z",
+      "createdAt": "2025-04-24T22:40:26Z",
+      "pushedAt": "2026-05-03T21:02:56Z",
+      "downloadCount": 4318,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.0.4",
+          "publishedAt": "2026-05-03T21:02:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.0.4",
+        "fileName": "Calculator-2.0.4.apk",
+        "apkUrl": "https://github.com/metzger100/calculator/releases/download/2.0.4/Calculator-2.0.4.apk",
+        "size": 15362308,
+        "publishedAt": "2026-05-03T21:02:57Z"
+      },
+      "latestReleaseDate": "2026-05-03T21:02:57Z",
+      "releaseRecency": 227,
+      "releaseRecencyText": "Released 227 days ago",
+      "trendingScore": 26.36,
+      "iconUrl": null,
+      "categories": [
+        "calculator",
+        "unit-converter",
+        "trending"
+      ]
+    },
+    {
+      "id": 93146907,
+      "name": "Calculator-Plus",
+      "fullName": "arch10/Calculator-Plus",
+      "owner": {
+        "login": "arch10",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/20144332?v=4"
+      },
+      "description": "A Simple Calculator with rich features for daily use.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/arch10/Calculator-Plus",
+      "stargazersCount": 39,
+      "forksCount": 12,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-application",
+        "android-architecture",
+        "calculator",
+        "firebase-analytics",
+        "firebase-crashlytics",
+        "hilt-android",
+        "hilt-dependency-injection",
+        "java",
+        "jetpack-android",
+        "jetpack-lifecycle-components",
+        "jetpack-navigation",
+        "kotlin",
+        "material-design",
+        "mvvm-android",
+        "room-database",
+        "room-persistence-library",
+        "scientific-calculator",
+        "smart-calculations",
+        "tool"
+      ],
+      "releasesUrl": "https://api.github.com/repos/arch10/Calculator-Plus/releases{/id}",
+      "updatedAt": "2026-09-11T19:23:13Z",
+      "createdAt": "2017-06-02T08:51:56Z",
+      "pushedAt": "2026-12-12T13:57:55Z",
+      "downloadCount": 1195,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.3.0",
+          "publishedAt": "2026-12-12T13:32:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.3.0",
+        "fileName": "app-debug.apk",
+        "apkUrl": "https://github.com/arch10/Calculator-Plus/releases/download/v3.3.0/app-debug.apk",
+        "size": 16797003,
+        "publishedAt": "2026-12-12T13:32:11Z"
+      },
+      "latestReleaseDate": "2026-12-12T13:32:11Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 46.11,
+      "iconUrl": "https://raw.githubusercontent.com/arch10/Calculator-Plus/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+      "categories": [
+        "calculator",
         "tools",
-        "translation-dictionary",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 989675382,
+      "name": "SimplyGraph",
+      "fullName": "nsh07/SimplyGraph",
+      "owner": {
+        "login": "nsh07",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/66912344?v=4"
+      },
+      "description": "A graphing calculator for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nsh07/SimplyGraph",
+      "stargazersCount": 35,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-ndk",
+        "exprtk",
+        "graphing-calculator",
+        "jetpack-compose",
+        "kotlin"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nsh07/SimplyGraph/releases{/id}",
+      "updatedAt": "2026-10-28T12:05:02Z",
+      "createdAt": "2025-05-24T15:38:31Z",
+      "pushedAt": "2026-11-28T00:33:53Z",
+      "downloadCount": 244,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0",
+          "publishedAt": "2025-05-30T12:54:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0",
+        "fileName": "simplygraph-v1.0-universal-release.apk",
+        "apkUrl": "https://github.com/nsh07/SimplyGraph/releases/download/v1.0/simplygraph-v1.0-universal-release.apk",
+        "size": 25607816,
+        "publishedAt": "2025-05-30T12:54:22Z"
+      },
+      "latestReleaseDate": "2025-05-30T12:54:22Z",
+      "releaseRecency": 566,
+      "releaseRecencyText": "Released 566 days ago",
+      "trendingScore": 66.73,
+      "iconUrl": "https://raw.githubusercontent.com/nsh07/SimplyGraph/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "calculator",
+        "trending"
+      ]
+    },
+    {
+      "id": 1376828231,
+      "name": "DayCalcy",
+      "fullName": "Veevek1/DayCalcy",
+      "owner": {
+        "login": "Veevek1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/103533042?v=4"
+      },
+      "description": "Simple date calculator with reminder and to-dos.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Veevek1/DayCalcy",
+      "stargazersCount": 29,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "date-calculator",
+        "date-reminder",
+        "reminder"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Veevek1/DayCalcy/releases{/id}",
+      "updatedAt": "2026-12-16T17:19:17Z",
+      "createdAt": "2026-09-19T06:44:09Z",
+      "pushedAt": "2026-12-13T18:04:26Z",
+      "downloadCount": 1272,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.44.5",
+          "publishedAt": "2026-12-13T18:04:27Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.44.5",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/Veevek1/DayCalcy/releases/download/v3.44.5/app-release.apk",
+        "size": 2025105,
+        "publishedAt": "2026-12-13T18:04:27Z"
+      },
+      "latestReleaseDate": "2026-12-13T18:04:27Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 41.52,
+      "iconUrl": "https://raw.githubusercontent.com/Veevek1/DayCalcy/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "task",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 23108624,
+      "name": "InflationCalculator",
+      "fullName": "corenting/InflationCalculator",
+      "owner": {
+        "login": "corenting",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/32464?v=4"
+      },
+      "description": "An inflation calculator application for various countries.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/corenting/InflationCalculator",
+      "stargazersCount": 28,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "france",
+        "inflation-calculator",
+        "kotlin",
+        "usa"
+      ],
+      "releasesUrl": "https://api.github.com/repos/corenting/InflationCalculator/releases{/id}",
+      "updatedAt": "2026-10-28T11:56:36Z",
+      "createdAt": "2014-08-19T12:08:08Z",
+      "pushedAt": "2026-11-23T22:03:20Z",
+      "downloadCount": 999,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.19",
+          "publishedAt": "2026-02-21T19:31:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.19",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/corenting/InflationCalculator/releases/download/v2.19/app-release.apk",
+        "size": 1629426,
+        "publishedAt": "2026-02-21T19:31:16Z"
+      },
+      "latestReleaseDate": "2026-02-21T19:31:16Z",
+      "releaseRecency": 298,
+      "releaseRecencyText": "Released 298 days ago",
+      "trendingScore": 43.07,
+      "iconUrl": "https://raw.githubusercontent.com/corenting/InflationCalculator/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "trending"
+      ]
+    },
+    {
+      "id": 1136532828,
+      "name": "soulcalc",
+      "fullName": "tigrino/soulcalc",
+      "owner": {
+        "login": "tigrino",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1905327?v=4"
+      },
+      "description": "SoulCalc is a notepad type calculator for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/tigrino/soulcalc",
+      "stargazersCount": 25,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-application",
+        "calculator",
+        "calculator-application",
+        "ios",
+        "ios-app",
+        "ios-swift"
+      ],
+      "releasesUrl": "https://api.github.com/repos/tigrino/soulcalc/releases{/id}",
+      "updatedAt": "2026-11-26T22:53:18Z",
+      "createdAt": "2026-01-17T21:27:43Z",
+      "pushedAt": "2026-07-28T07:34:13Z",
+      "downloadCount": 531,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.3",
+          "publishedAt": "2026-07-28T07:34:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.3",
+        "fileName": "SoulCalc-1.2.3-release.apk",
+        "apkUrl": "https://github.com/tigrino/soulcalc/releases/download/v1.2.3/SoulCalc-1.2.3-release.apk",
+        "size": 1463547,
+        "publishedAt": "2026-07-28T07:34:28Z"
+      },
+      "latestReleaseDate": "2026-07-28T07:34:28Z",
+      "releaseRecency": 142,
+      "releaseRecencyText": "Released 142 days ago",
+      "trendingScore": 41.13,
+      "iconUrl": "https://raw.githubusercontent.com/tigrino/soulcalc/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "categories": [
+        "calculator",
+        "text-editor",
+        "trending"
+      ]
+    },
+    {
+      "id": 1342454532,
+      "name": "Buge-Calculator",
+      "fullName": "BugeStudioTeam/Buge-Calculator",
+      "owner": {
+        "login": "BugeStudioTeam",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/183712959?v=4"
+      },
+      "description": "Buge Calculator is a powerful, privacy first Android scientific calculator with expression evaluation, interactive function graphing, 3D formula surfaces, safe local mathematical Python, and Material Design 3 Expressive",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/BugeStudioTeam/Buge-Calculator",
+      "stargazersCount": 23,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "buge",
+        "calculator",
+        "kotlin",
+        "kotlin-android",
+        "material-you",
+        "material3",
+        "maths",
+        "tools"
+      ],
+      "releasesUrl": "https://api.github.com/repos/BugeStudioTeam/Buge-Calculator/releases{/id}",
+      "updatedAt": "2026-12-15T12:00:54Z",
+      "createdAt": "2026-08-22T04:54:48Z",
+      "pushedAt": "2026-12-08T16:38:06Z",
+      "downloadCount": 272,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.3.12",
+          "publishedAt": "2026-10-01T06:58:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.3.12",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/BugeStudioTeam/Buge-Calculator/releases/download/1.3.12/app-release.apk",
+        "size": 47844855,
+        "publishedAt": "2026-10-01T06:58:56Z"
+      },
+      "latestReleaseDate": "2026-10-01T06:58:56Z",
+      "releaseRecency": 77,
+      "releaseRecencyText": "Released 77 days ago",
+      "trendingScore": 51.93,
+      "iconUrl": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Calculator/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+      "categories": [
+        "calculator",
+        "graphics",
+        "security",
+        "theming",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 689612225,
+      "name": "rucoy-calculator",
+      "fullName": "helloyanis/rucoy-calculator",
+      "owner": {
+        "login": "helloyanis",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/40769776?v=4"
+      },
+      "description": "A calculator for various things rucoy online related",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/helloyanis/rucoy-calculator",
+      "stargazersCount": 21,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-application",
+        "fdroid",
+        "rucoy-online"
+      ],
+      "releasesUrl": "https://api.github.com/repos/helloyanis/rucoy-calculator/releases{/id}",
+      "updatedAt": "2026-11-13T14:50:49Z",
+      "createdAt": "2023-09-10T11:25:15Z",
+      "pushedAt": "2025-07-17T08:48:11Z",
+      "downloadCount": 1700,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "9.1",
+          "publishedAt": "2025-05-09T10:02:33Z"
+        }
+      },
+      "androidApk": {
+        "tag": "9.1",
+        "fileName": "rucoy-calculator-v9.1.apk",
+        "apkUrl": "https://github.com/helloyanis/rucoy-calculator/releases/download/9.1/rucoy-calculator-v9.1.apk",
+        "size": 7928519,
+        "publishedAt": "2025-05-09T10:02:33Z"
+      },
+      "latestReleaseDate": "2025-05-09T10:02:33Z",
+      "releaseRecency": 587,
+      "releaseRecencyText": "Released 587 days ago",
+      "trendingScore": 35.21,
+      "iconUrl": null,
+      "categories": [
+        "calculator",
+        "trending"
+      ]
+    },
+    {
+      "id": 1382335878,
+      "name": "symvacas",
+      "fullName": "kirinonakar/symvacas",
+      "owner": {
+        "login": "kirinonakar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/198420124?v=4"
+      },
+      "description": "SymvaCAS - All-in-one scientific calculator with CAS, interactive 2D/3D graphing, advanced statistics, and Python. Powered by SymPy for Android, Windows and the web.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kirinonakar/symvacas",
+      "stargazersCount": 12,
+      "forksCount": 2,
+      "language": "Python",
+      "topics": [
+        "android",
+        "cas",
+        "graphing-calculator",
+        "mcp",
+        "probability",
+        "scientific-calculator",
+        "statistics",
+        "sympy",
+        "webassembly"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kirinonakar/symvacas/releases{/id}",
+      "updatedAt": "2026-12-17T14:13:14Z",
+      "createdAt": "2026-09-22T20:43:00Z",
+      "pushedAt": "2026-11-26T09:10:12Z",
+      "downloadCount": 390,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7.3",
+          "publishedAt": "2026-11-26T09:10:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7.3",
+        "fileName": "SymvaCAS-v1.7.3.apk",
+        "apkUrl": "https://github.com/kirinonakar/symvacas/releases/download/v1.7.3/SymvaCAS-v1.7.3.apk",
+        "size": 62325563,
+        "publishedAt": "2026-11-26T09:10:12Z"
+      },
+      "latestReleaseDate": "2026-11-26T09:10:12Z",
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 22.82,
+      "iconUrl": "https://raw.githubusercontent.com/kirinonakar/symvacas/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.webp",
+      "categories": [
+        "calculator",
+        "graphics",
+        "trending"
       ]
     }
   ]

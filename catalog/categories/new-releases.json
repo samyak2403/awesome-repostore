@@ -4,8 +4,8 @@
   "name": "New Releases",
   "stringKey": "cat_name_new_releases",
   "platform": "android",
-  "lastUpdated": "2026-12-17T17:29:54Z",
-  "totalCount": 469,
+  "lastUpdated": "2026-12-17T17:38:12Z",
+  "totalCount": 474,
   "repositories": [
     {
       "id": 1422945762,
@@ -16329,7 +16329,7 @@
       "latestReleaseDate": "2026-12-13T21:40:57Z",
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/VitalikPro13/HOLLOW/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "file-encryption",
         "messaging",
@@ -16817,6 +16817,58 @@
         "internet",
         "news",
         "podcast",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1376828231,
+      "name": "DayCalcy",
+      "fullName": "Veevek1/DayCalcy",
+      "owner": {
+        "login": "Veevek1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/103533042?v=4"
+      },
+      "description": "Simple date calculator with reminder and to-dos.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Veevek1/DayCalcy",
+      "stargazersCount": 29,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "date-calculator",
+        "date-reminder",
+        "reminder"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Veevek1/DayCalcy/releases{/id}",
+      "updatedAt": "2026-12-16T17:19:17Z",
+      "createdAt": "2026-09-19T06:44:09Z",
+      "pushedAt": "2026-12-13T18:04:26Z",
+      "downloadCount": 1272,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.44.5",
+          "publishedAt": "2026-12-13T18:04:27Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.44.5",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/Veevek1/DayCalcy/releases/download/v3.44.5/app-release.apk",
+        "size": 2025105,
+        "publishedAt": "2026-12-13T18:04:27Z"
+      },
+      "latestReleaseDate": "2026-12-13T18:04:27Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Veevek1/DayCalcy/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "task",
         "trending",
         "new-releases"
       ]
@@ -17674,6 +17726,72 @@
       "categories": [
         "app-manager",
         "tools",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 903001486,
+      "name": "Calculator-Hide-Files",
+      "fullName": "Binondi/Calculator-Hide-Files",
+      "owner": {
+        "login": "Binondi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/141143315?v=4"
+      },
+      "description": "Open-source Android vault app to hide photos, videos, audio, notes & documents securely with AES-256-GCM encryption",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Binondi/Calculator-Hide-Files",
+      "stargazersCount": 238,
+      "forksCount": 29,
+      "language": "Kotlin",
+      "topics": [
+        "aes-encryption",
+        "android",
+        "android-apps",
+        "encryption",
+        "file-vault",
+        "hide-files",
+        "hide-photos",
+        "kotlin",
+        "material-you",
+        "notes-app",
+        "open-source",
+        "privacy",
+        "secure-storage"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Binondi/Calculator-Hide-Files/releases{/id}",
+      "updatedAt": "2026-12-17T01:00:01Z",
+      "createdAt": "2024-12-13T18:03:32Z",
+      "pushedAt": "2026-12-17T16:22:19Z",
+      "downloadCount": 13084,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.9",
+          "publishedAt": "2026-12-13T12:51:10Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.9",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/Binondi/Calculator-Hide-Files/releases/download/v2.1.9/app-release.apk",
+        "size": 5662560,
+        "publishedAt": "2026-12-13T12:51:10Z"
+      },
+      "latestReleaseDate": "2026-12-13T12:51:10Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Binondi/Calculator-Hide-Files/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "file-encryption",
+        "gallery",
+        "music-audio",
+        "note",
+        "security",
+        "theming",
+        "productivity",
         "trending",
         "new-releases"
       ]
@@ -18945,6 +19063,74 @@
         "dns-hosts",
         "security",
         "system",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 93146907,
+      "name": "Calculator-Plus",
+      "fullName": "arch10/Calculator-Plus",
+      "owner": {
+        "login": "arch10",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/20144332?v=4"
+      },
+      "description": "A Simple Calculator with rich features for daily use.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/arch10/Calculator-Plus",
+      "stargazersCount": 39,
+      "forksCount": 12,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-application",
+        "android-architecture",
+        "calculator",
+        "firebase-analytics",
+        "firebase-crashlytics",
+        "hilt-android",
+        "hilt-dependency-injection",
+        "java",
+        "jetpack-android",
+        "jetpack-lifecycle-components",
+        "jetpack-navigation",
+        "kotlin",
+        "material-design",
+        "mvvm-android",
+        "room-database",
+        "room-persistence-library",
+        "scientific-calculator",
+        "smart-calculations",
+        "tool"
+      ],
+      "releasesUrl": "https://api.github.com/repos/arch10/Calculator-Plus/releases{/id}",
+      "updatedAt": "2026-09-11T19:23:13Z",
+      "createdAt": "2017-06-02T08:51:56Z",
+      "pushedAt": "2026-12-12T13:57:55Z",
+      "downloadCount": 1195,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.3.0",
+          "publishedAt": "2026-12-12T13:32:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.3.0",
+        "fileName": "app-debug.apk",
+        "apkUrl": "https://github.com/arch10/Calculator-Plus/releases/download/v3.3.0/app-debug.apk",
+        "size": 16797003,
+        "publishedAt": "2026-12-12T13:32:11Z"
+      },
+      "latestReleaseDate": "2026-12-12T13:32:11Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/arch10/Calculator-Plus/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+      "categories": [
+        "calculator",
+        "tools",
+        "trending",
         "new-releases"
       ]
     },
@@ -20860,7 +21046,7 @@
       "latestReleaseDate": "2026-12-11T00:11:22Z",
       "releaseRecency": 6,
       "releaseRecencyText": "Released 6 days ago",
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/xP3ta/hermes-console/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "ai-chat",
         "development",
@@ -22136,6 +22322,67 @@
         "ai-chat",
         "development",
         "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 512217352,
+      "name": "calculator",
+      "fullName": "rajput-hemant/calculator",
+      "owner": {
+        "login": "rajput-hemant",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/68769346?v=4"
+      },
+      "description": "A simple but elegant Calculator app made with Flutter and its own Paper design system, with Currency (Exchange Rate) and Unit Converter.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/rajput-hemant/calculator",
+      "stargazersCount": 76,
+      "forksCount": 21,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "app-development",
+        "calculator",
+        "cross-platform",
+        "dart",
+        "exchange-rates",
+        "flutter",
+        "flutter-apps",
+        "ios",
+        "mobile-app",
+        "unit-converter"
+      ],
+      "releasesUrl": "https://api.github.com/repos/rajput-hemant/calculator/releases{/id}",
+      "updatedAt": "2026-12-10T08:52:05Z",
+      "createdAt": "2022-07-09T15:17:02Z",
+      "pushedAt": "2026-12-14T11:08:21Z",
+      "downloadCount": 4035,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.6",
+          "publishedAt": "2026-12-09T14:29:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.6",
+        "fileName": "Calculator-v0.3.6-universal-release.apk",
+        "apkUrl": "https://github.com/rajput-hemant/calculator/releases/download/v0.3.6/Calculator-v0.3.6-universal-release.apk",
+        "size": 25650680,
+        "publishedAt": "2026-12-09T14:29:30Z"
+      },
+      "latestReleaseDate": "2026-12-09T14:29:30Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/rajput-hemant/calculator/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "money",
+        "system",
+        "unit-converter",
+        "trending",
         "new-releases"
       ]
     },
@@ -24074,6 +24321,57 @@
       ]
     },
     {
+      "id": 735929292,
+      "name": "Vanilla",
+      "fullName": "sosauce/Vanilla",
+      "owner": {
+        "login": "sosauce",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/98750531?v=4"
+      },
+      "description": "🍨 Vanilla is a cute and elegant calculator app for Android!",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sosauce/Vanilla",
+      "stargazersCount": 324,
+      "forksCount": 27,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "calculator",
+        "jetpack-compose",
+        "kotlin"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sosauce/Vanilla/releases{/id}",
+      "updatedAt": "2026-12-14T16:52:10Z",
+      "createdAt": "2023-12-26T13:41:19Z",
+      "pushedAt": "2026-12-06T11:45:46Z",
+      "downloadCount": 14767,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.2.4",
+          "publishedAt": "2026-12-06T11:45:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.2.4",
+        "fileName": "Vanilla_4.2.4.apk",
+        "apkUrl": "https://github.com/sosauce/Vanilla/releases/download/v4.2.4/Vanilla_4.2.4.apk",
+        "size": 2676919,
+        "publishedAt": "2026-12-06T11:45:53Z"
+      },
+      "latestReleaseDate": "2026-12-06T11:45:53Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/sosauce/Vanilla/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 977593093,
       "name": "local-llms-on-android",
       "fullName": "dineshsoudagar/local-llms-on-android",
@@ -25891,7 +26189,6 @@
       "releaseRecencyText": "Released 14 days ago",
       "iconUrl": "https://raw.githubusercontent.com/bitscoper/bitscoper_cyberkit/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
-        "calculator",
         "connectivity",
         "dns-hosts",
         "internet",

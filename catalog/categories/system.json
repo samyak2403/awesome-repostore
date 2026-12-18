@@ -4,8 +4,8 @@
   "name": "System",
   "stringKey": "cat_name_system",
   "platform": "android",
-  "lastUpdated": "2026-12-17T17:29:54Z",
-  "totalCount": 73,
+  "lastUpdated": "2026-12-17T17:38:12Z",
+  "totalCount": 74,
   "repositories": [
     {
       "id": 67702184,
@@ -3134,6 +3134,68 @@
         "connectivity",
         "messaging",
         "system",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 512217352,
+      "name": "calculator",
+      "fullName": "rajput-hemant/calculator",
+      "owner": {
+        "login": "rajput-hemant",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/68769346?v=4"
+      },
+      "description": "A simple but elegant Calculator app made with Flutter and its own Paper design system, with Currency (Exchange Rate) and Unit Converter.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/rajput-hemant/calculator",
+      "stargazersCount": 76,
+      "forksCount": 21,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "app-development",
+        "calculator",
+        "cross-platform",
+        "dart",
+        "exchange-rates",
+        "flutter",
+        "flutter-apps",
+        "ios",
+        "mobile-app",
+        "unit-converter"
+      ],
+      "releasesUrl": "https://api.github.com/repos/rajput-hemant/calculator/releases{/id}",
+      "updatedAt": "2026-12-10T08:52:05Z",
+      "createdAt": "2022-07-09T15:17:02Z",
+      "pushedAt": "2026-12-14T11:08:21Z",
+      "downloadCount": 4035,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.6",
+          "publishedAt": "2026-12-09T14:29:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.6",
+        "fileName": "Calculator-v0.3.6-universal-release.apk",
+        "apkUrl": "https://github.com/rajput-hemant/calculator/releases/download/v0.3.6/Calculator-v0.3.6-universal-release.apk",
+        "size": 25650680,
+        "publishedAt": "2026-12-09T14:29:30Z"
+      },
+      "latestReleaseDate": "2026-12-09T14:29:30Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 40.94,
+      "iconUrl": "https://raw.githubusercontent.com/rajput-hemant/calculator/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "calculator",
+        "money",
+        "system",
+        "unit-converter",
         "trending",
         "new-releases"
       ]

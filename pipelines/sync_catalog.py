@@ -719,6 +719,9 @@ async def fetch_trending(client: GitHubClient, budget: Optional[int] = None) -> 
         ("video call android", 20, 1),
         ("sip voip android", 20, 1),
         ("jitsi mumble android", 10, 1),
+        ("calculator android", 20, 1),
+        ("scientific calculator android", 10, 1),
+        ("graphing calculator android", 10, 1),
     ):
         specs.append({"query": f"{kw_query} stars:>{min_stars} archived:false pushed:>={past}", "sort": "stars", "pages": pages, "weight": 1.0})
 

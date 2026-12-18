@@ -4,8 +4,8 @@
   "name": "Note",
   "stringKey": "cat_name_note",
   "platform": "android",
-  "lastUpdated": "2026-12-17T17:29:54Z",
-  "totalCount": 25,
+  "lastUpdated": "2026-12-17T17:38:12Z",
+  "totalCount": 26,
   "repositories": [
     {
       "id": 377496562,
@@ -1211,6 +1211,73 @@
         "streaming-app",
         "tools",
         "translation-dictionary",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 903001486,
+      "name": "Calculator-Hide-Files",
+      "fullName": "Binondi/Calculator-Hide-Files",
+      "owner": {
+        "login": "Binondi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/141143315?v=4"
+      },
+      "description": "Open-source Android vault app to hide photos, videos, audio, notes & documents securely with AES-256-GCM encryption",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Binondi/Calculator-Hide-Files",
+      "stargazersCount": 238,
+      "forksCount": 29,
+      "language": "Kotlin",
+      "topics": [
+        "aes-encryption",
+        "android",
+        "android-apps",
+        "encryption",
+        "file-vault",
+        "hide-files",
+        "hide-photos",
+        "kotlin",
+        "material-you",
+        "notes-app",
+        "open-source",
+        "privacy",
+        "secure-storage"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Binondi/Calculator-Hide-Files/releases{/id}",
+      "updatedAt": "2026-12-17T01:00:01Z",
+      "createdAt": "2024-12-13T18:03:32Z",
+      "pushedAt": "2026-12-17T16:22:19Z",
+      "downloadCount": 13084,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.9",
+          "publishedAt": "2026-12-13T12:51:10Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.9",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/Binondi/Calculator-Hide-Files/releases/download/v2.1.9/app-release.apk",
+        "size": 5662560,
+        "publishedAt": "2026-12-13T12:51:10Z"
+      },
+      "latestReleaseDate": "2026-12-13T12:51:10Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 54.49,
+      "iconUrl": "https://raw.githubusercontent.com/Binondi/Calculator-Hide-Files/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "file-encryption",
+        "gallery",
+        "music-audio",
+        "note",
+        "security",
+        "theming",
+        "productivity",
         "trending",
         "new-releases"
       ]

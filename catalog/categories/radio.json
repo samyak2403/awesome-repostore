@@ -4,9 +4,58 @@
   "name": "Radio",
   "stringKey": "cat_name_radio",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 11,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 13,
   "repositories": [
+    {
+      "id": 271154586,
+      "name": "SDRPlusPlus",
+      "fullName": "AlexandreRouma/SDRPlusPlus",
+      "owner": {
+        "login": "AlexandreRouma",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/17126412?v=4"
+      },
+      "description": "Cross-Platform SDR Software",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/AlexandreRouma/SDRPlusPlus",
+      "stargazersCount": 6739,
+      "forksCount": 964,
+      "language": "C++",
+      "topics": [
+        "cross-platform",
+        "sdr"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AlexandreRouma/SDRPlusPlus/releases{/id}",
+      "updatedAt": "2026-12-19T07:14:05Z",
+      "createdAt": "2020-06-10T02:12:59Z",
+      "pushedAt": "2026-12-15T08:09:38Z",
+      "downloadCount": 294364,
+      "openIssuesCount": 122,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "nightly",
+          "publishedAt": "2022-11-22T07:27:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "nightly",
+        "fileName": "sdrpp.apk",
+        "apkUrl": "https://github.com/AlexandreRouma/SDRPlusPlus/releases/download/nightly/sdrpp.apk",
+        "size": 63768268,
+        "publishedAt": "2022-11-22T07:27:11Z"
+      },
+      "latestReleaseDate": "2022-11-22T07:27:11Z",
+      "releaseRecency": 1488,
+      "releaseRecencyText": "Released 1488 days ago",
+      "trendingScore": 73.56,
+      "iconUrl": null,
+      "categories": [
+        "radio",
+        "trending"
+      ]
+    },
     {
       "id": 1283291297,
       "name": "Levyra-deepsound",
@@ -18,7 +67,7 @@
       "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LUC4N3X/Levyra-deepsound",
-      "stargazersCount": 4137,
+      "stargazersCount": 4150,
       "forksCount": 162,
       "language": "Kotlin",
       "topics": [
@@ -44,11 +93,11 @@
         "youtube-music"
       ],
       "releasesUrl": "https://api.github.com/repos/LUC4N3X/Levyra-deepsound/releases{/id}",
-      "updatedAt": "2026-12-17T12:34:37Z",
+      "updatedAt": "2026-12-19T06:18:55Z",
       "createdAt": "2026-06-28T19:00:45Z",
-      "pushedAt": "2026-12-17T12:35:07Z",
-      "downloadCount": 68182,
-      "openIssuesCount": 6,
+      "pushedAt": "2026-12-19T06:32:41Z",
+      "downloadCount": 69784,
+      "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -65,8 +114,9 @@
         "publishedAt": "2026-12-13T19:36:04Z"
       },
       "latestReleaseDate": "2026-12-13T19:36:04Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 578.77,
       "iconUrl": "https://raw.githubusercontent.com/LUC4N3X/Levyra-deepsound/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -89,8 +139,8 @@
       "description": "Android application for Meshtastic",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/meshtastic/Meshtastic-Android",
-      "stargazersCount": 1984,
-      "forksCount": 562,
+      "stargazersCount": 1993,
+      "forksCount": 563,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -111,11 +161,11 @@
         "radio"
       ],
       "releasesUrl": "https://api.github.com/repos/meshtastic/Meshtastic-Android/releases{/id}",
-      "updatedAt": "2026-12-16T16:45:22Z",
+      "updatedAt": "2026-12-18T23:44:34Z",
       "createdAt": "2020-01-20T23:55:32Z",
-      "pushedAt": "2026-12-17T12:29:26Z",
-      "downloadCount": 469058,
-      "openIssuesCount": 32,
+      "pushedAt": "2026-12-19T06:56:00Z",
+      "downloadCount": 474286,
+      "openIssuesCount": 44,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -132,9 +182,9 @@
         "publishedAt": "2026-11-27T16:20:53Z"
       },
       "latestReleaseDate": "2026-11-27T16:20:53Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago",
-      "trendingScore": 67.73,
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 67.79,
       "iconUrl": "https://raw.githubusercontent.com/meshtastic/Meshtastic-Android/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "connectivity",
@@ -280,6 +330,65 @@
       ]
     },
     {
+      "id": 496338833,
+      "name": "AIS-catcher-for-Android",
+      "fullName": "jvde-github/AIS-catcher-for-Android",
+      "owner": {
+        "login": "jvde-github",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/52420030?v=4"
+      },
+      "description": "Android AIS receiver for RTL SDR dongles, Airspy R2, Airspy Mini, Airspy HF+ and TCP (RTL-TCP and SpyServer). Output is send via UDP and visualized on the built-in map",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/jvde-github/AIS-catcher-for-Android",
+      "stargazersCount": 161,
+      "forksCount": 15,
+      "language": "Java",
+      "topics": [
+        "airspy",
+        "airspyhf",
+        "ais",
+        "ais-receiver",
+        "android",
+        "android-app",
+        "automatic-identification-system",
+        "marine",
+        "maritime",
+        "odroid",
+        "rtl-sdr",
+        "spyserver"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jvde-github/AIS-catcher-for-Android/releases{/id}",
+      "updatedAt": "2026-12-08T13:54:30Z",
+      "createdAt": "2022-05-25T18:01:51Z",
+      "pushedAt": "2026-12-06T20:21:49Z",
+      "downloadCount": 3421,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2026.12.06-70bbe78",
+          "publishedAt": "2026-12-06T20:21:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2026.12.06-70bbe78",
+        "fileName": "app-release-signed.apk",
+        "apkUrl": "https://github.com/jvde-github/AIS-catcher-for-Android/releases/download/v2026.12.06-70bbe78/app-release-signed.apk",
+        "size": 16943745,
+        "publishedAt": "2026-12-06T20:21:47Z"
+      },
+      "latestReleaseDate": "2026-12-06T20:21:47Z",
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "trendingScore": 61.45,
+      "iconUrl": "https://raw.githubusercontent.com/jvde-github/AIS-catcher-for-Android/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "radio",
+        "trending"
+      ]
+    },
+    {
       "id": 1035033739,
       "name": "sound_center",
       "fullName": "Azare77/sound_center",
@@ -307,7 +416,7 @@
       "updatedAt": "2026-12-13T23:55:56Z",
       "createdAt": "2025-08-09T14:12:46Z",
       "pushedAt": "2026-11-18T08:41:38Z",
-      "downloadCount": 1615,
+      "downloadCount": 1654,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -325,9 +434,9 @@
         "publishedAt": "2026-11-18T08:51:41Z"
       },
       "latestReleaseDate": "2026-11-18T08:51:41Z",
-      "releaseRecency": 29,
-      "releaseRecencyText": "Released 29 days ago",
-      "trendingScore": 32.71,
+      "releaseRecency": 30,
+      "releaseRecencyText": "Released 30 days ago",
+      "trendingScore": 32.7,
       "iconUrl": "https://raw.githubusercontent.com/Azare77/sound_center/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -371,9 +480,9 @@
       "releasesUrl": "https://api.github.com/repos/MikrotikExe/headentclient/releases{/id}",
       "updatedAt": "2026-12-17T08:48:20Z",
       "createdAt": "2026-06-14T11:09:42Z",
-      "pushedAt": "2026-12-17T12:07:58Z",
-      "downloadCount": 1029,
-      "openIssuesCount": 9,
+      "pushedAt": "2026-12-19T01:49:44Z",
+      "downloadCount": 1038,
+      "openIssuesCount": 10,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -390,9 +499,9 @@
         "publishedAt": "2026-12-11T07:18:13Z"
       },
       "latestReleaseDate": "2026-12-11T07:18:13Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
-      "trendingScore": 73.3,
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 73.28,
       "iconUrl": "https://raw.githubusercontent.com/MikrotikExe/headentclient/main/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "video-players",
@@ -441,7 +550,7 @@
       "updatedAt": "2026-12-13T22:44:04Z",
       "createdAt": "2026-05-10T19:27:33Z",
       "pushedAt": "2026-11-22T18:31:32Z",
-      "downloadCount": 1049,
+      "downloadCount": 1060,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -459,9 +568,9 @@
         "publishedAt": "2026-11-22T18:31:32Z"
       },
       "latestReleaseDate": "2026-11-22T18:31:32Z",
-      "releaseRecency": 24,
-      "releaseRecencyText": "Released 24 days ago",
-      "trendingScore": 50.18,
+      "releaseRecency": 26,
+      "releaseRecencyText": "Released 26 days ago",
+      "trendingScore": 50.16,
       "iconUrl": "https://raw.githubusercontent.com/Vikindor/omnibeat/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "internet",
@@ -497,7 +606,7 @@
       "updatedAt": "2026-11-10T13:23:16Z",
       "createdAt": "2025-12-30T23:41:24Z",
       "pushedAt": "2026-12-16T22:12:07Z",
-      "downloadCount": 1304,
+      "downloadCount": 1305,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -515,8 +624,8 @@
         "publishedAt": "2026-11-15T22:35:51Z"
       },
       "latestReleaseDate": "2026-11-15T22:35:51Z",
-      "releaseRecency": 31,
-      "releaseRecencyText": "Released 31 days ago",
+      "releaseRecency": 33,
+      "releaseRecencyText": "Released 33 days ago",
       "trendingScore": 25.82,
       "iconUrl": null,
       "categories": [
@@ -558,28 +667,28 @@
       "releasesUrl": "https://api.github.com/repos/z0rats/freqcast/releases{/id}",
       "updatedAt": "2026-12-15T13:44:19Z",
       "createdAt": "2026-01-18T20:42:03Z",
-      "pushedAt": "2026-12-11T18:42:03Z",
-      "downloadCount": 1048,
+      "pushedAt": "2026-12-17T17:22:01Z",
+      "downloadCount": 1119,
       "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v3.21.0",
-          "publishedAt": "2026-12-11T18:46:21Z"
+          "tag": "v3.22.0",
+          "publishedAt": "2026-12-17T17:26:34Z"
         }
       },
       "androidApk": {
-        "tag": "v3.21.0",
-        "fileName": "freqcast-3.21.0.apk",
-        "apkUrl": "https://github.com/z0rats/freqcast/releases/download/v3.21.0/freqcast-3.21.0.apk",
-        "size": 7969907,
-        "publishedAt": "2026-12-11T18:46:21Z"
+        "tag": "v3.22.0",
+        "fileName": "freqcast-3.22.0.apk",
+        "apkUrl": "https://github.com/z0rats/freqcast/releases/download/v3.22.0/freqcast-3.22.0.apk",
+        "size": 7974643,
+        "publishedAt": "2026-12-17T17:26:34Z"
       },
-      "latestReleaseDate": "2026-12-11T18:46:21Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 49.33,
+      "latestReleaseDate": "2026-12-17T17:26:34Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 49.32,
       "iconUrl": "https://raw.githubusercontent.com/z0rats/freqcast/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "internet",
@@ -641,14 +750,12 @@
       "latestReleaseDate": "2026-12-15T22:02:34Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "trendingScore": 11.55,
       "iconUrl": "https://raw.githubusercontent.com/dor2500/israel-tv-plus/master/icon.png",
       "categories": [
         "video-players",
         "online-media-player",
         "radio",
         "streaming-app",
-        "trending",
         "new-releases"
       ]
     },
@@ -663,7 +770,7 @@
       "description": "Ücretsiz ve açık kaynaklı IPTV oynatıcı · tüm özelliklerin ücretsiz olduğu bir TiviMate alternatifi. A fast, modern live-TV player for Android TV, Fire TV, phones and tablets — for your own IPTV subscription.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ozdek/dayi-player",
-      "stargazersCount": 13,
+      "stargazersCount": 14,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -687,30 +794,30 @@
         "xtreamcode"
       ],
       "releasesUrl": "https://api.github.com/repos/ozdek/dayi-player/releases{/id}",
-      "updatedAt": "2026-12-16T05:28:44Z",
+      "updatedAt": "2026-12-17T18:47:27Z",
       "createdAt": "2026-12-11T08:43:15Z",
-      "pushedAt": "2026-12-17T01:42:33Z",
-      "downloadCount": 760,
+      "pushedAt": "2026-12-18T08:40:34Z",
+      "downloadCount": 883,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.9.41",
-          "publishedAt": "2026-12-16T22:20:24Z"
+          "tag": "v0.9.49",
+          "publishedAt": "2026-12-18T08:56:17Z"
         }
       },
       "androidApk": {
-        "tag": "v0.9.41",
-        "fileName": "Dayi-Player-0.9.41-fdroid.apk",
-        "apkUrl": "https://github.com/ozdek/dayi-player/releases/download/v0.9.41/Dayi-Player-0.9.41-fdroid.apk",
-        "size": 119803173,
-        "publishedAt": "2026-12-16T22:20:24Z"
+        "tag": "v0.9.49",
+        "fileName": "Dayi-Player-0.9.49-fdroid.apk",
+        "apkUrl": "https://github.com/ozdek/dayi-player/releases/download/v0.9.49/Dayi-Player-0.9.49-fdroid.apk",
+        "size": 119822737,
+        "publishedAt": "2026-12-18T08:56:17Z"
       },
-      "latestReleaseDate": "2026-12-16T22:20:24Z",
+      "latestReleaseDate": "2026-12-18T08:56:17Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 83.33,
+      "trendingScore": 80.0,
       "iconUrl": "https://raw.githubusercontent.com/ozdek/dayi-player/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "video-players",

@@ -4,8 +4,8 @@
   "name": "Multimedia",
   "stringKey": "cat_name_multimedia",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 59,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 104,
   "repositories": [
     {
       "id": 283211901,
@@ -18,8 +18,8 @@
       "description": "Browse media content with your own rules on Android TV",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/yuliskov/SmartTube",
-      "stargazersCount": 37292,
-      "forksCount": 2424,
+      "stargazersCount": 37335,
+      "forksCount": 2427,
       "language": "Java",
       "topics": [
         "android",
@@ -31,30 +31,30 @@
         "rxjava-android"
       ],
       "releasesUrl": "https://api.github.com/repos/yuliskov/SmartTube/releases{/id}",
-      "updatedAt": "2026-12-17T12:23:47Z",
+      "updatedAt": "2026-12-19T07:49:12Z",
       "createdAt": "2020-07-28T12:53:52Z",
-      "pushedAt": "2026-12-16T12:52:49Z",
-      "downloadCount": 4171562,
-      "openIssuesCount": 891,
+      "pushedAt": "2026-12-18T17:41:48Z",
+      "downloadCount": 4198843,
+      "openIssuesCount": 899,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "32.97s",
-          "publishedAt": "2026-12-14T14:47:08Z"
+          "tag": "32.99s",
+          "publishedAt": "2026-12-18T10:20:27Z"
         }
       },
       "androidApk": {
-        "tag": "32.97s",
-        "fileName": "SmartTube_stable_32.97_universal.apk",
-        "apkUrl": "https://github.com/yuliskov/SmartTube/releases/download/32.97s/SmartTube_stable_32.97_universal.apk",
-        "size": 35556465,
-        "publishedAt": "2026-12-14T14:47:08Z"
+        "tag": "32.99s",
+        "fileName": "SmartTube_stable_32.99_universal.apk",
+        "apkUrl": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_universal.apk",
+        "size": 35557414,
+        "publishedAt": "2026-12-18T10:20:27Z"
       },
-      "latestReleaseDate": "2026-12-14T14:47:08Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 359.83,
+      "latestReleaseDate": "2026-12-18T10:20:27Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "popularityScore": 42189,
       "iconUrl": "https://raw.githubusercontent.com/yuliskov/SmartTube/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "multimedia",
@@ -72,7 +72,7 @@
       "description": "Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, and GIF screenshots, pre-roll and mid-roll ads, multiple simultaneous playback, basic seeking/dragging, volume and brightness adjustment, play-while-cache support",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/CarGuo/GSYVideoPlayer",
-      "stargazersCount": 21531,
+      "stargazersCount": 21529,
       "forksCount": 4310,
       "language": "Java",
       "topics": [
@@ -88,11 +88,11 @@
         "videocache"
       ],
       "releasesUrl": "https://api.github.com/repos/CarGuo/GSYVideoPlayer/releases{/id}",
-      "updatedAt": "2026-12-16T22:04:59Z",
+      "updatedAt": "2026-12-18T11:02:11Z",
       "createdAt": "2016-11-13T12:34:31Z",
       "pushedAt": "2026-12-16T09:44:14Z",
-      "downloadCount": 75356,
-      "openIssuesCount": 17,
+      "downloadCount": 75486,
+      "openIssuesCount": 16,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -109,9 +109,9 @@
         "publishedAt": "2026-12-16T06:46:52Z"
       },
       "latestReleaseDate": "2026-12-16T06:46:52Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 144.86,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 168.78,
       "iconUrl": "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "messaging",
@@ -129,24 +129,27 @@
         "login": "ersinkoc",
         "avatarUrl": "https://avatars.githubusercontent.com/u/408479?v=4"
       },
-      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+      "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ersinkoc/phonebox",
-      "stargazersCount": 17572,
-      "forksCount": 1745,
+      "stargazersCount": 18254,
+      "forksCount": 1808,
       "language": "JavaScript",
       "topics": [
+        "ai-coding",
         "android",
         "claude-code",
         "codex",
+        "control-deck",
         "dashboard",
         "desk-panel",
         "dotnet",
         "home-assistant",
         "linux",
         "macos",
+        "mqtt",
         "old-phone",
-        "smart-stack",
+        "self-hosted",
         "stream-deck",
         "system-monitor",
         "tailscale",
@@ -155,39 +158,95 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/ersinkoc/phonebox/releases{/id}",
-      "updatedAt": "2026-12-17T12:35:27Z",
+      "updatedAt": "2026-12-19T07:43:40Z",
       "createdAt": "2026-11-07T16:45:16Z",
-      "pushedAt": "2026-12-17T12:07:23Z",
-      "downloadCount": 2004383,
-      "openIssuesCount": 5,
+      "pushedAt": "2026-12-19T03:39:39Z",
+      "downloadCount": 2150438,
+      "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.11.6",
-          "publishedAt": "2026-12-16T03:00:42Z"
+          "tag": "v0.11.7",
+          "publishedAt": "2026-12-17T22:16:21Z"
         }
       },
       "androidApk": {
-        "tag": "v0.11.6",
-        "fileName": "PhoneBox-0.11.6.apk",
-        "apkUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.6/PhoneBox-0.11.6.apk",
-        "size": 4705796,
-        "publishedAt": "2026-12-16T03:00:42Z"
+        "tag": "v0.11.7",
+        "fileName": "PhoneBox-0.11.7.apk",
+        "apkUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.7/PhoneBox-0.11.7.apk",
+        "size": 4873467,
+        "publishedAt": "2026-12-17T22:16:21Z"
       },
-      "latestReleaseDate": "2026-12-16T03:00:42Z",
+      "latestReleaseDate": "2026-12-17T22:16:21Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
+      "popularityScore": 21870,
       "iconUrl": null,
       "categories": [
         "ai-chat",
         "connectivity",
+        "development",
         "multimedia",
         "remote-controller",
         "system",
         "tools",
         "vpn",
+        "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1444372497,
+      "name": "HGhub",
+      "fullName": "Minireel/HGhub",
+      "owner": {
+        "login": "Minireel",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/328980256?v=4"
+      },
+      "description": "Plug-in media player",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Minireel/HGhub",
+      "stargazersCount": 14879,
+      "forksCount": 9943,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "drama",
+        "free",
+        "movie-web-app",
+        "reels",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Minireel/HGhub/releases{/id}",
+      "updatedAt": "2026-12-19T07:39:26Z",
+      "createdAt": "2026-11-03T14:04:27Z",
+      "pushedAt": "2026-12-18T05:57:54Z",
+      "downloadCount": 128149,
+      "openIssuesCount": 20,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.0.11",
+          "publishedAt": "2026-12-14T10:22:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.0.11",
+        "fileName": "HGhub_0.0.11_arm64.apk",
+        "apkUrl": "https://github.com/Minireel/HGhub/releases/download/v0.0.11/HGhub_0.0.11_arm64.apk",
+        "size": 14557901,
+        "publishedAt": "2026-12-14T10:22:32Z"
+      },
+      "latestReleaseDate": "2026-12-14T10:22:32Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 6634.89,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "trending"
       ]
     },
     {
@@ -201,8 +260,8 @@
       "description": "Android app for streaming and downloading media.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/recloudstream/cloudstream",
-      "stargazersCount": 11655,
-      "forksCount": 1295,
+      "stargazersCount": 11667,
+      "forksCount": 1305,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -213,11 +272,11 @@
         "video-streaming"
       ],
       "releasesUrl": "https://api.github.com/repos/recloudstream/cloudstream/releases{/id}",
-      "updatedAt": "2026-12-17T12:26:31Z",
+      "updatedAt": "2026-12-19T05:05:41Z",
       "createdAt": "2022-08-04T08:42:38Z",
-      "pushedAt": "2026-12-16T21:48:06Z",
-      "downloadCount": 7312136,
-      "openIssuesCount": 622,
+      "pushedAt": "2026-12-18T22:47:37Z",
+      "downloadCount": 7344590,
+      "openIssuesCount": 625,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -234,14 +293,82 @@
         "publishedAt": "2026-11-09T12:58:06Z"
       },
       "latestReleaseDate": "2026-11-09T12:58:06Z",
-      "releaseRecency": 37,
-      "releaseRecencyText": "Released 37 days ago",
-      "trendingScore": 178.05,
+      "releaseRecency": 39,
+      "releaseRecencyText": "Released 39 days ago",
+      "trendingScore": 206.11,
       "iconUrl": "https://raw.githubusercontent.com/recloudstream/cloudstream/master/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "multimedia",
         "online-media-player",
         "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 340402576,
+      "name": "react-native-vision-camera",
+      "fullName": "margelo/react-native-vision-camera",
+      "owner": {
+        "login": "margelo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/91980534?v=4"
+      },
+      "description": "📸 A powerful, high-performance React Native Camera library.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/margelo/react-native-vision-camera",
+      "stargazersCount": 9690,
+      "forksCount": 1408,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "barcode",
+        "camera",
+        "instagram",
+        "ios",
+        "javascript",
+        "jsi",
+        "library",
+        "ml",
+        "native",
+        "qr",
+        "qrcode",
+        "react",
+        "react-native",
+        "react-native-camera",
+        "scanner",
+        "snapchat",
+        "typescript",
+        "vision",
+        "worklet"
+      ],
+      "releasesUrl": "https://api.github.com/repos/margelo/react-native-vision-camera/releases{/id}",
+      "updatedAt": "2026-12-17T08:59:23Z",
+      "createdAt": "2021-02-19T14:59:44Z",
+      "pushedAt": "2026-12-18T14:06:03Z",
+      "downloadCount": 4372,
+      "openIssuesCount": 155,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.2.4",
+          "publishedAt": "2026-10-29T09:02:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.2.4",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/margelo/react-native-vision-camera/releases/download/v5.2.4/app-release.apk",
+        "size": 183053241,
+        "publishedAt": "2026-10-29T09:02:16Z"
+      },
+      "latestReleaseDate": "2026-10-29T09:02:16Z",
+      "releaseRecency": 50,
+      "releaseRecencyText": "Released 50 days ago",
+      "trendingScore": 113.07,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "tools",
         "trending"
       ]
     },
@@ -256,8 +383,8 @@
       "description": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/plainhub/plain-app",
-      "stargazersCount": 7406,
-      "forksCount": 459,
+      "stargazersCount": 7417,
+      "forksCount": 466,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -282,11 +409,11 @@
         "web"
       ],
       "releasesUrl": "https://api.github.com/repos/plainhub/plain-app/releases{/id}",
-      "updatedAt": "2026-12-17T10:01:15Z",
+      "updatedAt": "2026-12-19T06:47:51Z",
       "createdAt": "2021-10-17T10:03:14Z",
-      "pushedAt": "2026-12-17T06:52:51Z",
-      "downloadCount": 108304,
-      "openIssuesCount": 71,
+      "pushedAt": "2026-12-18T08:52:21Z",
+      "downloadCount": 110102,
+      "openIssuesCount": 73,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -303,9 +430,9 @@
         "publishedAt": "2026-12-17T06:52:52Z"
       },
       "latestReleaseDate": "2026-12-17T06:52:52Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 120.49,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 157.57,
       "iconUrl": "https://raw.githubusercontent.com/plainhub/plain-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "browser",
@@ -324,6 +451,61 @@
       ]
     },
     {
+      "id": 836440533,
+      "name": "streamyfin",
+      "fullName": "streamyfin/streamyfin",
+      "owner": {
+        "login": "streamyfin",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/193271640?v=4"
+      },
+      "description": "A modern Jellyfin client built with Expo",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/streamyfin/streamyfin",
+      "stargazersCount": 5437,
+      "forksCount": 340,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "androidtv",
+        "appletv",
+        "ios",
+        "jellyfin",
+        "jellyfin-client",
+        "streaming-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/streamyfin/streamyfin/releases{/id}",
+      "updatedAt": "2026-12-19T03:25:55Z",
+      "createdAt": "2024-07-31T21:20:53Z",
+      "pushedAt": "2026-12-18T21:47:35Z",
+      "downloadCount": 85905,
+      "openIssuesCount": 368,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.55.2",
+          "publishedAt": "2026-10-16T06:03:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.55.2",
+        "fileName": "streamyfin-android-phone-apk.apk",
+        "apkUrl": "https://github.com/streamyfin/streamyfin/releases/download/v0.55.2/streamyfin-android-phone-apk.apk",
+        "size": 218533778,
+        "publishedAt": "2026-10-16T06:03:22Z"
+      },
+      "latestReleaseDate": "2026-10-16T06:03:22Z",
+      "releaseRecency": 64,
+      "releaseRecencyText": "Released 64 days ago",
+      "trendingScore": 146.99,
+      "iconUrl": "https://raw.githubusercontent.com/streamyfin/streamyfin/develop/assets/images/icon.png",
+      "categories": [
+        "multimedia",
+        "online-media-player",
+        "trending"
+      ]
+    },
+    {
       "id": 598940882,
       "name": "nextplayer",
       "fullName": "anilbeesetti/nextplayer",
@@ -334,8 +516,8 @@
       "description": "An Android native video player",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/anilbeesetti/nextplayer",
-      "stargazersCount": 4929,
-      "forksCount": 440,
+      "stargazersCount": 4939,
+      "forksCount": 441,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -353,30 +535,30 @@
         "video-player"
       ],
       "releasesUrl": "https://api.github.com/repos/anilbeesetti/nextplayer/releases{/id}",
-      "updatedAt": "2026-12-17T09:54:05Z",
+      "updatedAt": "2026-12-19T02:46:38Z",
       "createdAt": "2023-02-08T05:34:22Z",
-      "pushedAt": "2026-12-17T10:30:40Z",
-      "downloadCount": 242868,
-      "openIssuesCount": 545,
+      "pushedAt": "2026-12-18T16:23:58Z",
+      "downloadCount": 247497,
+      "openIssuesCount": 541,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.21.0",
-          "publishedAt": "2026-11-14T16:03:53Z"
+          "tag": "v0.22.0",
+          "publishedAt": "2026-12-17T14:59:21Z"
         }
       },
       "androidApk": {
-        "tag": "v0.21.0",
-        "fileName": "nextplayer-v0.21.0-universal.apk",
-        "apkUrl": "https://github.com/anilbeesetti/nextplayer/releases/download/v0.21.0/nextplayer-v0.21.0-universal.apk",
-        "size": 64869074,
-        "publishedAt": "2026-11-14T16:03:53Z"
+        "tag": "v0.22.0",
+        "fileName": "nextplayer-v0.22.0-universal.apk",
+        "apkUrl": "https://github.com/anilbeesetti/nextplayer/releases/download/v0.22.0/nextplayer-v0.22.0-universal.apk",
+        "size": 66832014,
+        "publishedAt": "2026-12-17T14:59:21Z"
       },
-      "latestReleaseDate": "2026-11-14T16:03:53Z",
-      "releaseRecency": 32,
-      "releaseRecencyText": "Released 32 days ago",
-      "trendingScore": 134.01,
+      "latestReleaseDate": "2026-12-17T14:59:21Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 191.06,
       "iconUrl": "https://raw.githubusercontent.com/anilbeesetti/nextplayer/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "multimedia",
@@ -395,8 +577,8 @@
       "description": "Android TV Client for Jellyfin",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/jellyfin/jellyfin-androidtv",
-      "stargazersCount": 4823,
-      "forksCount": 1163,
+      "stargazersCount": 4835,
+      "forksCount": 1166,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -406,11 +588,11 @@
         "kotlin"
       ],
       "releasesUrl": "https://api.github.com/repos/jellyfin/jellyfin-androidtv/releases{/id}",
-      "updatedAt": "2026-12-17T10:23:25Z",
+      "updatedAt": "2026-12-19T06:08:41Z",
       "createdAt": "2018-12-13T14:33:32Z",
       "pushedAt": "2026-12-16T17:29:14Z",
-      "downloadCount": 556446,
-      "openIssuesCount": 352,
+      "downloadCount": 558626,
+      "openIssuesCount": 356,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -427,12 +609,65 @@
         "publishedAt": "2026-12-07T16:17:05Z"
       },
       "latestReleaseDate": "2026-12-07T16:17:05Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 72.98,
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 109.04,
       "iconUrl": "https://raw.githubusercontent.com/jellyfin/jellyfin-androidtv/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "multimedia",
+        "online-media-player",
+        "trending"
+      ]
+    },
+    {
+      "id": 291841401,
+      "name": "finamp",
+      "fullName": "finamp-app/finamp",
+      "owner": {
+        "login": "finamp-app",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/300390887?v=4"
+      },
+      "description": "An open source music player made for Jellyfin",
+      "defaultBranch": "redesign",
+      "htmlUrl": "https://github.com/finamp-app/finamp",
+      "stargazersCount": 4688,
+      "forksCount": 360,
+      "language": "Dart",
+      "topics": [
+        "flutter",
+        "jellyfin",
+        "jellyfin-client",
+        "music"
+      ],
+      "releasesUrl": "https://api.github.com/repos/finamp-app/finamp/releases{/id}",
+      "updatedAt": "2026-12-19T04:47:38Z",
+      "createdAt": "2020-08-31T22:51:36Z",
+      "pushedAt": "2026-12-17T03:07:19Z",
+      "downloadCount": 149775,
+      "openIssuesCount": 442,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.0.2",
+          "publishedAt": "2026-10-29T20:24:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.0.2",
+        "fileName": "Finamp-1.0.2-universal.apk",
+        "apkUrl": "https://github.com/finamp-app/finamp/releases/download/1.0.2/Finamp-1.0.2-universal.apk",
+        "size": 121253980,
+        "publishedAt": "2026-10-29T20:24:39Z"
+      },
+      "latestReleaseDate": "2026-10-29T20:24:39Z",
+      "releaseRecency": 50,
+      "releaseRecencyText": "Released 50 days ago",
+      "trendingScore": 47.77,
+      "iconUrl": "https://raw.githubusercontent.com/finamp-app/finamp/redesign/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "multimedia",
+        "music-audio",
         "online-media-player",
         "trending"
       ]
@@ -448,8 +683,8 @@
       "description": "A simple, rational music player for android",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/OxygenCobalt/Auxio",
-      "stargazersCount": 4594,
-      "forksCount": 386,
+      "stargazersCount": 4601,
+      "forksCount": 388,
       "language": "Kotlin",
       "topics": [
         "album",
@@ -471,10 +706,10 @@
         "songs"
       ],
       "releasesUrl": "https://api.github.com/repos/OxygenCobalt/Auxio/releases{/id}",
-      "updatedAt": "2026-12-17T07:22:16Z",
+      "updatedAt": "2026-12-19T07:07:54Z",
       "createdAt": "2020-08-17T15:35:11Z",
       "pushedAt": "2026-12-15T04:26:22Z",
-      "downloadCount": 199835,
+      "downloadCount": 200358,
       "openIssuesCount": 185,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -492,15 +727,74 @@
         "publishedAt": "2026-08-04T04:07:24Z"
       },
       "latestReleaseDate": "2026-08-04T04:07:24Z",
-      "releaseRecency": 135,
-      "releaseRecencyText": "Released 135 days ago",
-      "trendingScore": 77.74,
+      "releaseRecency": 137,
+      "releaseRecencyText": "Released 137 days ago",
+      "trendingScore": 111.77,
       "iconUrl": "https://raw.githubusercontent.com/OxygenCobalt/Auxio/dev/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "gallery",
         "local-media-player",
         "multimedia",
         "music-audio",
+        "trending"
+      ]
+    },
+    {
+      "id": 1080157453,
+      "name": "plezy",
+      "fullName": "edde746/plezy",
+      "owner": {
+        "login": "edde746",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/86283021?v=4"
+      },
+      "description": "Modern cross-platform media server client built with Flutter",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/edde746/plezy",
+      "stargazersCount": 4440,
+      "forksCount": 572,
+      "language": "Dart",
+      "topics": [
+        "cross-platform",
+        "emby",
+        "emby-client",
+        "flutter",
+        "jellyfin",
+        "jellyfin-client",
+        "plex",
+        "plex-api",
+        "plex-client",
+        "plex-media-server",
+        "plexmediaserver"
+      ],
+      "releasesUrl": "https://api.github.com/repos/edde746/plezy/releases{/id}",
+      "updatedAt": "2026-12-19T07:17:30Z",
+      "createdAt": "2025-10-21T00:37:03Z",
+      "pushedAt": "2026-12-19T03:23:17Z",
+      "downloadCount": 434945,
+      "openIssuesCount": 340,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.12.0",
+          "publishedAt": "2025-12-23T08:46:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.12.0",
+        "fileName": "plezy-android.apk",
+        "apkUrl": "https://github.com/edde746/plezy/releases/download/1.12.0/plezy-android.apk",
+        "size": 183083994,
+        "publishedAt": "2025-12-23T08:46:58Z"
+      },
+      "latestReleaseDate": "2025-12-23T08:46:58Z",
+      "releaseRecency": 360,
+      "releaseRecencyText": "Released 360 days ago",
+      "trendingScore": 226.43,
+      "iconUrl": "https://raw.githubusercontent.com/edde746/plezy/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "multimedia",
+        "online-media-player",
         "trending"
       ]
     },
@@ -516,7 +810,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/jarnedemeulemeester/findroid",
       "stargazersCount": 4330,
-      "forksCount": 348,
+      "forksCount": 349,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -524,10 +818,10 @@
         "kotlin"
       ],
       "releasesUrl": "https://api.github.com/repos/jarnedemeulemeester/findroid/releases{/id}",
-      "updatedAt": "2026-12-17T12:18:17Z",
+      "updatedAt": "2026-12-18T11:02:33Z",
       "createdAt": "2021-05-29T08:48:24Z",
-      "pushedAt": "2026-12-16T22:45:34Z",
-      "downloadCount": 136043,
+      "pushedAt": "2026-12-18T22:59:29Z",
+      "downloadCount": 136554,
       "openIssuesCount": 313,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -545,9 +839,9 @@
         "publishedAt": "2026-11-29T16:48:58Z"
       },
       "latestReleaseDate": "2026-11-29T16:48:58Z",
-      "releaseRecency": 17,
-      "releaseRecencyText": "Released 17 days ago",
-      "trendingScore": 80.7,
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 114.68,
       "iconUrl": "https://raw.githubusercontent.com/jarnedemeulemeester/findroid/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "multimedia",
@@ -566,8 +860,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/sudiptacmd/homedroid",
-      "stargazersCount": 3889,
-      "forksCount": 351,
+      "stargazersCount": 4106,
+      "forksCount": 378,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -584,30 +878,30 @@
         "tailscale"
       ],
       "releasesUrl": "https://api.github.com/repos/sudiptacmd/homedroid/releases{/id}",
-      "updatedAt": "2026-12-17T12:29:10Z",
+      "updatedAt": "2026-12-19T07:28:18Z",
       "createdAt": "2026-09-29T16:59:42Z",
-      "pushedAt": "2026-12-17T12:18:36Z",
-      "downloadCount": 72323,
-      "openIssuesCount": 56,
+      "pushedAt": "2026-12-17T13:18:14Z",
+      "downloadCount": 81449,
+      "openIssuesCount": 54,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.0.0",
-          "publishedAt": "2026-12-16T08:23:00Z"
+          "tag": "v2.0.1",
+          "publishedAt": "2026-12-17T13:01:52Z"
         }
       },
       "androidApk": {
-        "tag": "v2.0.0",
-        "fileName": "homedroid-2.0.0-universal.apk",
-        "apkUrl": "https://github.com/sudiptacmd/homedroid/releases/download/v2.0.0/homedroid-2.0.0-universal.apk",
-        "size": 159566365,
-        "publishedAt": "2026-12-16T08:23:00Z"
+        "tag": "v2.0.1",
+        "fileName": "homedroid-2.0.1-universal.apk",
+        "apkUrl": "https://github.com/sudiptacmd/homedroid/releases/download/v2.0.1/homedroid-2.0.1-universal.apk",
+        "size": 159566677,
+        "publishedAt": "2026-12-17T13:01:52Z"
       },
-      "latestReleaseDate": "2026-12-16T08:23:00Z",
+      "latestReleaseDate": "2026-12-17T13:01:52Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "trendingScore": 1029.18,
+      "trendingScore": 1086.5,
       "iconUrl": null,
       "categories": [
         "development",
@@ -631,7 +925,7 @@
       "description": "Video player for Android based on libmpv ↦ #mpv-android @ irc.libera.chat",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/mpv-android/mpv-android",
-      "stargazersCount": 3782,
+      "stargazersCount": 3786,
       "forksCount": 587,
       "language": "Kotlin",
       "topics": [
@@ -643,11 +937,11 @@
         "video-player"
       ],
       "releasesUrl": "https://api.github.com/repos/mpv-android/mpv-android/releases{/id}",
-      "updatedAt": "2026-12-17T11:53:24Z",
+      "updatedAt": "2026-12-19T07:22:56Z",
       "createdAt": "2016-04-20T21:29:44Z",
       "pushedAt": "2026-12-06T21:53:14Z",
-      "downloadCount": 396487,
-      "openIssuesCount": 170,
+      "downloadCount": 398557,
+      "openIssuesCount": 171,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -664,9 +958,9 @@
         "publishedAt": "2026-09-17T15:33:45Z"
       },
       "latestReleaseDate": "2026-09-17T15:33:45Z",
-      "releaseRecency": 90,
-      "releaseRecencyText": "Released 90 days ago",
-      "trendingScore": 39.43,
+      "releaseRecency": 92,
+      "releaseRecencyText": "Released 92 days ago",
+      "trendingScore": 56.45,
       "iconUrl": "https://raw.githubusercontent.com/mpv-android/mpv-android/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -688,8 +982,8 @@
       "description": "An OSS Android TV client for Jellyfin",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/damontecres/Wholphin",
-      "stargazersCount": 3530,
-      "forksCount": 281,
+      "stargazersCount": 3540,
+      "forksCount": 283,
       "language": "Kotlin",
       "topics": [
         "android-tv",
@@ -698,10 +992,10 @@
         "jellyfin-client"
       ],
       "releasesUrl": "https://api.github.com/repos/damontecres/Wholphin/releases{/id}",
-      "updatedAt": "2026-12-17T09:43:10Z",
+      "updatedAt": "2026-12-18T16:06:11Z",
       "createdAt": "2025-09-20T20:31:30Z",
-      "pushedAt": "2026-12-14T19:38:03Z",
-      "downloadCount": 94399,
+      "pushedAt": "2026-12-17T23:25:29Z",
+      "downloadCount": 94679,
       "openIssuesCount": 375,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -719,13 +1013,145 @@
         "publishedAt": "2026-11-20T19:39:24Z"
       },
       "latestReleaseDate": "2026-11-20T19:39:24Z",
-      "releaseRecency": 26,
-      "releaseRecencyText": "Released 26 days ago",
-      "trendingScore": 176.19,
+      "releaseRecency": 28,
+      "releaseRecencyText": "Released 28 days ago",
+      "trendingScore": 175.95,
       "iconUrl": "https://raw.githubusercontent.com/damontecres/Wholphin/main/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "multimedia",
         "online-media-player",
+        "trending"
+      ]
+    },
+    {
+      "id": 862412685,
+      "name": "Ghosten-Player",
+      "fullName": "GhostenEditor/Ghosten-Player",
+      "owner": {
+        "login": "GhostenEditor",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/121630113?v=4"
+      },
+      "description": "一个视频播放器，支持网盘直连、元数据刮削、IPTV、文件管理等 /   A video player that supports direct connection to network disk, metadata scraping, IPTV, file management, etc.",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/GhostenEditor/Ghosten-Player",
+      "stargazersCount": 3523,
+      "forksCount": 225,
+      "language": "Dart",
+      "topics": [
+        "aliyundrive",
+        "android-tv",
+        "emby",
+        "flutter",
+        "flutter-apps",
+        "iptv",
+        "jellyfin",
+        "player",
+        "quark",
+        "tv",
+        "video-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/GhostenEditor/Ghosten-Player/releases{/id}",
+      "updatedAt": "2026-12-18T15:11:38Z",
+      "createdAt": "2024-09-24T14:56:56Z",
+      "pushedAt": "2026-12-14T09:21:37Z",
+      "downloadCount": 91422,
+      "openIssuesCount": 60,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.7",
+          "publishedAt": "2026-09-22T15:50:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.7",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/GhostenEditor/Ghosten-Player/releases/download/v2.4.7/app-arm64-v8a-release.apk",
+        "size": 18165234,
+        "publishedAt": "2026-09-22T15:50:17Z"
+      },
+      "latestReleaseDate": "2026-09-22T15:50:17Z",
+      "releaseRecency": 87,
+      "releaseRecencyText": "Released 87 days ago",
+      "trendingScore": 93.45,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "video-players",
+        "network-analyzer",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1301190105,
+      "name": "kiosk-satellite",
+      "fullName": "jxlarrea/kiosk-satellite",
+      "owner": {
+        "login": "jxlarrea",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/309902?v=4"
+      },
+      "description": "Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the ground up.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jxlarrea/kiosk-satellite",
+      "stargazersCount": 3462,
+      "forksCount": 114,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "apk",
+        "bluetooth-low-energy",
+        "bluetooth-proxy",
+        "camera",
+        "dlna",
+        "esphome",
+        "home-assistant",
+        "home-automation",
+        "homeassistant",
+        "iot",
+        "kiosk",
+        "mqtt",
+        "music-assistant",
+        "sendspin",
+        "voice",
+        "voice-assistant",
+        "voice-control",
+        "voice-satellite",
+        "webrtc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jxlarrea/kiosk-satellite/releases{/id}",
+      "updatedAt": "2026-12-19T05:52:48Z",
+      "createdAt": "2026-07-15T04:19:12Z",
+      "pushedAt": "2026-12-19T07:02:17Z",
+      "downloadCount": 451732,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2026.12.27",
+          "publishedAt": "2026-12-19T07:02:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2026.12.27",
+        "fileName": "kiosk-satellite-2026.12.27.arm64-v8a.apk",
+        "apkUrl": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.27/kiosk-satellite-2026.12.27.arm64-v8a.apk",
+        "size": 117650903,
+        "publishedAt": "2026-12-19T07:02:18Z"
+      },
+      "latestReleaseDate": "2026-12-19T07:02:18Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 490.02,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "multimedia",
+        "online-media-player",
+        "remote-controller",
         "trending"
       ]
     },
@@ -740,8 +1166,8 @@
       "description": "Media Gallery app for Android made with Jetpack Compose",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/IacobIonut01/ReFra",
-      "stargazersCount": 3133,
-      "forksCount": 216,
+      "stargazersCount": 3137,
+      "forksCount": 220,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -751,34 +1177,171 @@
         "kotlin"
       ],
       "releasesUrl": "https://api.github.com/repos/IacobIonut01/ReFra/releases{/id}",
-      "updatedAt": "2026-12-16T07:02:35Z",
+      "updatedAt": "2026-12-19T05:03:10Z",
       "createdAt": "2023-03-15T10:40:57Z",
-      "pushedAt": "2026-12-17T12:28:22Z",
-      "downloadCount": 253035,
-      "openIssuesCount": 202,
+      "pushedAt": "2026-12-19T07:39:45Z",
+      "downloadCount": 255455,
+      "openIssuesCount": 200,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "5.2.2",
-          "publishedAt": "2026-10-04T16:54:56Z"
+          "tag": "6.0.0",
+          "publishedAt": "2026-12-19T07:39:45Z"
         }
       },
       "androidApk": {
-        "tag": "5.2.2",
-        "fileName": "ReFra-5.2.2-522010-NoML-universal-release.apk",
-        "apkUrl": "https://github.com/IacobIonut01/ReFra/releases/download/5.2.2/ReFra-5.2.2-522010-NoML-universal-release.apk",
-        "size": 393738443,
-        "publishedAt": "2026-10-04T16:54:56Z"
+        "tag": "6.0.0",
+        "fileName": "ReFra-6.0.0-600090-NoML-universal-release.apk",
+        "apkUrl": "https://github.com/IacobIonut01/ReFra/releases/download/6.0.0/ReFra-6.0.0-600090-NoML-universal-release.apk",
+        "size": 594989385,
+        "publishedAt": "2026-12-19T07:39:45Z"
       },
-      "latestReleaseDate": "2026-10-04T16:54:56Z",
-      "releaseRecency": 73,
-      "releaseRecencyText": "Released 73 days ago",
-      "trendingScore": 97.64,
+      "latestReleaseDate": "2026-12-19T07:39:45Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 144.66,
       "iconUrl": "https://raw.githubusercontent.com/IacobIonut01/ReFra/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "gallery",
         "multimedia",
+        "trending"
+      ]
+    },
+    {
+      "id": 982647000,
+      "name": "Apps2Samsung",
+      "fullName": "Apps2Samsung/Apps2Samsung",
+      "owner": {
+        "login": "Apps2Samsung",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/253723308?v=4"
+      },
+      "description": "One-click app installer for Samsung TVs, projectors and smart monitors (Tizen) -Jellyfin, Moonlight, and the whole community catalog.",
+      "defaultBranch": "beta",
+      "htmlUrl": "https://github.com/Apps2Samsung/Apps2Samsung",
+      "stargazersCount": 2992,
+      "forksCount": 109,
+      "language": "C#",
+      "topics": [
+        "android",
+        "android-app",
+        "installer",
+        "iphone",
+        "iphone-app",
+        "jellyfin",
+        "jellyfin-tizen",
+        "linux",
+        "macos",
+        "samsung-tv",
+        "sdb",
+        "sideload",
+        "tizen",
+        "tizen-app",
+        "tizen-os",
+        "tizen-studio",
+        "tizen-tv",
+        "tv-store",
+        "wgt",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Apps2Samsung/Apps2Samsung/releases{/id}",
+      "updatedAt": "2026-12-19T07:19:20Z",
+      "createdAt": "2025-05-13T07:47:31Z",
+      "pushedAt": "2026-12-19T06:52:46Z",
+      "downloadCount": 368007,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.3.1",
+          "publishedAt": "2026-11-17T15:11:14Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.3.1",
+        "fileName": "Apps2Samsung-v3.3.1-android.apk",
+        "apkUrl": "https://github.com/Apps2Samsung/Apps2Samsung/releases/download/v3.3.1/Apps2Samsung-v3.3.1-android.apk",
+        "size": 41275984,
+        "publishedAt": "2026-11-17T15:11:14Z"
+      },
+      "latestReleaseDate": "2026-11-17T15:11:14Z",
+      "releaseRecency": 31,
+      "releaseRecencyText": "Released 31 days ago",
+      "trendingScore": 124.47,
+      "iconUrl": "https://raw.githubusercontent.com/Apps2Samsung/Apps2Samsung/beta/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "multimedia",
+        "online-media-player",
+        "trending"
+      ]
+    },
+    {
+      "id": 825005239,
+      "name": "FadCam",
+      "fullName": "anonfaded/FadCam",
+      "owner": {
+        "login": "anonfaded",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/124708903?v=4"
+      },
+      "description": "Open-source, ad-free Android multimedia recorder with background video recording, screen recording, live streaming, and remote camera control",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/anonfaded/FadCam",
+      "stargazersCount": 2984,
+      "forksCount": 264,
+      "language": "Java",
+      "topics": [
+        "android-app",
+        "android-studio",
+        "cam",
+        "camera2-api",
+        "camerax",
+        "fadrec",
+        "ffmpeg-android",
+        "foss",
+        "java",
+        "material-design",
+        "material-ui",
+        "open-source",
+        "record-video",
+        "screenrecorder",
+        "screenrecordingapp",
+        "secret-recorder",
+        "video-editing",
+        "video-editing-tools"
+      ],
+      "releasesUrl": "https://api.github.com/repos/anonfaded/FadCam/releases{/id}",
+      "updatedAt": "2026-12-18T21:53:53Z",
+      "createdAt": "2024-07-06T13:56:00Z",
+      "pushedAt": "2026-12-08T00:56:13Z",
+      "downloadCount": 229910,
+      "openIssuesCount": 125,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.0.1",
+          "publishedAt": "2025-12-16T18:10:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.0.1",
+        "fileName": "FadCam-v3.0.1-universal.apk",
+        "apkUrl": "https://github.com/anonfaded/FadCam/releases/download/v3.0.1/FadCam-v3.0.1-universal.apk",
+        "size": 69500778,
+        "publishedAt": "2025-12-16T18:10:37Z"
+      },
+      "latestReleaseDate": "2025-12-16T18:10:37Z",
+      "releaseRecency": 367,
+      "releaseRecencyText": "Released 367 days ago",
+      "trendingScore": 108.68,
+      "iconUrl": "https://raw.githubusercontent.com/anonfaded/FadCam/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
         "trending"
       ]
     },
@@ -793,8 +1356,8 @@
       "description": "Android Client for Jellyfin",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/jellyfin/jellyfin-android",
-      "stargazersCount": 2925,
-      "forksCount": 617,
+      "stargazersCount": 2931,
+      "forksCount": 619,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -803,11 +1366,11 @@
         "kotlin"
       ],
       "releasesUrl": "https://api.github.com/repos/jellyfin/jellyfin-android/releases{/id}",
-      "updatedAt": "2026-12-16T23:29:23Z",
+      "updatedAt": "2026-12-19T07:17:09Z",
       "createdAt": "2020-07-21T11:33:44Z",
       "pushedAt": "2026-12-17T09:29:32Z",
-      "downloadCount": 453152,
-      "openIssuesCount": 242,
+      "downloadCount": 454729,
+      "openIssuesCount": 243,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -824,9 +1387,9 @@
         "publishedAt": "2026-09-14T15:50:19Z"
       },
       "latestReleaseDate": "2026-09-14T15:50:19Z",
-      "releaseRecency": 93,
-      "releaseRecencyText": "Released 93 days ago",
-      "trendingScore": 65.0,
+      "releaseRecency": 95,
+      "releaseRecencyText": "Released 95 days ago",
+      "trendingScore": 101.04,
       "iconUrl": "https://raw.githubusercontent.com/jellyfin/jellyfin-android/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "multimedia",
@@ -845,8 +1408,8 @@
       "description": "A beautiful media player for android, based on mpv-android and built with Jetpack Compose. Forked from mpvKt",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/marlboro-advance/mpvEx",
-      "stargazersCount": 2889,
-      "forksCount": 281,
+      "stargazersCount": 2893,
+      "forksCount": 284,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -860,11 +1423,11 @@
         "videoplayer"
       ],
       "releasesUrl": "https://api.github.com/repos/marlboro-advance/mpvEx/releases{/id}",
-      "updatedAt": "2026-12-17T09:18:34Z",
+      "updatedAt": "2026-12-18T10:50:31Z",
       "createdAt": "2025-11-02T18:34:51Z",
       "pushedAt": "2026-10-24T14:14:31Z",
-      "downloadCount": 203258,
-      "openIssuesCount": 289,
+      "downloadCount": 204052,
+      "openIssuesCount": 290,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -881,14 +1444,185 @@
         "publishedAt": "2026-09-25T12:22:15Z"
       },
       "latestReleaseDate": "2026-09-25T12:22:15Z",
-      "releaseRecency": 83,
-      "releaseRecencyText": "Released 83 days ago",
-      "trendingScore": 193.27,
+      "releaseRecency": 84,
+      "releaseRecencyText": "Released 84 days ago",
+      "trendingScore": 192.78,
       "iconUrl": "https://raw.githubusercontent.com/marlboro-advance/mpvEx/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
         "multimedia",
         "video-players",
+        "trending"
+      ]
+    },
+    {
+      "id": 311451920,
+      "name": "Player",
+      "fullName": "moneytoo/Player",
+      "owner": {
+        "login": "moneytoo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1071643?v=4"
+      },
+      "description": "▶ Simple and lightweight, yet polished and powerful Android video player based on ExoPlayer",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/moneytoo/Player",
+      "stargazersCount": 2856,
+      "forksCount": 326,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-video-player",
+        "androidx-media",
+        "exoplayer",
+        "exoplayer2",
+        "media",
+        "media3",
+        "player",
+        "video",
+        "video-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/moneytoo/Player/releases{/id}",
+      "updatedAt": "2026-12-19T05:12:53Z",
+      "createdAt": "2020-11-09T20:05:41Z",
+      "pushedAt": "2026-11-29T18:44:06Z",
+      "downloadCount": 211964,
+      "openIssuesCount": 93,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.220",
+          "publishedAt": "2026-11-12T19:54:27Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.220",
+        "fileName": "Just.Player.v0.220-legacy.apk",
+        "apkUrl": "https://github.com/moneytoo/Player/releases/download/v0.220/Just.Player.v0.220-legacy.apk",
+        "size": 45141514,
+        "publishedAt": "2026-11-12T19:54:27Z"
+      },
+      "latestReleaseDate": "2026-11-12T19:54:27Z",
+      "releaseRecency": 36,
+      "releaseRecencyText": "Released 36 days ago",
+      "trendingScore": 85.61,
+      "iconUrl": "https://raw.githubusercontent.com/moneytoo/Player/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "multimedia",
+        "video-players",
+        "trending"
+      ]
+    },
+    {
+      "id": 857418119,
+      "name": "Fladder",
+      "fullName": "DonutWare/Fladder",
+      "owner": {
+        "login": "DonutWare",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/181620197?v=4"
+      },
+      "description": "Fladder - A cross-platform Jellyfin Frontend built on top of Flutter.",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/DonutWare/Fladder",
+      "stargazersCount": 2791,
+      "forksCount": 203,
+      "language": "Dart",
+      "topics": [
+        "cross-platform",
+        "flutter",
+        "jellyfin",
+        "jellyfin-client",
+        "mediaplayer",
+        "syncing",
+        "video-streaming"
+      ],
+      "releasesUrl": "https://api.github.com/repos/DonutWare/Fladder/releases{/id}",
+      "updatedAt": "2026-12-19T01:59:04Z",
+      "createdAt": "2024-09-14T15:52:45Z",
+      "pushedAt": "2026-12-04T22:37:38Z",
+      "downloadCount": 122568,
+      "openIssuesCount": 208,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.12.1",
+          "publishedAt": "2026-11-20T18:51:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.12.1",
+        "fileName": "Fladder-Android-0.12.1-arm64-v8a.apk",
+        "apkUrl": "https://github.com/DonutWare/Fladder/releases/download/v0.12.1/Fladder-Android-0.12.1-arm64-v8a.apk",
+        "size": 84706541,
+        "publishedAt": "2026-11-20T18:51:46Z"
+      },
+      "latestReleaseDate": "2026-11-20T18:51:46Z",
+      "releaseRecency": 28,
+      "releaseRecencyText": "Released 28 days ago",
+      "trendingScore": 84.66,
+      "iconUrl": "https://raw.githubusercontent.com/DonutWare/Fladder/develop/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "multimedia",
+        "online-media-player",
+        "trending"
+      ]
+    },
+    {
+      "id": 200432345,
+      "name": "Kyoo",
+      "fullName": "zoriya/Kyoo",
+      "owner": {
+        "login": "zoriya",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/32224410?v=4"
+      },
+      "description": "A portable and vast media library solution.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/zoriya/Kyoo",
+      "stargazersCount": 2575,
+      "forksCount": 88,
+      "language": "TypeScript",
+      "topics": [
+        "docker",
+        "ffmpeg",
+        "golang",
+        "jellyfin",
+        "mediabrowser",
+        "netflix",
+        "plex",
+        "python",
+        "react-native",
+        "self-hosted"
+      ],
+      "releasesUrl": "https://api.github.com/repos/zoriya/Kyoo/releases{/id}",
+      "updatedAt": "2026-12-19T07:17:13Z",
+      "createdAt": "2019-08-04T00:12:27Z",
+      "pushedAt": "2026-12-18T22:53:19Z",
+      "downloadCount": 14076,
+      "openIssuesCount": 58,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.4.0",
+          "publishedAt": "2026-11-28T19:17:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.4.0",
+        "fileName": "kyoo-tv.apk",
+        "apkUrl": "https://github.com/zoriya/Kyoo/releases/download/v5.4.0/kyoo-tv.apk",
+        "size": 165207969,
+        "publishedAt": "2026-11-28T19:17:19Z"
+      },
+      "latestReleaseDate": "2026-11-28T19:17:19Z",
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 19.12,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "online-media-player",
         "trending"
       ]
     },
@@ -903,7 +1637,7 @@
       "description": "Local Android file converter built with Kotlin and Jetpack Compose. Convert files on device, with no ads, accounts, or upload-based fallback.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Jasonzhu1207/ZenConverter",
-      "stargazersCount": 2135,
+      "stargazersCount": 2141,
       "forksCount": 67,
       "language": "Kotlin",
       "topics": [
@@ -928,10 +1662,10 @@
         "video-converter"
       ],
       "releasesUrl": "https://api.github.com/repos/Jasonzhu1207/ZenConverter/releases{/id}",
-      "updatedAt": "2026-12-17T10:26:05Z",
+      "updatedAt": "2026-12-18T16:35:39Z",
       "createdAt": "2026-07-09T09:29:10Z",
       "pushedAt": "2026-12-12T13:43:29Z",
-      "downloadCount": 21889,
+      "downloadCount": 22219,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -949,14 +1683,375 @@
         "publishedAt": "2026-11-21T13:02:34Z"
       },
       "latestReleaseDate": "2026-11-21T13:02:34Z",
-      "releaseRecency": 25,
-      "releaseRecencyText": "Released 25 days ago",
-      "trendingScore": 299.22,
+      "releaseRecency": 27,
+      "releaseRecencyText": "Released 27 days ago",
+      "trendingScore": 328.32,
       "iconUrl": null,
       "categories": [
         "multimedia",
         "tools",
         "unit-converter",
+        "trending"
+      ]
+    },
+    {
+      "id": 951357857,
+      "name": "NipaPlay-Reload",
+      "fullName": "AimesSoft/NipaPlay-Reload",
+      "owner": {
+        "login": "AimesSoft",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/269911947?v=4"
+      },
+      "description": "NipaPlay-Reload 是一个现代化的跨平台本地视频播放器，支持 Windows、macOS、Linux、Android 和 iOS。集成了弹幕显示、多格式字幕支持、多音频轨道切换，新番查看等功能，支持挂载Emby/Jellyfin媒体库。采用 Flutter +rust开发，提供统一的用户体验。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AimesSoft/NipaPlay-Reload",
+      "stargazersCount": 1929,
+      "forksCount": 137,
+      "language": "Dart",
+      "topics": [
+        "bangumi",
+        "dandanplay",
+        "danmaku",
+        "dart",
+        "flutter",
+        "mpv",
+        "nipaplay",
+        "rust",
+        "video"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AimesSoft/NipaPlay-Reload/releases{/id}",
+      "updatedAt": "2026-12-18T20:24:47Z",
+      "createdAt": "2025-03-19T14:54:12Z",
+      "pushedAt": "2026-12-14T06:54:24Z",
+      "downloadCount": 84741,
+      "openIssuesCount": 58,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.11.13",
+          "publishedAt": "2026-12-10T06:20:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.11.13",
+        "fileName": "NipaPlay-1.11.13-Android-universal.apk",
+        "apkUrl": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.13/NipaPlay-1.11.13-Android-universal.apk",
+        "size": 208585766,
+        "publishedAt": "2026-12-10T06:20:59Z"
+      },
+      "latestReleaseDate": "2026-12-10T06:20:59Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 70.38,
+      "iconUrl": "https://raw.githubusercontent.com/AimesSoft/NipaPlay-Reload/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 840501891,
+      "name": "App",
+      "fullName": "Jellify-Music/App",
+      "owner": {
+        "login": "Jellify-Music",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/211732408?v=4"
+      },
+      "description": "A cross-platform, free and open source music player for Jellyfin, powered by React Native",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Jellify-Music/App",
+      "stargazersCount": 1893,
+      "forksCount": 78,
+      "language": "TypeScript",
+      "topics": [
+        "android-auto",
+        "blurhash",
+        "carplay",
+        "fastlane",
+        "jellify",
+        "jellyfin",
+        "music-player",
+        "nitro",
+        "react",
+        "react-native",
+        "react-native-mmkv",
+        "react-native-track-player",
+        "tamagui",
+        "tanstack-query",
+        "typescript",
+        "zustand"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Jellify-Music/App/releases{/id}",
+      "updatedAt": "2026-12-15T17:24:20Z",
+      "createdAt": "2024-08-09T21:22:59Z",
+      "pushedAt": "2026-12-17T03:43:18Z",
+      "downloadCount": 58957,
+      "openIssuesCount": 152,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.4.2",
+          "publishedAt": "2026-11-27T20:10:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.4.2",
+        "fileName": "Jellify-1.4.2-app-universal-release.apk",
+        "apkUrl": "https://github.com/Jellify-Music/App/releases/download/1.4.2/Jellify-1.4.2-app-universal-release.apk",
+        "size": 159111943,
+        "publishedAt": "2026-11-27T20:10:09Z"
+      },
+      "latestReleaseDate": "2026-11-27T20:10:09Z",
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 53.97,
+      "iconUrl": "https://raw.githubusercontent.com/Jellify-Music/App/main/android/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "online-media-player",
+        "trending"
+      ]
+    },
+    {
+      "id": 462770331,
+      "name": "media-kit",
+      "fullName": "media-kit/media-kit",
+      "owner": {
+        "login": "media-kit",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/129732734?v=4"
+      },
+      "description": "Cross-platform video player & audio player for Flutter & Dart.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/media-kit/media-kit",
+      "stargazersCount": 1865,
+      "forksCount": 561,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "audio",
+        "audio-player",
+        "c",
+        "cpp",
+        "dart",
+        "flutter",
+        "ios",
+        "java",
+        "libmpv",
+        "linux",
+        "macos",
+        "media-player",
+        "obj-c",
+        "swift",
+        "video",
+        "video-player",
+        "web",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/media-kit/media-kit/releases{/id}",
+      "updatedAt": "2026-12-17T02:33:43Z",
+      "createdAt": "2022-02-23T14:30:01Z",
+      "pushedAt": "2026-11-23T16:01:25Z",
+      "downloadCount": 29912,
+      "openIssuesCount": 386,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "media_kit-v1.1.10",
+          "publishedAt": "2023-10-19T17:18:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "media_kit-v1.1.10",
+        "fileName": "media_kit_test_android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/media-kit/media-kit/releases/download/media_kit-v1.1.10/media_kit_test_android-arm64-v8a.apk",
+        "size": 13342399,
+        "publishedAt": "2023-10-19T17:18:13Z"
+      },
+      "latestReleaseDate": "2023-10-19T17:18:13Z",
+      "releaseRecency": 1156,
+      "releaseRecencyText": "Released 1156 days ago",
+      "trendingScore": 51.21,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "trending"
+      ]
+    },
+    {
+      "id": 792165334,
+      "name": "vega-app",
+      "fullName": "vega-org/vega-app",
+      "owner": {
+        "login": "vega-org",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/206534500?v=4"
+      },
+      "description": "A app to Play, Stream or Cast Media for andorid.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/vega-org/vega-app",
+      "stargazersCount": 1829,
+      "forksCount": 291,
+      "language": "TypeScript",
+      "topics": [
+        "android-app",
+        "cast",
+        "casting",
+        "multimedia",
+        "react-native",
+        "video-streaming"
+      ],
+      "releasesUrl": "https://api.github.com/repos/vega-org/vega-app/releases{/id}",
+      "updatedAt": "2026-12-19T07:19:02Z",
+      "createdAt": "2024-04-26T05:34:49Z",
+      "pushedAt": "2026-12-19T06:26:38Z",
+      "downloadCount": 828108,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.7.0",
+          "publishedAt": "2026-12-09T09:08:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.7.0",
+        "fileName": "vega-v5.7.0.apk",
+        "apkUrl": "https://github.com/vega-org/vega-app/releases/download/v5.7.0/vega-v5.7.0.apk",
+        "size": 88092701,
+        "publishedAt": "2026-12-09T09:08:53Z"
+      },
+      "latestReleaseDate": "2026-12-09T09:08:53Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 37.83,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 274418928,
+      "name": "fintunes",
+      "fullName": "leinelissen/fintunes",
+      "owner": {
+        "login": "leinelissen",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/10154841?v=4"
+      },
+      "description": "🎵 A gorgeous Jellyfin audio streaming app for iOS and Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/leinelissen/fintunes",
+      "stargazersCount": 1432,
+      "forksCount": 63,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "ios",
+        "jellyfin",
+        "mobile-app",
+        "music-player",
+        "react-native"
+      ],
+      "releasesUrl": "https://api.github.com/repos/leinelissen/fintunes/releases{/id}",
+      "updatedAt": "2026-12-14T03:17:33Z",
+      "createdAt": "2020-06-23T13:53:28Z",
+      "pushedAt": "2026-07-17T16:31:59Z",
+      "downloadCount": 15826,
+      "openIssuesCount": 121,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.6",
+          "publishedAt": "2025-08-04T22:53:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.6",
+        "fileName": "fintunes-v2.4.6.apk",
+        "apkUrl": "https://github.com/leinelissen/fintunes/releases/download/v2.4.6/fintunes-v2.4.6.apk",
+        "size": 126534242,
+        "publishedAt": "2025-08-04T22:53:34Z"
+      },
+      "latestReleaseDate": "2025-08-04T22:53:34Z",
+      "releaseRecency": 501,
+      "releaseRecencyText": "Released 501 days ago",
+      "trendingScore": 26.09,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1192102287,
+      "name": "Moonfin-Core",
+      "fullName": "Moonfin-Client/Moonfin-Core",
+      "owner": {
+        "login": "Moonfin-Client",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/244866470?v=4"
+      },
+      "description": "A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Moonfin-Client/Moonfin-Core",
+      "stargazersCount": 1397,
+      "forksCount": 270,
+      "language": "Dart",
+      "topics": [
+        "cross-platform",
+        "emby",
+        "emby-client",
+        "flutter",
+        "jellyfin",
+        "jellyfin-client",
+        "media-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Moonfin-Client/Moonfin-Core/releases{/id}",
+      "updatedAt": "2026-12-19T06:35:56Z",
+      "createdAt": "2026-03-25T22:29:29Z",
+      "pushedAt": "2026-12-19T00:34:07Z",
+      "downloadCount": 138428,
+      "openIssuesCount": 152,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "3.2.0",
+          "publishedAt": "2026-12-17T19:45:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "3.2.0",
+        "fileName": "Moonfin_Android_v3.2.0.apk",
+        "apkUrl": "https://github.com/Moonfin-Client/Moonfin-Core/releases/download/3.2.0/Moonfin_Android_v3.2.0.apk",
+        "size": 155920428,
+        "publishedAt": "2026-12-17T19:45:42Z"
+      },
+      "latestReleaseDate": "2026-12-17T19:45:42Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 127.25,
+      "iconUrl": "https://raw.githubusercontent.com/Moonfin-Client/Moonfin-Core/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "multimedia",
+        "online-media-player",
         "trending"
       ]
     },
@@ -997,11 +2092,11 @@
         "rss"
       ],
       "releasesUrl": "https://api.github.com/repos/SkyD666/PodAura/releases{/id}",
-      "updatedAt": "2026-12-17T08:12:08Z",
+      "updatedAt": "2026-12-18T18:11:05Z",
       "createdAt": "2024-02-07T16:20:43Z",
-      "pushedAt": "2026-12-14T17:50:44Z",
-      "downloadCount": 13196,
-      "openIssuesCount": 19,
+      "pushedAt": "2026-12-17T15:58:27Z",
+      "downloadCount": 13295,
+      "openIssuesCount": 20,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1018,9 +2113,9 @@
         "publishedAt": "2026-11-15T16:36:10Z"
       },
       "latestReleaseDate": "2026-11-15T16:36:10Z",
-      "releaseRecency": 31,
-      "releaseRecencyText": "Released 31 days ago",
-      "trendingScore": 93.66,
+      "releaseRecency": 33,
+      "releaseRecencyText": "Released 33 days ago",
+      "trendingScore": 93.61,
       "iconUrl": "https://raw.githubusercontent.com/SkyD666/PodAura/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "internet",
@@ -1029,6 +2124,119 @@
         "video-players",
         "news",
         "podcast",
+        "trending"
+      ]
+    },
+    {
+      "id": 1181530136,
+      "name": "sakuramedia",
+      "fullName": "tinypinglite/sakuramedia",
+      "owner": {
+        "login": "tinypinglite",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/267566910?v=4"
+      },
+      "description": "自建 JAV 媒体库 jav刮削、 jav管理、女优/影片订阅、qBittorrent/115/光鸭；多端播放；NAS/Docker 部署。Self-hosted JAV media library with metadata scraping, subscriptions, auto-download and playback. Flutter + Docker.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/tinypinglite/sakuramedia",
+      "stargazersCount": 1164,
+      "forksCount": 90,
+      "language": "Dart",
+      "topics": [
+        "115",
+        "flutter",
+        "jav",
+        "jav-scraper",
+        "javbus",
+        "javdb",
+        "javlibrary",
+        "media-library",
+        "nas",
+        "sakuramedia",
+        "self-hosted"
+      ],
+      "releasesUrl": "https://api.github.com/repos/tinypinglite/sakuramedia/releases{/id}",
+      "updatedAt": "2026-12-19T06:21:14Z",
+      "createdAt": "2026-03-14T09:09:17Z",
+      "pushedAt": "2026-12-19T04:44:47Z",
+      "downloadCount": 3599,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.18.4",
+          "publishedAt": "2026-12-19T04:44:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.18.4",
+        "fileName": "sakuramedia-android-v0.18.4-release-signed.apk",
+        "apkUrl": "https://github.com/tinypinglite/sakuramedia/releases/download/v0.18.4/sakuramedia-android-v0.18.4-release-signed.apk",
+        "size": 72145477,
+        "publishedAt": "2026-12-19T04:44:47Z"
+      },
+      "latestReleaseDate": "2026-12-19T04:44:47Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 90.44,
+      "iconUrl": "https://raw.githubusercontent.com/tinypinglite/sakuramedia/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "multimedia",
+        "trending"
+      ]
+    },
+    {
+      "id": 523795182,
+      "name": "ffshare",
+      "fullName": "caydey/ffshare",
+      "owner": {
+        "login": "caydey",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/63204672?v=4"
+      },
+      "description": "An android app to compress image, video and audio files through ffmpeg before sharing them",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/caydey/ffshare",
+      "stargazersCount": 1162,
+      "forksCount": 57,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "fdroid",
+        "ffmpeg",
+        "ffmpeg-kit",
+        "kotlin"
+      ],
+      "releasesUrl": "https://api.github.com/repos/caydey/ffshare/releases{/id}",
+      "updatedAt": "2026-12-16T14:12:51Z",
+      "createdAt": "2022-08-11T16:31:51Z",
+      "pushedAt": "2026-08-14T12:32:41Z",
+      "downloadCount": 34782,
+      "openIssuesCount": 76,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "u2.0.0",
+          "publishedAt": "2026-08-14T12:32:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "u2.0.0",
+        "fileName": "FFShare_2.0.0.apk",
+        "apkUrl": "https://github.com/caydey/ffshare/releases/download/u2.0.0/FFShare_2.0.0.apk",
+        "size": 76712163,
+        "publishedAt": "2026-08-14T12:32:41Z"
+      },
+      "latestReleaseDate": "2026-08-14T12:32:41Z",
+      "releaseRecency": 126,
+      "releaseRecencyText": "Released 126 days ago",
+      "trendingScore": 62.62,
+      "iconUrl": "https://raw.githubusercontent.com/caydey/ffshare/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "multimedia",
+        "music-audio",
+        "video-players",
         "trending"
       ]
     },
@@ -1087,6 +2295,122 @@
       ]
     },
     {
+      "id": 1359237856,
+      "name": "AVBox",
+      "fullName": "XiaochangXu/AVBox",
+      "owner": {
+        "login": "XiaochangXu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/173689563?v=4"
+      },
+      "description": "使用 Material Design 3 全新设计的多平台 TVBox",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/XiaochangXu/AVBox",
+      "stargazersCount": 938,
+      "forksCount": 220,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "catvod",
+        "ffmpeg",
+        "iptv",
+        "jetpack-compose",
+        "kotlin-multiplatform",
+        "media3",
+        "mediaplayer",
+        "tv",
+        "tvbox",
+        "tvboxosc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/XiaochangXu/AVBox/releases{/id}",
+      "updatedAt": "2026-12-19T06:53:05Z",
+      "createdAt": "2026-09-06T14:48:20Z",
+      "pushedAt": "2026-12-18T21:10:00Z",
+      "downloadCount": 11996,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.4",
+          "publishedAt": "2026-12-17T18:41:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.4",
+        "fileName": "AVBox_1.4.4_arm64-v8a.apk",
+        "apkUrl": "https://github.com/XiaochangXu/AVBox/releases/download/v1.4.4/AVBox_1.4.4_arm64-v8a.apk",
+        "size": 38720369,
+        "publishedAt": "2026-12-17T18:41:56Z"
+      },
+      "latestReleaseDate": "2026-12-17T18:41:56Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 239.14,
+      "iconUrl": "https://raw.githubusercontent.com/XiaochangXu/AVBox/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 558914213,
+      "name": "JellyBook",
+      "fullName": "JellyBookOrg/JellyBook",
+      "owner": {
+        "login": "JellyBookOrg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/145711992?v=4"
+      },
+      "description": "A nice way to read books and comics from Jellyfin",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/JellyBookOrg/JellyBook",
+      "stargazersCount": 856,
+      "forksCount": 37,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "dart",
+        "flutter",
+        "ios",
+        "jellyfin",
+        "jellyfin-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/JellyBookOrg/JellyBook/releases{/id}",
+      "updatedAt": "2026-12-17T09:19:44Z",
+      "createdAt": "2022-10-28T15:27:52Z",
+      "pushedAt": "2026-10-26T02:38:14Z",
+      "downloadCount": 17227,
+      "openIssuesCount": 44,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.2",
+          "publishedAt": "2026-10-26T02:38:14Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.2",
+        "fileName": "JellyBook-Release-arm64.apk",
+        "apkUrl": "https://github.com/JellyBookOrg/JellyBook/releases/download/v1.4.2/JellyBook-Release-arm64.apk",
+        "size": 14915356,
+        "publishedAt": "2026-10-26T02:38:14Z"
+      },
+      "latestReleaseDate": "2026-10-26T02:38:14Z",
+      "releaseRecency": 54,
+      "releaseRecencyText": "Released 54 days ago",
+      "trendingScore": 28.32,
+      "iconUrl": "https://raw.githubusercontent.com/JellyBookOrg/JellyBook/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "multimedia",
+        "online-media-player",
+        "reading",
+        "trending"
+      ]
+    },
+    {
       "id": 1125786439,
       "name": "PhotonCamera",
       "fullName": "bjzhou/PhotonCamera",
@@ -1142,7 +2466,7 @@
       "description": "Your personal media hub — browse, stream, and organize media from your own services and servers, with a cinematic built-in player. Android, Android TV, iOS, Windows, macOS, and Linux.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/varunsalian/debrify",
-      "stargazersCount": 688,
+      "stargazersCount": 689,
       "forksCount": 47,
       "language": "Dart",
       "topics": [
@@ -1159,10 +2483,10 @@
         "webdav"
       ],
       "releasesUrl": "https://api.github.com/repos/varunsalian/debrify/releases{/id}",
-      "updatedAt": "2026-12-17T09:56:34Z",
+      "updatedAt": "2026-12-19T07:17:29Z",
       "createdAt": "2025-08-02T07:02:06Z",
       "pushedAt": "2026-11-28T06:35:43Z",
-      "downloadCount": 98439,
+      "downloadCount": 99143,
       "openIssuesCount": 48,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1180,9 +2504,9 @@
         "publishedAt": "2026-11-18T07:50:05Z"
       },
       "latestReleaseDate": "2026-11-18T07:50:05Z",
-      "releaseRecency": 29,
-      "releaseRecencyText": "Released 29 days ago",
-      "trendingScore": 57.41,
+      "releaseRecency": 30,
+      "releaseRecencyText": "Released 30 days ago",
+      "trendingScore": 48.34,
       "iconUrl": "https://raw.githubusercontent.com/varunsalian/debrify/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "cloud-storage",
@@ -1190,6 +2514,134 @@
         "video-players",
         "online-media-player",
         "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1093596767,
+      "name": "Adb-Device-Manager",
+      "fullName": "Shrey113/Adb-Device-Manager",
+      "owner": {
+        "login": "Shrey113",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/168445869?v=4"
+      },
+      "description": "Dual-control Android management for Windows — ADB Mode (scrcpy GUI mirroring & control) and App Mode (calls, media, notifications, Audio Cast).",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Shrey113/Adb-Device-Manager",
+      "stargazersCount": 682,
+      "forksCount": 39,
+      "language": "HTML",
+      "topics": [
+        "adb",
+        "adb-tools",
+        "android-control",
+        "device-manager",
+        "file-manager",
+        "flutter",
+        "flutter-app",
+        "flutter-ui",
+        "kotlin",
+        "media-control",
+        "python",
+        "samsung-dex",
+        "scrcpy",
+        "scrcpy-cli",
+        "scrcpy-desktop",
+        "scrcpy-engine",
+        "scrcpy-gui",
+        "screen-mirroring",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Shrey113/Adb-Device-Manager/releases{/id}",
+      "updatedAt": "2026-12-19T06:17:25Z",
+      "createdAt": "2025-11-10T15:29:00Z",
+      "pushedAt": "2026-12-17T19:09:42Z",
+      "downloadCount": 24677,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "ADB-Device-Manager-v.1.8",
+          "publishedAt": "2026-07-12T08:26:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "ADB-Device-Manager-v.1.8",
+        "fileName": "ADB_Device_Manager_ADB_Client.apk",
+        "apkUrl": "https://github.com/Shrey113/Adb-Device-Manager/releases/download/ADB-Device-Manager-v.1.8/ADB_Device_Manager_ADB_Client.apk",
+        "size": 8698920,
+        "publishedAt": "2026-07-12T08:26:13Z"
+      },
+      "latestReleaseDate": "2026-07-12T08:26:13Z",
+      "releaseRecency": 159,
+      "releaseRecencyText": "Released 159 days ago",
+      "trendingScore": 42.85,
+      "iconUrl": null,
+      "categories": [
+        "development",
+        "file-transfer",
+        "multimedia",
+        "music-audio",
+        "streaming-app",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 905480125,
+      "name": "yuzic",
+      "fullName": "yuzicapp/yuzic",
+      "owner": {
+        "login": "yuzicapp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/326159888?v=4"
+      },
+      "description": "A cross-platform, free and open source music player for Navidrome & Jellyfin",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/yuzicapp/yuzic",
+      "stargazersCount": 659,
+      "forksCount": 31,
+      "language": "TypeScript",
+      "topics": [
+        "expo",
+        "jellyfin",
+        "lidarr",
+        "navidrome",
+        "navidrome-client",
+        "react",
+        "react-native",
+        "typescript"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yuzicapp/yuzic/releases{/id}",
+      "updatedAt": "2026-12-15T07:57:07Z",
+      "createdAt": "2024-12-18T23:10:13Z",
+      "pushedAt": "2026-12-03T05:47:11Z",
+      "downloadCount": 10260,
+      "openIssuesCount": 25,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.18.0",
+          "publishedAt": "2026-11-18T21:37:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.18.0",
+        "fileName": "Yuzic.apk",
+        "apkUrl": "https://github.com/yuzicapp/yuzic/releases/download/2.18.0/Yuzic.apk",
+        "size": 113864992,
+        "publishedAt": "2026-11-18T21:37:49Z"
+      },
+      "latestReleaseDate": "2026-11-18T21:37:49Z",
+      "releaseRecency": 30,
+      "releaseRecencyText": "Released 30 days ago",
+      "trendingScore": 28.05,
+      "iconUrl": "https://raw.githubusercontent.com/yuzicapp/yuzic/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "multimedia",
+        "music-audio",
+        "online-media-player",
         "trending"
       ]
     },
@@ -1257,8 +2709,8 @@
       "description": "HyperChanger: The original LSPosed module for Xiaomi HyperOS 4 customization. Tweak Control Center, System UI, Lock Screen, and Camera on rooted devices.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ColdP/HyperChanger",
-      "stargazersCount": 573,
-      "forksCount": 22,
+      "stargazersCount": 582,
+      "forksCount": 24,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -1279,11 +2731,11 @@
         "xposedmodule"
       ],
       "releasesUrl": "https://api.github.com/repos/ColdP/HyperChanger/releases{/id}",
-      "updatedAt": "2026-12-17T06:21:45Z",
+      "updatedAt": "2026-12-19T06:34:39Z",
       "createdAt": "2026-08-15T13:39:41Z",
-      "pushedAt": "2026-12-17T09:44:58Z",
-      "downloadCount": 30931,
-      "openIssuesCount": 1,
+      "pushedAt": "2026-12-17T21:47:29Z",
+      "downloadCount": 31617,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1300,14 +2752,200 @@
         "publishedAt": "2026-12-02T17:02:06Z"
       },
       "latestReleaseDate": "2026-12-02T17:02:06Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago",
+      "releaseRecency": 16,
+      "releaseRecencyText": "Released 16 days ago",
+      "trendingScore": 180.12,
       "iconUrl": null,
       "categories": [
         "app-manager",
         "multimedia",
         "system",
+        "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1448027961,
+      "name": "ironm",
+      "fullName": "thetahealth/ironm",
+      "owner": {
+        "login": "thetahealth",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/232740533?v=4"
+      },
+      "description": "The AI fitness coach that sees all your data: training, food and sleep. Camera form check, workout plans built for you, and every change asks you first. Open source, powered by Mirobody. 看得到你全部数据的 AI 健身教练：练、吃、睡一起看，一起安排。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/thetahealth/ironm",
+      "stargazersCount": 530,
+      "forksCount": 64,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "ai-coach",
+        "calorie-counter",
+        "deepseek",
+        "diet",
+        "fastapi",
+        "fitness",
+        "fitness-app",
+        "gym",
+        "health",
+        "health-data",
+        "llm",
+        "mirobody",
+        "nutrition",
+        "personal-trainer",
+        "react-native",
+        "self-hosted",
+        "strength-training",
+        "workout",
+        "workout-tracker"
+      ],
+      "releasesUrl": "https://api.github.com/repos/thetahealth/ironm/releases{/id}",
+      "updatedAt": "2026-12-19T07:39:19Z",
+      "createdAt": "2026-11-06T08:44:56Z",
+      "pushedAt": "2026-12-18T10:07:28Z",
+      "downloadCount": 45,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.10.0",
+          "publishedAt": "2026-12-17T03:33:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.10.0",
+        "fileName": "IronM-v0.10.0.apk",
+        "apkUrl": "https://github.com/thetahealth/ironm/releases/download/v0.10.0/IronM-v0.10.0.apk",
+        "size": 48489467,
+        "publishedAt": "2026-12-17T03:33:44Z"
+      },
+      "latestReleaseDate": "2026-12-17T03:33:44Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 252.38,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "multimedia",
+        "sports-health",
+        "workout",
+        "trending"
+      ]
+    },
+    {
+      "id": 1067536285,
+      "name": "flixor",
+      "fullName": "Flixorui/flixor",
+      "owner": {
+        "login": "Flixorui",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/193319373?v=4"
+      },
+      "description": "Modern cross-platform Plex client",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Flixorui/flixor",
+      "stargazersCount": 501,
+      "forksCount": 23,
+      "language": "Swift",
+      "topics": [
+        "android",
+        "androidtv",
+        "cross-platform",
+        "kotlin-android",
+        "netflix",
+        "plex",
+        "plex-api",
+        "plex-media-server",
+        "plexmediaserver",
+        "react",
+        "react-native",
+        "swiftui",
+        "tmdb",
+        "tvos"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Flixorui/flixor/releases{/id}",
+      "updatedAt": "2026-12-12T20:47:59Z",
+      "createdAt": "2025-10-01T02:07:31Z",
+      "pushedAt": "2026-12-04T04:01:17Z",
+      "downloadCount": 11287,
+      "openIssuesCount": 36,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "beta2.4.0",
+          "publishedAt": "2026-03-02T05:28:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "beta2.4.0",
+        "fileName": "Flixor_beta2.4.0.apk",
+        "apkUrl": "https://github.com/Flixorui/flixor/releases/download/beta2.4.0/Flixor_beta2.4.0.apk",
+        "size": 208448613,
+        "publishedAt": "2026-03-02T05:28:00Z"
+      },
+      "latestReleaseDate": "2026-03-02T05:28:00Z",
+      "releaseRecency": 292,
+      "releaseRecencyText": "Released 292 days ago",
+      "trendingScore": 89.57,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "trending"
+      ]
+    },
+    {
+      "id": 729901914,
+      "name": "jellyflix",
+      "fullName": "jellyflix-app/jellyflix",
+      "owner": {
+        "login": "jellyflix-app",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/155532547?v=4"
+      },
+      "description": "Jellyfix is an easy-to-use Jellyfin client for movies and shows. It's cross-platform and supports Mobile (iOS, Android) and Desktop (Windows, Mac, Linux).",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jellyflix-app/jellyflix",
+      "stargazersCount": 469,
+      "forksCount": 35,
+      "language": "Dart",
+      "topics": [
+        "dart",
+        "flutter",
+        "jellyfin",
+        "jellyflix"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jellyflix-app/jellyflix/releases{/id}",
+      "updatedAt": "2026-12-18T02:19:55Z",
+      "createdAt": "2023-12-10T17:46:23Z",
+      "pushedAt": "2026-12-12T16:21:28Z",
+      "downloadCount": 34860,
+      "openIssuesCount": 40,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.4.886",
+          "publishedAt": "2025-06-08T14:27:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.4.886",
+        "fileName": "jellyflix.apk",
+        "apkUrl": "https://github.com/jellyflix-app/jellyflix/releases/download/1.4.886/jellyflix.apk",
+        "size": 65090253,
+        "publishedAt": "2025-06-08T14:27:18Z"
+      },
+      "latestReleaseDate": "2025-06-08T14:27:18Z",
+      "releaseRecency": 558,
+      "releaseRecencyText": "Released 558 days ago",
+      "trendingScore": 31.5,
+      "iconUrl": "https://raw.githubusercontent.com/jellyflix-app/jellyflix/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "trending"
       ]
     },
     {
@@ -1359,6 +2997,204 @@
         "local-media-player",
         "multimedia",
         "music-audio",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 485908521,
+      "name": "uhuruphotos-android",
+      "fullName": "savvasdalkitsis/uhuruphotos-android",
+      "owner": {
+        "login": "savvasdalkitsis",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/873077?v=4"
+      },
+      "description": "🖼️A modern media gallery, with features like backup/sync, semantic search, media map, face recognition, memories and much more built using the latest Android technologies.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/savvasdalkitsis/uhuruphotos-android",
+      "stargazersCount": 414,
+      "forksCount": 33,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "librephotos",
+        "mvi",
+        "sqldelight"
+      ],
+      "releasesUrl": "https://api.github.com/repos/savvasdalkitsis/uhuruphotos-android/releases{/id}",
+      "updatedAt": "2026-12-18T13:49:05Z",
+      "createdAt": "2022-04-26T18:45:01Z",
+      "pushedAt": "2026-12-14T18:43:55Z",
+      "downloadCount": 10545,
+      "openIssuesCount": 56,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.0.278",
+          "publishedAt": "2026-12-09T12:48:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.0.278",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/savvasdalkitsis/uhuruphotos-android/releases/download/v0.0.278/app-release.apk",
+        "size": 150810707,
+        "publishedAt": "2026-12-09T12:48:42Z"
+      },
+      "latestReleaseDate": "2026-12-09T12:48:42Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 125.88,
+      "iconUrl": null,
+      "categories": [
+        "cloud-storage",
+        "gallery",
+        "multimedia",
+        "trending"
+      ]
+    },
+    {
+      "id": 1487266705,
+      "name": "Vision",
+      "fullName": "adamosmanski/Vision",
+      "owner": {
+        "login": "adamosmanski",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/62963248?v=4"
+      },
+      "description": "Turn any camera into a powerful virtual webcam with background removal and real time visual effects on Windows, Linux, MacOS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/adamosmanski/Vision",
+      "stargazersCount": 379,
+      "forksCount": 42,
+      "language": "C#",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "csharp",
+        "directshow",
+        "dotnet",
+        "linux",
+        "linux-app",
+        "linux-desktop",
+        "onnx-runtime",
+        "open-source",
+        "opencv",
+        "opensource",
+        "virt",
+        "virtual-camera",
+        "webcam",
+        "windows",
+        "windows-11",
+        "windows-app",
+        "wpf"
+      ],
+      "releasesUrl": "https://api.github.com/repos/adamosmanski/Vision/releases{/id}",
+      "updatedAt": "2026-12-18T23:04:12Z",
+      "createdAt": "2026-12-07T15:53:01Z",
+      "pushedAt": "2026-12-18T04:40:26Z",
+      "downloadCount": 2345,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.2.0",
+          "publishedAt": "2026-12-18T03:48:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.2.0",
+        "fileName": "Vision-3.2.0.apk",
+        "apkUrl": "https://github.com/adamosmanski/Vision/releases/download/v3.2.0/Vision-3.2.0.apk",
+        "size": 34825086,
+        "publishedAt": "2026-12-18T03:48:57Z"
+      },
+      "latestReleaseDate": "2026-12-18T03:48:57Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 711.09,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "time",
+        "trending"
+      ]
+    },
+    {
+      "id": 1464456367,
+      "name": "VisionMPV",
+      "fullName": "sunweike/VisionMPV",
+      "owner": {
+        "login": "sunweike",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/21160314?v=4"
+      },
+      "description": "视界 MPV · 全平台杜比视界播放器：Windows、macOS（Apple 芯片 / Intel）、Apple TV、iPhone / iPad、Android、Android TV、Linux，Xbox 版上架审核中。双层 FEL 本机合成与单层直通、HDR 与全景声、海报墙片库、蓝光原盘、网盘 / NAS / Emby / Jellyfin、电视直播、手机遥控",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sunweike/VisionMPV",
+      "stargazersCount": 337,
+      "forksCount": 14,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-tv",
+        "apple-tv",
+        "blu-ray",
+        "dolby-vision",
+        "emby",
+        "hdr",
+        "home-theater",
+        "ios",
+        "iptv",
+        "jellyfin",
+        "linux",
+        "macos",
+        "media-player",
+        "mpv",
+        "nas",
+        "tvos",
+        "webdav",
+        "windows",
+        "xbox"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sunweike/VisionMPV/releases{/id}",
+      "updatedAt": "2026-12-19T07:27:19Z",
+      "createdAt": "2026-11-19T17:26:22Z",
+      "pushedAt": "2026-12-18T18:51:37Z",
+      "downloadCount": 44397,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.38.28",
+          "publishedAt": "2026-12-18T18:51:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.38.28",
+        "fileName": "VisionMPV-Android-v1.38.28.apk",
+        "apkUrl": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.28/VisionMPV-Android-v1.38.28.apk",
+        "size": 98773361,
+        "publishedAt": "2026-12-18T18:51:37Z"
+      },
+      "latestReleaseDate": "2026-12-18T18:51:37Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 272.41,
+      "iconUrl": null,
+      "categories": [
+        "cloud-storage",
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending",
         "new-releases"
       ]
     },
@@ -1428,79 +3264,6 @@
         "music-audio",
         "video-players",
         "online-media-player",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1464456367,
-      "name": "VisionMPV",
-      "fullName": "sunweike/VisionMPV",
-      "owner": {
-        "login": "sunweike",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/21160314?v=4"
-      },
-      "description": "视界 MPV · 全平台杜比视界播放器：Windows、macOS（Apple 芯片 / Intel）、Apple TV、iPhone / iPad、Android、Android TV、Linux，Xbox 版上架审核中。双层 FEL 本机合成与单层直通、HDR 与全景声、海报墙片库、蓝光原盘、网盘 / NAS / Emby / Jellyfin、电视直播、手机遥控",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/sunweike/VisionMPV",
-      "stargazersCount": 310,
-      "forksCount": 13,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-tv",
-        "apple-tv",
-        "blu-ray",
-        "dolby-vision",
-        "emby",
-        "hdr",
-        "home-theater",
-        "ios",
-        "iptv",
-        "jellyfin",
-        "linux",
-        "macos",
-        "media-player",
-        "mpv",
-        "nas",
-        "tvos",
-        "webdav",
-        "windows",
-        "xbox"
-      ],
-      "releasesUrl": "https://api.github.com/repos/sunweike/VisionMPV/releases{/id}",
-      "updatedAt": "2026-12-17T12:43:58Z",
-      "createdAt": "2026-11-19T17:26:22Z",
-      "pushedAt": "2026-12-17T12:20:53Z",
-      "downloadCount": 40772,
-      "openIssuesCount": 1,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.38.27",
-          "publishedAt": "2026-12-17T12:20:53Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.38.27",
-        "fileName": "VisionMPV-Android-v1.38.27.apk",
-        "apkUrl": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.27/VisionMPV-Android-v1.38.27.apk",
-        "size": 98611609,
-        "publishedAt": "2026-12-17T12:20:53Z"
-      },
-      "latestReleaseDate": "2026-12-17T12:20:53Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 269.63,
-      "iconUrl": null,
-      "categories": [
-        "cloud-storage",
-        "local-media-player",
-        "multimedia",
-        "video-players",
-        "online-media-player",
-        "streaming-app",
-        "trending",
         "new-releases"
       ]
     },
@@ -1614,27 +3377,28 @@
       "releasesUrl": "https://api.github.com/repos/MakD/AFinity/releases{/id}",
       "updatedAt": "2026-12-17T06:17:44Z",
       "createdAt": "2025-10-01T10:50:36Z",
-      "pushedAt": "2026-12-17T09:16:32Z",
-      "downloadCount": 32180,
-      "openIssuesCount": 16,
+      "pushedAt": "2026-12-19T06:44:25Z",
+      "downloadCount": 32652,
+      "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.12.12-beta",
-          "publishedAt": "2026-12-13T17:03:26Z"
+          "tag": "v0.12.13-beta",
+          "publishedAt": "2026-12-18T17:18:47Z"
         }
       },
       "androidApk": {
-        "tag": "v0.12.12-beta",
-        "fileName": "afinity-v0.12.12-beta-arm64-v8a-release.apk",
-        "apkUrl": "https://github.com/MakD/AFinity/releases/download/v0.12.12-beta/afinity-v0.12.12-beta-arm64-v8a-release.apk",
-        "size": 36681465,
-        "publishedAt": "2026-12-13T17:03:26Z"
+        "tag": "v0.12.13-beta",
+        "fileName": "afinity-v0.12.13-beta-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/MakD/AFinity/releases/download/v0.12.13-beta/afinity-v0.12.13-beta-arm64-v8a-release.apk",
+        "size": 35395268,
+        "publishedAt": "2026-12-18T17:18:47Z"
       },
-      "latestReleaseDate": "2026-12-13T17:03:26Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
+      "latestReleaseDate": "2026-12-18T17:18:47Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 139.18,
       "iconUrl": "https://raw.githubusercontent.com/MakD/AFinity/master/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "local-media-player",
@@ -1642,7 +3406,70 @@
         "music-audio",
         "video-players",
         "online-media-player",
+        "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 579442409,
+      "name": "Felicity",
+      "fullName": "Hamza417/Felicity",
+      "owner": {
+        "login": "Hamza417",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/23103729?v=4"
+      },
+      "description": "Premium audiophile grade offline music player with native DSP, Visualizer, 10-Band Equalizer, Parametric Equalizer with PreAmp and Milkdrop support, currently in initial alpha testing.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Hamza417/Felicity",
+      "stargazersCount": 264,
+      "forksCount": 28,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "audiophile",
+        "dsp",
+        "exoplayer",
+        "ffmpeg",
+        "java",
+        "kotlin",
+        "milkdrop",
+        "music-player",
+        "opengl",
+        "parametric-equalizer",
+        "visualizer"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Hamza417/Felicity/releases{/id}",
+      "updatedAt": "2026-12-18T11:38:17Z",
+      "createdAt": "2022-12-17T17:59:21Z",
+      "pushedAt": "2026-12-19T04:47:16Z",
+      "downloadCount": 9149,
+      "openIssuesCount": 50,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.0.37_alpha",
+          "publishedAt": "2026-12-14T15:11:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.0.37_alpha",
+        "fileName": "felicity-foss-universal.apk",
+        "apkUrl": "https://github.com/Hamza417/Felicity/releases/download/0.0.37_alpha/felicity-foss-universal.apk",
+        "size": 39591232,
+        "publishedAt": "2026-12-14T15:11:12Z"
+      },
+      "latestReleaseDate": "2026-12-14T15:11:12Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 72.61,
+      "iconUrl": "https://raw.githubusercontent.com/Hamza417/Felicity/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "trending"
       ]
     },
     {
@@ -1711,6 +3538,67 @@
       ]
     },
     {
+      "id": 1259742213,
+      "name": "Bluke",
+      "fullName": "arnav-kr/Bluke",
+      "owner": {
+        "login": "arnav-kr",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/72879799?v=4"
+      },
+      "description": "Bluke turns your phone into a Bluetooth mechanical keyboard, a Gamepad, Trackpad and a Multimedia remote",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/arnav-kr/Bluke",
+      "stargazersCount": 235,
+      "forksCount": 44,
+      "language": "Kotlin",
+      "topics": [
+        "andorid",
+        "android-app",
+        "bluetooth",
+        "bluetooth-hid",
+        "bluetooth-keyboard",
+        "hid",
+        "jetpack-compose",
+        "keyboard",
+        "kotlin",
+        "mechanical-keyboard",
+        "simulator",
+        "wireless-keyboard"
+      ],
+      "releasesUrl": "https://api.github.com/repos/arnav-kr/Bluke/releases{/id}",
+      "updatedAt": "2026-12-18T22:04:53Z",
+      "createdAt": "2026-06-04T20:13:49Z",
+      "pushedAt": "2026-12-14T18:44:40Z",
+      "downloadCount": 5860,
+      "openIssuesCount": 21,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.0",
+          "publishedAt": "2026-10-08T20:45:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.0",
+        "fileName": "bluke-1.1.0.apk",
+        "apkUrl": "https://github.com/arnav-kr/Bluke/releases/download/v1.1.0/bluke-1.1.0.apk",
+        "size": 4222864,
+        "publishedAt": "2026-10-08T20:45:13Z"
+      },
+      "latestReleaseDate": "2026-10-08T20:45:13Z",
+      "releaseRecency": 71,
+      "releaseRecencyText": "Released 71 days ago",
+      "trendingScore": 92.86,
+      "iconUrl": "https://raw.githubusercontent.com/arnav-kr/Bluke/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "connectivity",
+        "keyboard-ime",
+        "multimedia",
+        "trending"
+      ]
+    },
+    {
       "id": 1203199624,
       "name": "OpalPlayer",
       "fullName": "OpalPlayer/OpalPlayer",
@@ -1747,10 +3635,10 @@
         "zig"
       ],
       "releasesUrl": "https://api.github.com/repos/OpalPlayer/OpalPlayer/releases{/id}",
-      "updatedAt": "2026-12-16T04:51:33Z",
+      "updatedAt": "2026-12-19T06:41:42Z",
       "createdAt": "2026-04-06T20:23:13Z",
-      "pushedAt": "2026-12-15T22:17:16Z",
-      "downloadCount": 8314,
+      "pushedAt": "2026-12-19T00:30:19Z",
+      "downloadCount": 8474,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1768,9 +3656,9 @@
         "publishedAt": "2026-12-06T13:14:38Z"
       },
       "latestReleaseDate": "2026-12-06T13:14:38Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 22.4,
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "trendingScore": 22.27,
       "iconUrl": null,
       "categories": [
         "ai-chat",
@@ -1798,7 +3686,7 @@
       "description": "Entryway 发布仓库：Android 手机、Android TV、Windows 的安装包与更新检测。聚合 Emby、Jellyfin、Plex、飞牛影视、极影视、音乐服务器、IPTV 与点播、网盘与 NAS 的影音客户端。官网 entryway.top · Official Entryway releases.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/YuSheng-Jack/Entryway_Release",
-      "stargazersCount": 211,
+      "stargazersCount": 214,
       "forksCount": 5,
       "language": null,
       "topics": [
@@ -1814,10 +3702,10 @@
         "releases"
       ],
       "releasesUrl": "https://api.github.com/repos/YuSheng-Jack/Entryway_Release/releases{/id}",
-      "updatedAt": "2026-12-17T03:01:38Z",
+      "updatedAt": "2026-12-18T09:35:52Z",
       "createdAt": "2026-03-28T12:31:57Z",
       "pushedAt": "2026-12-17T09:29:12Z",
-      "downloadCount": 9681,
+      "downloadCount": 9797,
       "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1835,9 +3723,9 @@
         "publishedAt": "2026-12-14T02:43:34Z"
       },
       "latestReleaseDate": "2026-12-14T02:43:34Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 38.98,
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 39.15,
       "iconUrl": null,
       "categories": [
         "multimedia",
@@ -1846,77 +3734,6 @@
         "online-media-player",
         "streaming-app",
         "trending",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1388185153,
-      "name": "voice-teleprompter-android",
-      "fullName": "olerast67/voice-teleprompter-android",
-      "owner": {
-        "login": "olerast67",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/53008835?v=4"
-      },
-      "description": "Suflyor (Суфлёр): free voice-following teleprompter app for Android. Scrolls as you speak, floats over Instagram, TikTok and the camera. Speech recognized on the phone in 14 languages; scripts from Telegram; an offline APK without internet permission. Телесуфлёр по голосу для Android.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/olerast67/voice-teleprompter-android",
-      "stargazersCount": 178,
-      "forksCount": 34,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "content-creation",
-        "foss",
-        "instagram-reels",
-        "jetpack-compose",
-        "kotlin",
-        "offline",
-        "on-device-ai",
-        "open-source",
-        "privacy",
-        "sherpa-onnx",
-        "speech-recognition",
-        "speech-to-text",
-        "teleprompter",
-        "teleprompter-app",
-        "tiktok",
-        "video-recording",
-        "voice-teleprompter",
-        "youtube"
-      ],
-      "releasesUrl": "https://api.github.com/repos/olerast67/voice-teleprompter-android/releases{/id}",
-      "updatedAt": "2026-12-17T09:01:32Z",
-      "createdAt": "2026-09-25T21:01:59Z",
-      "pushedAt": "2026-12-17T08:51:33Z",
-      "downloadCount": 6023,
-      "openIssuesCount": 34,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.27",
-          "publishedAt": "2026-12-15T12:28:45Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.27",
-        "fileName": "Suflyor-0.27-offline.apk",
-        "apkUrl": "https://github.com/olerast67/voice-teleprompter-android/releases/download/v0.27/Suflyor-0.27-offline.apk",
-        "size": 139774092,
-        "publishedAt": "2026-12-15T12:28:45Z"
-      },
-      "latestReleaseDate": "2026-12-15T12:28:45Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "iconUrl": null,
-      "categories": [
-        "internet",
-        "messaging",
-        "multimedia",
-        "video-players",
-        "online-media-player",
-        "security",
         "new-releases"
       ]
     },
@@ -1931,7 +3748,7 @@
       "description": "VLC Media Player Redesign (unofficial): VLC 4 with the interface designed by Juxtopposed (CC BY 4.0), for Windows, Linux, macOS and Android, and Juxto Media Player for Samsung TVs. The real VLC engine and codecs. Not affiliated with VideoLAN.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/KuchiSofts/vlc-redesign",
-      "stargazersCount": 175,
+      "stargazersCount": 183,
       "forksCount": 12,
       "language": "C",
       "topics": [
@@ -1957,11 +3774,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/KuchiSofts/vlc-redesign/releases{/id}",
-      "updatedAt": "2026-12-17T04:28:21Z",
+      "updatedAt": "2026-12-19T02:42:16Z",
       "createdAt": "2026-10-20T13:30:49Z",
-      "pushedAt": "2026-12-17T12:47:45Z",
-      "downloadCount": 24732,
-      "openIssuesCount": 2,
+      "pushedAt": "2026-12-19T05:06:54Z",
+      "downloadCount": 26495,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1978,13 +3795,335 @@
         "publishedAt": "2026-12-14T13:14:17Z"
       },
       "latestReleaseDate": "2026-12-14T13:14:17Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 81.4,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 82.03,
       "iconUrl": null,
       "categories": [
         "connectivity",
         "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1388185153,
+      "name": "voice-teleprompter-android",
+      "fullName": "olerast67/voice-teleprompter-android",
+      "owner": {
+        "login": "olerast67",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/53008835?v=4"
+      },
+      "description": "Suflyor (Суфлёр): free voice-following teleprompter app for Android. Scrolls as you speak, floats over Instagram, TikTok and the camera. Speech recognized on the phone in 14 languages; scripts from Telegram; an offline APK without internet permission. Телесуфлёр по голосу для Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/olerast67/voice-teleprompter-android",
+      "stargazersCount": 182,
+      "forksCount": 38,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "content-creation",
+        "foss",
+        "instagram-reels",
+        "jetpack-compose",
+        "kotlin",
+        "offline",
+        "on-device-ai",
+        "open-source",
+        "privacy",
+        "sherpa-onnx",
+        "speech-recognition",
+        "speech-to-text",
+        "teleprompter",
+        "teleprompter-app",
+        "tiktok",
+        "video-recording",
+        "voice-teleprompter",
+        "youtube"
+      ],
+      "releasesUrl": "https://api.github.com/repos/olerast67/voice-teleprompter-android/releases{/id}",
+      "updatedAt": "2026-12-18T21:13:56Z",
+      "createdAt": "2026-09-25T21:01:59Z",
+      "pushedAt": "2026-12-18T04:32:14Z",
+      "downloadCount": 6300,
+      "openIssuesCount": 34,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.28",
+          "publishedAt": "2026-12-18T04:15:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.28",
+        "fileName": "Suflyor-0.28-offline.apk",
+        "apkUrl": "https://github.com/olerast67/voice-teleprompter-android/releases/download/v0.28/Suflyor-0.28-offline.apk",
+        "size": 139852232,
+        "publishedAt": "2026-12-18T04:15:07Z"
+      },
+      "latestReleaseDate": "2026-12-18T04:15:07Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 142.33,
+      "iconUrl": null,
+      "categories": [
+        "internet",
+        "messaging",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "security",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1055099862,
+      "name": "CleanSweep",
+      "fullName": "loopotto/CleanSweep",
+      "owner": {
+        "login": "loopotto",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/230376608?v=4"
+      },
+      "description": "A modern, powerful and feature-rich media management app for Android featuring a swipe-to-sort interface and advanced duplicate/similar media detection.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/loopotto/CleanSweep",
+      "stargazersCount": 163,
+      "forksCount": 12,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "cleaner",
+        "duplicate-finder",
+        "file-manager",
+        "gallery",
+        "jetpack-compose",
+        "kotlin",
+        "material-design",
+        "media-management",
+        "organizer",
+        "phash",
+        "photo-organizer",
+        "similar-finder",
+        "swiper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/loopotto/CleanSweep/releases{/id}",
+      "updatedAt": "2026-12-18T12:43:00Z",
+      "createdAt": "2025-09-11T19:09:33Z",
+      "pushedAt": "2026-02-08T18:28:33Z",
+      "downloadCount": 8501,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-02-02T00:06:33Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "cleansweep-v1.0.0-release.apk",
+        "apkUrl": "https://github.com/loopotto/CleanSweep/releases/download/v1.0.0/cleansweep-v1.0.0-release.apk",
+        "size": 11176581,
+        "publishedAt": "2026-02-02T00:06:33Z"
+      },
+      "latestReleaseDate": "2026-02-02T00:06:33Z",
+      "releaseRecency": 320,
+      "releaseRecencyText": "Released 320 days ago",
+      "trendingScore": 59.04,
+      "iconUrl": "https://raw.githubusercontent.com/loopotto/CleanSweep/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "file-transfer",
+        "gallery",
+        "multimedia",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 624025978,
+      "name": "InstaLoaderApp",
+      "fullName": "AzeemIdrisi/InstaLoaderApp",
+      "owner": {
+        "login": "AzeemIdrisi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/112647789?v=4"
+      },
+      "description": "Instagram Bulk Media Downloader for Android based on instaloader",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AzeemIdrisi/InstaLoaderApp",
+      "stargazersCount": 132,
+      "forksCount": 31,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "bulk-download",
+        "bulk-downloader",
+        "chaquopy",
+        "collaborate",
+        "downloader",
+        "github",
+        "hacktoberfest",
+        "instagram",
+        "instagram-api",
+        "instagram-bot",
+        "instagram-scraper",
+        "instagramdownloader",
+        "instaloader",
+        "kotlin",
+        "python"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AzeemIdrisi/InstaLoaderApp/releases{/id}",
+      "updatedAt": "2026-12-18T18:27:38Z",
+      "createdAt": "2023-04-05T15:30:56Z",
+      "pushedAt": "2026-05-31T11:54:02Z",
+      "downloadCount": 14745,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.0",
+          "publishedAt": "2026-05-31T11:44:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.0",
+        "fileName": "InstaLoaderApp-2.0.0-release.apk",
+        "apkUrl": "https://github.com/AzeemIdrisi/InstaLoaderApp/releases/download/v2.0.0/InstaLoaderApp-2.0.0-release.apk",
+        "size": 38807168,
+        "publishedAt": "2026-05-31T11:44:24Z"
+      },
+      "latestReleaseDate": "2026-05-31T11:44:24Z",
+      "releaseRecency": 201,
+      "releaseRecencyText": "Released 201 days ago",
+      "trendingScore": 39.95,
+      "iconUrl": "https://raw.githubusercontent.com/AzeemIdrisi/InstaLoaderApp/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "file-transfer",
+        "multimedia",
+        "trending"
+      ]
+    },
+    {
+      "id": 1221635425,
+      "name": "gabi",
+      "fullName": "Hotaro26/gabi",
+      "owner": {
+        "login": "Hotaro26",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/173435291?v=4"
+      },
+      "description": "All in one media/image downloader app for android based on yt-dlp, gallery-dl python library and newpipe extractor along with cobalt api instance, following material 3 expressive  ui ",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Hotaro26/gabi",
+      "stargazersCount": 129,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "android-application",
+        "app",
+        "cobalt",
+        "download-manager",
+        "downloader-for-youtube",
+        "fdroid",
+        "foss",
+        "gallery-dl",
+        "image-downloader",
+        "material-design",
+        "material-ui",
+        "media-downloader",
+        "offline",
+        "oss",
+        "python",
+        "yt-dlp",
+        "yt-downloader"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Hotaro26/gabi/releases{/id}",
+      "updatedAt": "2026-12-18T20:08:16Z",
+      "createdAt": "2026-04-26T13:38:07Z",
+      "pushedAt": "2026-11-28T04:21:59Z",
+      "downloadCount": 5926,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.11.0",
+          "publishedAt": "2026-11-28T04:23:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.11.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/Hotaro26/gabi/releases/download/v4.11.0/app-release.apk",
+        "size": 51105654,
+        "publishedAt": "2026-11-28T04:23:04Z"
+      },
+      "latestReleaseDate": "2026-11-28T04:23:04Z",
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 47.93,
+      "iconUrl": null,
+      "categories": [
+        "file-transfer",
+        "gallery",
+        "internet",
+        "multimedia",
+        "video-players",
+        "trending"
+      ]
+    },
+    {
+      "id": 1365948101,
+      "name": "VesperTV",
+      "fullName": "NoXqc/VesperTV",
+      "owner": {
+        "login": "NoXqc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/123478141?v=4"
+      },
+      "description": "Free, open-source universal media player for Android TV, Fire TV, phones and Windows: live IPTV (M3U / Xtream Codes) with a real TV guide, custom add-ons and your own Jellyfin or Emby server. No ads, no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/NoXqc/VesperTV",
+      "stargazersCount": 129,
+      "forksCount": 28,
+      "language": "Dart",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/NoXqc/VesperTV/releases{/id}",
+      "updatedAt": "2026-12-19T06:19:26Z",
+      "createdAt": "2026-09-11T11:24:15Z",
+      "pushedAt": "2026-12-18T20:58:20Z",
+      "downloadCount": 24782,
+      "openIssuesCount": 16,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.0.76",
+          "publishedAt": "2026-12-13T17:59:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.0.76",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/NoXqc/VesperTV/releases/download/1.0.76/app-release.apk",
+        "size": 83283035,
+        "publishedAt": "2026-12-13T17:59:19Z"
+      },
+      "latestReleaseDate": "2026-12-13T17:59:19Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 41.33,
+      "iconUrl": null,
+      "categories": [
         "multimedia",
         "video-players",
         "online-media-player",
@@ -2004,7 +4143,7 @@
       "description": "An Apple TV style player for your own playlists (M3U, Xtream, Stalker), Plex, Jellyfin, Emby and Stremio addons. On Samsung, LG, Android TV, Fire TV, iPhone, iPad, Android, Windows, Mac, Linux and Steam Deck.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Knikt/APL-TV",
-      "stargazersCount": 127,
+      "stargazersCount": 128,
       "forksCount": 25,
       "language": "JavaScript",
       "topics": [
@@ -2030,11 +4169,11 @@
         "xtream"
       ],
       "releasesUrl": "https://api.github.com/repos/Knikt/APL-TV/releases{/id}",
-      "updatedAt": "2026-12-16T07:16:42Z",
+      "updatedAt": "2026-12-18T18:07:17Z",
       "createdAt": "2026-11-06T14:43:10Z",
       "pushedAt": "2026-12-16T19:15:56Z",
-      "downloadCount": 2214,
-      "openIssuesCount": 11,
+      "downloadCount": 2462,
+      "openIssuesCount": 23,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -2051,9 +4190,9 @@
         "publishedAt": "2026-12-16T18:22:29Z"
       },
       "latestReleaseDate": "2026-12-16T18:22:29Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 68.5,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 65.95,
       "iconUrl": null,
       "categories": [
         "multimedia",
@@ -2075,8 +4214,8 @@
       "description": "Android TV and Google TV launcher, ad-free and open source. A home screen built around what you watch.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Gingerbreadfork/lounge",
-      "stargazersCount": 121,
-      "forksCount": 12,
+      "stargazersCount": 123,
+      "forksCount": 13,
       "language": "Rust",
       "topics": [
         "android-launcher",
@@ -2100,30 +4239,30 @@
         "tv-launcher"
       ],
       "releasesUrl": "https://api.github.com/repos/Gingerbreadfork/lounge/releases{/id}",
-      "updatedAt": "2026-12-17T02:09:06Z",
+      "updatedAt": "2026-12-19T04:49:37Z",
       "createdAt": "2026-10-18T17:40:34Z",
-      "pushedAt": "2026-12-17T12:08:53Z",
-      "downloadCount": 4936,
-      "openIssuesCount": 5,
+      "pushedAt": "2026-12-18T13:57:15Z",
+      "downloadCount": 5581,
+      "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.0.3",
-          "publishedAt": "2026-12-17T03:24:25Z"
+          "tag": "v1.0.4",
+          "publishedAt": "2026-12-17T17:49:51Z"
         }
       },
       "androidApk": {
-        "tag": "v1.0.3",
-        "fileName": "Lounge-1.0.3.apk",
-        "apkUrl": "https://github.com/Gingerbreadfork/lounge/releases/download/v1.0.3/Lounge-1.0.3.apk",
-        "size": 35069282,
-        "publishedAt": "2026-12-17T03:24:25Z"
+        "tag": "v1.0.4",
+        "fileName": "Lounge-1.0.4.apk",
+        "apkUrl": "https://github.com/Gingerbreadfork/lounge/releases/download/v1.0.4/Lounge-1.0.4.apk",
+        "size": 35527740,
+        "publishedAt": "2026-12-17T17:49:51Z"
       },
-      "latestReleaseDate": "2026-12-17T03:24:25Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 46.02,
+      "latestReleaseDate": "2026-12-17T17:49:51Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 45.33,
       "iconUrl": "https://raw.githubusercontent.com/Gingerbreadfork/lounge/main/docs/logo.png",
       "categories": [
         "launcher",
@@ -2137,53 +4276,181 @@
       ]
     },
     {
-      "id": 1365948101,
-      "name": "VesperTV",
-      "fullName": "NoXqc/VesperTV",
+      "id": 1096882323,
+      "name": "OnePlayer",
+      "fullName": "googol-apps/OnePlayer",
       "owner": {
-        "login": "NoXqc",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/123478141?v=4"
+        "login": "googol-apps",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/46754437?v=4"
       },
-      "description": "Free, open-source universal media player for Android TV, Fire TV, phones and Windows: live IPTV (M3U / Xtream Codes) with a real TV guide, custom add-ons and your own Jellyfin or Emby server. No ads, no tracking.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/NoXqc/VesperTV",
-      "stargazersCount": 121,
-      "forksCount": 27,
-      "language": "Dart",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/NoXqc/VesperTV/releases{/id}",
-      "updatedAt": "2026-12-17T00:40:50Z",
-      "createdAt": "2026-09-11T11:24:15Z",
-      "pushedAt": "2026-12-16T18:10:25Z",
-      "downloadCount": 23773,
-      "openIssuesCount": 15,
+      "description": "One Player is an offline‑first, all‑in‑one, all‑format native Android Media player designed to be your universal hub for music and video. Built for Android devices, it delivers effortless playback across every format — MP4, MKV, AVI, MOV, FLV, WMV, WEBM, FLAC, MP3, AAC, OGG, WAV, AVC, HEVC (H.265), HD, SD, 4K, 8K, and more",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/googol-apps/OnePlayer",
+      "stargazersCount": 120,
+      "forksCount": 11,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "audio-player",
+        "exoplayer",
+        "jetpack-compose",
+        "music-player",
+        "oneplayer",
+        "video-player",
+        "video-streaming"
+      ],
+      "releasesUrl": "https://api.github.com/repos/googol-apps/OnePlayer/releases{/id}",
+      "updatedAt": "2026-12-17T02:11:44Z",
+      "createdAt": "2025-11-15T05:40:33Z",
+      "pushedAt": "2026-12-12T16:32:41Z",
+      "downloadCount": 6305,
+      "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "1.0.76",
-          "publishedAt": "2026-12-13T17:59:19Z"
+          "tag": "v1.9.0",
+          "publishedAt": "2026-12-12T16:32:42Z"
         }
       },
       "androidApk": {
-        "tag": "1.0.76",
-        "fileName": "app-release.apk",
-        "apkUrl": "https://github.com/NoXqc/VesperTV/releases/download/1.0.76/app-release.apk",
-        "size": 83283035,
-        "publishedAt": "2026-12-13T17:59:19Z"
+        "tag": "v1.9.0",
+        "fileName": "app-community-release-unsigned-signed.apk",
+        "apkUrl": "https://github.com/googol-apps/OnePlayer/releases/download/v1.9.0/app-community-release-unsigned-signed.apk",
+        "size": 11259464,
+        "publishedAt": "2026-12-12T16:32:42Z"
       },
-      "latestReleaseDate": "2026-12-13T17:59:19Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 39.95,
-      "iconUrl": null,
+      "latestReleaseDate": "2026-12-12T16:32:42Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 93.02,
+      "iconUrl": "https://raw.githubusercontent.com/googol-apps/OnePlayer/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "trending"
+      ]
+    },
+    {
+      "id": 1148835009,
+      "name": "BiliTools",
+      "fullName": "happycola233/BiliTools",
+      "owner": {
+        "login": "happycola233",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/91878264?v=4"
+      },
+      "description": "📺 BiliTools for Android：哔哩哔哩多媒体解析与下载工具 · A Bilibili media parser and downloader",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/happycola233/BiliTools",
+      "stargazersCount": 117,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "bilibili",
+        "bilibili-download",
+        "bilibili-downloader",
+        "jetpack-compose",
+        "kotlin",
+        "material-design",
+        "material3",
+        "video-downloader"
+      ],
+      "releasesUrl": "https://api.github.com/repos/happycola233/BiliTools/releases{/id}",
+      "updatedAt": "2026-12-14T20:21:40Z",
+      "createdAt": "2026-02-03T12:25:44Z",
+      "pushedAt": "2026-12-15T05:32:42Z",
+      "downloadCount": 4588,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.1",
+          "publishedAt": "2026-11-29T11:32:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.1",
+        "fileName": "BiliTools-v4.1-universal.apk",
+        "apkUrl": "https://github.com/happycola233/BiliTools/releases/download/v4.1/BiliTools-v4.1-universal.apk",
+        "size": 157023654,
+        "publishedAt": "2026-11-29T11:32:16Z"
+      },
+      "latestReleaseDate": "2026-11-29T11:32:16Z",
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 106.36,
+      "iconUrl": "https://raw.githubusercontent.com/happycola233/BiliTools/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "file-transfer",
         "multimedia",
         "video-players",
         "online-media-player",
-        "streaming-app",
-        "trending",
-        "new-releases"
+        "trending"
+      ]
+    },
+    {
+      "id": 495044961,
+      "name": "Just-Listen",
+      "fullName": "RLD-JL/Just-Listen",
+      "owner": {
+        "login": "RLD-JL",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/106017010?v=4"
+      },
+      "description": "A media player",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/RLD-JL/Just-Listen",
+      "stargazersCount": 104,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "ios",
+        "ios-app",
+        "jetpack-compose",
+        "koin-injection",
+        "kotlin",
+        "kotlin-android",
+        "kotlin-coroutines",
+        "kotlin-multiplatform",
+        "ktor",
+        "sqldelight"
+      ],
+      "releasesUrl": "https://api.github.com/repos/RLD-JL/Just-Listen/releases{/id}",
+      "updatedAt": "2026-12-18T05:44:39Z",
+      "createdAt": "2022-05-22T11:49:48Z",
+      "pushedAt": "2026-12-13T19:58:49Z",
+      "downloadCount": 4678,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.1",
+          "publishedAt": "2026-12-13T19:58:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.1",
+        "fileName": "justlisten-foss-release.apk",
+        "apkUrl": "https://github.com/RLD-JL/Just-Listen/releases/download/v2.2.1/justlisten-foss-release.apk",
+        "size": 4924684,
+        "publishedAt": "2026-12-13T19:58:49Z"
+      },
+      "latestReleaseDate": "2026-12-13T19:58:49Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 115.24,
+      "iconUrl": "https://raw.githubusercontent.com/RLD-JL/Just-Listen/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "multimedia",
+        "trending"
       ]
     },
     {
@@ -2219,8 +4486,8 @@
       "releasesUrl": "https://api.github.com/repos/zoga2o3-ops/Nuvio-One-M/releases{/id}",
       "updatedAt": "2026-12-16T10:54:33Z",
       "createdAt": "2026-11-02T13:00:28Z",
-      "pushedAt": "2026-12-17T10:52:47Z",
-      "downloadCount": 18396,
+      "pushedAt": "2026-12-18T19:55:42Z",
+      "downloadCount": 19055,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2238,9 +4505,9 @@
         "publishedAt": "2026-12-16T16:57:42Z"
       },
       "latestReleaseDate": "2026-12-16T16:57:42Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 87.09,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 85.17,
       "iconUrl": "https://raw.githubusercontent.com/zoga2o3-ops/Nuvio-One-M/livetv-nownext-sports/composeApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher.webp",
       "categories": [
         "connectivity",
@@ -2254,6 +4521,60 @@
         "vpn",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1185634501,
+      "name": "StashFlow",
+      "fullName": "Alchemist-Aloha/StashFlow",
+      "owner": {
+        "login": "Alchemist-Aloha",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/103620968?v=4"
+      },
+      "description": "Multi-platform client for a Stash server, with modern Material 3 UI.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Alchemist-Aloha/StashFlow",
+      "stargazersCount": 96,
+      "forksCount": 5,
+      "language": "Dart",
+      "topics": [
+        "android-app",
+        "desktop",
+        "flutter",
+        "media",
+        "multiplatform",
+        "self-hosted",
+        "stash"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Alchemist-Aloha/StashFlow/releases{/id}",
+      "updatedAt": "2026-12-17T01:14:57Z",
+      "createdAt": "2026-03-18T19:40:27Z",
+      "pushedAt": "2026-12-18T17:00:00Z",
+      "downloadCount": 17509,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.47.0",
+          "publishedAt": "2026-12-17T18:46:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.47.0",
+        "fileName": "StashFlow-1.47.0+133-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/Alchemist-Aloha/StashFlow/releases/download/v1.47.0/StashFlow-1.47.0%2B133-android-arm64-v8a.apk",
+        "size": 37930376,
+        "publishedAt": "2026-12-17T18:46:28Z"
+      },
+      "latestReleaseDate": "2026-12-17T18:46:28Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 26.98,
+      "iconUrl": "https://raw.githubusercontent.com/Alchemist-Aloha/StashFlow/main/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "categories": [
+        "multimedia",
+        "trending"
       ]
     },
     {
@@ -2354,28 +4675,28 @@
       "releasesUrl": "https://api.github.com/repos/silirim/VodMax/releases{/id}",
       "updatedAt": "2026-12-13T23:38:51Z",
       "createdAt": "2026-10-29T08:52:49Z",
-      "pushedAt": "2026-12-17T08:49:25Z",
-      "downloadCount": 4632,
+      "pushedAt": "2026-12-17T19:18:46Z",
+      "downloadCount": 4757,
       "openIssuesCount": 13,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.6.24",
-          "publishedAt": "2026-12-17T08:49:26Z"
+          "tag": "v0.6.25",
+          "publishedAt": "2026-12-17T19:18:47Z"
         }
       },
       "androidApk": {
-        "tag": "v0.6.24",
+        "tag": "v0.6.25",
         "fileName": "VodMax.apk",
-        "apkUrl": "https://github.com/silirim/VodMax/releases/download/v0.6.24/VodMax.apk",
-        "size": 32816932,
-        "publishedAt": "2026-12-17T08:49:26Z"
+        "apkUrl": "https://github.com/silirim/VodMax/releases/download/v0.6.25/VodMax.apk",
+        "size": 32823788,
+        "publishedAt": "2026-12-17T19:18:47Z"
       },
-      "latestReleaseDate": "2026-12-17T08:49:26Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 40.51,
+      "latestReleaseDate": "2026-12-17T19:18:47Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 39.8,
       "iconUrl": null,
       "categories": [
         "ai-chat",
@@ -2445,7 +4766,7 @@
       "description": "Native Kotlin IPTV & media client for Android, Android TV, Fire TV and Android Auto (parked). Xtream Codes, M3U, Stalker Portal, Jellyfin and Plex merged into one D-pad UI, extended by plugins and Stremio addons. Views/XML, no Compose.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LumoraPlayer/Lumora",
-      "stargazersCount": 78,
+      "stargazersCount": 79,
       "forksCount": 6,
       "language": "Kotlin",
       "topics": [
@@ -2471,30 +4792,30 @@
         "xtream-codes"
       ],
       "releasesUrl": "https://api.github.com/repos/LumoraPlayer/Lumora/releases{/id}",
-      "updatedAt": "2026-12-17T10:38:26Z",
+      "updatedAt": "2026-12-18T17:50:21Z",
       "createdAt": "2026-10-12T09:25:03Z",
-      "pushedAt": "2026-12-14T14:45:44Z",
-      "downloadCount": 9158,
-      "openIssuesCount": 3,
+      "pushedAt": "2026-12-18T22:53:51Z",
+      "downloadCount": 9532,
+      "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v8.2",
-          "publishedAt": "2026-12-13T16:32:02Z"
+          "tag": "v8.4",
+          "publishedAt": "2026-12-18T23:02:13Z"
         }
       },
       "androidApk": {
-        "tag": "v8.2",
+        "tag": "v8.4",
         "fileName": "Lumora.apk",
-        "apkUrl": "https://github.com/LumoraPlayer/Lumora/releases/download/v8.2/Lumora.apk",
-        "size": 33421679,
-        "publishedAt": "2026-12-13T16:32:02Z"
+        "apkUrl": "https://github.com/LumoraPlayer/Lumora/releases/download/v8.4/Lumora.apk",
+        "size": 33442215,
+        "publishedAt": "2026-12-18T23:02:13Z"
       },
-      "latestReleaseDate": "2026-12-13T16:32:02Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 74.64,
+      "latestReleaseDate": "2026-12-18T23:02:13Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 74.58,
       "iconUrl": "https://raw.githubusercontent.com/LumoraPlayer/Lumora/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "multimedia",
@@ -2577,6 +4898,245 @@
         "tools",
         "productivity",
         "new-releases"
+      ]
+    },
+    {
+      "id": 960567844,
+      "name": "RiGallery",
+      "fullName": "fast4x/RiGallery",
+      "owner": {
+        "login": "fast4x",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1484476?v=4"
+      },
+      "description": "An Advanced Android Media Gallery",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/fast4x/RiGallery",
+      "stargazersCount": 77,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "gallery-images",
+        "gallery-video"
+      ],
+      "releasesUrl": "https://api.github.com/repos/fast4x/RiGallery/releases{/id}",
+      "updatedAt": "2026-12-09T12:13:45Z",
+      "createdAt": "2025-04-04T16:56:11Z",
+      "pushedAt": "2026-08-09T21:23:43Z",
+      "downloadCount": 3393,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.6",
+          "publishedAt": "2025-06-20T20:23:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.6",
+        "fileName": "RiGallery-0.1.6-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/fast4x/RiGallery/releases/download/v0.1.6/RiGallery-0.1.6-arm64-v8a-release.apk",
+        "size": 51570538,
+        "publishedAt": "2025-06-20T20:23:41Z"
+      },
+      "latestReleaseDate": "2025-06-20T20:23:41Z",
+      "releaseRecency": 546,
+      "releaseRecencyText": "Released 546 days ago",
+      "trendingScore": 33.85,
+      "iconUrl": "https://raw.githubusercontent.com/fast4x/RiGallery/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "gallery",
+        "multimedia",
+        "trending"
+      ]
+    },
+    {
+      "id": 1353767174,
+      "name": "RawLens",
+      "fullName": "matthew777777/RawLens",
+      "owner": {
+        "login": "matthew777777",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/134064721?v=4"
+      },
+      "description": "RawLens is a photography-first, open-source Android camera built around a scene-referred RAW pipeline.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/matthew777777/RawLens",
+      "stargazersCount": 74,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-camera",
+        "camera2-api",
+        "camera2-api-android",
+        "computational-photography",
+        "demosaicking",
+        "image-processing",
+        "photography",
+        "super-resolution",
+        "super-resolution-image",
+        "vulkan",
+        "vulkan-api",
+        "vulkan-renderer"
+      ],
+      "releasesUrl": "https://api.github.com/repos/matthew777777/RawLens/releases{/id}",
+      "updatedAt": "2026-12-18T16:38:10Z",
+      "createdAt": "2026-09-01T16:06:10Z",
+      "pushedAt": "2026-12-16T11:26:17Z",
+      "downloadCount": 6186,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.4.69",
+          "publishedAt": "2026-12-11T06:37:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.4.69",
+        "fileName": "RawLens-2.4.69-release-arm64-v8a.apk",
+        "apkUrl": "https://github.com/matthew777777/RawLens/releases/download/2.4.69/RawLens-2.4.69-release-arm64-v8a.apk",
+        "size": 22888613,
+        "publishedAt": "2026-12-11T06:37:19Z"
+      },
+      "latestReleaseDate": "2026-12-11T06:37:19Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 45.7,
+      "iconUrl": "https://raw.githubusercontent.com/matthew777777/RawLens/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "multimedia",
+        "trending"
+      ]
+    },
+    {
+      "id": 1270217759,
+      "name": "OpenConverter",
+      "fullName": "nailong-hub/OpenConverter",
+      "owner": {
+        "login": "nailong-hub",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/356344390?v=4"
+      },
+      "description": "面向音频工作流的轻量级格式转换与解码工具，支持格式解密",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nailong-hub/OpenConverter",
+      "stargazersCount": 70,
+      "forksCount": 10,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "audio-converter",
+        "cross-platform",
+        "desktop-app",
+        "electron",
+        "ffmpeg",
+        "jetpack-compose",
+        "kgm-decrypt",
+        "kotlin",
+        "music-decrypter",
+        "ncm-decrypt",
+        "qmc-decrypt"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nailong-hub/OpenConverter/releases{/id}",
+      "updatedAt": "2026-12-15T10:22:53Z",
+      "createdAt": "2026-06-15T13:53:59Z",
+      "pushedAt": "2026-11-14T21:35:43Z",
+      "downloadCount": 4928,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.7-android",
+          "publishedAt": "2026-11-14T09:52:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.7-android",
+        "fileName": "openconverter-v1.4.7-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/nailong-hub/OpenConverter/releases/download/v1.4.7-android/openconverter-v1.4.7-android-arm64-v8a.apk",
+        "size": 45036889,
+        "publishedAt": "2026-11-14T09:52:08Z"
+      },
+      "latestReleaseDate": "2026-11-14T09:52:08Z",
+      "releaseRecency": 34,
+      "releaseRecencyText": "Released 34 days ago",
+      "trendingScore": 55.53,
+      "iconUrl": "https://raw.githubusercontent.com/nailong-hub/OpenConverter/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "multimedia",
+        "trending"
+      ]
+    },
+    {
+      "id": 1058478841,
+      "name": "HTTPOnFire",
+      "fullName": "zahidaz/HTTPOnFire",
+      "owner": {
+        "login": "zahidaz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/22270260?v=4"
+      },
+      "description": "Turn your Android phone into a web server and remote control panel. 25+ device APIs, live dashboard, file sharing, camera, mic streaming, app management, all over local WiFi. No root. No cloud.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/zahidaz/HTTPOnFire",
+      "stargazersCount": 67,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "device-management",
+        "http-server",
+        "jetpack-compose",
+        "kotlin",
+        "ktor",
+        "ktor-server",
+        "material-design",
+        "network-share",
+        "no-code",
+        "remote-control",
+        "rest-api",
+        "self-hosted",
+        "swagger"
+      ],
+      "releasesUrl": "https://api.github.com/repos/zahidaz/HTTPOnFire/releases{/id}",
+      "updatedAt": "2026-11-29T22:40:16Z",
+      "createdAt": "2025-09-17T06:32:14Z",
+      "pushedAt": "2026-03-13T15:34:55Z",
+      "downloadCount": 1047,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.0.7",
+          "publishedAt": "2026-03-13T15:34:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.0.7",
+        "fileName": "app-debug.apk",
+        "apkUrl": "https://github.com/zahidaz/HTTPOnFire/releases/download/v0.0.7/app-debug.apk",
+        "size": 35151161,
+        "publishedAt": "2026-03-13T15:34:55Z"
+      },
+      "latestReleaseDate": "2026-03-13T15:34:55Z",
+      "releaseRecency": 280,
+      "releaseRecencyText": "Released 280 days ago",
+      "trendingScore": 54.19,
+      "iconUrl": "https://raw.githubusercontent.com/zahidaz/HTTPOnFire/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "connectivity",
+        "multimedia",
+        "online-media-player",
+        "remote-controller",
+        "streaming-app",
+        "trending"
       ]
     },
     {
@@ -2692,7 +5252,7 @@
       "updatedAt": "2026-12-11T23:20:05Z",
       "createdAt": "2026-01-01T03:30:21Z",
       "pushedAt": "2026-10-10T19:07:45Z",
-      "downloadCount": 2993,
+      "downloadCount": 3040,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2710,9 +5270,9 @@
         "publishedAt": "2026-10-10T19:13:48Z"
       },
       "latestReleaseDate": "2026-10-10T19:13:48Z",
-      "releaseRecency": 67,
-      "releaseRecencyText": "Released 67 days ago",
-      "trendingScore": 38.6,
+      "releaseRecency": 69,
+      "releaseRecencyText": "Released 69 days ago",
+      "trendingScore": 38.58,
       "iconUrl": null,
       "categories": [
         "connectivity",
@@ -2831,6 +5391,57 @@
       ]
     },
     {
+      "id": 1302267853,
+      "name": "awd-teledrive-android",
+      "fullName": "putuwahyu29/awd-teledrive-android",
+      "owner": {
+        "login": "putuwahyu29",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/75474419?v=4"
+      },
+      "description": "Awd TeleDrive Android is an innovative Android application that transforms your Telegram account into an unlimited, secure personal cloud storage drive. Manage files, automate background backups, and navigate your media directory through a modern Material 3 interface built entirely with Jetpack Compose.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/putuwahyu29/awd-teledrive-android",
+      "stargazersCount": 54,
+      "forksCount": 14,
+      "language": "Kotlin",
+      "topics": [
+        "drive",
+        "kotlin-android",
+        "telegram"
+      ],
+      "releasesUrl": "https://api.github.com/repos/putuwahyu29/awd-teledrive-android/releases{/id}",
+      "updatedAt": "2026-12-18T00:38:11Z",
+      "createdAt": "2026-07-16T03:30:41Z",
+      "pushedAt": "2026-08-06T07:02:45Z",
+      "downloadCount": 3581,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.1",
+          "publishedAt": "2026-08-06T07:05:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.1",
+        "fileName": "awd-teledrive-v1.4.1-universal-release.apk",
+        "apkUrl": "https://github.com/putuwahyu29/awd-teledrive-android/releases/download/v1.4.1/awd-teledrive-v1.4.1-universal-release.apk",
+        "size": 53212181,
+        "publishedAt": "2026-08-06T07:05:43Z"
+      },
+      "latestReleaseDate": "2026-08-06T07:05:43Z",
+      "releaseRecency": 135,
+      "releaseRecencyText": "Released 135 days ago",
+      "trendingScore": 38.92,
+      "iconUrl": "https://raw.githubusercontent.com/putuwahyu29/awd-teledrive-android/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "messaging",
+        "multimedia",
+        "trending"
+      ]
+    },
+    {
       "id": 1220289343,
       "name": "firedown",
       "fullName": "solarizeddev/firedown",
@@ -2907,7 +5518,7 @@
       "updatedAt": "2026-12-14T18:25:35Z",
       "createdAt": "2026-07-28T15:13:00Z",
       "pushedAt": "2026-10-24T07:36:26Z",
-      "downloadCount": 2805,
+      "downloadCount": 2867,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2925,9 +5536,9 @@
         "publishedAt": "2026-09-07T14:23:45Z"
       },
       "latestReleaseDate": "2026-09-07T14:23:45Z",
-      "releaseRecency": 101,
-      "releaseRecencyText": "Released 101 days ago",
-      "trendingScore": 64.46,
+      "releaseRecency": 102,
+      "releaseRecencyText": "Released 102 days ago",
+      "trendingScore": 55.41,
       "iconUrl": "https://raw.githubusercontent.com/metehankaygsz/dashline/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "clock",
@@ -2978,28 +5589,28 @@
       "releasesUrl": "https://api.github.com/repos/raulshma/jellyplay/releases{/id}",
       "updatedAt": "2026-12-16T17:42:45Z",
       "createdAt": "2026-05-03T09:44:49Z",
-      "pushedAt": "2026-12-16T23:04:21Z",
-      "downloadCount": 4511,
-      "openIssuesCount": 4,
+      "pushedAt": "2026-12-18T10:06:19Z",
+      "downloadCount": 4585,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.11.18",
-          "publishedAt": "2026-12-08T10:40:49Z"
+          "tag": "v0.12.0",
+          "publishedAt": "2026-12-18T09:43:11Z"
         }
       },
       "androidApk": {
-        "tag": "v0.11.18",
-        "fileName": "jellyplay-v0.11.18-phone-store-universal.apk",
-        "apkUrl": "https://github.com/raulshma/jellyplay/releases/download/v0.11.18/jellyplay-v0.11.18-phone-store-universal.apk",
-        "size": 433460593,
-        "publishedAt": "2026-12-08T10:40:49Z"
+        "tag": "v0.12.0",
+        "fileName": "jellyplay-v0.12.0-phone-store-universal.apk",
+        "apkUrl": "https://github.com/raulshma/jellyplay/releases/download/v0.12.0/jellyplay-v0.12.0-phone-store-universal.apk",
+        "size": 435848477,
+        "publishedAt": "2026-12-18T09:43:11Z"
       },
-      "latestReleaseDate": "2026-12-08T10:40:49Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 73.56,
+      "latestReleaseDate": "2026-12-18T09:43:11Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 73.54,
       "iconUrl": "https://raw.githubusercontent.com/raulshma/jellyplay/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -3023,7 +5634,7 @@
       "description": "Yumeiro (夢色) — a free, open-source Android media hub: local music & video player, IPTV playlists, anime tracking (AniList/MAL) and CloudStream extensions, with signed, verifiable releases.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/siamform/yumeiro",
-      "stargazersCount": 48,
+      "stargazersCount": 50,
       "forksCount": 10,
       "language": "Kotlin",
       "topics": [
@@ -3044,30 +5655,30 @@
         "video-player"
       ],
       "releasesUrl": "https://api.github.com/repos/siamform/yumeiro/releases{/id}",
-      "updatedAt": "2026-12-15T16:45:21Z",
+      "updatedAt": "2026-12-18T16:47:17Z",
       "createdAt": "2026-11-07T16:46:45Z",
-      "pushedAt": "2026-12-17T12:58:16Z",
-      "downloadCount": 15157,
-      "openIssuesCount": 1,
+      "pushedAt": "2026-12-19T06:32:48Z",
+      "downloadCount": 15766,
+      "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.6.4",
-          "publishedAt": "2026-12-13T05:37:30Z"
+          "tag": "v2.7.1",
+          "publishedAt": "2026-12-18T21:42:23Z"
         }
       },
       "androidApk": {
-        "tag": "v2.6.4",
-        "fileName": "Yumeiro-TV-v2.6.4-arm64-v8a.tv.apk",
-        "apkUrl": "https://github.com/siamform/yumeiro/releases/download/v2.6.4/Yumeiro-TV-v2.6.4-arm64-v8a.tv.apk",
-        "size": 61025128,
-        "publishedAt": "2026-12-13T05:37:30Z"
+        "tag": "v2.7.1",
+        "fileName": "Yumeiro-TV-v2.7.1-arm64-v8a.tv.apk",
+        "apkUrl": "https://github.com/siamform/yumeiro/releases/download/v2.7.1/Yumeiro-TV-v2.7.1-arm64-v8a.tv.apk",
+        "size": 64042896,
+        "publishedAt": "2026-12-18T21:42:23Z"
       },
-      "latestReleaseDate": "2026-12-13T05:37:30Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 90.62,
+      "latestReleaseDate": "2026-12-18T21:42:23Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 90.39,
       "iconUrl": "https://raw.githubusercontent.com/siamform/yumeiro/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -3117,34 +5728,160 @@
       "releasesUrl": "https://api.github.com/repos/xixogo5105/uiptv/releases{/id}",
       "updatedAt": "2026-12-08T08:50:42Z",
       "createdAt": "2024-03-02T21:47:15Z",
-      "pushedAt": "2026-12-16T20:05:06Z",
-      "downloadCount": 6150,
+      "pushedAt": "2026-12-18T19:12:05Z",
+      "downloadCount": 6222,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.1.5",
-          "publishedAt": "2026-11-26T20:57:48Z"
+          "tag": "v1.1.7",
+          "publishedAt": "2026-12-18T19:39:45Z"
         }
       },
       "androidApk": {
-        "tag": "v1.1.5",
+        "tag": "v1.1.7",
         "fileName": "UIPTV-android-universal.apk",
-        "apkUrl": "https://github.com/xixogo5105/uiptv/releases/download/v1.1.5/UIPTV-android-universal.apk",
-        "size": 128699466,
-        "publishedAt": "2026-11-26T20:57:48Z"
+        "apkUrl": "https://github.com/xixogo5105/uiptv/releases/download/v1.1.7/UIPTV-android-universal.apk",
+        "size": 139369384,
+        "publishedAt": "2026-12-18T19:39:45Z"
       },
-      "latestReleaseDate": "2026-11-26T20:57:48Z",
-      "releaseRecency": 20,
-      "releaseRecencyText": "Released 20 days ago",
-      "trendingScore": 53.68,
+      "latestReleaseDate": "2026-12-18T19:39:45Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 42.68,
       "iconUrl": null,
       "categories": [
         "multimedia",
         "video-players",
         "online-media-player",
         "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 980668692,
+      "name": "RecordEchoes",
+      "fullName": "ghhccghk/RecordEchoes",
+      "owner": {
+        "login": "ghhccghk",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/36808766?v=4"
+      },
+      "description": "基于Md3设计的酷狗第三方音乐播放器",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/ghhccghk/RecordEchoes",
+      "stargazersCount": 45,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "kotlin-android",
+        "kugou-music",
+        "kugou-music-player",
+        "media",
+        "nodejs"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ghhccghk/RecordEchoes/releases{/id}",
+      "updatedAt": "2026-12-05T14:30:21Z",
+      "createdAt": "2025-05-09T14:07:09Z",
+      "pushedAt": "2026-09-08T06:45:00Z",
+      "downloadCount": 925,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.6",
+          "publishedAt": "2025-12-25T13:42:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.6",
+        "fileName": "Music_Player-0.6-1766670785645-universal-release.apk",
+        "apkUrl": "https://github.com/ghhccghk/RecordEchoes/releases/download/0.6/Music_Player-0.6-1766670785645-universal-release.apk",
+        "size": 99469388,
+        "publishedAt": "2025-12-25T13:42:07Z"
+      },
+      "latestReleaseDate": "2025-12-25T13:42:07Z",
+      "releaseRecency": 358,
+      "releaseRecencyText": "Released 358 days ago",
+      "trendingScore": 41.15,
+      "iconUrl": "https://raw.githubusercontent.com/ghhccghk/RecordEchoes/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "multimedia",
+        "trending"
+      ]
+    },
+    {
+      "id": 1458676296,
+      "name": "Aurex-Browser",
+      "fullName": "aman-nitb-cse/Aurex-Browser",
+      "owner": {
+        "login": "aman-nitb-cse",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/195530095?v=4"
+      },
+      "description": "Fast, privacy-focused Android browser with a built-in ad blocker, smart popup guard, media player and universal video downloader. Built with Kotlin and Jetpack Compose.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/aman-nitb-cse/Aurex-Browser",
+      "stargazersCount": 44,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "adblock",
+        "adblocker",
+        "android",
+        "android-app",
+        "android-application",
+        "browser",
+        "dark-mode",
+        "ffmpeg",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "open-source",
+        "opensource",
+        "picture-in-picture",
+        "picture-in-picture-android",
+        "privacy",
+        "video-downloadhelper",
+        "web-browser",
+        "yt-dlp",
+        "yt-dlp-gui"
+      ],
+      "releasesUrl": "https://api.github.com/repos/aman-nitb-cse/Aurex-Browser/releases{/id}",
+      "updatedAt": "2026-12-17T12:15:32Z",
+      "createdAt": "2026-11-15T10:19:48Z",
+      "pushedAt": "2026-12-13T19:54:38Z",
+      "downloadCount": 6468,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.2.0",
+          "publishedAt": "2026-12-11T17:18:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.2.0",
+        "fileName": "aurex-browser.apk",
+        "apkUrl": "https://github.com/aman-nitb-cse/Aurex-Browser/releases/download/v4.2.0/aurex-browser.apk",
+        "size": 64837981,
+        "publishedAt": "2026-12-11T17:18:11Z"
+      },
+      "latestReleaseDate": "2026-12-11T17:18:11Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 93.67,
+      "iconUrl": "https://raw.githubusercontent.com/aman-nitb-cse/Aurex-Browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "browser",
+        "dns-hosts",
+        "file-transfer",
+        "internet",
+        "multimedia",
+        "video-players",
+        "security",
         "trending"
       ]
     },
@@ -3166,28 +5903,28 @@
       "releasesUrl": "https://api.github.com/repos/XilinJia/Podcini.A/releases{/id}",
       "updatedAt": "2026-12-11T23:04:58Z",
       "createdAt": "2026-05-29T10:20:11Z",
-      "pushedAt": "2026-12-17T11:02:33Z",
-      "downloadCount": 6145,
+      "pushedAt": "2026-12-18T12:41:53Z",
+      "downloadCount": 6273,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v12.27.1",
-          "publishedAt": "2026-12-17T11:02:33Z"
+          "tag": "v12.28.0",
+          "publishedAt": "2026-12-18T12:41:53Z"
         }
       },
       "androidApk": {
-        "tag": "v12.27.1",
-        "fileName": "Podcini.A-free-legacy-universal-12.27.1.apk",
-        "apkUrl": "https://github.com/XilinJia/Podcini.A/releases/download/v12.27.1/Podcini.A-free-legacy-universal-12.27.1.apk",
-        "size": 50029761,
-        "publishedAt": "2026-12-17T11:02:33Z"
+        "tag": "v12.28.0",
+        "fileName": "Podcini.A-free-legacy-universal-12.28.0.apk",
+        "apkUrl": "https://github.com/XilinJia/Podcini.A/releases/download/v12.28.0/Podcini.A-free-legacy-universal-12.28.0.apk",
+        "size": 50038906,
+        "publishedAt": "2026-12-18T12:41:53Z"
       },
-      "latestReleaseDate": "2026-12-17T11:02:33Z",
+      "latestReleaseDate": "2026-12-18T12:41:53Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 29.36,
+      "trendingScore": 29.33,
       "iconUrl": "https://raw.githubusercontent.com/XilinJia/Podcini.A/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "multimedia",
@@ -3254,13 +5991,67 @@
         "publishedAt": "2026-11-07T08:41:07Z"
       },
       "latestReleaseDate": "2026-11-07T08:41:07Z",
-      "releaseRecency": 40,
-      "releaseRecencyText": "Released 40 days ago",
-      "trendingScore": 24.56,
+      "releaseRecency": 41,
+      "releaseRecencyText": "Released 41 days ago",
+      "trendingScore": 21.48,
       "iconUrl": null,
       "categories": [
         "multimedia",
         "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 31522604,
+      "name": "projectBlue",
+      "fullName": "namehillsoftware/projectBlue",
+      "owner": {
+        "login": "namehillsoftware",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/33808312?v=4"
+      },
+      "description": "streaming music player for J River Media Center and Subsonic Servers",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/namehillsoftware/projectBlue",
+      "stargazersCount": 25,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "java",
+        "kotlin",
+        "kotlin-android"
+      ],
+      "releasesUrl": "https://api.github.com/repos/namehillsoftware/projectBlue/releases{/id}",
+      "updatedAt": "2026-11-06T13:44:40Z",
+      "createdAt": "2015-03-02T03:56:40Z",
+      "pushedAt": "2026-11-18T13:01:56Z",
+      "downloadCount": 2184,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "7.14.1",
+          "publishedAt": "2026-11-13T01:58:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "7.14.1",
+        "fileName": "project-blue-7.14.1-release.apk",
+        "apkUrl": "https://github.com/namehillsoftware/projectBlue/releases/download/7.14.1/project-blue-7.14.1-release.apk",
+        "size": 4892549,
+        "publishedAt": "2026-11-13T01:58:54Z"
+      },
+      "latestReleaseDate": "2026-11-13T01:58:54Z",
+      "releaseRecency": 36,
+      "releaseRecencyText": "Released 36 days ago",
+      "trendingScore": 48.07,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "music-audio",
         "online-media-player",
         "streaming-app",
         "trending"
@@ -3326,14 +6117,12 @@
       "latestReleaseDate": "2026-12-16T05:38:20Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "trendingScore": 19.29,
       "iconUrl": null,
       "categories": [
         "multimedia",
         "video-players",
         "online-media-player",
         "streaming-app",
-        "trending",
         "new-releases"
       ]
     },
@@ -3370,7 +6159,7 @@
       "updatedAt": "2026-12-17T07:25:41Z",
       "createdAt": "2026-10-15T20:30:39Z",
       "pushedAt": "2026-12-10T15:32:49Z",
-      "downloadCount": 1401,
+      "downloadCount": 1441,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3388,10 +6177,10 @@
         "publishedAt": "2026-12-10T15:32:50Z"
       },
       "latestReleaseDate": "2026-12-10T15:32:50Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
-      "trendingScore": 22.42,
-      "iconUrl": "https://raw.githubusercontent.com/librats/ratcast/main/docs/logo.png",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 22.19,
+      "iconUrl": null,
       "categories": [
         "games",
         "messaging",
@@ -3444,8 +6233,8 @@
       "releasesUrl": "https://api.github.com/repos/dean9703111/multicam-recorder/releases{/id}",
       "updatedAt": "2026-12-08T06:41:15Z",
       "createdAt": "2026-10-20T15:00:38Z",
-      "pushedAt": "2026-12-14T09:07:16Z",
-      "downloadCount": 129,
+      "pushedAt": "2026-12-18T12:33:24Z",
+      "downloadCount": 133,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3463,9 +6252,9 @@
         "publishedAt": "2026-12-14T09:07:17Z"
       },
       "latestReleaseDate": "2026-12-14T09:07:17Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 33.69,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 33.59,
       "iconUrl": null,
       "categories": [
         "connectivity",
@@ -3516,28 +6305,28 @@
       "releasesUrl": "https://api.github.com/repos/florinp93/Zerk-Play-2.0/releases{/id}",
       "updatedAt": "2026-12-16T13:07:51Z",
       "createdAt": "2026-10-27T09:22:46Z",
-      "pushedAt": "2026-12-17T07:31:17Z",
-      "downloadCount": 1352,
+      "pushedAt": "2026-12-18T21:24:57Z",
+      "downloadCount": 1438,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2-beta.32",
-          "publishedAt": "2026-12-16T20:01:17Z"
+          "tag": "v2-beta.33.1",
+          "publishedAt": "2026-12-18T21:24:54Z"
         }
       },
       "androidApk": {
-        "tag": "v2-beta.32",
+        "tag": "v2-beta.33.1",
         "fileName": "ZerkPlay-Public-Android.apk",
-        "apkUrl": "https://github.com/florinp93/Zerk-Play-2.0/releases/download/v2-beta.32/ZerkPlay-Public-Android.apk",
-        "size": 75386711,
-        "publishedAt": "2026-12-16T20:01:17Z"
+        "apkUrl": "https://github.com/florinp93/Zerk-Play-2.0/releases/download/v2-beta.33.1/ZerkPlay-Public-Android.apk",
+        "size": 87821974,
+        "publishedAt": "2026-12-18T21:24:54Z"
       },
-      "latestReleaseDate": "2026-12-16T20:01:17Z",
+      "latestReleaseDate": "2026-12-18T21:24:54Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 23.63,
+      "trendingScore": 23.46,
       "iconUrl": "https://raw.githubusercontent.com/florinp93/Zerk-Play-2.0/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "local-media-player",
@@ -3560,8 +6349,8 @@
       "description": "影视仓：为电视和电视盒子遥控器设计的 Android 影视播放器，兼容 TVBox 配置，支持点播、直播、弹幕、网盘、DLNA 投屏。Android TV / TV box media player.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LuckyWDGS/YingShiCang",
-      "stargazersCount": 17,
-      "forksCount": 8,
+      "stargazersCount": 19,
+      "forksCount": 7,
       "language": "Java",
       "topics": [
         "android",
@@ -3583,30 +6372,30 @@
         "yingshicang"
       ],
       "releasesUrl": "https://api.github.com/repos/LuckyWDGS/YingShiCang/releases{/id}",
-      "updatedAt": "2026-12-16T05:39:24Z",
+      "updatedAt": "2026-12-18T16:05:24Z",
       "createdAt": "2026-09-20T02:57:24Z",
-      "pushedAt": "2026-12-16T01:58:03Z",
-      "downloadCount": 4823,
-      "openIssuesCount": 0,
+      "pushedAt": "2026-12-18T07:36:51Z",
+      "downloadCount": 5898,
+      "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v3.7.4",
-          "publishedAt": "2026-12-16T01:59:35Z"
+          "tag": "v3.7.5",
+          "publishedAt": "2026-12-18T06:44:04Z"
         }
       },
       "androidApk": {
-        "tag": "v3.7.4",
-        "fileName": "YingShiCang-3.7.4-tv-arm64-v8a.apk",
-        "apkUrl": "https://github.com/LuckyWDGS/YingShiCang/releases/download/v3.7.4/YingShiCang-3.7.4-tv-arm64-v8a.apk",
-        "size": 52049785,
-        "publishedAt": "2026-12-16T01:59:35Z"
+        "tag": "v3.7.5",
+        "fileName": "YingShiCang-3.7.5-tv-arm64-v8a.apk",
+        "apkUrl": "https://github.com/LuckyWDGS/YingShiCang/releases/download/v3.7.5/YingShiCang-3.7.5-tv-arm64-v8a.apk",
+        "size": 52053881,
+        "publishedAt": "2026-12-18T06:44:04Z"
       },
-      "latestReleaseDate": "2026-12-16T01:59:35Z",
+      "latestReleaseDate": "2026-12-18T06:44:04Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "trendingScore": 43.86,
+      "trendingScore": 44.22,
       "iconUrl": "https://raw.githubusercontent.com/LuckyWDGS/YingShiCang/main/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "connectivity",
@@ -3617,70 +6406,6 @@
         "streaming-app",
         "trending",
         "new-releases"
-      ]
-    },
-    {
-      "id": 1426589082,
-      "name": "StreamX-Public",
-      "fullName": "varunmyneni/StreamX-Public",
-      "owner": {
-        "login": "varunmyneni",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/74002498?v=4"
-      },
-      "description": "StreamX: premium media player for Android TV and Google TV (IPTV player, M3U, Xtream Codes, Stalker/MAG, XMLTV EPG). No content included.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/varunmyneni/StreamX-Public",
-      "stargazersCount": 14,
-      "forksCount": 2,
-      "language": "HTML",
-      "topics": [
-        "android-tv",
-        "android-tv-app",
-        "epg",
-        "google-tv",
-        "iptv",
-        "iptv-player",
-        "m3u",
-        "m3u8",
-        "mag-portal",
-        "media-player",
-        "stalker-portal",
-        "video-player",
-        "xmltv",
-        "xtream-codes"
-      ],
-      "releasesUrl": "https://api.github.com/repos/varunmyneni/StreamX-Public/releases{/id}",
-      "updatedAt": "2026-11-26T22:57:03Z",
-      "createdAt": "2026-10-20T06:19:13Z",
-      "pushedAt": "2026-10-22T03:46:04Z",
-      "downloadCount": 1957,
-      "openIssuesCount": 1,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.0.0",
-          "publishedAt": "2026-10-20T06:20:47Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.0.0",
-        "fileName": "StreamX-1.0.0.apk",
-        "apkUrl": "https://github.com/varunmyneni/StreamX-Public/releases/download/v1.0.0/StreamX-1.0.0.apk",
-        "size": 6912901,
-        "publishedAt": "2026-10-20T06:20:47Z"
-      },
-      "latestReleaseDate": "2026-10-20T06:20:47Z",
-      "releaseRecency": 58,
-      "releaseRecencyText": "Released 58 days ago",
-      "trendingScore": 8.62,
-      "iconUrl": null,
-      "categories": [
-        "multimedia",
-        "video-players",
-        "online-media-player",
-        "streaming-app",
-        "trending"
       ]
     },
     {
@@ -3718,7 +6443,7 @@
       "updatedAt": "2026-12-14T13:38:04Z",
       "createdAt": "2026-10-14T05:08:54Z",
       "pushedAt": "2026-12-09T10:41:03Z",
-      "downloadCount": 382,
+      "downloadCount": 387,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3736,9 +6461,9 @@
         "publishedAt": "2026-12-09T10:53:32Z"
       },
       "latestReleaseDate": "2026-12-09T10:53:32Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 70.06,
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 69.94,
       "iconUrl": "https://raw.githubusercontent.com/javimentallab/MorseLightCrypt/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "file-encryption",

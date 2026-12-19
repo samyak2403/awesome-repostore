@@ -4,8 +4,8 @@
   "name": "Connectivity",
   "stringKey": "cat_name_connectivity",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 47,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 79,
   "repositories": [
     {
       "id": 863717537,
@@ -18,8 +18,8 @@
       "description": "AirPods liberated from Apple's ecosystem.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/librepods-org/librepods",
-      "stargazersCount": 31302,
-      "forksCount": 1962,
+      "stargazersCount": 31315,
+      "forksCount": 1963,
       "language": "Kotlin",
       "topics": [
         "accessiblity",
@@ -34,11 +34,11 @@
         "reverse-engineering"
       ],
       "releasesUrl": "https://api.github.com/repos/librepods-org/librepods/releases{/id}",
-      "updatedAt": "2026-12-17T11:44:39Z",
+      "updatedAt": "2026-12-19T03:33:24Z",
       "createdAt": "2024-09-26T19:31:11Z",
       "pushedAt": "2026-12-07T18:48:59Z",
-      "downloadCount": 271339,
-      "openIssuesCount": 408,
+      "downloadCount": 272437,
+      "openIssuesCount": 407,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -55,9 +55,9 @@
         "publishedAt": "2026-10-16T17:32:45Z"
       },
       "latestReleaseDate": "2026-10-16T17:32:45Z",
-      "releaseRecency": 61,
-      "releaseRecencyText": "Released 61 days ago",
-      "trendingScore": 799.94,
+      "releaseRecency": 63,
+      "releaseRecencyText": "Released 63 days ago",
+      "trendingScore": 822.36,
       "iconUrl": null,
       "categories": [
         "connectivity",
@@ -72,24 +72,27 @@
         "login": "ersinkoc",
         "avatarUrl": "https://avatars.githubusercontent.com/u/408479?v=4"
       },
-      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+      "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ersinkoc/phonebox",
-      "stargazersCount": 17572,
-      "forksCount": 1745,
+      "stargazersCount": 18254,
+      "forksCount": 1808,
       "language": "JavaScript",
       "topics": [
+        "ai-coding",
         "android",
         "claude-code",
         "codex",
+        "control-deck",
         "dashboard",
         "desk-panel",
         "dotnet",
         "home-assistant",
         "linux",
         "macos",
+        "mqtt",
         "old-phone",
-        "smart-stack",
+        "self-hosted",
         "stream-deck",
         "system-monitor",
         "tailscale",
@@ -98,38 +101,41 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/ersinkoc/phonebox/releases{/id}",
-      "updatedAt": "2026-12-17T12:35:27Z",
+      "updatedAt": "2026-12-19T07:43:40Z",
       "createdAt": "2026-11-07T16:45:16Z",
-      "pushedAt": "2026-12-17T12:07:23Z",
-      "downloadCount": 2004383,
-      "openIssuesCount": 5,
+      "pushedAt": "2026-12-19T03:39:39Z",
+      "downloadCount": 2150438,
+      "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.11.6",
-          "publishedAt": "2026-12-16T03:00:42Z"
+          "tag": "v0.11.7",
+          "publishedAt": "2026-12-17T22:16:21Z"
         }
       },
       "androidApk": {
-        "tag": "v0.11.6",
-        "fileName": "PhoneBox-0.11.6.apk",
-        "apkUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.6/PhoneBox-0.11.6.apk",
-        "size": 4705796,
-        "publishedAt": "2026-12-16T03:00:42Z"
+        "tag": "v0.11.7",
+        "fileName": "PhoneBox-0.11.7.apk",
+        "apkUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.7/PhoneBox-0.11.7.apk",
+        "size": 4873467,
+        "publishedAt": "2026-12-17T22:16:21Z"
       },
-      "latestReleaseDate": "2026-12-16T03:00:42Z",
+      "latestReleaseDate": "2026-12-17T22:16:21Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
+      "popularityScore": 21870,
       "iconUrl": null,
       "categories": [
         "ai-chat",
         "connectivity",
+        "development",
         "multimedia",
         "remote-controller",
         "system",
         "tools",
         "vpn",
+        "trending",
         "new-releases"
       ]
     },
@@ -144,8 +150,8 @@
       "description": "Share your VPN connection over hotspot or repeater! (root required)",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Mygod/VPNHotspot",
-      "stargazersCount": 6906,
-      "forksCount": 589,
+      "stargazersCount": 6910,
+      "forksCount": 590,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -155,10 +161,10 @@
         "wifi-direct"
       ],
       "releasesUrl": "https://api.github.com/repos/Mygod/VPNHotspot/releases{/id}",
-      "updatedAt": "2026-12-17T12:10:33Z",
+      "updatedAt": "2026-12-19T05:18:26Z",
       "createdAt": "2018-01-03T07:38:11Z",
       "pushedAt": "2026-12-06T07:43:36Z",
-      "downloadCount": 310836,
+      "downloadCount": 311814,
       "openIssuesCount": 31,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -176,9 +182,9 @@
         "publishedAt": "2026-08-02T04:32:40Z"
       },
       "latestReleaseDate": "2026-08-02T04:32:40Z",
-      "releaseRecency": 137,
-      "releaseRecencyText": "Released 137 days ago",
-      "trendingScore": 70.24,
+      "releaseRecency": 139,
+      "releaseRecencyText": "Released 139 days ago",
+      "trendingScore": 94.24,
       "iconUrl": null,
       "categories": [
         "connectivity",
@@ -197,7 +203,7 @@
       "description": "An Android NFC app for reading, writing, analyzing, etc. MIFARE Classic RFID tags.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/ikarus23/MifareClassicTool",
-      "stargazersCount": 6646,
+      "stargazersCount": 6651,
       "forksCount": 1044,
       "language": "Java",
       "topics": [
@@ -211,10 +217,10 @@
         "security"
       ],
       "releasesUrl": "https://api.github.com/repos/ikarus23/MifareClassicTool/releases{/id}",
-      "updatedAt": "2026-12-17T11:31:51Z",
+      "updatedAt": "2026-12-18T23:24:58Z",
       "createdAt": "2013-02-12T15:39:03Z",
       "pushedAt": "2026-10-11T17:56:51Z",
-      "downloadCount": 64486,
+      "downloadCount": 64706,
       "openIssuesCount": 38,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -232,15 +238,79 @@
         "publishedAt": "2026-01-25T17:45:59Z"
       },
       "latestReleaseDate": "2026-01-25T17:45:59Z",
-      "releaseRecency": 325,
-      "releaseRecencyText": "Released 325 days ago",
-      "trendingScore": 58.29,
+      "releaseRecency": 327,
+      "releaseRecencyText": "Released 327 days ago",
+      "trendingScore": 66.3,
       "iconUrl": "https://raw.githubusercontent.com/ikarus23/MifareClassicTool/master/metadata/en-US/images/icon.png",
       "categories": [
         "connectivity",
         "reading",
         "security",
         "writing",
+        "trending"
+      ]
+    },
+    {
+      "id": 98831796,
+      "name": "FlyingCarpet",
+      "fullName": "spieglt/FlyingCarpet",
+      "owner": {
+        "login": "spieglt",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/22626146?v=4"
+      },
+      "description": "Cross-platform AirDrop. File transfer between Android, iOS, Linux, macOS, and Windows over ad hoc WiFi. No network infrastructure required, just two devices with WiFi chips (and optionally Bluetooth) in close range.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/spieglt/FlyingCarpet",
+      "stargazersCount": 5415,
+      "forksCount": 259,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "bluetooth",
+        "bluetooth-low-energy",
+        "cross-platform",
+        "f-droid",
+        "fdroid",
+        "file-transfer",
+        "ios",
+        "kotlin",
+        "linux",
+        "macos",
+        "rust",
+        "tauri",
+        "windows",
+        "wireless"
+      ],
+      "releasesUrl": "https://api.github.com/repos/spieglt/FlyingCarpet/releases{/id}",
+      "updatedAt": "2026-12-19T02:25:39Z",
+      "createdAt": "2017-07-30T23:59:30Z",
+      "pushedAt": "2026-10-24T03:48:54Z",
+      "downloadCount": 57802,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v10.0.3",
+          "publishedAt": "2026-08-06T02:50:05Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v10.0.3",
+        "fileName": "android_FlyingCarpet_10.0.3.apk",
+        "apkUrl": "https://github.com/spieglt/FlyingCarpet/releases/download/v10.0.3/android_FlyingCarpet_10.0.3.apk",
+        "size": 15242731,
+        "publishedAt": "2026-08-06T02:50:05Z"
+      },
+      "latestReleaseDate": "2026-08-06T02:50:05Z",
+      "releaseRecency": 135,
+      "releaseRecencyText": "Released 135 days ago",
+      "trendingScore": 74.59,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "file-transfer",
+        "network-analyzer",
         "trending"
       ]
     },
@@ -255,16 +325,16 @@
       "description": "Receive-only Wi-Fi and Bluetooth LE observer for Android. MIT.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/OffGridPete/Fieldwatch",
-      "stargazersCount": 5220,
-      "forksCount": 586,
+      "stargazersCount": 5229,
+      "forksCount": 589,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/OffGridPete/Fieldwatch/releases{/id}",
-      "updatedAt": "2026-12-17T09:44:05Z",
+      "updatedAt": "2026-12-19T07:14:32Z",
       "createdAt": "2026-09-15T21:42:26Z",
       "pushedAt": "2026-12-10T13:33:10Z",
-      "downloadCount": 56158,
-      "openIssuesCount": 10,
+      "downloadCount": 56451,
+      "openIssuesCount": 11,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -281,9 +351,9 @@
         "publishedAt": "2026-12-09T16:29:02Z"
       },
       "latestReleaseDate": "2026-12-09T16:29:02Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
-      "trendingScore": 1154.78,
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 1132.55,
       "iconUrl": "https://raw.githubusercontent.com/OffGridPete/Fieldwatch/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "connectivity",
@@ -301,7 +371,7 @@
       "description": "Android application to analyze Wi-Fi signals.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer",
-      "stargazersCount": 5188,
+      "stargazersCount": 5197,
       "forksCount": 774,
       "language": "Kotlin",
       "topics": [
@@ -311,10 +381,10 @@
         "wifi-network"
       ],
       "releasesUrl": "https://api.github.com/repos/VREMSoftwareDevelopment/WiFiAnalyzer/releases{/id}",
-      "updatedAt": "2026-12-17T12:19:01Z",
+      "updatedAt": "2026-12-19T07:32:08Z",
       "createdAt": "2015-12-09T23:37:23Z",
       "pushedAt": "2026-11-08T15:16:08Z",
-      "downloadCount": 108264,
+      "downloadCount": 108597,
       "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -332,9 +402,9 @@
         "publishedAt": "2026-07-01T12:37:27Z"
       },
       "latestReleaseDate": "2026-07-01T12:37:27Z",
-      "releaseRecency": 168,
-      "releaseRecencyText": "Released 168 days ago",
-      "trendingScore": 57.78,
+      "releaseRecency": 170,
+      "releaseRecencyText": "Released 170 days ago",
+      "trendingScore": 65.81,
       "iconUrl": "https://raw.githubusercontent.com/VREMSoftwareDevelopment/WiFiAnalyzer/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "connectivity",
@@ -353,8 +423,8 @@
       "description": null,
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/simondankelmann/Bluetooth-LE-Spam",
-      "stargazersCount": 5045,
-      "forksCount": 425,
+      "stargazersCount": 5046,
+      "forksCount": 426,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -363,10 +433,10 @@
         "fdroid"
       ],
       "releasesUrl": "https://api.github.com/repos/simondankelmann/Bluetooth-LE-Spam/releases{/id}",
-      "updatedAt": "2026-12-17T06:01:20Z",
+      "updatedAt": "2026-12-18T21:09:45Z",
       "createdAt": "2023-10-20T11:54:26Z",
       "pushedAt": "2026-10-12T07:23:15Z",
-      "downloadCount": 737247,
+      "downloadCount": 737712,
       "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -384,12 +454,129 @@
         "publishedAt": "2025-01-22T09:29:51Z"
       },
       "latestReleaseDate": "2025-01-22T09:29:51Z",
-      "releaseRecency": 694,
-      "releaseRecencyText": "Released 694 days ago",
-      "trendingScore": 115.44,
+      "releaseRecency": 695,
+      "releaseRecencyText": "Released 695 days ago",
+      "trendingScore": 122.38,
       "iconUrl": "https://raw.githubusercontent.com/simondankelmann/Bluetooth-LE-Spam/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "connectivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1416044960,
+      "name": "net-merge",
+      "fullName": "net-merge/net-merge",
+      "owner": {
+        "login": "net-merge",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/347272816?v=4"
+      },
+      "description": "Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load balancing over Wi-Fi, Ethernet, mobile data and phone tethers",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/net-merge/net-merge",
+      "stargazersCount": 4963,
+      "forksCount": 283,
+      "language": "Go",
+      "topics": [
+        "android",
+        "bandwidth-aggregation",
+        "downloader",
+        "golang",
+        "linux",
+        "load-balancing",
+        "macos",
+        "net-merge",
+        "networking",
+        "tethering",
+        "tun",
+        "wifi",
+        "windows",
+        "wintun"
+      ],
+      "releasesUrl": "https://api.github.com/repos/net-merge/net-merge/releases{/id}",
+      "updatedAt": "2026-12-19T06:55:16Z",
+      "createdAt": "2026-10-12T19:28:45Z",
+      "pushedAt": "2026-12-15T07:33:27Z",
+      "downloadCount": 141987,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.4.6",
+          "publishedAt": "2026-12-15T07:36:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.4.6",
+        "fileName": "net-merge_0.4.6_aarch64.apk",
+        "apkUrl": "https://github.com/net-merge/net-merge/releases/download/v0.4.6/net-merge_0.4.6_aarch64.apk",
+        "size": 5896203,
+        "publishedAt": "2026-12-15T07:36:03Z"
+      },
+      "latestReleaseDate": "2026-12-15T07:36:03Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 1515.49,
+      "iconUrl": "https://raw.githubusercontent.com/net-merge/net-merge/main/docs/icon.png",
+      "categories": [
+        "connectivity",
+        "file-transfer",
+        "internet",
+        "trending"
+      ]
+    },
+    {
+      "id": 196321255,
+      "name": "Airplay-SDK",
+      "fullName": "xfirefly/Airplay-SDK",
+      "owner": {
+        "login": "xfirefly",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/475290?v=4"
+      },
+      "description": "The Best Airplay SDK supports Airplay Mirroring and AirPlay Casting to a receiver device. ",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/xfirefly/Airplay-SDK",
+      "stargazersCount": 4019,
+      "forksCount": 327,
+      "language": "HTML",
+      "topics": [
+        "airplay",
+        "airplay-receiver",
+        "android",
+        "dlna",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xfirefly/Airplay-SDK/releases{/id}",
+      "updatedAt": "2026-12-17T03:24:06Z",
+      "createdAt": "2019-07-11T04:44:10Z",
+      "pushedAt": "2026-09-26T10:29:39Z",
+      "downloadCount": 33633,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.5.16",
+          "publishedAt": "2022-03-28T12:17:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.5.16",
+        "fileName": "android-receiver.apk",
+        "apkUrl": "https://github.com/xfirefly/Airplay-SDK/releases/download/1.5.16/android-receiver.apk",
+        "size": 21168033,
+        "publishedAt": "2022-03-28T12:17:48Z"
+      },
+      "latestReleaseDate": "2022-03-28T12:17:48Z",
+      "releaseRecency": 1726,
+      "releaseRecencyText": "Released 1726 days ago",
+      "trendingScore": 44.57,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "development",
+        "online-media-player",
         "trending"
       ]
     },
@@ -404,7 +591,7 @@
       "description": "An application to write OS images to USB drives and more, on Android, no root required.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/etchdroid/etchdroid",
-      "stargazersCount": 3694,
+      "stargazersCount": 3700,
       "forksCount": 264,
       "language": "Kotlin",
       "topics": [
@@ -421,11 +608,11 @@
         "usb"
       ],
       "releasesUrl": "https://api.github.com/repos/etchdroid/etchdroid/releases{/id}",
-      "updatedAt": "2026-12-16T23:24:36Z",
+      "updatedAt": "2026-12-19T06:08:35Z",
       "createdAt": "2018-09-02T00:49:40Z",
-      "pushedAt": "2026-12-17T11:43:27Z",
-      "downloadCount": 152321,
-      "openIssuesCount": 14,
+      "pushedAt": "2026-12-18T22:47:03Z",
+      "downloadCount": 152691,
+      "openIssuesCount": 15,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -442,12 +629,82 @@
         "publishedAt": "2026-11-04T18:29:08Z"
       },
       "latestReleaseDate": "2026-11-04T18:29:08Z",
-      "releaseRecency": 42,
-      "releaseRecencyText": "Released 42 days ago",
-      "trendingScore": 62.4,
+      "releaseRecency": 44,
+      "releaseRecencyText": "Released 44 days ago",
+      "trendingScore": 96.42,
       "iconUrl": "https://raw.githubusercontent.com/etchdroid/etchdroid/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "connectivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1301190105,
+      "name": "kiosk-satellite",
+      "fullName": "jxlarrea/kiosk-satellite",
+      "owner": {
+        "login": "jxlarrea",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/309902?v=4"
+      },
+      "description": "Turn any Android device into a beautiful, dedicated Home Assistant kiosk. Purpose-built for Home Assistant from the ground up.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jxlarrea/kiosk-satellite",
+      "stargazersCount": 3462,
+      "forksCount": 114,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "apk",
+        "bluetooth-low-energy",
+        "bluetooth-proxy",
+        "camera",
+        "dlna",
+        "esphome",
+        "home-assistant",
+        "home-automation",
+        "homeassistant",
+        "iot",
+        "kiosk",
+        "mqtt",
+        "music-assistant",
+        "sendspin",
+        "voice",
+        "voice-assistant",
+        "voice-control",
+        "voice-satellite",
+        "webrtc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jxlarrea/kiosk-satellite/releases{/id}",
+      "updatedAt": "2026-12-19T05:52:48Z",
+      "createdAt": "2026-07-15T04:19:12Z",
+      "pushedAt": "2026-12-19T07:02:17Z",
+      "downloadCount": 451732,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2026.12.27",
+          "publishedAt": "2026-12-19T07:02:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2026.12.27",
+        "fileName": "kiosk-satellite-2026.12.27.arm64-v8a.apk",
+        "apkUrl": "https://github.com/jxlarrea/kiosk-satellite/releases/download/2026.12.27/kiosk-satellite-2026.12.27.arm64-v8a.apk",
+        "size": 117650903,
+        "publishedAt": "2026-12-19T07:02:18Z"
+      },
+      "latestReleaseDate": "2026-12-19T07:02:18Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 490.02,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "multimedia",
+        "online-media-player",
+        "remote-controller",
         "trending"
       ]
     },
@@ -462,8 +719,8 @@
       "description": "An Android app to remap the buttons on your devices",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/keymapperorg/KeyMapper",
-      "stargazersCount": 2945,
-      "forksCount": 286,
+      "stargazersCount": 2950,
+      "forksCount": 287,
       "language": "Kotlin",
       "topics": [
         "accessibilityservice",
@@ -484,30 +741,30 @@
         "kotlin"
       ],
       "releasesUrl": "https://api.github.com/repos/keymapperorg/KeyMapper/releases{/id}",
-      "updatedAt": "2026-12-17T00:00:55Z",
+      "updatedAt": "2026-12-18T19:16:40Z",
       "createdAt": "2018-07-16T11:30:57Z",
-      "pushedAt": "2026-12-17T12:08:59Z",
-      "downloadCount": 201455,
-      "openIssuesCount": 196,
+      "pushedAt": "2026-12-18T14:44:49Z",
+      "downloadCount": 203563,
+      "openIssuesCount": 195,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v4.7.2",
-          "publishedAt": "2026-11-25T19:18:13Z"
+          "tag": "v4.7.3",
+          "publishedAt": "2026-12-17T17:49:42Z"
         }
       },
       "androidApk": {
-        "tag": "v4.7.2",
-        "fileName": "keymapper-4.7.2-foss.apk",
-        "apkUrl": "https://github.com/keymapperorg/KeyMapper/releases/download/v4.7.2/keymapper-4.7.2-foss.apk",
-        "size": 15073006,
-        "publishedAt": "2026-11-25T19:18:13Z"
+        "tag": "v4.7.3",
+        "fileName": "keymapper-4.7.3-foss.apk",
+        "apkUrl": "https://github.com/keymapperorg/KeyMapper/releases/download/v4.7.3/keymapper-4.7.3-foss.apk",
+        "size": 15119434,
+        "publishedAt": "2026-12-17T17:49:42Z"
       },
-      "latestReleaseDate": "2026-11-25T19:18:13Z",
-      "releaseRecency": 21,
-      "releaseRecencyText": "Released 21 days ago",
-      "trendingScore": 57.15,
+      "latestReleaseDate": "2026-12-17T17:49:42Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 91.17,
       "iconUrl": "https://raw.githubusercontent.com/keymapperorg/KeyMapper/develop/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "connectivity",
@@ -526,7 +783,7 @@
       "description": "A material you designed app for your ADB needs",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/DP-Hridayan/aShellYou",
-      "stargazersCount": 2802,
+      "stargazersCount": 2812,
       "forksCount": 148,
       "language": "Kotlin",
       "topics": [
@@ -544,10 +801,10 @@
         "wireless-debugging"
       ],
       "releasesUrl": "https://api.github.com/repos/DP-Hridayan/aShellYou/releases{/id}",
-      "updatedAt": "2026-12-17T12:18:19Z",
+      "updatedAt": "2026-12-19T05:39:14Z",
       "createdAt": "2024-01-23T21:55:08Z",
-      "pushedAt": "2026-12-17T09:41:49Z",
-      "downloadCount": 355602,
+      "pushedAt": "2026-12-19T05:39:25Z",
+      "downloadCount": 358836,
       "openIssuesCount": 39,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -565,9 +822,9 @@
         "publishedAt": "2026-12-03T08:01:46Z"
       },
       "latestReleaseDate": "2026-12-03T08:01:46Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago",
-      "trendingScore": 80.97,
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
+      "trendingScore": 105.06,
       "iconUrl": "https://raw.githubusercontent.com/DP-Hridayan/aShellYou/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "app-manager",
@@ -589,16 +846,16 @@
       "description": "Open-source weight and body metrics tracker, with support for Bluetooth scales",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/oliexdev/openScale",
-      "stargazersCount": 2742,
-      "forksCount": 611,
+      "stargazersCount": 2746,
+      "forksCount": 612,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/oliexdev/openScale/releases{/id}",
-      "updatedAt": "2026-12-17T04:35:16Z",
+      "updatedAt": "2026-12-19T03:39:35Z",
       "createdAt": "2014-12-13T08:36:53Z",
-      "pushedAt": "2026-12-15T19:51:34Z",
-      "downloadCount": 34082,
-      "openIssuesCount": 16,
+      "pushedAt": "2026-12-18T08:57:21Z",
+      "downloadCount": 34442,
+      "openIssuesCount": 14,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -615,9 +872,9 @@
         "publishedAt": "2026-12-12T14:28:42Z"
       },
       "latestReleaseDate": "2026-12-12T14:28:42Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 28.5,
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 28.52,
       "iconUrl": null,
       "categories": [
         "connectivity",
@@ -635,8 +892,8 @@
       "description": "Shizuku+ brings Root/ADB/Dhizuku unification, a Plus API suite, OneUI/Android 16+ support, M3E theming, TCP connectivity, improved customization, & more.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/thejaustin/ShizukuPlus",
-      "stargazersCount": 2157,
-      "forksCount": 121,
+      "stargazersCount": 2193,
+      "forksCount": 124,
       "language": "Kotlin",
       "topics": [
         "adb",
@@ -649,11 +906,11 @@
         "shizuku"
       ],
       "releasesUrl": "https://api.github.com/repos/thejaustin/ShizukuPlus/releases{/id}",
-      "updatedAt": "2026-12-17T12:25:38Z",
+      "updatedAt": "2026-12-19T06:22:43Z",
       "createdAt": "2026-02-24T04:39:18Z",
       "pushedAt": "2026-12-15T10:16:11Z",
-      "downloadCount": 219139,
-      "openIssuesCount": 75,
+      "downloadCount": 224186,
+      "openIssuesCount": 76,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -670,9 +927,9 @@
         "publishedAt": "2026-09-13T11:19:43Z"
       },
       "latestReleaseDate": "2026-09-13T11:19:43Z",
-      "releaseRecency": 95,
-      "releaseRecencyText": "Released 95 days ago",
-      "trendingScore": 183.74,
+      "releaseRecency": 96,
+      "releaseRecencyText": "Released 96 days ago",
+      "trendingScore": 219.18,
       "iconUrl": null,
       "categories": [
         "app-manager",
@@ -693,8 +950,8 @@
       "description": "Android application for Meshtastic",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/meshtastic/Meshtastic-Android",
-      "stargazersCount": 1984,
-      "forksCount": 562,
+      "stargazersCount": 1993,
+      "forksCount": 563,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -715,11 +972,11 @@
         "radio"
       ],
       "releasesUrl": "https://api.github.com/repos/meshtastic/Meshtastic-Android/releases{/id}",
-      "updatedAt": "2026-12-16T16:45:22Z",
+      "updatedAt": "2026-12-18T23:44:34Z",
       "createdAt": "2020-01-20T23:55:32Z",
-      "pushedAt": "2026-12-17T12:29:26Z",
-      "downloadCount": 469058,
-      "openIssuesCount": 32,
+      "pushedAt": "2026-12-19T06:56:00Z",
+      "downloadCount": 474286,
+      "openIssuesCount": 44,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -736,9 +993,9 @@
         "publishedAt": "2026-11-27T16:20:53Z"
       },
       "latestReleaseDate": "2026-11-27T16:20:53Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago",
-      "trendingScore": 67.73,
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 67.79,
       "iconUrl": "https://raw.githubusercontent.com/meshtastic/Meshtastic-Android/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "connectivity",
@@ -798,6 +1055,68 @@
       ]
     },
     {
+      "id": 1196502414,
+      "name": "edge",
+      "fullName": "OpenStrap/edge",
+      "owner": {
+        "login": "OpenStrap",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/273198294?v=4"
+      },
+      "description": "App which allows you to use your health devices beyond subscriptions. Supports Workout Tracking, Nutrition Tracking, Wellness Excercise, Sleep, Recovery, Strain, and Many more.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/OpenStrap/edge",
+      "stargazersCount": 1154,
+      "forksCount": 220,
+      "language": "Dart",
+      "topics": [
+        "ble",
+        "bluetooth-low-energy",
+        "dart",
+        "flutter",
+        "health-tracking",
+        "on-device",
+        "open-source",
+        "quantified-self",
+        "reverse-engineering",
+        "right-to-repair",
+        "wearable",
+        "wearables",
+        "whoop"
+      ],
+      "releasesUrl": "https://api.github.com/repos/OpenStrap/edge/releases{/id}",
+      "updatedAt": "2026-12-18T20:26:00Z",
+      "createdAt": "2026-03-30T19:02:48Z",
+      "pushedAt": "2026-12-18T19:54:06Z",
+      "downloadCount": 9864,
+      "openIssuesCount": 53,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.14.0",
+          "publishedAt": "2026-12-13T07:19:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.14.0",
+        "fileName": "openstrap-edge-v0.14.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/OpenStrap/edge/releases/download/v0.14.0/openstrap-edge-v0.14.0-arm64-v8a.apk",
+        "size": 52716265,
+        "publishedAt": "2026-12-13T07:19:04Z"
+      },
+      "latestReleaseDate": "2026-12-13T07:19:04Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 94.76,
+      "iconUrl": "https://raw.githubusercontent.com/OpenStrap/edge/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "connectivity",
+        "sports-health",
+        "workout",
+        "trending"
+      ]
+    },
+    {
       "id": 1124960339,
       "name": "OpenTubeX",
       "fullName": "OpenTubeX/OpenTubeX",
@@ -808,8 +1127,8 @@
       "description": "📺 Highly customizable, privacy-focused YouTube client for power users. Also follows Twitch, SoundCloud, PeerTube, podcasts, RSS, and anything yt-dlp can play.",
       "defaultBranch": "development",
       "htmlUrl": "https://github.com/OpenTubeX/OpenTubeX",
-      "stargazersCount": 834,
-      "forksCount": 52,
+      "stargazersCount": 865,
+      "forksCount": 54,
       "language": "JavaScript",
       "topics": [
         "ad-free",
@@ -834,30 +1153,30 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/OpenTubeX/OpenTubeX/releases{/id}",
-      "updatedAt": "2026-12-17T13:19:51Z",
+      "updatedAt": "2026-12-19T05:23:40Z",
       "createdAt": "2025-12-29T23:15:50Z",
-      "pushedAt": "2026-12-17T15:15:13Z",
-      "downloadCount": 131988,
-      "openIssuesCount": 84,
+      "pushedAt": "2026-12-19T02:32:40Z",
+      "downloadCount": 142203,
+      "openIssuesCount": 79,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.38.7-beta",
-          "publishedAt": "2026-12-15T14:12:23Z"
+          "tag": "v0.39.0-beta",
+          "publishedAt": "2026-12-17T23:31:48Z"
         }
       },
       "androidApk": {
-        "tag": "v0.38.7-beta",
-        "fileName": "org.opentubex.app-0.38.7-beta-arm64-v8a.apk",
-        "apkUrl": "https://github.com/OpenTubeX/OpenTubeX/releases/download/v0.38.7-beta/org.opentubex.app-0.38.7-beta-arm64-v8a.apk",
-        "size": 68756733,
-        "publishedAt": "2026-12-15T14:12:23Z"
+        "tag": "v0.39.0-beta",
+        "fileName": "org.opentubex.app-0.39.0-beta-arm64-v8a.apk",
+        "apkUrl": "https://github.com/OpenTubeX/OpenTubeX/releases/download/v0.39.0-beta/org.opentubex.app-0.39.0-beta-arm64-v8a.apk",
+        "size": 69044573,
+        "publishedAt": "2026-12-17T23:31:48Z"
       },
-      "latestReleaseDate": "2026-12-15T14:12:23Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 62.39,
+      "latestReleaseDate": "2026-12-17T23:31:48Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 63.87,
       "iconUrl": "https://raw.githubusercontent.com/OpenTubeX/OpenTubeX/development/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "connectivity",
@@ -871,6 +1190,61 @@
         "streaming-app",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 996231722,
+      "name": "Transfer",
+      "fullName": "matan-h/Transfer",
+      "owner": {
+        "login": "matan-h",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/56131718?v=4"
+      },
+      "description": "A local file server Android app. Upload and download files over Wi-Fi ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/matan-h/Transfer",
+      "stargazersCount": 757,
+      "forksCount": 73,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "file-sharing",
+        "file-sharing-server",
+        "local-network",
+        "local-server",
+        "no-cloud"
+      ],
+      "releasesUrl": "https://api.github.com/repos/matan-h/Transfer/releases{/id}",
+      "updatedAt": "2026-12-11T17:45:48Z",
+      "createdAt": "2025-06-04T16:40:53Z",
+      "pushedAt": "2026-01-30T05:31:25Z",
+      "downloadCount": 53971,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.6.1",
+          "publishedAt": "2026-01-30T05:36:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.6.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/matan-h/Transfer/releases/download/v0.6.1/app-release.apk",
+        "size": 4999614,
+        "publishedAt": "2026-01-30T05:36:56Z"
+      },
+      "latestReleaseDate": "2026-01-30T05:36:56Z",
+      "releaseRecency": 323,
+      "releaseRecencyText": "Released 323 days ago",
+      "trendingScore": 58.94,
+      "iconUrl": "https://raw.githubusercontent.com/matan-h/Transfer/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "connectivity",
+        "file-transfer",
+        "trending"
       ]
     },
     {
@@ -907,7 +1281,7 @@
       "updatedAt": "2026-12-14T13:54:03Z",
       "createdAt": "2015-07-02T13:10:08Z",
       "pushedAt": "2026-10-02T11:38:05Z",
-      "downloadCount": 8074,
+      "downloadCount": 8089,
       "openIssuesCount": 80,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -925,13 +1299,73 @@
         "publishedAt": "2025-11-14T02:32:39Z"
       },
       "latestReleaseDate": "2025-11-14T02:32:39Z",
-      "releaseRecency": 398,
-      "releaseRecencyText": "Released 398 days ago",
+      "releaseRecency": 400,
+      "releaseRecencyText": "Released 400 days ago",
       "trendingScore": 43.23,
       "iconUrl": null,
       "categories": [
         "connectivity",
         "public-transport",
+        "trending"
+      ]
+    },
+    {
+      "id": 1135560876,
+      "name": "LtvLauncher",
+      "fullName": "leanbitlab-org/LtvLauncher",
+      "owner": {
+        "login": "leanbitlab-org",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/314999311?v=4"
+      },
+      "description": "A minimal, open-source Android TV launcher featuring WiFi data usage widget, an inbuilt OLED friendly screensaver, and improved UX. A customized fork of FLauncher.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/leanbitlab-org/LtvLauncher",
+      "stargazersCount": 534,
+      "forksCount": 141,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-tv",
+        "customization",
+        "dart",
+        "flutter",
+        "launcher",
+        "leanback",
+        "leanbitlab",
+        "minimal",
+        "no-ads",
+        "open-source"
+      ],
+      "releasesUrl": "https://api.github.com/repos/leanbitlab-org/LtvLauncher/releases{/id}",
+      "updatedAt": "2026-12-19T04:55:36Z",
+      "createdAt": "2026-01-16T09:17:29Z",
+      "pushedAt": "2026-12-19T03:51:29Z",
+      "downloadCount": 73867,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2026.12.17",
+          "publishedAt": "2026-12-17T18:26:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2026.12.17",
+        "fileName": "LTvLauncher-universal-release.apk",
+        "apkUrl": "https://github.com/leanbitlab-org/LtvLauncher/releases/download/v2026.12.17/LTvLauncher-universal-release.apk",
+        "size": 18658105,
+        "publishedAt": "2026-12-17T18:26:04Z"
+      },
+      "latestReleaseDate": "2026-12-17T18:26:04Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 52.79,
+      "iconUrl": "https://raw.githubusercontent.com/leanbitlab-org/LtvLauncher/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "connectivity",
+        "launcher",
+        "productivity",
         "trending"
       ]
     },
@@ -1004,6 +1438,69 @@
       ]
     },
     {
+      "id": 1425649187,
+      "name": "harmony-ng",
+      "fullName": "iranl/harmony-ng",
+      "owner": {
+        "login": "iranl",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25727444?v=4"
+      },
+      "description": "Harmony Hub & Remotes next generation",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/iranl/harmony-ng",
+      "stargazersCount": 451,
+      "forksCount": 50,
+      "language": "C",
+      "topics": [
+        "android-app",
+        "bluetooth",
+        "bluetooth-classic",
+        "bluetooth-le",
+        "bluetooth-low-energy",
+        "ethernet",
+        "harmony-hub",
+        "harmonyng",
+        "infrared-control",
+        "logitech",
+        "mqtt-client",
+        "mqtt-smarthome",
+        "node-js",
+        "nodejs",
+        "remote-control"
+      ],
+      "releasesUrl": "https://api.github.com/repos/iranl/harmony-ng/releases{/id}",
+      "updatedAt": "2026-12-19T07:32:39Z",
+      "createdAt": "2026-10-19T13:20:05Z",
+      "pushedAt": "2026-12-19T06:31:08Z",
+      "downloadCount": 6187,
+      "openIssuesCount": 49,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.0.1",
+          "publishedAt": "2026-12-19T02:24:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.0.1",
+        "fileName": "harmony-hub-release.apk",
+        "apkUrl": "https://github.com/iranl/harmony-ng/releases/download/v4.0.1/harmony-hub-release.apk",
+        "size": 4044003,
+        "publishedAt": "2026-12-19T02:24:20Z"
+      },
+      "latestReleaseDate": "2026-12-19T02:24:20Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 150.33,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "remote-controller",
+        "trending"
+      ]
+    },
+    {
       "id": 1432126971,
       "name": "hongguo-android-cast",
       "fullName": "skydeadpeng/hongguo-android-cast",
@@ -1014,8 +1511,8 @@
       "description": "红果短剧 Android 客户端（手机 / TV / DLNA 投屏 + IPTV 电视直播）：支持红果短剧后台连播/无损合并/云同步；内置 IPTV 直播（默认源/智能测速/M3U/TXT/4K 原画投屏与切线）及 21 个影视来源（爱看机器人/韩小圈/苹果CMS/黄果等，支持多清晰度与线路切换及投屏）。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/skydeadpeng/hongguo-android-cast",
-      "stargazersCount": 415,
-      "forksCount": 51,
+      "stargazersCount": 449,
+      "forksCount": 52,
       "language": "Java",
       "topics": [
         "android",
@@ -1040,11 +1537,11 @@
         "webos"
       ],
       "releasesUrl": "https://api.github.com/repos/skydeadpeng/hongguo-android-cast/releases{/id}",
-      "updatedAt": "2026-12-17T12:28:42Z",
+      "updatedAt": "2026-12-19T06:22:19Z",
       "createdAt": "2026-10-24T11:47:38Z",
-      "pushedAt": "2026-12-16T09:35:05Z",
-      "downloadCount": 44845,
-      "openIssuesCount": 13,
+      "pushedAt": "2026-12-17T23:21:14Z",
+      "downloadCount": 47279,
+      "openIssuesCount": 15,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1061,9 +1558,9 @@
         "publishedAt": "2026-12-16T09:34:33Z"
       },
       "latestReleaseDate": "2026-12-16T09:34:33Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 193.7,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 203.27,
       "iconUrl": null,
       "categories": [
         "connectivity",
@@ -1114,7 +1611,7 @@
       "updatedAt": "2026-12-14T14:19:32Z",
       "createdAt": "2026-10-10T05:25:21Z",
       "pushedAt": "2026-12-16T13:28:26Z",
-      "downloadCount": 3258,
+      "downloadCount": 3277,
       "openIssuesCount": 10,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1132,9 +1629,9 @@
         "publishedAt": "2026-11-12T02:57:46Z"
       },
       "latestReleaseDate": "2026-11-12T02:57:46Z",
-      "releaseRecency": 35,
-      "releaseRecencyText": "Released 35 days ago",
-      "trendingScore": 155.65,
+      "releaseRecency": 37,
+      "releaseRecencyText": "Released 37 days ago",
+      "trendingScore": 173.43,
       "iconUrl": "https://raw.githubusercontent.com/MeshLive/meshlive-android/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "connectivity",
@@ -1143,59 +1640,6 @@
         "video-players",
         "security",
         "voice-video-chat",
-        "trending"
-      ]
-    },
-    {
-      "id": 234996274,
-      "name": "nfsee",
-      "fullName": "nfcim/nfsee",
-      "owner": {
-        "login": "nfcim",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/38403267?v=4"
-      },
-      "description": "Read your Transit/Bank/ID cards on Android/iOS phone with NFSee App",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/nfcim/nfsee",
-      "stargazersCount": 308,
-      "forksCount": 34,
-      "language": "Dart",
-      "topics": [
-        "flutter",
-        "flutter-app",
-        "nfc",
-        "nfc-reader",
-        "nfc-tag"
-      ],
-      "releasesUrl": "https://api.github.com/repos/nfcim/nfsee/releases{/id}",
-      "updatedAt": "2026-12-09T00:58:54Z",
-      "createdAt": "2020-01-20T01:32:55Z",
-      "pushedAt": "2026-03-01T16:09:12Z",
-      "downloadCount": 2622,
-      "openIssuesCount": 15,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.4.0+20400",
-          "publishedAt": "2025-01-16T14:35:35Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.4.0+20400",
-        "fileName": "app-debug.apk",
-        "apkUrl": "https://github.com/nfcim/nfsee/releases/download/v2.4.0%2B20400/app-debug.apk",
-        "size": 203039802,
-        "publishedAt": "2025-01-16T14:35:35Z"
-      },
-      "latestReleaseDate": "2025-01-16T14:35:35Z",
-      "releaseRecency": 700,
-      "releaseRecencyText": "Released 700 days ago",
-      "trendingScore": 16.83,
-      "iconUrl": "https://raw.githubusercontent.com/nfcim/nfsee/master/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "connectivity",
-        "public-transport",
         "trending"
       ]
     },
@@ -1210,8 +1654,8 @@
       "description": "ReChord — Open-source Android music player built on BitChord (GPL-3.0), Mochy Music's Vinyl and Poster skins, Auris' startup optimizations and Audio Fidelity scoring, focused on bit-perfect USB DAC audio, local Hi-Res libraries, and adaptive layouts.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/dabestakoh/ReChord",
-      "stargazersCount": 304,
-      "forksCount": 43,
+      "stargazersCount": 350,
+      "forksCount": 46,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -1222,34 +1666,36 @@
         "musicapplication"
       ],
       "releasesUrl": "https://api.github.com/repos/dabestakoh/ReChord/releases{/id}",
-      "updatedAt": "2026-12-17T09:34:10Z",
+      "updatedAt": "2026-12-19T07:16:46Z",
       "createdAt": "2026-11-07T11:43:27Z",
-      "pushedAt": "2026-12-17T11:03:04Z",
-      "downloadCount": 105398,
-      "openIssuesCount": 29,
+      "pushedAt": "2026-12-18T14:33:23Z",
+      "downloadCount": 127312,
+      "openIssuesCount": 27,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.21.3",
-          "publishedAt": "2026-12-14T15:00:44Z"
+          "tag": "v1.30.0",
+          "publishedAt": "2026-12-18T14:33:24Z"
         }
       },
       "androidApk": {
-        "tag": "v1.21.3",
-        "fileName": "ReChord-v1.21.3_arm64-v8a.apk",
-        "apkUrl": "https://github.com/dabestakoh/ReChord/releases/download/v1.21.3/ReChord-v1.21.3_arm64-v8a.apk",
-        "size": 81276007,
-        "publishedAt": "2026-12-14T15:00:44Z"
+        "tag": "v1.30.0",
+        "fileName": "ReChord-v1.30.0_arm64-v8a.apk",
+        "apkUrl": "https://github.com/dabestakoh/ReChord/releases/download/v1.30.0/ReChord-v1.30.0_arm64-v8a.apk",
+        "size": 83995106,
+        "publishedAt": "2026-12-18T14:33:24Z"
       },
-      "latestReleaseDate": "2026-12-14T15:00:44Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
+      "latestReleaseDate": "2026-12-18T14:33:24Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 230.73,
       "iconUrl": "https://raw.githubusercontent.com/dabestakoh/ReChord/main/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "connectivity",
         "local-media-player",
         "music-audio",
+        "trending",
         "new-releases"
       ]
     },
@@ -1339,8 +1785,8 @@
       "updatedAt": "2026-12-15T12:41:49Z",
       "createdAt": "2026-09-11T02:49:27Z",
       "pushedAt": "2026-09-15T11:00:38Z",
-      "downloadCount": 38160,
-      "openIssuesCount": 30,
+      "downloadCount": 38263,
+      "openIssuesCount": 31,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1357,9 +1803,9 @@
         "publishedAt": "2026-09-15T10:09:21Z"
       },
       "latestReleaseDate": "2026-09-15T10:09:21Z",
-      "releaseRecency": 93,
-      "releaseRecencyText": "Released 93 days ago",
-      "trendingScore": 99.08,
+      "releaseRecency": 94,
+      "releaseRecencyText": "Released 94 days ago",
+      "trendingScore": 97.95,
       "iconUrl": null,
       "categories": [
         "battery",
@@ -1439,6 +1885,69 @@
       ]
     },
     {
+      "id": 1119817914,
+      "name": "simple-notes-sync",
+      "fullName": "inventory69/simple-notes-sync",
+      "owner": {
+        "login": "inventory69",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50034034?v=4"
+      },
+      "description": "📝 Minimalist offline note-taking app with automatic Wi-Fi synchronisation via WebDAV without many permissions 🛡️",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/inventory69/simple-notes-sync",
+      "stargazersCount": 253,
+      "forksCount": 31,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "fdroid",
+        "kotlin",
+        "kotlin-android",
+        "markdown",
+        "material-design-3",
+        "notes-app",
+        "privacy",
+        "self-hosted",
+        "simple-app",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/inventory69/simple-notes-sync/releases{/id}",
+      "updatedAt": "2026-12-15T03:03:10Z",
+      "createdAt": "2025-12-19T22:47:41Z",
+      "pushedAt": "2026-12-17T21:24:07Z",
+      "downloadCount": 11756,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.27.0",
+          "publishedAt": "2026-12-17T21:51:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.27.0",
+        "fileName": "simple-notes-sync-v2.27.0-fdroid.apk",
+        "apkUrl": "https://github.com/inventory69/simple-notes-sync/releases/download/v2.27.0/simple-notes-sync-v2.27.0-fdroid.apk",
+        "size": 5448058,
+        "publishedAt": "2026-12-17T21:51:16Z"
+      },
+      "latestReleaseDate": "2026-12-17T21:51:16Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 100.9,
+      "iconUrl": "https://raw.githubusercontent.com/inventory69/simple-notes-sync/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "cloud-storage",
+        "connectivity",
+        "note",
+        "security",
+        "writing",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
       "id": 1375109435,
       "name": "SleepManager",
       "fullName": "Baggio94/SleepManager",
@@ -1449,7 +1958,7 @@
       "description": "Android sleep/wake manager for handhelds — reduce standby battery drain by managing Wi-Fi, Bluetooth, Syncthing-Fork, BasicSync, Tailscale, JamesDSP, and more.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Baggio94/SleepManager",
-      "stargazersCount": 249,
+      "stargazersCount": 251,
       "forksCount": 5,
       "language": "Kotlin",
       "topics": [
@@ -1469,11 +1978,11 @@
         "tailscale"
       ],
       "releasesUrl": "https://api.github.com/repos/Baggio94/SleepManager/releases{/id}",
-      "updatedAt": "2026-12-17T13:41:38Z",
+      "updatedAt": "2026-12-18T21:26:24Z",
       "createdAt": "2026-09-17T21:45:59Z",
-      "pushedAt": "2026-12-17T14:23:37Z",
-      "downloadCount": 402367,
-      "openIssuesCount": 3,
+      "pushedAt": "2026-12-18T13:55:00Z",
+      "downloadCount": 415482,
+      "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1490,9 +1999,9 @@
         "publishedAt": "2026-11-27T10:21:07Z"
       },
       "latestReleaseDate": "2026-11-27T10:21:07Z",
-      "releaseRecency": 20,
-      "releaseRecencyText": "Released 20 days ago",
-      "trendingScore": 118.33,
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 148.57,
       "iconUrl": "https://raw.githubusercontent.com/Baggio94/SleepManager/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "battery",
@@ -1500,6 +2009,250 @@
         "connectivity",
         "sports-health",
         "vpn",
+        "trending"
+      ]
+    },
+    {
+      "id": 1259742213,
+      "name": "Bluke",
+      "fullName": "arnav-kr/Bluke",
+      "owner": {
+        "login": "arnav-kr",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/72879799?v=4"
+      },
+      "description": "Bluke turns your phone into a Bluetooth mechanical keyboard, a Gamepad, Trackpad and a Multimedia remote",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/arnav-kr/Bluke",
+      "stargazersCount": 235,
+      "forksCount": 44,
+      "language": "Kotlin",
+      "topics": [
+        "andorid",
+        "android-app",
+        "bluetooth",
+        "bluetooth-hid",
+        "bluetooth-keyboard",
+        "hid",
+        "jetpack-compose",
+        "keyboard",
+        "kotlin",
+        "mechanical-keyboard",
+        "simulator",
+        "wireless-keyboard"
+      ],
+      "releasesUrl": "https://api.github.com/repos/arnav-kr/Bluke/releases{/id}",
+      "updatedAt": "2026-12-18T22:04:53Z",
+      "createdAt": "2026-06-04T20:13:49Z",
+      "pushedAt": "2026-12-14T18:44:40Z",
+      "downloadCount": 5860,
+      "openIssuesCount": 21,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.0",
+          "publishedAt": "2026-10-08T20:45:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.0",
+        "fileName": "bluke-1.1.0.apk",
+        "apkUrl": "https://github.com/arnav-kr/Bluke/releases/download/v1.1.0/bluke-1.1.0.apk",
+        "size": 4222864,
+        "publishedAt": "2026-10-08T20:45:13Z"
+      },
+      "latestReleaseDate": "2026-10-08T20:45:13Z",
+      "releaseRecency": 71,
+      "releaseRecencyText": "Released 71 days ago",
+      "trendingScore": 92.86,
+      "iconUrl": "https://raw.githubusercontent.com/arnav-kr/Bluke/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "connectivity",
+        "keyboard-ime",
+        "multimedia",
+        "trending"
+      ]
+    },
+    {
+      "id": 280483471,
+      "name": "lighthouse_pm",
+      "fullName": "jeroen1602/lighthouse_pm",
+      "owner": {
+        "login": "jeroen1602",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1492076?v=4"
+      },
+      "description": "A Flutter app for controlling the power state of Valve Index® lighthouses",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/jeroen1602/lighthouse_pm",
+      "stargazersCount": 225,
+      "forksCount": 10,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-app",
+        "bluetooth-low-energy",
+        "lighthouse",
+        "steamvr",
+        "valve",
+        "valve-index-lighthouses"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jeroen1602/lighthouse_pm/releases{/id}",
+      "updatedAt": "2026-12-18T22:09:22Z",
+      "createdAt": "2020-07-17T17:16:26Z",
+      "pushedAt": "2026-02-02T05:04:25Z",
+      "downloadCount": 6650,
+      "openIssuesCount": 48,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.3.2+15",
+          "publishedAt": "2025-04-21T13:28:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.3.2+15",
+        "fileName": "lighthouse_pm-1.3.2+15.arm64.apk",
+        "apkUrl": "https://github.com/jeroen1602/lighthouse_pm/releases/download/1.3.2%2B15/lighthouse_pm-1.3.2%2B15.arm64.apk",
+        "size": 11090033,
+        "publishedAt": "2025-04-21T13:28:09Z"
+      },
+      "latestReleaseDate": "2025-04-21T13:28:09Z",
+      "releaseRecency": 606,
+      "releaseRecencyText": "Released 606 days ago",
+      "trendingScore": 21.92,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1032247222,
+      "name": "WDCable_flutter",
+      "fullName": "jingcjie/WDCable_flutter",
+      "owner": {
+        "login": "jingcjie",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/24523017?v=4"
+      },
+      "description": "Wi-Fi Direct application for seamless data, message, and file transfer. No internet, no routers, just pure peer-to-peer connection that is faster and more stable than traditional methods.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jingcjie/WDCable_flutter",
+      "stargazersCount": 215,
+      "forksCount": 17,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "audio-streaming",
+        "flutter",
+        "flutter-apps",
+        "izzyondroid",
+        "kotlin",
+        "method-channel",
+        "opus",
+        "p2p",
+        "peer-to-peer",
+        "platform-channels",
+        "wifi-direct",
+        "wifi-p2p"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jingcjie/WDCable_flutter/releases{/id}",
+      "updatedAt": "2026-12-12T23:58:31Z",
+      "createdAt": "2025-08-05T03:26:59Z",
+      "pushedAt": "2026-06-24T02:32:43Z",
+      "downloadCount": 651,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.1",
+          "publishedAt": "2026-06-22T03:36:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.1",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/jingcjie/WDCable_flutter/releases/download/v2.0.1/app-arm64-v8a-release.apk",
+        "size": 18789240,
+        "publishedAt": "2026-06-22T03:36:57Z"
+      },
+      "latestReleaseDate": "2026-06-22T03:36:57Z",
+      "releaseRecency": 180,
+      "releaseRecencyText": "Released 180 days ago",
+      "trendingScore": 51.58,
+      "iconUrl": "https://raw.githubusercontent.com/jingcjie/WDCable_flutter/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "connectivity",
+        "internet",
+        "trending"
+      ]
+    },
+    {
+      "id": 156070344,
+      "name": "yaacc-code",
+      "fullName": "tobexyz/yaacc-code",
+      "owner": {
+        "login": "tobexyz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/40026159?v=4"
+      },
+      "description": "YAACC - UPNP Client and Server",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/tobexyz/yaacc-code",
+      "stargazersCount": 202,
+      "forksCount": 27,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "dlna",
+        "dlna-mediarenderer",
+        "dlna-player",
+        "dlna-server",
+        "dlna-upnp",
+        "fcast",
+        "home-assistant",
+        "multiroom-audio",
+        "music-assistant",
+        "musiccast",
+        "sendspin",
+        "snapcast",
+        "upnp",
+        "upnp-av",
+        "upnp-content-directory",
+        "upnp-renderer"
+      ],
+      "releasesUrl": "https://api.github.com/repos/tobexyz/yaacc-code/releases{/id}",
+      "updatedAt": "2026-12-16T21:51:41Z",
+      "createdAt": "2018-11-04T10:21:57Z",
+      "pushedAt": "2026-12-17T21:13:09Z",
+      "downloadCount": 4610,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "6.1.0",
+          "publishedAt": "2026-12-03T11:47:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "6.1.0",
+        "fileName": "yaacc-6.1.0.apk",
+        "apkUrl": "https://github.com/tobexyz/yaacc-code/releases/download/6.1.0/yaacc-6.1.0.apk",
+        "size": 14416178,
+        "publishedAt": "2026-12-03T11:47:26Z"
+      },
+      "latestReleaseDate": "2026-12-03T11:47:26Z",
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
+      "trendingScore": 53.36,
+      "iconUrl": "https://raw.githubusercontent.com/tobexyz/yaacc-code/develop/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "connectivity",
+        "online-media-player",
+        "remote-controller",
         "trending"
       ]
     },
@@ -1575,7 +2328,7 @@
       "description": "VLC Media Player Redesign (unofficial): VLC 4 with the interface designed by Juxtopposed (CC BY 4.0), for Windows, Linux, macOS and Android, and Juxto Media Player for Samsung TVs. The real VLC engine and codecs. Not affiliated with VideoLAN.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/KuchiSofts/vlc-redesign",
-      "stargazersCount": 175,
+      "stargazersCount": 183,
       "forksCount": 12,
       "language": "C",
       "topics": [
@@ -1601,11 +2354,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/KuchiSofts/vlc-redesign/releases{/id}",
-      "updatedAt": "2026-12-17T04:28:21Z",
+      "updatedAt": "2026-12-19T02:42:16Z",
       "createdAt": "2026-10-20T13:30:49Z",
-      "pushedAt": "2026-12-17T12:47:45Z",
-      "downloadCount": 24732,
-      "openIssuesCount": 2,
+      "pushedAt": "2026-12-19T05:06:54Z",
+      "downloadCount": 26495,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1622,9 +2375,9 @@
         "publishedAt": "2026-12-14T13:14:17Z"
       },
       "latestReleaseDate": "2026-12-14T13:14:17Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 81.4,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 82.03,
       "iconUrl": null,
       "categories": [
         "connectivity",
@@ -1635,6 +2388,65 @@
         "streaming-app",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 591162152,
+      "name": "HTTP-FS-file-server",
+      "fullName": "Tiarait/HTTP-FS-file-server",
+      "owner": {
+        "login": "Tiarait",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25516389?v=4"
+      },
+      "description": "This is a http, webdav server for sharing files between users on a Wi-Fi network. The online file sharing application works like a local HTTP server.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Tiarait/HTTP-FS-file-server",
+      "stargazersCount": 176,
+      "forksCount": 25,
+      "language": null,
+      "topics": [
+        "android",
+        "file-sharing",
+        "filesystem",
+        "http-server",
+        "https-server",
+        "kotlin-android",
+        "ktor-server",
+        "server",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Tiarait/HTTP-FS-file-server/releases{/id}",
+      "updatedAt": "2026-12-04T05:56:40Z",
+      "createdAt": "2023-01-20T03:52:20Z",
+      "pushedAt": "2026-09-02T19:09:58Z",
+      "downloadCount": 2736,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.18",
+          "publishedAt": "2026-05-27T19:40:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.18",
+        "fileName": "HttpFS-1.1.18-self-signed.apk",
+        "apkUrl": "https://github.com/Tiarait/HTTP-FS-file-server/releases/download/v1.1.18/HttpFS-1.1.18-self-signed.apk",
+        "size": 10673461,
+        "publishedAt": "2026-05-27T19:40:12Z"
+      },
+      "latestReleaseDate": "2026-05-27T19:40:12Z",
+      "releaseRecency": 205,
+      "releaseRecencyText": "Released 205 days ago",
+      "trendingScore": 31.85,
+      "iconUrl": null,
+      "categories": [
+        "cloud-storage",
+        "connectivity",
+        "file-transfer",
+        "network-analyzer",
+        "trending"
       ]
     },
     {
@@ -1737,6 +2549,142 @@
       ]
     },
     {
+      "id": 1365671317,
+      "name": "edgepad",
+      "fullName": "akshit-bansal11/edgepad",
+      "owner": {
+        "login": "akshit-bansal11",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/164723482?v=4"
+      },
+      "description": "Turn an Android phone into a trackpad, remote and control deck for a Windows, Mac or Linux laptop. Corner dials, keyboard, gamepad, presenter, file transfer, clipboard and stats. No account, no server, no cloud.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/akshit-bansal11/edgepad",
+      "stargazersCount": 128,
+      "forksCount": 14,
+      "language": "C#",
+      "topics": [
+        "android",
+        "android-app",
+        "bluetooth",
+        "bluetooth-classic",
+        "csharp",
+        "dotnet",
+        "file-transfer",
+        "gamepad",
+        "kotlin",
+        "linux",
+        "macos",
+        "media-controls",
+        "remote-control",
+        "rfcomm",
+        "touchpad",
+        "trackpad",
+        "virtual-keyboard",
+        "windows",
+        "winforms"
+      ],
+      "releasesUrl": "https://api.github.com/repos/akshit-bansal11/edgepad/releases{/id}",
+      "updatedAt": "2026-12-18T21:07:37Z",
+      "createdAt": "2026-09-11T08:37:10Z",
+      "pushedAt": "2026-12-19T07:28:53Z",
+      "downloadCount": 5279,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.4.4",
+          "publishedAt": "2026-12-17T10:07:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.4.4",
+        "fileName": "Edgepad-5.4.4.apk",
+        "apkUrl": "https://github.com/akshit-bansal11/edgepad/releases/download/v5.4.4/Edgepad-5.4.4.apk",
+        "size": 5492522,
+        "publishedAt": "2026-12-17T10:07:08Z"
+      },
+      "latestReleaseDate": "2026-12-17T10:07:08Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 68.12,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "file-transfer",
+        "keyboard-ime",
+        "remote-controller",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 1334006130,
+      "name": "fitface-studio",
+      "fullName": "satvikgosai/fitface-studio",
+      "owner": {
+        "login": "satvikgosai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/136249990?v=4"
+      },
+      "description": "Android app for browsing, editing and installing Galaxy Fit3 (SM-R390) watch faces — edit the face's own binary on a canvas, validate it, then send it to the watch over Bluetooth.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/satvikgosai/fitface-studio",
+      "stargazersCount": 117,
+      "forksCount": 13,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "binary-format",
+        "bluetooth",
+        "file-format",
+        "galaxy-fit3",
+        "hilt",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "reverse-engineering",
+        "rfcomm",
+        "room",
+        "sm-r390",
+        "smartwatch",
+        "watch-face-editor",
+        "watchface",
+        "wearable"
+      ],
+      "releasesUrl": "https://api.github.com/repos/satvikgosai/fitface-studio/releases{/id}",
+      "updatedAt": "2026-12-16T21:40:38Z",
+      "createdAt": "2026-08-14T09:17:49Z",
+      "pushedAt": "2026-12-04T09:17:15Z",
+      "downloadCount": 5610,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.2",
+          "publishedAt": "2026-12-04T09:20:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.2",
+        "fileName": "fitface-studio-0.3.2-debug.apk",
+        "apkUrl": "https://github.com/satvikgosai/fitface-studio/releases/download/v0.3.2/fitface-studio-0.3.2-debug.apk",
+        "size": 41997278,
+        "publishedAt": "2026-12-04T09:20:09Z"
+      },
+      "latestReleaseDate": "2026-12-04T09:20:09Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 117.57,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "draw",
+        "trending"
+      ]
+    },
+    {
       "id": 1236062278,
       "name": "ultra-tv",
       "fullName": "vantaflow/ultra-tv",
@@ -1748,7 +2696,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/vantaflow/ultra-tv",
       "stargazersCount": 117,
-      "forksCount": 29,
+      "forksCount": 28,
       "language": "Kotlin",
       "topics": [
         "android-tv",
@@ -1769,10 +2717,10 @@
         "xtream-codes"
       ],
       "releasesUrl": "https://api.github.com/repos/vantaflow/ultra-tv/releases{/id}",
-      "updatedAt": "2026-12-16T22:37:07Z",
+      "updatedAt": "2026-12-18T02:01:35Z",
       "createdAt": "2026-05-11T23:14:02Z",
       "pushedAt": "2026-12-14T16:32:01Z",
-      "downloadCount": 36802,
+      "downloadCount": 37294,
       "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1790,9 +2738,9 @@
         "publishedAt": "2026-12-05T20:49:31Z"
       },
       "latestReleaseDate": "2026-12-05T20:49:31Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 35.68,
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 35.59,
       "iconUrl": "https://raw.githubusercontent.com/vantaflow/ultra-tv/main/docs/logo.png",
       "categories": [
         "connectivity",
@@ -1802,6 +2750,209 @@
         "streaming-app",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1455166331,
+      "name": "BandLock",
+      "fullName": "nourddinak/BandLock",
+      "owner": {
+        "login": "nourddinak",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/123008690?v=4"
+      },
+      "description": "Lock your Android phone to 6 GHz, 5 GHz or 2.4 GHz Wi-Fi, per network, no root. Stops it jumping to the slow band of a same-name router or repeater. Smart roaming, fallback, no ads.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nourddinak/BandLock",
+      "stargazersCount": 108,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "2-4ghz",
+        "5ghz",
+        "6ghz",
+        "android",
+        "android-app",
+        "band-lock",
+        "jetpack-compose",
+        "kotlin",
+        "mesh-wifi",
+        "networking",
+        "no-root",
+        "open-source",
+        "repeater",
+        "router",
+        "shizuku",
+        "wifi",
+        "wifi-6e",
+        "wifi-7",
+        "wifi-band",
+        "wifi-roaming"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nourddinak/BandLock/releases{/id}",
+      "updatedAt": "2026-12-18T18:57:12Z",
+      "createdAt": "2026-11-12T10:45:15Z",
+      "pushedAt": "2026-12-12T10:59:37Z",
+      "downloadCount": 10736,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.0",
+          "publishedAt": "2026-12-12T10:15:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.0",
+        "fileName": "BandLock.apk",
+        "apkUrl": "https://github.com/nourddinak/BandLock/releases/download/v2.4.0/BandLock.apk",
+        "size": 5081003,
+        "publishedAt": "2026-12-12T10:15:04Z"
+      },
+      "latestReleaseDate": "2026-12-12T10:15:04Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 159.0,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "connectivity",
+        "network-analyzer",
+        "trending"
+      ]
+    },
+    {
+      "id": 1268822517,
+      "name": "GKME",
+      "fullName": "4zyz4/GKME",
+      "owner": {
+        "login": "4zyz4",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/133503200?v=4"
+      },
+      "description": "Turn your Android phone into a virtual gamepad — or a virtual keyboard and mouse! Supports WiFi LAN, direct USB, and direct Bluetooth connections.把你的 Android 手机模拟为虚拟手柄！也可以是虚拟键盘、鼠标！支持 WiFi 局域网、USB 直连与蓝牙直连。",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/4zyz4/GKME",
+      "stargazersCount": 103,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "adb",
+        "android",
+        "android-app",
+        "bluetooth",
+        "bluetooth-hid",
+        "dualsense",
+        "gamepad",
+        "gamepad-emulator",
+        "haptics",
+        "hid",
+        "input-emulation",
+        "keyboard",
+        "kotlin",
+        "mouse",
+        "nintendo-switch",
+        "shizuku",
+        "uinput",
+        "usb",
+        "virtual-gamepad",
+        "websocket"
+      ],
+      "releasesUrl": "https://api.github.com/repos/4zyz4/GKME/releases{/id}",
+      "updatedAt": "2026-12-19T06:48:02Z",
+      "createdAt": "2026-06-14T01:22:41Z",
+      "pushedAt": "2026-12-19T07:34:27Z",
+      "downloadCount": 9563,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "4.12.2",
+          "publishedAt": "2026-12-19T07:10:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "4.12.2",
+        "fileName": "GKME-4.12.2.apk",
+        "apkUrl": "https://github.com/4zyz4/GKME/releases/download/4.12.2/GKME-4.12.2.apk",
+        "size": 16717355,
+        "publishedAt": "2026-12-19T07:10:28Z"
+      },
+      "latestReleaseDate": "2026-12-19T07:10:28Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 82.96,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "connectivity",
+        "development",
+        "keyboard-ime",
+        "trending"
+      ]
+    },
+    {
+      "id": 1312718608,
+      "name": "ylih",
+      "fullName": "ElDavoo/ylih",
+      "owner": {
+        "login": "ElDavoo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7345120?v=4"
+      },
+      "description": "An Android app that records how long your headphones stay connected, forever and locally, so you know how many hours a pair lasted before it died.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ElDavoo/ylih",
+      "stargazersCount": 101,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "bluetooth",
+        "fdroid",
+        "glance-widgets",
+        "headphones",
+        "jetpack-compose",
+        "kotlin",
+        "material-you",
+        "material3",
+        "no-internet-permission",
+        "offline-first",
+        "privacy",
+        "room-database",
+        "usage-tracking"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ElDavoo/ylih/releases{/id}",
+      "updatedAt": "2026-12-18T06:50:11Z",
+      "createdAt": "2026-07-26T10:52:18Z",
+      "pushedAt": "2026-12-14T07:04:13Z",
+      "downloadCount": 1389,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.3",
+          "publishedAt": "2026-09-24T20:12:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.3",
+        "fileName": "ylih-v1.4.3-classic.apk",
+        "apkUrl": "https://github.com/ElDavoo/ylih/releases/download/v1.4.3/ylih-v1.4.3-classic.apk",
+        "size": 5440418,
+        "publishedAt": "2026-09-24T20:12:19Z"
+      },
+      "latestReleaseDate": "2026-09-24T20:12:19Z",
+      "releaseRecency": 85,
+      "releaseRecencyText": "Released 85 days ago",
+      "trendingScore": 112.93,
+      "iconUrl": "https://raw.githubusercontent.com/ElDavoo/ylih/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "connectivity",
+        "security",
+        "theming",
+        "trending"
       ]
     },
     {
@@ -1837,8 +2988,8 @@
       "releasesUrl": "https://api.github.com/repos/zoga2o3-ops/Nuvio-One-M/releases{/id}",
       "updatedAt": "2026-12-16T10:54:33Z",
       "createdAt": "2026-11-02T13:00:28Z",
-      "pushedAt": "2026-12-17T10:52:47Z",
-      "downloadCount": 18396,
+      "pushedAt": "2026-12-18T19:55:42Z",
+      "downloadCount": 19055,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1856,9 +3007,9 @@
         "publishedAt": "2026-12-16T16:57:42Z"
       },
       "latestReleaseDate": "2026-12-16T16:57:42Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 87.09,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 85.17,
       "iconUrl": "https://raw.githubusercontent.com/zoga2o3-ops/Nuvio-One-M/livetv-nownext-sports/composeApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher.webp",
       "categories": [
         "connectivity",
@@ -1913,7 +3064,7 @@
       "updatedAt": "2026-12-15T06:23:32Z",
       "createdAt": "2024-03-21T04:41:32Z",
       "pushedAt": "2026-12-03T11:43:28Z",
-      "downloadCount": 319,
+      "downloadCount": 356,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1931,10 +3082,10 @@
         "publishedAt": "2026-12-03T11:43:28Z"
       },
       "latestReleaseDate": "2026-12-03T11:43:28Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago",
-      "trendingScore": 26.94,
-      "iconUrl": "https://raw.githubusercontent.com/bitscoper/bitscoper_cyberkit/main/fastlane/metadata/android/en-US/images/icon.png",
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
+      "trendingScore": 26.93,
+      "iconUrl": "https://raw.githubusercontent.com/bitscoper/bitscoper_cyberkit/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "connectivity",
         "dns-hosts",
@@ -1943,6 +3094,134 @@
         "translation-dictionary",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1169976237,
+      "name": "ZeroDroid",
+      "fullName": "theabhishekchandra/ZeroDroid",
+      "owner": {
+        "login": "theabhishekchandra",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/93418000?v=4"
+      },
+      "description": "The all-in-one Android hardware toolkit. 29 tools for wireless analysis, sensor monitoring, network scanning, and security auditing.",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/theabhishekchandra/ZeroDroid",
+      "stargazersCount": 89,
+      "forksCount": 11,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "ble-scanner",
+        "bluetooth",
+        "gps",
+        "hardware",
+        "infrared",
+        "jetpack-compose",
+        "kotlin",
+        "network-scanner",
+        "nfc",
+        "osint",
+        "penetration-testing",
+        "pentest-tools",
+        "privacy",
+        "rf-analysis",
+        "security-tools",
+        "wifi-scanner"
+      ],
+      "releasesUrl": "https://api.github.com/repos/theabhishekchandra/ZeroDroid/releases{/id}",
+      "updatedAt": "2026-12-16T09:51:45Z",
+      "createdAt": "2026-03-01T14:17:13Z",
+      "pushedAt": "2026-09-23T10:13:20Z",
+      "downloadCount": 2590,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.1",
+          "publishedAt": "2026-09-05T05:06:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.1",
+        "fileName": "ZeroDroid-v1.3.1-release.apk",
+        "apkUrl": "https://github.com/theabhishekchandra/ZeroDroid/releases/download/v1.3.1/ZeroDroid-v1.3.1-release.apk",
+        "size": 25832792,
+        "publishedAt": "2026-09-05T05:06:43Z"
+      },
+      "latestReleaseDate": "2026-09-05T05:06:43Z",
+      "releaseRecency": 105,
+      "releaseRecencyText": "Released 105 days ago",
+      "trendingScore": 58.1,
+      "iconUrl": "https://raw.githubusercontent.com/theabhishekchandra/ZeroDroid/develop/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "connectivity",
+        "location-tracker",
+        "network-analyzer",
+        "security",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 1125964641,
+      "name": "onHit",
+      "fullName": "0penPublic/onHit",
+      "owner": {
+        "login": "0penPublic",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/209695302?v=4"
+      },
+      "description": "Trigger Android NFC events without a physical tag by Xposed.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/0penPublic/onHit",
+      "stargazersCount": 89,
+      "forksCount": 10,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "ezxhelper",
+        "ndef",
+        "ndef-nfc",
+        "ndef-record",
+        "ndef-replay",
+        "nfc",
+        "rfid",
+        "xposed",
+        "xposed-module"
+      ],
+      "releasesUrl": "https://api.github.com/repos/0penPublic/onHit/releases{/id}",
+      "updatedAt": "2026-12-18T23:06:03Z",
+      "createdAt": "2025-12-31T18:40:20Z",
+      "pushedAt": "2026-12-18T14:22:57Z",
+      "downloadCount": 1114,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.7",
+          "publishedAt": "2026-10-19T09:41:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.7",
+        "fileName": "onHit-1.2.7-552ae35-164-release.apk",
+        "apkUrl": "https://github.com/0penPublic/onHit/releases/download/v1.2.7/onHit-1.2.7-552ae35-164-release.apk",
+        "size": 270664,
+        "publishedAt": "2026-10-19T09:41:58Z"
+      },
+      "latestReleaseDate": "2026-10-19T09:41:58Z",
+      "releaseRecency": 60,
+      "releaseRecencyText": "Released 60 days ago",
+      "trendingScore": 25.06,
+      "iconUrl": null,
+      "categories": [
+        "calendar-agenda",
+        "connectivity",
+        "system",
+        "trending"
       ]
     },
     {
@@ -2018,6 +3297,298 @@
       ]
     },
     {
+      "id": 1095036496,
+      "name": "SimpleBoot",
+      "fullName": "skidworks-openengineering/SimpleBoot",
+      "owner": {
+        "login": "skidworks-openengineering",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/188588037?v=4"
+      },
+      "description": "SimpleBoot - Turn your rooted Android phone into a bootable USB drive. Mount and boot ISOs via ConfigFS, legacy, or loopback – no PC needed.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/skidworks-openengineering/SimpleBoot",
+      "stargazersCount": 83,
+      "forksCount": 8,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-apps",
+        "drive-droid",
+        "drivedroid",
+        "phone-stick",
+        "phonestick",
+        "simple-boot",
+        "simpleboot",
+        "skidworks",
+        "skidworks-openengineering"
+      ],
+      "releasesUrl": "https://api.github.com/repos/skidworks-openengineering/SimpleBoot/releases{/id}",
+      "updatedAt": "2026-12-16T02:47:43Z",
+      "createdAt": "2025-11-12T14:03:07Z",
+      "pushedAt": "2026-12-04T12:53:31Z",
+      "downloadCount": 5536,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "simpleboot-v3.2",
+          "publishedAt": "2026-11-27T15:05:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "simpleboot-v3.2",
+        "fileName": "SimpleBoot-v3.2.apk",
+        "apkUrl": "https://github.com/skidworks-openengineering/SimpleBoot/releases/download/simpleboot-v3.2/SimpleBoot-v3.2.apk",
+        "size": 65386372,
+        "publishedAt": "2026-11-27T15:05:12Z"
+      },
+      "latestReleaseDate": "2026-11-27T15:05:12Z",
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 36.14,
+      "iconUrl": "https://raw.githubusercontent.com/skidworks-openengineering/SimpleBoot/master/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "connectivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 660185640,
+      "name": "nfc-quick-settings",
+      "fullName": "pcolby/nfc-quick-settings",
+      "owner": {
+        "login": "pcolby",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5195222?v=4"
+      },
+      "description": "Android Quick Settings tile for NFC",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/pcolby/nfc-quick-settings",
+      "stargazersCount": 80,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "kotlin",
+        "kotlin-android",
+        "nfc",
+        "quick-settings-tile"
+      ],
+      "releasesUrl": "https://api.github.com/repos/pcolby/nfc-quick-settings/releases{/id}",
+      "updatedAt": "2026-12-18T02:58:25Z",
+      "createdAt": "2023-06-29T12:40:45Z",
+      "pushedAt": "2026-12-10T22:46:37Z",
+      "downloadCount": 3690,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.3",
+          "publishedAt": "2026-06-20T00:25:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.3",
+        "fileName": "nfcquicksettings-1.5.3+19.780.apk",
+        "apkUrl": "https://github.com/pcolby/nfc-quick-settings/releases/download/v1.5.3/nfcquicksettings-1.5.3%2B19.780.apk",
+        "size": 1560807,
+        "publishedAt": "2026-06-20T00:25:11Z"
+      },
+      "latestReleaseDate": "2026-06-20T00:25:11Z",
+      "releaseRecency": 182,
+      "releaseRecencyText": "Released 182 days ago",
+      "trendingScore": 51.26,
+      "iconUrl": "https://raw.githubusercontent.com/pcolby/nfc-quick-settings/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "connectivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 589603309,
+      "name": "ble_ota_app",
+      "fullName": "vovagorodok/ble_ota_app",
+      "owner": {
+        "login": "vovagorodok",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/8137447?v=4"
+      },
+      "description": "Upload firmware over Bluetooth",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/vovagorodok/ble_ota_app",
+      "stargazersCount": 80,
+      "forksCount": 6,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-app",
+        "ble",
+        "bluetooth",
+        "bluetooth-low-energy",
+        "flutter",
+        "ios",
+        "ios-app",
+        "ota",
+        "ota-firmware-updates",
+        "ota-update",
+        "web"
+      ],
+      "releasesUrl": "https://api.github.com/repos/vovagorodok/ble_ota_app/releases{/id}",
+      "updatedAt": "2026-10-28T12:01:55Z",
+      "createdAt": "2023-01-16T14:06:16Z",
+      "pushedAt": "2026-06-02T09:33:39Z",
+      "downloadCount": 1055,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.0.3",
+          "publishedAt": "2026-06-02T09:38:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.0.3",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/vovagorodok/ble_ota_app/releases/download/2.0.3/app-release.apk",
+        "size": 56286655,
+        "publishedAt": "2026-06-02T09:38:55Z"
+      },
+      "latestReleaseDate": "2026-06-02T09:38:55Z",
+      "releaseRecency": 199,
+      "releaseRecencyText": "Released 199 days ago",
+      "trendingScore": 20.67,
+      "iconUrl": "https://raw.githubusercontent.com/vovagorodok/ble_ota_app/main/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "categories": [
+        "connectivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 99392677,
+      "name": "FireFiles",
+      "fullName": "gigabytedevelopers/FireFiles",
+      "owner": {
+        "login": "gigabytedevelopers",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/19718407?v=4"
+      },
+      "description": "Powerful Android File Manager for everything that runs on Android OS (Android TV, Android Watch, Mobile, etc)",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/gigabytedevelopers/FireFiles",
+      "stargazersCount": 78,
+      "forksCount": 18,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "android-development",
+        "android-studio",
+        "android-tv",
+        "application",
+        "bluetooth",
+        "discussion",
+        "explorer",
+        "file",
+        "filesystem",
+        "gigabyte-developers",
+        "manager",
+        "material",
+        "nexus",
+        "phone",
+        "phone-storage",
+        "storage",
+        "support-rtl"
+      ],
+      "releasesUrl": "https://api.github.com/repos/gigabytedevelopers/FireFiles/releases{/id}",
+      "updatedAt": "2026-12-15T03:59:07Z",
+      "createdAt": "2017-08-05T02:06:30Z",
+      "pushedAt": "2026-10-12T21:21:59Z",
+      "downloadCount": 1880,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.3.7",
+          "publishedAt": "2018-02-14T21:55:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.3.7",
+        "fileName": "FireFiles-Fdroid-release-2.3.7.apk",
+        "apkUrl": "https://github.com/gigabytedevelopers/FireFiles/releases/download/v2.3.7/FireFiles-Fdroid-release-2.3.7.apk",
+        "size": 1949330,
+        "publishedAt": "2018-02-14T21:55:41Z"
+      },
+      "latestReleaseDate": "2018-02-14T21:55:41Z",
+      "releaseRecency": 3229,
+      "releaseRecencyText": "Released 3229 days ago",
+      "trendingScore": 34.46,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "file-transfer",
+        "trending"
+      ]
+    },
+    {
+      "id": 257765472,
+      "name": "CSC_BLE_Bridge",
+      "fullName": "starryalley/CSC_BLE_Bridge",
+      "owner": {
+        "login": "starryalley",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1099404?v=4"
+      },
+      "description": "Android app that bridges ANT+ Cycling Speed/Cadence/HR sensors as Bluetooth LE sensors",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/starryalley/CSC_BLE_Bridge",
+      "stargazersCount": 78,
+      "forksCount": 18,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "ant-plus",
+        "ant-sensors",
+        "ble-sensors",
+        "bluetooth-low-energy",
+        "cycling",
+        "hacktoberfest"
+      ],
+      "releasesUrl": "https://api.github.com/repos/starryalley/CSC_BLE_Bridge/releases{/id}",
+      "updatedAt": "2026-11-06T10:00:00Z",
+      "createdAt": "2020-04-22T02:03:30Z",
+      "pushedAt": "2026-06-23T12:00:53Z",
+      "downloadCount": 843,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.0",
+          "publishedAt": "2026-06-23T11:55:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/starryalley/CSC_BLE_Bridge/releases/download/v1.4.0/app-release.apk",
+        "size": 4672735,
+        "publishedAt": "2026-06-23T11:55:11Z"
+      },
+      "latestReleaseDate": "2026-06-23T11:55:11Z",
+      "releaseRecency": 178,
+      "releaseRecencyText": "Released 178 days ago",
+      "trendingScore": 20.38,
+      "iconUrl": "https://raw.githubusercontent.com/starryalley/CSC_BLE_Bridge/master/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "categories": [
+        "connectivity",
+        "workout",
+        "trending"
+      ]
+    },
+    {
       "id": 1109805361,
       "name": "WiProber",
       "fullName": "htechno/WiProber",
@@ -2063,6 +3634,60 @@
       ]
     },
     {
+      "id": 1324052026,
+      "name": "superfind",
+      "fullName": "p4r1ch4y/superfind",
+      "owner": {
+        "login": "p4r1ch4y",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/59067421?v=4"
+      },
+      "description": "find your devices using bluetooth, available for linux CLI and Android Kotlin App",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/p4r1ch4y/superfind",
+      "stargazersCount": 76,
+      "forksCount": 8,
+      "language": "Rust",
+      "topics": [
+        "android-app",
+        "bluetooth-le",
+        "kotlin",
+        "linux-cli",
+        "mydevice",
+        "rust",
+        "search"
+      ],
+      "releasesUrl": "https://api.github.com/repos/p4r1ch4y/superfind/releases{/id}",
+      "updatedAt": "2026-11-18T11:24:51Z",
+      "createdAt": "2026-08-05T13:00:47Z",
+      "pushedAt": "2026-08-05T20:23:06Z",
+      "downloadCount": 543,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.1",
+          "publishedAt": "2026-08-05T20:29:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.1",
+        "fileName": "superfind-v0.2.1.apk",
+        "apkUrl": "https://github.com/p4r1ch4y/superfind/releases/download/v0.2.1/superfind-v0.2.1.apk",
+        "size": 17983725,
+        "publishedAt": "2026-08-05T20:29:12Z"
+      },
+      "latestReleaseDate": "2026-08-05T20:29:12Z",
+      "releaseRecency": 135,
+      "releaseRecencyText": "Released 135 days ago",
+      "trendingScore": 20.44,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "trending"
+      ]
+    },
+    {
       "id": 1475314299,
       "name": "CapsuleBar",
       "fullName": "MOUAJMD/CapsuleBar",
@@ -2101,14 +3726,12 @@
       "latestReleaseDate": "2026-12-15T02:43:24Z",
       "releaseRecency": 2,
       "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 105.0,
       "iconUrl": null,
       "categories": [
         "battery",
         "connectivity",
         "messaging",
         "system",
-        "trending",
         "new-releases"
       ]
     },
@@ -2131,7 +3754,7 @@
       "updatedAt": "2026-12-03T13:07:34Z",
       "createdAt": "2018-04-29T03:05:26Z",
       "pushedAt": "2026-10-11T03:02:37Z",
-      "downloadCount": 2621,
+      "downloadCount": 2635,
       "openIssuesCount": 16,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2149,13 +3772,147 @@
         "publishedAt": "2026-10-11T03:02:38Z"
       },
       "latestReleaseDate": "2026-10-11T03:02:38Z",
-      "releaseRecency": 67,
-      "releaseRecencyText": "Released 67 days ago",
-      "trendingScore": 30.35,
-      "iconUrl": "https://raw.githubusercontent.com/gabeg805/NFC-Alarm-Clock/main/fastlane/metadata/android/en-US/images/icon.png",
+      "releaseRecency": 69,
+      "releaseRecencyText": "Released 69 days ago",
+      "trendingScore": 25.35,
+      "iconUrl": "https://raw.githubusercontent.com/gabeg805/NFC-Alarm-Clock/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
       "categories": [
         "clock",
         "connectivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1447784799,
+      "name": "Clean-Your-Mobile",
+      "fullName": "0xgh0stri13y/Clean-Your-Mobile",
+      "owner": {
+        "login": "0xgh0stri13y",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/176040599?v=4"
+      },
+      "description": "Your phone, minus the bloat. Debloat right on your phone via the Shizuku app (no PC needed) or from a computer over Wi-Fi/USB. Strip ads, bloatware, and telemetry—zero root, fully reversible.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/0xgh0stri13y/Clean-Your-Mobile",
+      "stargazersCount": 68,
+      "forksCount": 4,
+      "language": "Python",
+      "topics": [
+        "adb",
+        "adblock",
+        "android",
+        "android-app",
+        "android-debloater",
+        "bloatware-removal",
+        "claude-code",
+        "debloat",
+        "oneplus",
+        "pixel",
+        "privacy",
+        "samsung",
+        "shizuku",
+        "telemetry",
+        "xiaomi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/0xgh0stri13y/Clean-Your-Mobile/releases{/id}",
+      "updatedAt": "2026-12-16T09:56:14Z",
+      "createdAt": "2026-11-06T03:26:38Z",
+      "pushedAt": "2026-12-10T09:35:57Z",
+      "downloadCount": 837,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.0",
+          "publishedAt": "2026-12-10T09:36:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.0",
+        "fileName": "CYM-v0.3.0.apk",
+        "apkUrl": "https://github.com/0xgh0stri13y/Clean-Your-Mobile/releases/download/v0.3.0/CYM-v0.3.0.apk",
+        "size": 4715807,
+        "publishedAt": "2026-12-10T09:36:07Z"
+      },
+      "latestReleaseDate": "2026-12-10T09:36:07Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 43.63,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "app-manager",
+        "connectivity",
+        "development",
+        "dns-hosts",
+        "security",
+        "trending"
+      ]
+    },
+    {
+      "id": 1058478841,
+      "name": "HTTPOnFire",
+      "fullName": "zahidaz/HTTPOnFire",
+      "owner": {
+        "login": "zahidaz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/22270260?v=4"
+      },
+      "description": "Turn your Android phone into a web server and remote control panel. 25+ device APIs, live dashboard, file sharing, camera, mic streaming, app management, all over local WiFi. No root. No cloud.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/zahidaz/HTTPOnFire",
+      "stargazersCount": 67,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "device-management",
+        "http-server",
+        "jetpack-compose",
+        "kotlin",
+        "ktor",
+        "ktor-server",
+        "material-design",
+        "network-share",
+        "no-code",
+        "remote-control",
+        "rest-api",
+        "self-hosted",
+        "swagger"
+      ],
+      "releasesUrl": "https://api.github.com/repos/zahidaz/HTTPOnFire/releases{/id}",
+      "updatedAt": "2026-11-29T22:40:16Z",
+      "createdAt": "2025-09-17T06:32:14Z",
+      "pushedAt": "2026-03-13T15:34:55Z",
+      "downloadCount": 1047,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.0.7",
+          "publishedAt": "2026-03-13T15:34:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.0.7",
+        "fileName": "app-debug.apk",
+        "apkUrl": "https://github.com/zahidaz/HTTPOnFire/releases/download/v0.0.7/app-debug.apk",
+        "size": 35151161,
+        "publishedAt": "2026-03-13T15:34:55Z"
+      },
+      "latestReleaseDate": "2026-03-13T15:34:55Z",
+      "releaseRecency": 280,
+      "releaseRecencyText": "Released 280 days ago",
+      "trendingScore": 54.19,
+      "iconUrl": "https://raw.githubusercontent.com/zahidaz/HTTPOnFire/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "connectivity",
+        "multimedia",
+        "online-media-player",
+        "remote-controller",
+        "streaming-app",
         "trending"
       ]
     },
@@ -2272,7 +4029,7 @@
       "updatedAt": "2026-12-11T23:20:05Z",
       "createdAt": "2026-01-01T03:30:21Z",
       "pushedAt": "2026-10-10T19:07:45Z",
-      "downloadCount": 2993,
+      "downloadCount": 3040,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2290,9 +4047,9 @@
         "publishedAt": "2026-10-10T19:13:48Z"
       },
       "latestReleaseDate": "2026-10-10T19:13:48Z",
-      "releaseRecency": 67,
-      "releaseRecencyText": "Released 67 days ago",
-      "trendingScore": 38.6,
+      "releaseRecency": 69,
+      "releaseRecencyText": "Released 69 days ago",
+      "trendingScore": 38.58,
       "iconUrl": null,
       "categories": [
         "connectivity",
@@ -2353,6 +4110,176 @@
       ]
     },
     {
+      "id": 977396057,
+      "name": "hark-app",
+      "fullName": "thivyan-studios/hark-app",
+      "owner": {
+        "login": "thivyan-studios",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/138394083?v=4"
+      },
+      "description": "The Android hearing aid streaming & transcription app",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/thivyan-studios/hark-app",
+      "stargazersCount": 43,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "asha",
+        "audio-processing",
+        "bluetooth",
+        "cpp",
+        "hearing-aids",
+        "kotlin-android",
+        "oboe",
+        "open-source-project",
+        "sherpa-onnx",
+        "transcription"
+      ],
+      "releasesUrl": "https://api.github.com/repos/thivyan-studios/hark-app/releases{/id}",
+      "updatedAt": "2026-12-17T10:11:04Z",
+      "createdAt": "2025-05-04T05:28:47Z",
+      "pushedAt": "2026-12-15T14:05:12Z",
+      "downloadCount": 2506,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v26.11.11",
+          "publishedAt": "2026-11-16T15:13:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v26.11.11",
+        "fileName": "HARK_26.11.11.apk",
+        "apkUrl": "https://github.com/thivyan-studios/hark-app/releases/download/v26.11.11/HARK_26.11.11.apk",
+        "size": 134404006,
+        "publishedAt": "2026-11-16T15:13:36Z"
+      },
+      "latestReleaseDate": "2026-11-16T15:13:36Z",
+      "releaseRecency": 32,
+      "releaseRecencyText": "Released 32 days ago",
+      "trendingScore": 33.45,
+      "iconUrl": "https://raw.githubusercontent.com/thivyan-studios/hark-app/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "connectivity",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1131828864,
+      "name": "PadConnect",
+      "fullName": "PadConnectApp/PadConnect",
+      "owner": {
+        "login": "PadConnectApp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/320256667?v=4"
+      },
+      "description": "Turn your phone into a PC game controller",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/PadConnectApp/PadConnect",
+      "stargazersCount": 41,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "connectivity",
+        "jetpack-compose",
+        "jvm",
+        "kotlin",
+        "kotlin-android",
+        "mobile-app",
+        "padconnect"
+      ],
+      "releasesUrl": "https://api.github.com/repos/PadConnectApp/PadConnect/releases{/id}",
+      "updatedAt": "2026-12-17T20:47:25Z",
+      "createdAt": "2026-01-10T19:18:51Z",
+      "pushedAt": "2026-12-19T02:41:04Z",
+      "downloadCount": 2019,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.0",
+          "publishedAt": "2026-12-13T15:32:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.8.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/PadConnectApp/PadConnect/releases/download/v0.8.0/app-release.apk",
+        "size": 3229718,
+        "publishedAt": "2026-12-13T15:32:53Z"
+      },
+      "latestReleaseDate": "2026-12-13T15:32:53Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 62.4,
+      "iconUrl": "https://raw.githubusercontent.com/PadConnectApp/PadConnect/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "connectivity",
+        "games",
+        "trending"
+      ]
+    },
+    {
+      "id": 780367730,
+      "name": "BTAndroidApp",
+      "fullName": "tuuhin/BTAndroidApp",
+      "owner": {
+        "login": "tuuhin",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/86889946?v=4"
+      },
+      "description": "An android app for connecting to bluetooth and bluetooth low energy",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/tuuhin/BTAndroidApp",
+      "stargazersCount": 39,
+      "forksCount": 19,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "androidapplication",
+        "bluetooth",
+        "bluetooth-app",
+        "bluetooth-controller",
+        "bluetooth-low-energy",
+        "jetpack-compose",
+        "kotlin-android"
+      ],
+      "releasesUrl": "https://api.github.com/repos/tuuhin/BTAndroidApp/releases{/id}",
+      "updatedAt": "2026-11-15T23:36:52Z",
+      "createdAt": "2024-04-01T10:24:37Z",
+      "pushedAt": "2026-11-20T12:24:59Z",
+      "downloadCount": 1478,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.1",
+          "publishedAt": "2026-11-17T12:06:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/tuuhin/BTAndroidApp/releases/download/v1.3.1/app-release.apk",
+        "size": 5363495,
+        "publishedAt": "2026-11-17T12:06:45Z"
+      },
+      "latestReleaseDate": "2026-11-17T12:06:45Z",
+      "releaseRecency": 31,
+      "releaseRecencyText": "Released 31 days ago",
+      "trendingScore": 58.47,
+      "iconUrl": "https://raw.githubusercontent.com/tuuhin/BTAndroidApp/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "connectivity",
+        "trending"
+      ]
+    },
+    {
       "id": 1449485030,
       "name": "simbridge",
       "fullName": "ttabouch12/simbridge",
@@ -2388,8 +4315,8 @@
       "updatedAt": "2026-12-17T09:33:46Z",
       "createdAt": "2026-11-07T15:29:54Z",
       "pushedAt": "2026-12-17T15:47:26Z",
-      "downloadCount": 4571,
-      "openIssuesCount": 5,
+      "downloadCount": 4759,
+      "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -2406,9 +4333,9 @@
         "publishedAt": "2026-12-13T17:01:48Z"
       },
       "latestReleaseDate": "2026-12-13T17:01:48Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 39.5,
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 39.02,
       "iconUrl": null,
       "categories": [
         "app-manager",
@@ -2418,6 +4345,72 @@
         "voice-video-chat",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1346683510,
+      "name": "lululemon-mirror-repurpose",
+      "fullName": "TimStewartJ/lululemon-mirror-repurpose",
+      "owner": {
+        "login": "TimStewartJ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/37033036?v=4"
+      },
+      "description": "Software-only revival of the discontinued Lululemon MIRROR fitness mirror (aka lululemon Studio Mirror, originally by Mirror.co): replacement Android home app with clock, weather and photo dashboards, phone web controls, Wi-Fi setup, LAN OTA updates with rollback, and FCast casting. Original Qualcomm units; no mainboard swap.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose",
+      "stargazersCount": 39,
+      "forksCount": 3,
+      "language": "Python",
+      "topics": [
+        "android",
+        "e-waste",
+        "fcast",
+        "home-assistant",
+        "ifc6309",
+        "lululemon-mirror",
+        "lululemon-mirror-smartmirror",
+        "lululemon-studio-mirror",
+        "magic-mirror",
+        "mirror-fitness",
+        "msm8916",
+        "repurpose",
+        "right-to-repair",
+        "smart-mirror"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TimStewartJ/lululemon-mirror-repurpose/releases{/id}",
+      "updatedAt": "2026-12-17T18:17:51Z",
+      "createdAt": "2026-08-25T22:30:44Z",
+      "pushedAt": "2026-12-16T17:37:21Z",
+      "downloadCount": 162,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.0",
+          "publishedAt": "2026-10-01T16:04:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.0",
+        "fileName": "mirror-home-2.2.0.apk",
+        "apkUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose/releases/download/v2.2.0/mirror-home-2.2.0.apk",
+        "size": 4435410,
+        "publishedAt": "2026-10-01T16:04:43Z"
+      },
+      "latestReleaseDate": "2026-10-01T16:04:43Z",
+      "releaseRecency": 78,
+      "releaseRecencyText": "Released 78 days ago",
+      "trendingScore": 26.78,
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "connectivity",
+        "remote-controller",
+        "sports-health",
+        "unit-converter",
+        "weather",
+        "trending"
       ]
     },
     {
@@ -2446,8 +4439,8 @@
       "releasesUrl": "https://api.github.com/repos/TrafArch/TrafArch/releases{/id}",
       "updatedAt": "2026-12-14T09:34:48Z",
       "createdAt": "2026-10-12T04:30:22Z",
-      "pushedAt": "2026-12-17T16:53:26Z",
-      "downloadCount": 431,
+      "pushedAt": "2026-12-19T06:56:15Z",
+      "downloadCount": 438,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2465,10 +4458,10 @@
         "publishedAt": "2026-11-28T12:03:02Z"
       },
       "latestReleaseDate": "2026-11-28T12:03:02Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago",
-      "trendingScore": 26.82,
-      "iconUrl": "https://raw.githubusercontent.com/TrafArch/TrafArch/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 26.47,
+      "iconUrl": null,
       "categories": [
         "connectivity",
         "public-transport",
@@ -2476,68 +4469,58 @@
       ]
     },
     {
-      "id": 1346683510,
-      "name": "lululemon-mirror-repurpose",
-      "fullName": "TimStewartJ/lululemon-mirror-repurpose",
+      "id": 970469220,
+      "name": "clipsync-android",
+      "fullName": "aubynsamuel/clipsync-android",
       "owner": {
-        "login": "TimStewartJ",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/37033036?v=4"
+        "login": "aubynsamuel",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/134297999?v=4"
       },
-      "description": "Software-only revival of the discontinued Lululemon MIRROR fitness mirror (aka lululemon Studio Mirror, originally by Mirror.co): replacement Android home app with clock, weather and photo dashboards, phone web controls, Wi-Fi setup, LAN OTA updates with rollback, and FCast casting. Original Qualcomm units; no mainboard swap.",
+      "description": "Android app for seamless clipboard sharing between Android and Windows over Bluetooth",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose",
+      "htmlUrl": "https://github.com/aubynsamuel/clipsync-android",
       "stargazersCount": 38,
-      "forksCount": 3,
-      "language": "Python",
+      "forksCount": 4,
+      "language": "Kotlin",
       "topics": [
-        "android",
-        "e-waste",
-        "fcast",
-        "home-assistant",
-        "ifc6309",
-        "lululemon-mirror",
-        "lululemon-mirror-smartmirror",
-        "lululemon-studio-mirror",
-        "magic-mirror",
-        "mirror-fitness",
-        "msm8916",
-        "repurpose",
-        "right-to-repair",
-        "smart-mirror"
+        "android-app",
+        "bluetooth",
+        "clipboard",
+        "clipboardsync",
+        "clipsync",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android"
       ],
-      "releasesUrl": "https://api.github.com/repos/TimStewartJ/lululemon-mirror-repurpose/releases{/id}",
-      "updatedAt": "2026-12-11T23:55:29Z",
-      "createdAt": "2026-08-25T22:30:44Z",
-      "pushedAt": "2026-12-16T17:37:21Z",
-      "downloadCount": 162,
-      "openIssuesCount": 7,
+      "releasesUrl": "https://api.github.com/repos/aubynsamuel/clipsync-android/releases{/id}",
+      "updatedAt": "2026-12-19T04:14:19Z",
+      "createdAt": "2025-04-22T04:16:26Z",
+      "pushedAt": "2026-04-06T10:59:04Z",
+      "downloadCount": 1444,
+      "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.2.0",
-          "publishedAt": "2026-10-01T16:04:43Z"
+          "tag": "v1.3.2",
+          "publishedAt": "2025-10-20T19:41:26Z"
         }
       },
       "androidApk": {
-        "tag": "v2.2.0",
-        "fileName": "mirror-home-2.2.0.apk",
-        "apkUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose/releases/download/v2.2.0/mirror-home-2.2.0.apk",
-        "size": 4435410,
-        "publishedAt": "2026-10-01T16:04:43Z"
+        "tag": "v1.3.2",
+        "fileName": "ClipSync-Android-v1.3.2.apk",
+        "apkUrl": "https://github.com/aubynsamuel/clipsync-android/releases/download/v1.3.2/ClipSync-Android-v1.3.2.apk",
+        "size": 3516342,
+        "publishedAt": "2025-10-20T19:41:26Z"
       },
-      "latestReleaseDate": "2026-10-01T16:04:43Z",
-      "releaseRecency": 76,
-      "releaseRecencyText": "Released 76 days ago",
-      "trendingScore": 30.73,
-      "iconUrl": null,
+      "latestReleaseDate": "2025-10-20T19:41:26Z",
+      "releaseRecency": 424,
+      "releaseRecencyText": "Released 424 days ago",
+      "trendingScore": 53.25,
+      "iconUrl": "https://raw.githubusercontent.com/aubynsamuel/clipsync-android/main/app/src/main/ic_launcher-playstore.png",
       "categories": [
-        "clock",
         "connectivity",
-        "remote-controller",
-        "sports-health",
-        "unit-converter",
-        "weather",
+        "tools",
         "trending"
       ]
     },
@@ -2552,7 +4535,7 @@
       "description": "HaP packages AceServe, HTTPAceProxy and IPFS Gateway into an Android APK for StreamVault and standalone IPTV players, exposing AceStream M3U/EPG playlists for local, LAN, and Cast playback.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/jopsis/IPTV-Plugin-HaP",
-      "stargazersCount": 37,
+      "stargazersCount": 38,
       "forksCount": 4,
       "language": "Java",
       "topics": [
@@ -2573,10 +4556,10 @@
         "streamvault"
       ],
       "releasesUrl": "https://api.github.com/repos/jopsis/IPTV-Plugin-HaP/releases{/id}",
-      "updatedAt": "2026-11-18T02:23:41Z",
+      "updatedAt": "2026-12-19T05:14:28Z",
       "createdAt": "2026-05-12T07:59:32Z",
       "pushedAt": "2026-09-09T07:28:45Z",
-      "downloadCount": 6551,
+      "downloadCount": 6585,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2594,9 +4577,9 @@
         "publishedAt": "2026-09-09T07:32:36Z"
       },
       "latestReleaseDate": "2026-09-09T07:32:36Z",
-      "releaseRecency": 99,
-      "releaseRecencyText": "Released 99 days ago",
-      "trendingScore": 42.53,
+      "releaseRecency": 101,
+      "releaseRecencyText": "Released 101 days ago",
+      "trendingScore": 43.45,
       "iconUrl": null,
       "categories": [
         "connectivity",
@@ -2645,8 +4628,8 @@
       "releasesUrl": "https://api.github.com/repos/dean9703111/multicam-recorder/releases{/id}",
       "updatedAt": "2026-12-08T06:41:15Z",
       "createdAt": "2026-10-20T15:00:38Z",
-      "pushedAt": "2026-12-14T09:07:16Z",
-      "downloadCount": 129,
+      "pushedAt": "2026-12-18T12:33:24Z",
+      "downloadCount": 133,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2664,9 +4647,9 @@
         "publishedAt": "2026-12-14T09:07:17Z"
       },
       "latestReleaseDate": "2026-12-14T09:07:17Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 33.69,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 33.59,
       "iconUrl": null,
       "categories": [
         "connectivity",
@@ -2689,8 +4672,8 @@
       "description": "影视仓：为电视和电视盒子遥控器设计的 Android 影视播放器，兼容 TVBox 配置，支持点播、直播、弹幕、网盘、DLNA 投屏。Android TV / TV box media player.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LuckyWDGS/YingShiCang",
-      "stargazersCount": 17,
-      "forksCount": 8,
+      "stargazersCount": 19,
+      "forksCount": 7,
       "language": "Java",
       "topics": [
         "android",
@@ -2712,30 +4695,30 @@
         "yingshicang"
       ],
       "releasesUrl": "https://api.github.com/repos/LuckyWDGS/YingShiCang/releases{/id}",
-      "updatedAt": "2026-12-16T05:39:24Z",
+      "updatedAt": "2026-12-18T16:05:24Z",
       "createdAt": "2026-09-20T02:57:24Z",
-      "pushedAt": "2026-12-16T01:58:03Z",
-      "downloadCount": 4823,
-      "openIssuesCount": 0,
+      "pushedAt": "2026-12-18T07:36:51Z",
+      "downloadCount": 5898,
+      "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v3.7.4",
-          "publishedAt": "2026-12-16T01:59:35Z"
+          "tag": "v3.7.5",
+          "publishedAt": "2026-12-18T06:44:04Z"
         }
       },
       "androidApk": {
-        "tag": "v3.7.4",
-        "fileName": "YingShiCang-3.7.4-tv-arm64-v8a.apk",
-        "apkUrl": "https://github.com/LuckyWDGS/YingShiCang/releases/download/v3.7.4/YingShiCang-3.7.4-tv-arm64-v8a.apk",
-        "size": 52049785,
-        "publishedAt": "2026-12-16T01:59:35Z"
+        "tag": "v3.7.5",
+        "fileName": "YingShiCang-3.7.5-tv-arm64-v8a.apk",
+        "apkUrl": "https://github.com/LuckyWDGS/YingShiCang/releases/download/v3.7.5/YingShiCang-3.7.5-tv-arm64-v8a.apk",
+        "size": 52053881,
+        "publishedAt": "2026-12-18T06:44:04Z"
       },
-      "latestReleaseDate": "2026-12-16T01:59:35Z",
+      "latestReleaseDate": "2026-12-18T06:44:04Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "trendingScore": 43.86,
+      "trendingScore": 44.22,
       "iconUrl": "https://raw.githubusercontent.com/LuckyWDGS/YingShiCang/main/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "connectivity",
@@ -2778,7 +4761,7 @@
       "updatedAt": "2026-12-01T23:05:12Z",
       "createdAt": "2026-11-24T16:26:16Z",
       "pushedAt": "2026-12-14T11:28:46Z",
-      "downloadCount": 315,
+      "downloadCount": 327,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2796,9 +4779,9 @@
         "publishedAt": "2026-12-14T11:28:47Z"
       },
       "latestReleaseDate": "2026-12-14T11:28:47Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 46.91,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 46.75,
       "iconUrl": null,
       "categories": [
         "connectivity",
@@ -2841,7 +4824,7 @@
       "updatedAt": "2026-12-06T18:24:42Z",
       "createdAt": "2025-02-21T07:22:38Z",
       "pushedAt": "2025-03-08T15:30:33Z",
-      "downloadCount": 373,
+      "downloadCount": 378,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2859,8 +4842,8 @@
         "publishedAt": "2025-03-08T06:38:50Z"
       },
       "latestReleaseDate": "2025-03-08T06:38:50Z",
-      "releaseRecency": 649,
-      "releaseRecencyText": "Released 649 days ago",
+      "releaseRecency": 651,
+      "releaseRecencyText": "Released 651 days ago",
       "trendingScore": 215.11,
       "iconUrl": "https://raw.githubusercontent.com/samyak2403/Cast-App/main/app/src/main/ic_launcher-playstore.png",
       "categories": [

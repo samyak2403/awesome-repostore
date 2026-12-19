@@ -4,8 +4,8 @@
   "name": "Firewall",
   "stringKey": "cat_name_firewall",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 6,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 9,
   "repositories": [
     {
       "id": 270683546,
@@ -18,8 +18,8 @@
       "description": "DNS over HTTPS / DNS over Tor / DNSCrypt client, WireGuard proxifier, firewall, and connection tracker for Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/celzero/rethink-app",
-      "stargazersCount": 6143,
-      "forksCount": 408,
+      "stargazersCount": 6154,
+      "forksCount": 410,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -40,11 +40,11 @@
         "wireguard"
       ],
       "releasesUrl": "https://api.github.com/repos/celzero/rethink-app/releases{/id}",
-      "updatedAt": "2026-12-17T07:53:19Z",
+      "updatedAt": "2026-12-19T07:31:30Z",
       "createdAt": "2020-06-08T13:41:18Z",
-      "pushedAt": "2026-12-16T19:51:37Z",
-      "downloadCount": 316341,
-      "openIssuesCount": 690,
+      "pushedAt": "2026-12-17T16:52:51Z",
+      "downloadCount": 317878,
+      "openIssuesCount": 691,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -61,9 +61,9 @@
         "publishedAt": "2026-10-13T20:51:16Z"
       },
       "latestReleaseDate": "2026-10-13T20:51:16Z",
-      "releaseRecency": 64,
-      "releaseRecencyText": "Released 64 days ago",
-      "trendingScore": 83.58,
+      "releaseRecency": 66,
+      "releaseRecencyText": "Released 66 days ago",
+      "trendingScore": 111.63,
       "iconUrl": "https://raw.githubusercontent.com/celzero/rethink-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "dns-hosts",
@@ -83,8 +83,8 @@
       "description": "No-root network monitor, firewall and PCAP dumper for Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/emanuele-f/PCAPdroid",
-      "stargazersCount": 5458,
-      "forksCount": 607,
+      "stargazersCount": 5469,
+      "forksCount": 610,
       "language": "Java",
       "topics": [
         "android",
@@ -101,10 +101,10 @@
         "wireshark"
       ],
       "releasesUrl": "https://api.github.com/repos/emanuele-f/PCAPdroid/releases{/id}",
-      "updatedAt": "2026-12-17T11:48:00Z",
+      "updatedAt": "2026-12-19T05:11:51Z",
       "createdAt": "2020-01-06T18:11:27Z",
-      "pushedAt": "2026-12-04T18:47:16Z",
-      "downloadCount": 239701,
+      "pushedAt": "2026-12-18T10:31:16Z",
+      "downloadCount": 241926,
       "openIssuesCount": 48,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -122,9 +122,9 @@
         "publishedAt": "2026-11-23T17:50:00Z"
       },
       "latestReleaseDate": "2026-11-23T17:50:00Z",
-      "releaseRecency": 23,
-      "releaseRecencyText": "Released 23 days ago",
-      "trendingScore": 75.04,
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago",
+      "trendingScore": 103.1,
       "iconUrl": "https://raw.githubusercontent.com/emanuele-f/PCAPdroid/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "firewall",
@@ -143,15 +143,15 @@
       "description": "A simple way to block access to the internet per app",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/M66B/NetGuard",
-      "stargazersCount": 4090,
-      "forksCount": 385,
+      "stargazersCount": 4091,
+      "forksCount": 386,
       "language": "Java",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/M66B/NetGuard/releases{/id}",
-      "updatedAt": "2026-12-17T12:19:29Z",
+      "updatedAt": "2026-12-17T22:56:39Z",
       "createdAt": "2015-10-24T17:59:20Z",
       "pushedAt": "2026-08-01T21:29:40Z",
-      "downloadCount": 62653,
+      "downloadCount": 63886,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -169,13 +169,67 @@
         "publishedAt": "2026-08-01T21:29:40Z"
       },
       "latestReleaseDate": "2026-08-01T21:29:40Z",
-      "releaseRecency": 137,
-      "releaseRecencyText": "Released 137 days ago",
+      "releaseRecency": 139,
+      "releaseRecencyText": "Released 139 days ago",
       "trendingScore": 36.09,
       "iconUrl": "https://raw.githubusercontent.com/M66B/NetGuard/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "firewall",
         "internet",
+        "trending"
+      ]
+    },
+    {
+      "id": 6417181,
+      "name": "afwall",
+      "fullName": "ukanth/afwall",
+      "owner": {
+        "login": "ukanth",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/165996?v=4"
+      },
+      "description": "AFWall+ (Android Firewall +) - iptables based firewall for Android ",
+      "defaultBranch": "beta",
+      "htmlUrl": "https://github.com/ukanth/afwall",
+      "stargazersCount": 3573,
+      "forksCount": 502,
+      "language": "Java",
+      "topics": [
+        "afwall",
+        "android",
+        "android-firewall",
+        "block",
+        "crowdin",
+        "firewall",
+        "iptables"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ukanth/afwall/releases{/id}",
+      "updatedAt": "2026-12-19T06:02:33Z",
+      "createdAt": "2012-10-27T13:20:30Z",
+      "pushedAt": "2026-12-10T12:15:17Z",
+      "downloadCount": 89009,
+      "openIssuesCount": 192,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.1.0",
+          "publishedAt": "2026-12-10T12:15:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.1.0",
+        "fileName": "afwall_510_free.apk",
+        "apkUrl": "https://github.com/ukanth/afwall/releases/download/v5.1.0/afwall_510_free.apk",
+        "size": 8776930,
+        "publishedAt": "2026-12-10T12:15:17Z"
+      },
+      "latestReleaseDate": "2026-12-10T12:15:17Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 73.84,
+      "iconUrl": "https://raw.githubusercontent.com/ukanth/afwall/beta/app/src/main/ic_launcher-web.png",
+      "categories": [
+        "firewall",
         "trending"
       ]
     },
@@ -190,8 +244,8 @@
       "description": "Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/pass-with-high-score/blockads-android",
-      "stargazersCount": 3071,
-      "forksCount": 196,
+      "stargazersCount": 3083,
+      "forksCount": 197,
       "language": "Kotlin",
       "topics": [
         "adblocker",
@@ -213,11 +267,11 @@
         "wireguard"
       ],
       "releasesUrl": "https://api.github.com/repos/pass-with-high-score/blockads-android/releases{/id}",
-      "updatedAt": "2026-12-17T12:09:46Z",
+      "updatedAt": "2026-12-19T07:17:32Z",
       "createdAt": "2026-02-10T04:35:15Z",
-      "pushedAt": "2026-12-16T16:05:27Z",
-      "downloadCount": 213175,
-      "openIssuesCount": 45,
+      "pushedAt": "2026-12-17T16:18:06Z",
+      "downloadCount": 224614,
+      "openIssuesCount": 46,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -234,9 +288,9 @@
         "publishedAt": "2026-11-29T14:10:13Z"
       },
       "latestReleaseDate": "2026-11-29T14:10:13Z",
-      "releaseRecency": 17,
-      "releaseRecencyText": "Released 17 days ago",
-      "trendingScore": 250.13,
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 296.63,
       "iconUrl": "https://raw.githubusercontent.com/pass-with-high-score/blockads-android/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "dns-hosts",
@@ -258,15 +312,15 @@
       "description": "Lightweight, no vpn firewall solution for Android 11+",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/AhmetCanArslan/ShizuWall",
-      "stargazersCount": 2674,
+      "stargazersCount": 2680,
       "forksCount": 77,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/AhmetCanArslan/ShizuWall/releases{/id}",
-      "updatedAt": "2026-12-17T07:50:38Z",
+      "updatedAt": "2026-12-19T03:36:09Z",
       "createdAt": "2025-10-27T21:49:44Z",
-      "pushedAt": "2026-12-14T14:00:59Z",
-      "downloadCount": 138487,
+      "pushedAt": "2026-12-17T14:46:39Z",
+      "downloadCount": 139072,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -284,9 +338,9 @@
         "publishedAt": "2026-11-21T19:05:21Z"
       },
       "latestReleaseDate": "2026-11-21T19:05:21Z",
-      "releaseRecency": 25,
-      "releaseRecencyText": "Released 25 days ago",
-      "trendingScore": 148.87,
+      "releaseRecency": 27,
+      "releaseRecencyText": "Released 27 days ago",
+      "trendingScore": 148.54,
       "iconUrl": "https://raw.githubusercontent.com/AhmetCanArslan/ShizuWall/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "firewall",
@@ -315,11 +369,11 @@
         "kotlin"
       ],
       "releasesUrl": "https://api.github.com/repos/lihenggui/blocker/releases{/id}",
-      "updatedAt": "2026-12-17T06:10:22Z",
+      "updatedAt": "2026-12-19T05:54:00Z",
       "createdAt": "2017-12-26T11:45:16Z",
-      "pushedAt": "2026-12-17T05:39:23Z",
-      "downloadCount": 71196,
-      "openIssuesCount": 11,
+      "pushedAt": "2026-12-19T07:29:30Z",
+      "downloadCount": 71579,
+      "openIssuesCount": 10,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -336,12 +390,153 @@
         "publishedAt": "2026-10-22T05:43:39Z"
       },
       "latestReleaseDate": "2026-10-22T05:43:39Z",
-      "releaseRecency": 56,
-      "releaseRecencyText": "Released 56 days ago",
-      "trendingScore": 49.64,
+      "releaseRecency": 58,
+      "releaseRecencyText": "Released 58 days ago",
+      "trendingScore": 79.63,
       "iconUrl": "https://raw.githubusercontent.com/lihenggui/blocker/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "firewall",
+        "trending"
+      ]
+    },
+    {
+      "id": 948390891,
+      "name": "Athena",
+      "fullName": "Kin69/Athena",
+      "owner": {
+        "login": "Kin69",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/109698804?v=4"
+      },
+      "description": "Athena is a Material You (Material 3) firewall and ad blocker that works seamlessly on both rooted and non-rooted devices.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Kin69/Athena",
+      "stargazersCount": 765,
+      "forksCount": 45,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "dns",
+        "dynamic-colo",
+        "firewall",
+        "foss",
+        "kotlin",
+        "kotlin-android",
+        "material",
+        "mvvm",
+        "network",
+        "opensource",
+        "packets",
+        "privacy",
+        "protection",
+        "root",
+        "secure",
+        "security",
+        "vpn"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Kin69/Athena/releases{/id}",
+      "updatedAt": "2026-12-18T08:14:31Z",
+      "createdAt": "2025-03-14T08:56:31Z",
+      "pushedAt": "2026-12-17T22:31:17Z",
+      "downloadCount": 49374,
+      "openIssuesCount": 45,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.8",
+          "publishedAt": "2026-01-18T13:36:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.8",
+        "fileName": "Athena.apk",
+        "apkUrl": "https://github.com/Kin69/Athena/releases/download/1.8/Athena.apk",
+        "size": 6320684,
+        "publishedAt": "2026-01-18T13:36:44Z"
+      },
+      "latestReleaseDate": "2026-01-18T13:36:44Z",
+      "releaseRecency": 334,
+      "releaseRecencyText": "Released 334 days ago",
+      "trendingScore": 110.76,
+      "iconUrl": "https://raw.githubusercontent.com/Kin69/Athena/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "dns-hosts",
+        "firewall",
+        "network-analyzer",
+        "security",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
+      "id": 1196253657,
+      "name": "Github-direct",
+      "fullName": "FxxkLocation/Github-direct",
+      "owner": {
+        "login": "FxxkLocation",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/269217784?v=4"
+      },
+      "description": "Android Root/LSPosed networking module with fail-open DNS/TLS routing, IPv4/IPv6 support, and strict security boundaries.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/FxxkLocation/Github-direct",
+      "stargazersCount": 81,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "dns",
+        "dns-over-https",
+        "github",
+        "iptables",
+        "ipv6",
+        "kernelsu",
+        "kotlin",
+        "libxposed",
+        "lsposed",
+        "magisk",
+        "nat64",
+        "networking",
+        "root",
+        "tls",
+        "vpn",
+        "xposed",
+        "xposed-module"
+      ],
+      "releasesUrl": "https://api.github.com/repos/FxxkLocation/Github-direct/releases{/id}",
+      "updatedAt": "2026-12-14T18:28:25Z",
+      "createdAt": "2026-03-30T14:17:06Z",
+      "pushedAt": "2026-11-20T07:14:19Z",
+      "downloadCount": 888,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.1.1",
+          "publishedAt": "2026-08-30T09:04:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.1.1",
+        "fileName": "Github-direct-1.1.1.apk",
+        "apkUrl": "https://github.com/FxxkLocation/Github-direct/releases/download/1.1.1/Github-direct-1.1.1.apk",
+        "size": 13622396,
+        "publishedAt": "2026-08-30T09:04:56Z"
+      },
+      "latestReleaseDate": "2026-08-30T09:04:56Z",
+      "releaseRecency": 110,
+      "releaseRecencyText": "Released 110 days ago",
+      "trendingScore": 44.16,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "dns-hosts",
+        "firewall",
+        "navigation",
+        "security",
+        "system",
+        "vpn",
         "trending"
       ]
     }

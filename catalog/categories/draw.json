@@ -4,8 +4,8 @@
   "name": "Draw",
   "stringKey": "cat_name_draw",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 6,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 11,
   "repositories": [
     {
       "id": 478710402,
@@ -18,8 +18,8 @@
       "description": "🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/T8RIN/ImageToolbox",
-      "stargazersCount": 16113,
-      "forksCount": 717,
+      "stargazersCount": 16140,
+      "forksCount": 718,
       "language": "Kotlin",
       "topics": [
         "ai",
@@ -44,10 +44,10 @@
         "upscaling"
       ],
       "releasesUrl": "https://api.github.com/repos/T8RIN/ImageToolbox/releases{/id}",
-      "updatedAt": "2026-12-17T11:23:21Z",
+      "updatedAt": "2026-12-19T07:19:14Z",
       "createdAt": "2022-04-06T20:06:28Z",
-      "pushedAt": "2026-12-17T03:17:52Z",
-      "downloadCount": 702928,
+      "pushedAt": "2026-12-19T02:07:59Z",
+      "downloadCount": 708096,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -65,9 +65,9 @@
         "publishedAt": "2026-09-04T20:59:32Z"
       },
       "latestReleaseDate": "2026-09-04T20:59:32Z",
-      "releaseRecency": 103,
-      "releaseRecencyText": "Released 103 days ago",
-      "trendingScore": 235.91,
+      "releaseRecency": 105,
+      "releaseRecencyText": "Released 105 days ago",
+      "trendingScore": 279.0,
       "iconUrl": "https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "ai-chat",
@@ -115,7 +115,7 @@
       "updatedAt": "2026-12-13T03:28:29Z",
       "createdAt": "2013-11-29T10:46:53Z",
       "pushedAt": "2026-10-29T14:16:36Z",
-      "downloadCount": 1801,
+      "downloadCount": 2041,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -133,8 +133,8 @@
         "publishedAt": "2026-09-27T16:30:05Z"
       },
       "latestReleaseDate": "2026-09-27T16:30:05Z",
-      "releaseRecency": 80,
-      "releaseRecencyText": "Released 80 days ago",
+      "releaseRecency": 82,
+      "releaseRecencyText": "Released 82 days ago",
       "trendingScore": 68.13,
       "iconUrl": null,
       "categories": [
@@ -143,6 +143,147 @@
         "graphics",
         "video-players",
         "network-analyzer",
+        "trending"
+      ]
+    },
+    {
+      "id": 323279421,
+      "name": "Butterfly",
+      "fullName": "LinwoodDev/Butterfly",
+      "owner": {
+        "login": "LinwoodDev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/110480390?v=4"
+      },
+      "description": "🎨 Powerful, minimalistic, cross-platform, opensource note-taking app",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/LinwoodDev/Butterfly",
+      "stargazersCount": 2155,
+      "forksCount": 169,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "app",
+        "cross-platform",
+        "customizable",
+        "dart",
+        "dartlang",
+        "drawing",
+        "flutter",
+        "linux",
+        "note",
+        "note-taking",
+        "notes",
+        "notes-app",
+        "onenote",
+        "opensource",
+        "productivity",
+        "web",
+        "windows",
+        "writing"
+      ],
+      "releasesUrl": "https://api.github.com/repos/LinwoodDev/Butterfly/releases{/id}",
+      "updatedAt": "2026-12-18T19:54:31Z",
+      "createdAt": "2020-12-21T08:47:28Z",
+      "pushedAt": "2026-12-16T19:29:37Z",
+      "downloadCount": 231623,
+      "openIssuesCount": 68,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.6.4",
+          "publishedAt": "2026-12-11T14:14:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.6.4",
+        "fileName": "linwood-butterfly-android-arm64-legacy.apk",
+        "apkUrl": "https://github.com/LinwoodDev/Butterfly/releases/download/v2.6.4/linwood-butterfly-android-arm64-legacy.apk",
+        "size": 25475293,
+        "publishedAt": "2026-12-11T14:14:44Z"
+      },
+      "latestReleaseDate": "2026-12-11T14:14:44Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 79.7,
+      "iconUrl": "https://raw.githubusercontent.com/LinwoodDev/Butterfly/develop/metadata/en-US/images/icon.png",
+      "categories": [
+        "draw",
+        "note",
+        "writing",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1204488303,
+      "name": "solomd",
+      "fullName": "zhitongblog/solomd",
+      "owner": {
+        "login": "zhitongblog",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/257219176?v=4"
+      },
+      "description": "A markdown editor — and the bridge to your LLM. Local-first, MIT, ~15 MB. Bundled MCP server lets Claude Code / Codex / Cursor drive your vault directly. 14 AI providers BYOK.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/zhitongblog/solomd",
+      "stargazersCount": 1970,
+      "forksCount": 150,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "android",
+        "autogit",
+        "byok",
+        "cross-platform",
+        "ios",
+        "knowledge-base",
+        "local-first",
+        "markdown",
+        "markdown-editor",
+        "mcp",
+        "mcp-server",
+        "mdzip",
+        "note-taking",
+        "obsidian-alternative",
+        "tauri",
+        "typora-alternative",
+        "vue",
+        "whiteboard",
+        "wikilinks"
+      ],
+      "releasesUrl": "https://api.github.com/repos/zhitongblog/solomd/releases{/id}",
+      "updatedAt": "2026-12-19T05:43:40Z",
+      "createdAt": "2026-04-08T03:52:45Z",
+      "pushedAt": "2026-12-17T14:53:31Z",
+      "downloadCount": 157442,
+      "openIssuesCount": 39,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.6.2",
+          "publishedAt": "2026-12-17T14:53:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.6.2",
+        "fileName": "SoloMD_5.6.2_universal.apk",
+        "apkUrl": "https://github.com/zhitongblog/solomd/releases/download/v5.6.2/SoloMD_5.6.2_universal.apk",
+        "size": 98650631,
+        "publishedAt": "2026-12-17T14:53:13Z"
+      },
+      "latestReleaseDate": "2026-12-17T14:53:13Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 175.51,
+      "iconUrl": "https://raw.githubusercontent.com/zhitongblog/solomd/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "ai-chat",
+        "draw",
+        "file-encryption",
+        "note",
+        "text-editor",
+        "writing",
         "trending"
       ]
     },
@@ -265,6 +406,59 @@
       ]
     },
     {
+      "id": 1030808254,
+      "name": "DrawAnywhere",
+      "fullName": "DrawAnywhere/DrawAnywhere",
+      "owner": {
+        "login": "DrawAnywhere",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/272072798?v=4"
+      },
+      "description": "DrawAnywhere is an Android application that lets you draw on top of other apps.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/DrawAnywhere/DrawAnywhere",
+      "stargazersCount": 275,
+      "forksCount": 42,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "drawing-app",
+        "f-droid",
+        "fdroid",
+        "izzyondroid",
+        "jetpack-compose"
+      ],
+      "releasesUrl": "https://api.github.com/repos/DrawAnywhere/DrawAnywhere/releases{/id}",
+      "updatedAt": "2026-12-18T13:11:43Z",
+      "createdAt": "2025-08-02T11:17:48Z",
+      "pushedAt": "2026-06-09T11:37:15Z",
+      "downloadCount": 7511,
+      "openIssuesCount": 29,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.3",
+          "publishedAt": "2026-06-08T07:42:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.3",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/DrawAnywhere/DrawAnywhere/releases/download/2.3/app-release.apk",
+        "size": 2426408,
+        "publishedAt": "2026-06-08T07:42:18Z"
+      },
+      "latestReleaseDate": "2026-06-08T07:42:18Z",
+      "releaseRecency": 194,
+      "releaseRecencyText": "Released 194 days ago",
+      "trendingScore": 44.93,
+      "iconUrl": "https://raw.githubusercontent.com/DrawAnywhere/DrawAnywhere/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "draw",
+        "trending"
+      ]
+    },
+    {
       "id": 1450464080,
       "name": "Spotifeur",
       "fullName": "jean-voila/Spotifeur",
@@ -275,8 +469,8 @@
       "description": "Open-source music player for Android for Spotify, YouTube Music and local files, music only: no podcasts, videos or Canvas. Uses Spotify's own Android protocols, documented in protocol/.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/jean-voila/Spotifeur",
-      "stargazersCount": 140,
-      "forksCount": 11,
+      "stargazersCount": 141,
+      "forksCount": 12,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -301,11 +495,11 @@
         "spotify-client"
       ],
       "releasesUrl": "https://api.github.com/repos/jean-voila/Spotifeur/releases{/id}",
-      "updatedAt": "2026-12-17T13:27:28Z",
+      "updatedAt": "2026-12-18T03:29:24Z",
       "createdAt": "2026-11-08T16:39:57Z",
       "pushedAt": "2026-12-06T08:11:17Z",
-      "downloadCount": 8066,
-      "openIssuesCount": 33,
+      "downloadCount": 8297,
+      "openIssuesCount": 34,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -322,9 +516,9 @@
         "publishedAt": "2026-11-28T17:05:23Z"
       },
       "latestReleaseDate": "2026-11-28T17:05:23Z",
-      "releaseRecency": 18,
-      "releaseRecencyText": "Released 18 days ago",
-      "trendingScore": 139.68,
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 169.5,
       "iconUrl": "https://raw.githubusercontent.com/jean-voila/Spotifeur/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "draw",
@@ -334,6 +528,138 @@
         "online-media-player",
         "podcast",
         "theming",
+        "trending"
+      ]
+    },
+    {
+      "id": 1334006130,
+      "name": "fitface-studio",
+      "fullName": "satvikgosai/fitface-studio",
+      "owner": {
+        "login": "satvikgosai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/136249990?v=4"
+      },
+      "description": "Android app for browsing, editing and installing Galaxy Fit3 (SM-R390) watch faces — edit the face's own binary on a canvas, validate it, then send it to the watch over Bluetooth.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/satvikgosai/fitface-studio",
+      "stargazersCount": 117,
+      "forksCount": 13,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "binary-format",
+        "bluetooth",
+        "file-format",
+        "galaxy-fit3",
+        "hilt",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "reverse-engineering",
+        "rfcomm",
+        "room",
+        "sm-r390",
+        "smartwatch",
+        "watch-face-editor",
+        "watchface",
+        "wearable"
+      ],
+      "releasesUrl": "https://api.github.com/repos/satvikgosai/fitface-studio/releases{/id}",
+      "updatedAt": "2026-12-16T21:40:38Z",
+      "createdAt": "2026-08-14T09:17:49Z",
+      "pushedAt": "2026-12-04T09:17:15Z",
+      "downloadCount": 5610,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.2",
+          "publishedAt": "2026-12-04T09:20:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.2",
+        "fileName": "fitface-studio-0.3.2-debug.apk",
+        "apkUrl": "https://github.com/satvikgosai/fitface-studio/releases/download/v0.3.2/fitface-studio-0.3.2-debug.apk",
+        "size": 41997278,
+        "publishedAt": "2026-12-04T09:20:09Z"
+      },
+      "latestReleaseDate": "2026-12-04T09:20:09Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 117.57,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "draw",
+        "trending"
+      ]
+    },
+    {
+      "id": 1401450761,
+      "name": "Parfait",
+      "fullName": "Lopution/Parfait",
+      "owner": {
+        "login": "Lopution",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/70460628?v=4"
+      },
+      "description": "Parfait：开源无广的第三方 pixiv Android 客户端，免代理直连、离线小说与批量下载。An open-source, ad-free pixiv client for Android built with Flutter & Rust.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Lopution/Parfait",
+      "stargazersCount": 73,
+      "forksCount": 1,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-app",
+        "dart",
+        "flutter",
+        "foss",
+        "illustration",
+        "manga",
+        "material-design",
+        "novel",
+        "novel-reader",
+        "open-source",
+        "pixiv",
+        "pixiv-client",
+        "pixiv-downloader",
+        "rust",
+        "ugoira"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Lopution/Parfait/releases{/id}",
+      "updatedAt": "2026-12-18T20:09:29Z",
+      "createdAt": "2026-10-02T09:31:45Z",
+      "pushedAt": "2026-12-18T18:19:23Z",
+      "downloadCount": 78796,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.1",
+          "publishedAt": "2026-12-03T07:48:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.1",
+        "fileName": "parfait-v1.2.1-github-arm64-v8a.apk",
+        "apkUrl": "https://github.com/Lopution/Parfait/releases/download/v1.2.1/parfait-v1.2.1-github-arm64-v8a.apk",
+        "size": 15899384,
+        "publishedAt": "2026-12-03T07:48:35Z"
+      },
+      "latestReleaseDate": "2026-12-03T07:48:35Z",
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
+      "trendingScore": 42.96,
+      "iconUrl": null,
+      "categories": [
+        "draw",
+        "ebook-reader",
+        "gallery",
+        "reading",
         "trending"
       ]
     },

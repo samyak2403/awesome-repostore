@@ -4,8 +4,8 @@
   "name": "Local Media Player",
   "stringKey": "cat_name_local_media_player",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 59,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 102,
   "repositories": [
     {
       "id": 338719962,
@@ -18,8 +18,8 @@
       "description": "🎧 Open source music streaming app! Available for both desktop & mobile!",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/team-spotube/spotube",
-      "stargazersCount": 51401,
-      "forksCount": 2467,
+      "stargazersCount": 51423,
+      "forksCount": 2468,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -37,11 +37,11 @@
         "youtube"
       ],
       "releasesUrl": "https://api.github.com/repos/team-spotube/spotube/releases{/id}",
-      "updatedAt": "2026-12-17T12:18:16Z",
+      "updatedAt": "2026-12-19T07:43:53Z",
       "createdAt": "2021-02-14T03:17:58Z",
-      "pushedAt": "2026-12-15T10:05:45Z",
-      "downloadCount": 5661542,
-      "openIssuesCount": 460,
+      "pushedAt": "2026-12-19T01:55:18Z",
+      "downloadCount": 5669566,
+      "openIssuesCount": 464,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -58,9 +58,9 @@
         "publishedAt": "2026-12-08T03:28:41Z"
       },
       "latestReleaseDate": "2026-12-08T03:28:41Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 512.19,
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "popularityScore": 56359,
       "iconUrl": "https://raw.githubusercontent.com/team-spotube/spotube/master/metadata/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -68,6 +68,60 @@
         "video-players",
         "online-media-player",
         "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 527600676,
+      "name": "MusicFree",
+      "fullName": "maotoumao/MusicFree",
+      "owner": {
+        "login": "maotoumao",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/31655147?v=4"
+      },
+      "description": "插件化、定制化、无广告的免费音乐播放器",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/maotoumao/MusicFree",
+      "stargazersCount": 30004,
+      "forksCount": 2129,
+      "language": "TypeScript",
+      "topics": [
+        "free",
+        "music-player",
+        "musicfree",
+        "plugin",
+        "react",
+        "react-native",
+        "typescript"
+      ],
+      "releasesUrl": "https://api.github.com/repos/maotoumao/MusicFree/releases{/id}",
+      "updatedAt": "2026-12-19T07:37:23Z",
+      "createdAt": "2022-08-22T14:29:32Z",
+      "pushedAt": "2026-12-18T13:56:31Z",
+      "downloadCount": 376860,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.1",
+          "publishedAt": "2026-12-06T10:50:21Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.1",
+        "fileName": "MusicFree-v1.0.1-universal.apk",
+        "apkUrl": "https://github.com/maotoumao/MusicFree/releases/download/v1.0.1/MusicFree-v1.0.1-universal.apk",
+        "size": 70383035,
+        "publishedAt": "2026-12-06T10:50:21Z"
+      },
+      "latestReleaseDate": "2026-12-06T10:50:21Z",
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "trendingScore": 380.04,
+      "iconUrl": "https://raw.githubusercontent.com/maotoumao/MusicFree/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
         "trending"
       ]
     },
@@ -82,8 +136,8 @@
       "description": "Material Design YouTube Music client for Android, iOS and desktop",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/MetrolistGroup/Metrolist",
-      "stargazersCount": 16316,
-      "forksCount": 1667,
+      "stargazersCount": 16382,
+      "forksCount": 1684,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -100,29 +154,30 @@
         "youtube-player"
       ],
       "releasesUrl": "https://api.github.com/repos/MetrolistGroup/Metrolist/releases{/id}",
-      "updatedAt": "2026-12-17T12:34:59Z",
+      "updatedAt": "2026-12-19T07:23:47Z",
       "createdAt": "2023-08-11T12:19:23Z",
-      "pushedAt": "2026-12-17T12:28:23Z",
-      "downloadCount": 10600988,
-      "openIssuesCount": 183,
+      "pushedAt": "2026-12-19T03:46:53Z",
+      "downloadCount": 10707817,
+      "openIssuesCount": 174,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v14.1.0",
-          "publishedAt": "2026-12-03T23:46:21Z"
+          "tag": "v14.2.0",
+          "publishedAt": "2026-12-18T02:03:20Z"
         }
       },
       "androidApk": {
-        "tag": "v14.1.0",
-        "fileName": "Metrolist-izzy.apk",
-        "apkUrl": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.1.0/Metrolist-izzy.apk",
-        "size": 14013471,
-        "publishedAt": "2026-12-03T23:46:21Z"
+        "tag": "v14.2.0",
+        "fileName": "Metrolist-foss.apk",
+        "apkUrl": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.2.0/Metrolist-foss.apk",
+        "size": 17420527,
+        "publishedAt": "2026-12-18T02:03:20Z"
       },
-      "latestReleaseDate": "2026-12-03T23:46:21Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago",
+      "latestReleaseDate": "2026-12-18T02:03:20Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 339.46,
       "iconUrl": "https://raw.githubusercontent.com/MetrolistGroup/Metrolist/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -144,8 +199,8 @@
       "description": "A cross-platform music app using YouTube Music for backend",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/maxrave-dev/SimpMusic",
-      "stargazersCount": 14837,
-      "forksCount": 892,
+      "stargazersCount": 14907,
+      "forksCount": 897,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -168,30 +223,30 @@
         "youtube-music"
       ],
       "releasesUrl": "https://api.github.com/repos/maxrave-dev/SimpMusic/releases{/id}",
-      "updatedAt": "2026-12-17T12:15:52Z",
+      "updatedAt": "2026-12-19T07:36:05Z",
       "createdAt": "2023-04-15T04:53:33Z",
-      "pushedAt": "2026-12-16T16:42:58Z",
-      "downloadCount": 4864583,
-      "openIssuesCount": 470,
+      "pushedAt": "2026-12-19T06:27:22Z",
+      "downloadCount": 4883560,
+      "openIssuesCount": 477,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.8.0",
-          "publishedAt": "2026-12-12T10:26:05Z"
+          "tag": "v2.9.0",
+          "publishedAt": "2026-12-19T06:24:45Z"
         }
       },
       "androidApk": {
-        "tag": "v2.8.0",
+        "tag": "v2.9.0",
         "fileName": "SimpMusic-foss-universal-release.apk",
-        "apkUrl": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.8.0/SimpMusic-foss-universal-release.apk",
-        "size": 57133042,
-        "publishedAt": "2026-12-12T10:26:05Z"
+        "apkUrl": "https://github.com/maxrave-dev/SimpMusic/releases/download/v2.9.0/SimpMusic-foss-universal-release.apk",
+        "size": 57436146,
+        "publishedAt": "2026-12-19T06:24:45Z"
       },
-      "latestReleaseDate": "2026-12-12T10:26:05Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 267.12,
+      "latestReleaseDate": "2026-12-19T06:24:45Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 308.83,
       "iconUrl": "https://raw.githubusercontent.com/maxrave-dev/SimpMusic/dev/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -212,8 +267,8 @@
       "description": "Full-featured audio/video downloader for Android using yt-dlp",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/deniscerri/ytdlnis",
-      "stargazersCount": 11638,
-      "forksCount": 576,
+      "stargazersCount": 11678,
+      "forksCount": 577,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -230,11 +285,11 @@
         "yt-dlp-gui"
       ],
       "releasesUrl": "https://api.github.com/repos/deniscerri/ytdlnis/releases{/id}",
-      "updatedAt": "2026-12-17T12:37:25Z",
+      "updatedAt": "2026-12-19T04:33:32Z",
       "createdAt": "2022-05-27T20:46:51Z",
       "pushedAt": "2026-12-15T20:50:48Z",
-      "downloadCount": 5946818,
-      "openIssuesCount": 55,
+      "downloadCount": 5958897,
+      "openIssuesCount": 57,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -251,9 +306,9 @@
         "publishedAt": "2026-10-19T15:02:39Z"
       },
       "latestReleaseDate": "2026-10-19T15:02:39Z",
-      "releaseRecency": 58,
-      "releaseRecencyText": "Released 58 days ago",
-      "popularityScore": 12790,
+      "releaseRecency": 60,
+      "releaseRecencyText": "Released 60 days ago",
+      "trendingScore": 212.19,
       "iconUrl": "https://raw.githubusercontent.com/deniscerri/ytdlnis/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "file-transfer",
@@ -276,8 +331,8 @@
       "description": "🌸 The Cutest Music Player With Support Local File and Youtube Music for Android!",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/rukamori/ArchiveTune",
-      "stargazersCount": 9518,
-      "forksCount": 403,
+      "stargazersCount": 9573,
+      "forksCount": 405,
       "language": "Kotlin",
       "topics": [
         "android-application",
@@ -300,11 +355,11 @@
         "youtube-music-client"
       ],
       "releasesUrl": "https://api.github.com/repos/rukamori/ArchiveTune/releases{/id}",
-      "updatedAt": "2026-12-17T11:31:15Z",
+      "updatedAt": "2026-12-19T05:08:30Z",
       "createdAt": "2025-09-01T18:42:42Z",
       "pushedAt": "2026-12-11T04:25:42Z",
-      "downloadCount": 1461577,
-      "openIssuesCount": 243,
+      "downloadCount": 1473970,
+      "openIssuesCount": 245,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -321,9 +376,9 @@
         "publishedAt": "2026-11-23T12:07:01Z"
       },
       "latestReleaseDate": "2026-11-23T12:07:01Z",
-      "releaseRecency": 24,
-      "releaseRecencyText": "Released 24 days ago",
-      "trendingScore": 444.16,
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago",
+      "trendingScore": 444.78,
       "iconUrl": "https://raw.githubusercontent.com/rukamori/ArchiveTune/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -331,62 +386,6 @@
         "video-players",
         "online-media-player",
         "trending"
-      ]
-    },
-    {
-      "id": 1125992130,
-      "name": "Mornye",
-      "fullName": "mornyeapp/Mornye",
-      "owner": {
-        "login": "mornyeapp",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/275997661?v=4"
-      },
-      "description": "Mobile music utility built with Flutter and Rust. High-quality audio management for your personal library. open source, no ads, no subscription.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/mornyeapp/Mornye",
-      "stargazersCount": 8668,
-      "forksCount": 508,
-      "language": "Dart",
-      "topics": [
-        "android",
-        "flac",
-        "flutter",
-        "ios",
-        "lossless",
-        "music-management",
-        "rust",
-        "rust-lang"
-      ],
-      "releasesUrl": "https://api.github.com/repos/mornyeapp/Mornye/releases{/id}",
-      "updatedAt": "2026-12-17T12:29:56Z",
-      "createdAt": "2025-12-31T20:18:21Z",
-      "pushedAt": "2026-12-05T20:25:50Z",
-      "downloadCount": 841800,
-      "openIssuesCount": 456,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v5.5.1",
-          "publishedAt": "2026-12-05T19:55:03Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v5.5.1",
-        "fileName": "Mornye-v5.5.1-arm64.apk",
-        "apkUrl": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.1/Mornye-v5.5.1-arm64.apk",
-        "size": 94316673,
-        "publishedAt": "2026-12-05T19:55:03Z"
-      },
-      "latestReleaseDate": "2026-12-05T19:55:03Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "popularityScore": 9684,
-      "iconUrl": "https://raw.githubusercontent.com/mornyeapp/Mornye/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "categories": [
-        "local-media-player",
-        "music-audio",
-        "tools"
       ]
     },
     {
@@ -400,8 +399,8 @@
       "description": "A modern, cool, sleek music player. made with <3",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/realidkroo/Mochy-Music",
-      "stargazersCount": 8405,
-      "forksCount": 294,
+      "stargazersCount": 8967,
+      "forksCount": 312,
       "language": "Kotlin",
       "topics": [
         "music",
@@ -411,11 +410,11 @@
         "players"
       ],
       "releasesUrl": "https://api.github.com/repos/realidkroo/Mochy-Music/releases{/id}",
-      "updatedAt": "2026-12-17T12:30:07Z",
+      "updatedAt": "2026-12-19T07:49:41Z",
       "createdAt": "2026-06-15T12:13:15Z",
-      "pushedAt": "2026-12-17T11:36:56Z",
-      "downloadCount": 622921,
-      "openIssuesCount": 232,
+      "pushedAt": "2026-12-19T06:36:29Z",
+      "downloadCount": 678007,
+      "openIssuesCount": 234,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -432,15 +431,142 @@
         "publishedAt": "2026-12-17T09:57:06Z"
       },
       "latestReleaseDate": "2026-12-17T09:57:06Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 924.65,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "popularityScore": 9591,
       "iconUrl": "https://raw.githubusercontent.com/realidkroo/Mochy-Music/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
         "music-audio",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1125992130,
+      "name": "Mornye",
+      "fullName": "mornyeapp/Mornye",
+      "owner": {
+        "login": "mornyeapp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/275997661?v=4"
+      },
+      "description": "Mobile music utility built with Flutter and Rust. High-quality audio management for your personal library. open source, no ads, no subscription.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mornyeapp/Mornye",
+      "stargazersCount": 8701,
+      "forksCount": 510,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "flac",
+        "flutter",
+        "ios",
+        "lossless",
+        "music-management",
+        "rust",
+        "rust-lang"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mornyeapp/Mornye/releases{/id}",
+      "updatedAt": "2026-12-19T07:17:31Z",
+      "createdAt": "2025-12-31T20:18:21Z",
+      "pushedAt": "2026-12-18T19:04:46Z",
+      "downloadCount": 863393,
+      "openIssuesCount": 465,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.5.5",
+          "publishedAt": "2026-12-18T19:04:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.5.5",
+        "fileName": "Mornye-v5.5.5-arm64.apk",
+        "apkUrl": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-arm64.apk",
+        "size": 99339299,
+        "publishedAt": "2026-12-18T19:04:29Z"
+      },
+      "latestReleaseDate": "2026-12-18T19:04:29Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 536.38,
+      "iconUrl": "https://raw.githubusercontent.com/mornyeapp/Mornye/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 1136941149,
+      "name": "go-music-dl",
+      "fullName": "guohuiyuan/go-music-dl",
+      "owner": {
+        "login": "guohuiyuan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/54976075?v=4"
+      },
+      "description": "一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/guohuiyuan/go-music-dl",
+      "stargazersCount": 7620,
+      "forksCount": 722,
+      "language": "Go",
+      "topics": [
+        "ai-agent",
+        "apple-music",
+        "bilibili",
+        "cli",
+        "cross-platform",
+        "desktop-app",
+        "go",
+        "golang",
+        "kugou",
+        "kuwo",
+        "migu",
+        "music",
+        "music-downloader",
+        "music-player",
+        "music-search",
+        "netease-music",
+        "qq-music",
+        "spotify",
+        "tui",
+        "web"
+      ],
+      "releasesUrl": "https://api.github.com/repos/guohuiyuan/go-music-dl/releases{/id}",
+      "updatedAt": "2026-12-19T07:19:51Z",
+      "createdAt": "2026-01-18T16:29:10Z",
+      "pushedAt": "2026-12-15T14:20:52Z",
+      "downloadCount": 186149,
+      "openIssuesCount": 42,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.10",
+          "publishedAt": "2026-12-15T14:15:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.10",
+        "fileName": "music-dl_arm64-v8a.apk",
+        "apkUrl": "https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.10/music-dl_arm64-v8a.apk",
+        "size": 45844062,
+        "publishedAt": "2026-12-15T14:15:26Z"
+      },
+      "latestReleaseDate": "2026-12-15T14:15:26Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 466.29,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "trending"
       ]
     },
     {
@@ -454,8 +580,8 @@
       "description": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/plainhub/plain-app",
-      "stargazersCount": 7406,
-      "forksCount": 459,
+      "stargazersCount": 7417,
+      "forksCount": 466,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -480,11 +606,11 @@
         "web"
       ],
       "releasesUrl": "https://api.github.com/repos/plainhub/plain-app/releases{/id}",
-      "updatedAt": "2026-12-17T10:01:15Z",
+      "updatedAt": "2026-12-19T06:47:51Z",
       "createdAt": "2021-10-17T10:03:14Z",
-      "pushedAt": "2026-12-17T06:52:51Z",
-      "downloadCount": 108304,
-      "openIssuesCount": 71,
+      "pushedAt": "2026-12-18T08:52:21Z",
+      "downloadCount": 110102,
+      "openIssuesCount": 73,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -501,9 +627,9 @@
         "publishedAt": "2026-12-17T06:52:52Z"
       },
       "latestReleaseDate": "2026-12-17T06:52:52Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 120.49,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 157.57,
       "iconUrl": "https://raw.githubusercontent.com/plainhub/plain-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "browser",
@@ -532,7 +658,7 @@
       "description": "A Beautiful and Feature-rich Music & Video Player with Youtube Support, Built in Flutter",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/namidaco/namida",
-      "stargazersCount": 7152,
+      "stargazersCount": 7167,
       "forksCount": 397,
       "language": "Dart",
       "topics": [
@@ -548,11 +674,11 @@
         "youtube-player"
       ],
       "releasesUrl": "https://api.github.com/repos/namidaco/namida/releases{/id}",
-      "updatedAt": "2026-12-17T12:19:15Z",
+      "updatedAt": "2026-12-19T06:54:03Z",
       "createdAt": "2023-02-12T16:36:03Z",
       "pushedAt": "2026-12-03T17:45:19Z",
-      "downloadCount": 937895,
-      "openIssuesCount": 78,
+      "downloadCount": 944877,
+      "openIssuesCount": 80,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -569,15 +695,16 @@
         "publishedAt": "2026-11-20T19:16:18Z"
       },
       "latestReleaseDate": "2026-11-20T19:16:18Z",
-      "releaseRecency": 26,
-      "releaseRecencyText": "Released 26 days ago",
-      "popularityScore": 7946,
+      "releaseRecency": 28,
+      "releaseRecencyText": "Released 28 days ago",
+      "trendingScore": 139.02,
       "iconUrl": "https://raw.githubusercontent.com/namidaco/namida/main/assets/namida.png",
       "categories": [
         "local-media-player",
         "music-audio",
         "video-players",
-        "online-media-player"
+        "online-media-player",
+        "trending"
       ]
     },
     {
@@ -591,8 +718,8 @@
       "description": "A Material 3 Music Player for Android with local file & YouTube Music support. Forked from InnerTune",
       "defaultBranch": "lite",
       "htmlUrl": "https://github.com/OuterTune/OuterTune",
-      "stargazersCount": 5486,
-      "forksCount": 381,
+      "stargazersCount": 5484,
+      "forksCount": 379,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -601,10 +728,10 @@
         "music-player"
       ],
       "releasesUrl": "https://api.github.com/repos/OuterTune/OuterTune/releases{/id}",
-      "updatedAt": "2026-12-17T10:41:28Z",
+      "updatedAt": "2026-12-18T14:22:07Z",
       "createdAt": "2024-05-13T13:55:37Z",
       "pushedAt": "2026-10-12T18:01:37Z",
-      "downloadCount": 1663495,
+      "downloadCount": 1664741,
       "openIssuesCount": 299,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -622,9 +749,9 @@
         "publishedAt": "2025-12-19T04:38:56Z"
       },
       "latestReleaseDate": "2025-12-19T04:38:56Z",
-      "releaseRecency": 363,
-      "releaseRecencyText": "Released 363 days ago",
-      "trendingScore": 161.86,
+      "releaseRecency": 365,
+      "releaseRecencyText": "Released 365 days ago",
+      "trendingScore": 173.57,
       "iconUrl": "https://raw.githubusercontent.com/OuterTune/OuterTune/lite/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -645,8 +772,8 @@
       "description": "Best Material You Design music player for Android",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/RetroMusicPlayer/RetroMusicPlayer",
-      "stargazersCount": 5446,
-      "forksCount": 960,
+      "stargazersCount": 5448,
+      "forksCount": 961,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -661,11 +788,11 @@
         "mvvm-architecture"
       ],
       "releasesUrl": "https://api.github.com/repos/RetroMusicPlayer/RetroMusicPlayer/releases{/id}",
-      "updatedAt": "2026-12-17T10:26:20Z",
+      "updatedAt": "2026-12-18T23:13:17Z",
       "createdAt": "2018-07-27T12:21:51Z",
       "pushedAt": "2026-12-01T09:54:21Z",
-      "downloadCount": 97452,
-      "openIssuesCount": 398,
+      "downloadCount": 97707,
+      "openIssuesCount": 399,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -682,14 +809,76 @@
         "publishedAt": "2026-08-13T16:45:08Z"
       },
       "latestReleaseDate": "2026-08-13T16:45:08Z",
-      "releaseRecency": 125,
-      "releaseRecencyText": "Released 125 days ago",
-      "trendingScore": 67.54,
+      "releaseRecency": 127,
+      "releaseRecencyText": "Released 127 days ago",
+      "trendingScore": 95.54,
       "iconUrl": "https://raw.githubusercontent.com/RetroMusicPlayer/RetroMusicPlayer/dev/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
         "music-audio",
         "theming",
+        "trending"
+      ]
+    },
+    {
+      "id": 32483164,
+      "name": "musikcube",
+      "fullName": "clangen/musikcube",
+      "owner": {
+        "login": "clangen",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2031666?v=4"
+      },
+      "description": "a cross-platform, terminal-based music player, audio engine, metadata indexer, and server in c++",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/clangen/musikcube",
+      "stargazersCount": 4873,
+      "forksCount": 322,
+      "language": "C++",
+      "topics": [
+        "alsa",
+        "audio-engine",
+        "audio-player",
+        "coreaudio",
+        "cross-platform",
+        "curses",
+        "directsound",
+        "music-library",
+        "music-player",
+        "music-player-client",
+        "pulseaudio",
+        "terminal",
+        "wasapi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/clangen/musikcube/releases{/id}",
+      "updatedAt": "2026-12-12T18:21:20Z",
+      "createdAt": "2015-03-18T20:41:57Z",
+      "pushedAt": "2026-12-19T07:19:47Z",
+      "downloadCount": 155306,
+      "openIssuesCount": 115,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "3.0.5",
+          "publishedAt": "2025-09-21T07:16:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "3.0.5",
+        "fileName": "musikdroid_3.0.3.apk",
+        "apkUrl": "https://github.com/clangen/musikcube/releases/download/3.0.5/musikdroid_3.0.3.apk",
+        "size": 11222635,
+        "publishedAt": "2025-09-21T07:16:59Z"
+      },
+      "latestReleaseDate": "2025-09-21T07:16:59Z",
+      "releaseRecency": 454,
+      "releaseRecencyText": "Released 454 days ago",
+      "trendingScore": 39.7,
+      "iconUrl": null,
+      "categories": [
+        "development",
+        "local-media-player",
+        "music-audio",
         "trending"
       ]
     },
@@ -704,8 +893,8 @@
       "description": "A simple, rational music player for android",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/OxygenCobalt/Auxio",
-      "stargazersCount": 4594,
-      "forksCount": 386,
+      "stargazersCount": 4601,
+      "forksCount": 388,
       "language": "Kotlin",
       "topics": [
         "album",
@@ -727,10 +916,10 @@
         "songs"
       ],
       "releasesUrl": "https://api.github.com/repos/OxygenCobalt/Auxio/releases{/id}",
-      "updatedAt": "2026-12-17T07:22:16Z",
+      "updatedAt": "2026-12-19T07:07:54Z",
       "createdAt": "2020-08-17T15:35:11Z",
       "pushedAt": "2026-12-15T04:26:22Z",
-      "downloadCount": 199835,
+      "downloadCount": 200358,
       "openIssuesCount": 185,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -748,15 +937,85 @@
         "publishedAt": "2026-08-04T04:07:24Z"
       },
       "latestReleaseDate": "2026-08-04T04:07:24Z",
-      "releaseRecency": 135,
-      "releaseRecencyText": "Released 135 days ago",
-      "trendingScore": 77.74,
+      "releaseRecency": 137,
+      "releaseRecencyText": "Released 137 days ago",
+      "trendingScore": 111.77,
       "iconUrl": "https://raw.githubusercontent.com/OxygenCobalt/Auxio/dev/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "gallery",
         "local-media-player",
         "multimedia",
         "music-audio",
+        "trending"
+      ]
+    },
+    {
+      "id": 435123691,
+      "name": "Musify",
+      "fullName": "gokadzev/Musify",
+      "owner": {
+        "login": "gokadzev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/79704324?v=4"
+      },
+      "description": "Unlock the full potential of music: Stream effortlessly with one app!",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/gokadzev/Musify",
+      "stargazersCount": 4593,
+      "forksCount": 460,
+      "language": "Dart",
+      "topics": [
+        "android-app",
+        "android-application",
+        "android-music-player",
+        "fdroid",
+        "flutter",
+        "flutter-app",
+        "flutter-application",
+        "flutter-apps",
+        "free",
+        "material-design",
+        "material-design-3",
+        "material-ui",
+        "material-you",
+        "materialui",
+        "music",
+        "music-app",
+        "music-player",
+        "music-streaming",
+        "streaming"
+      ],
+      "releasesUrl": "https://api.github.com/repos/gokadzev/Musify/releases{/id}",
+      "updatedAt": "2026-12-19T05:54:46Z",
+      "createdAt": "2021-12-05T09:28:35Z",
+      "pushedAt": "2026-12-18T18:01:12Z",
+      "downloadCount": 1726712,
+      "openIssuesCount": 84,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "10.8.2",
+          "publishedAt": "2026-12-18T18:01:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "10.8.2",
+        "fileName": "Musify-arm64-v8a.apk",
+        "apkUrl": "https://github.com/gokadzev/Musify/releases/download/10.8.2/Musify-arm64-v8a.apk",
+        "size": 13428699,
+        "publishedAt": "2026-12-18T18:01:13Z"
+      },
+      "latestReleaseDate": "2026-12-18T18:01:13Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 64.95,
+      "iconUrl": "https://raw.githubusercontent.com/gokadzev/Musify/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "online-media-player",
+        "streaming-app",
+        "theming",
         "trending"
       ]
     },
@@ -771,8 +1030,8 @@
       "description": "A modern, feature-rich YouTube and YouTube  Music client with local recommendation for Android built with Jetpack Compose",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Flow-Tube/Flow",
-      "stargazersCount": 4168,
-      "forksCount": 262,
+      "stargazersCount": 4186,
+      "forksCount": 264,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -787,10 +1046,10 @@
         "youtube-client"
       ],
       "releasesUrl": "https://api.github.com/repos/Flow-Tube/Flow/releases{/id}",
-      "updatedAt": "2026-12-17T10:52:58Z",
+      "updatedAt": "2026-12-19T07:17:30Z",
       "createdAt": "2025-10-19T15:37:26Z",
-      "pushedAt": "2026-12-17T12:15:09Z",
-      "downloadCount": 346789,
+      "pushedAt": "2026-12-18T19:55:57Z",
+      "downloadCount": 350662,
       "openIssuesCount": 40,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -808,9 +1067,9 @@
         "publishedAt": "2026-11-16T21:08:47Z"
       },
       "latestReleaseDate": "2026-11-16T21:08:47Z",
-      "releaseRecency": 30,
-      "releaseRecencyText": "Released 30 days ago",
-      "trendingScore": 235.07,
+      "releaseRecency": 32,
+      "releaseRecencyText": "Released 32 days ago",
+      "trendingScore": 268.99,
       "iconUrl": "https://raw.githubusercontent.com/Flow-Tube/Flow/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -831,7 +1090,7 @@
       "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LUC4N3X/Levyra-deepsound",
-      "stargazersCount": 4137,
+      "stargazersCount": 4150,
       "forksCount": 162,
       "language": "Kotlin",
       "topics": [
@@ -857,11 +1116,11 @@
         "youtube-music"
       ],
       "releasesUrl": "https://api.github.com/repos/LUC4N3X/Levyra-deepsound/releases{/id}",
-      "updatedAt": "2026-12-17T12:34:37Z",
+      "updatedAt": "2026-12-19T06:18:55Z",
       "createdAt": "2026-06-28T19:00:45Z",
-      "pushedAt": "2026-12-17T12:35:07Z",
-      "downloadCount": 68182,
-      "openIssuesCount": 6,
+      "pushedAt": "2026-12-19T06:32:41Z",
+      "downloadCount": 69784,
+      "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -878,8 +1137,9 @@
         "publishedAt": "2026-12-13T19:36:04Z"
       },
       "latestReleaseDate": "2026-12-13T19:36:04Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 578.77,
       "iconUrl": "https://raw.githubusercontent.com/LUC4N3X/Levyra-deepsound/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -902,7 +1162,7 @@
       "description": "Video player for Android based on libmpv ↦ #mpv-android @ irc.libera.chat",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/mpv-android/mpv-android",
-      "stargazersCount": 3782,
+      "stargazersCount": 3786,
       "forksCount": 587,
       "language": "Kotlin",
       "topics": [
@@ -914,11 +1174,11 @@
         "video-player"
       ],
       "releasesUrl": "https://api.github.com/repos/mpv-android/mpv-android/releases{/id}",
-      "updatedAt": "2026-12-17T11:53:24Z",
+      "updatedAt": "2026-12-19T07:22:56Z",
       "createdAt": "2016-04-20T21:29:44Z",
       "pushedAt": "2026-12-06T21:53:14Z",
-      "downloadCount": 396487,
-      "openIssuesCount": 170,
+      "downloadCount": 398557,
+      "openIssuesCount": 171,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -935,9 +1195,9 @@
         "publishedAt": "2026-09-17T15:33:45Z"
       },
       "latestReleaseDate": "2026-09-17T15:33:45Z",
-      "releaseRecency": 90,
-      "releaseRecencyText": "Released 90 days ago",
-      "trendingScore": 39.43,
+      "releaseRecency": 92,
+      "releaseRecencyText": "Released 92 days ago",
+      "trendingScore": 56.45,
       "iconUrl": "https://raw.githubusercontent.com/mpv-android/mpv-android/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -959,8 +1219,8 @@
       "description": "Material 3 Expressive 风格的Android/Android TV IPTV播放器，内建Media3,IJKplayer和 VLC。A Material 3 Expressive style Android/Android TV IPTV player with built-in Media3, IJKplayer and VLC.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mytv-android/mytv-android",
-      "stargazersCount": 3466,
-      "forksCount": 326,
+      "stargazersCount": 3484,
+      "forksCount": 328,
       "language": null,
       "topics": [
         "android",
@@ -983,11 +1243,11 @@
         "xtream"
       ],
       "releasesUrl": "https://api.github.com/repos/mytv-android/mytv-android/releases{/id}",
-      "updatedAt": "2026-12-17T12:06:27Z",
+      "updatedAt": "2026-12-19T02:44:22Z",
       "createdAt": "2025-02-20T07:04:45Z",
       "pushedAt": "2026-12-17T03:22:16Z",
-      "downloadCount": 192001,
-      "openIssuesCount": 2,
+      "downloadCount": 193640,
+      "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1004,9 +1264,9 @@
         "publishedAt": "2026-12-08T02:17:12Z"
       },
       "latestReleaseDate": "2026-12-08T02:17:12Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 132.24,
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 146.47,
       "iconUrl": null,
       "categories": [
         "browser",
@@ -1016,6 +1276,145 @@
         "streaming-app",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1006172589,
+      "name": "openspot-music-app",
+      "fullName": "BlackHatDevX/openspot-music-app",
+      "owner": {
+        "login": "BlackHatDevX",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/91268029?v=4"
+      },
+      "description": "OpenSpot is a free, open-source music app that lets you stream and download high-quality tracks across all your devices. With a sleek, intuitive UI built for a seamless experience, it supports Android, iOS, macOS, Windows, and Linux — so you can enjoy your favorite music anywhere, online or offline.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/BlackHatDevX/openspot-music-app",
+      "stargazersCount": 3343,
+      "forksCount": 245,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "android-studio",
+        "api",
+        "eas",
+        "electron-app",
+        "electronjs",
+        "expo",
+        "flac",
+        "free-music",
+        "ios",
+        "linux",
+        "macos",
+        "mp3",
+        "music-player",
+        "nextjs",
+        "opensource",
+        "react-native",
+        "songs",
+        "stream",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/BlackHatDevX/openspot-music-app/releases{/id}",
+      "updatedAt": "2026-12-18T03:03:45Z",
+      "createdAt": "2025-06-21T16:51:20Z",
+      "pushedAt": "2026-11-12T13:59:41Z",
+      "downloadCount": 102745,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.1.5",
+          "publishedAt": "2026-06-02T19:35:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.1.5",
+        "fileName": "OpenSpot-3.1.5-release.apk",
+        "apkUrl": "https://github.com/BlackHatDevX/openspot-music-app/releases/download/v3.1.5/OpenSpot-3.1.5-release.apk",
+        "size": 82084070,
+        "publishedAt": "2026-06-02T19:35:09Z"
+      },
+      "latestReleaseDate": "2026-06-02T19:35:09Z",
+      "releaseRecency": 199,
+      "releaseRecencyText": "Released 199 days ago",
+      "trendingScore": 142.68,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1424230892,
+      "name": "tubehaus",
+      "fullName": "biolend83/tubehaus",
+      "owner": {
+        "login": "biolend83",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/258010694?v=4"
+      },
+      "description": "A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/biolend83/tubehaus",
+      "stargazersCount": 3238,
+      "forksCount": 243,
+      "language": "JavaScript",
+      "topics": [
+        "alternative-frontend",
+        "android",
+        "android-tv",
+        "compose-multiplatform",
+        "degoogle",
+        "docker",
+        "innertube",
+        "invidious",
+        "ios",
+        "ipad",
+        "kotlin",
+        "mpv",
+        "privacy",
+        "pwa",
+        "self-hosted",
+        "selfhosted",
+        "whisper-cpp",
+        "youtube",
+        "youtube-client",
+        "youtube-frontend"
+      ],
+      "releasesUrl": "https://api.github.com/repos/biolend83/tubehaus/releases{/id}",
+      "updatedAt": "2026-12-19T06:57:39Z",
+      "createdAt": "2026-10-18T10:02:50Z",
+      "pushedAt": "2026-12-18T14:22:58Z",
+      "downloadCount": 104405,
+      "openIssuesCount": 76,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "app-v2.9.0",
+          "publishedAt": "2026-12-12T06:15:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "app-v2.9.0",
+        "fileName": "TubeHaus-2.9.0.apk",
+        "apkUrl": "https://github.com/biolend83/tubehaus/releases/download/app-v2.9.0/TubeHaus-2.9.0.apk",
+        "size": 25239007,
+        "publishedAt": "2026-12-12T06:15:56Z"
+      },
+      "latestReleaseDate": "2026-12-12T06:15:56Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 1103.64,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "security",
+        "trending"
       ]
     },
     {
@@ -1029,8 +1428,8 @@
       "description": "A beautiful media player for android, based on mpv-android and built with Jetpack Compose. Forked from mpvKt",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/marlboro-advance/mpvEx",
-      "stargazersCount": 2889,
-      "forksCount": 281,
+      "stargazersCount": 2893,
+      "forksCount": 284,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -1044,11 +1443,11 @@
         "videoplayer"
       ],
       "releasesUrl": "https://api.github.com/repos/marlboro-advance/mpvEx/releases{/id}",
-      "updatedAt": "2026-12-17T09:18:34Z",
+      "updatedAt": "2026-12-18T10:50:31Z",
       "createdAt": "2025-11-02T18:34:51Z",
       "pushedAt": "2026-10-24T14:14:31Z",
-      "downloadCount": 203258,
-      "openIssuesCount": 289,
+      "downloadCount": 204052,
+      "openIssuesCount": 290,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1065,9 +1464,9 @@
         "publishedAt": "2026-09-25T12:22:15Z"
       },
       "latestReleaseDate": "2026-09-25T12:22:15Z",
-      "releaseRecency": 83,
-      "releaseRecencyText": "Released 83 days ago",
-      "trendingScore": 193.27,
+      "releaseRecency": 84,
+      "releaseRecencyText": "Released 84 days ago",
+      "trendingScore": 192.78,
       "iconUrl": "https://raw.githubusercontent.com/marlboro-advance/mpvEx/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -1096,10 +1495,10 @@
         "netease-cloud-music"
       ],
       "releasesUrl": "https://api.github.com/repos/wangchenyan/ponymusic/releases{/id}",
-      "updatedAt": "2026-12-16T11:06:03Z",
+      "updatedAt": "2026-12-19T05:06:55Z",
       "createdAt": "2015-11-26T06:18:37Z",
       "pushedAt": "2026-09-16T13:15:25Z",
-      "downloadCount": 13845,
+      "downloadCount": 13859,
       "openIssuesCount": 11,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1117,8 +1516,8 @@
         "publishedAt": "2025-10-30T09:30:41Z"
       },
       "latestReleaseDate": "2025-10-30T09:30:41Z",
-      "releaseRecency": 413,
-      "releaseRecencyText": "Released 413 days ago",
+      "releaseRecency": 414,
+      "releaseRecencyText": "Released 414 days ago",
       "trendingScore": 46.15,
       "iconUrl": "https://raw.githubusercontent.com/wangchenyan/ponymusic/master/app/src/main/ic_launcher-playstore.png",
       "categories": [
@@ -1138,8 +1537,8 @@
       "description": null,
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/kota-zo/Orpheon",
-      "stargazersCount": 2555,
-      "forksCount": 202,
+      "stargazersCount": 2567,
+      "forksCount": 206,
       "language": "Kotlin",
       "topics": [
         "ad-free",
@@ -1159,11 +1558,11 @@
         "spotui"
       ],
       "releasesUrl": "https://api.github.com/repos/kota-zo/Orpheon/releases{/id}",
-      "updatedAt": "2026-12-17T12:12:19Z",
+      "updatedAt": "2026-12-19T00:28:29Z",
       "createdAt": "2026-10-14T13:01:34Z",
       "pushedAt": "2026-11-17T09:17:34Z",
-      "downloadCount": 84270,
-      "openIssuesCount": 229,
+      "downloadCount": 86501,
+      "openIssuesCount": 231,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1180,9 +1579,9 @@
         "publishedAt": "2026-11-17T09:29:28Z"
       },
       "latestReleaseDate": "2026-11-17T09:29:28Z",
-      "releaseRecency": 30,
-      "releaseRecencyText": "Released 30 days ago",
-      "trendingScore": 859.11,
+      "releaseRecency": 31,
+      "releaseRecencyText": "Released 31 days ago",
+      "trendingScore": 837.85,
       "iconUrl": null,
       "categories": [
         "dns-hosts",
@@ -1203,7 +1602,7 @@
       "description": "A sane music player built with media3 and material design library that is following android's standard strictly.",
       "defaultBranch": "beta",
       "htmlUrl": "https://github.com/FoedusProgramme/Gramophone",
-      "stargazersCount": 2448,
+      "stargazersCount": 2449,
       "forksCount": 178,
       "language": "Kotlin",
       "topics": [
@@ -1219,10 +1618,10 @@
         "music-player"
       ],
       "releasesUrl": "https://api.github.com/repos/FoedusProgramme/Gramophone/releases{/id}",
-      "updatedAt": "2026-12-17T11:40:18Z",
+      "updatedAt": "2026-12-18T23:32:06Z",
       "createdAt": "2023-08-02T07:57:11Z",
-      "pushedAt": "2026-12-05T23:54:47Z",
-      "downloadCount": 59216,
+      "pushedAt": "2026-12-18T00:51:58Z",
+      "downloadCount": 59381,
       "openIssuesCount": 339,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1240,11 +1639,76 @@
         "publishedAt": "2026-08-20T10:00:43Z"
       },
       "latestReleaseDate": "2026-08-20T10:00:43Z",
-      "releaseRecency": 119,
-      "releaseRecencyText": "Released 119 days ago",
-      "trendingScore": 89.71,
+      "releaseRecency": 120,
+      "releaseRecencyText": "Released 120 days ago",
+      "trendingScore": 133.69,
       "iconUrl": "https://raw.githubusercontent.com/FoedusProgramme/Gramophone/beta/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
+        "local-media-player",
+        "music-audio",
+        "trending"
+      ]
+    },
+    {
+      "id": 728572979,
+      "name": "BloomeeTunes",
+      "fullName": "HemantKArya/BloomeeTunes",
+      "owner": {
+        "login": "HemantKArya",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/65885023?v=4"
+      },
+      "description": "🌸Bloomee is a cross-platform music app designed to bring you ad-free tunes from various sources. 🌼🎵",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/HemantKArya/BloomeeTunes",
+      "stargazersCount": 2363,
+      "forksCount": 240,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-app",
+        "audio-player",
+        "bloc",
+        "dart",
+        "downloader",
+        "entertainment",
+        "flutter",
+        "flutter-apps",
+        "just-audio",
+        "music",
+        "music-client",
+        "music-player",
+        "offline-first",
+        "plugin",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/HemantKArya/BloomeeTunes/releases{/id}",
+      "updatedAt": "2026-12-18T14:15:20Z",
+      "createdAt": "2023-12-07T08:26:08Z",
+      "pushedAt": "2026-11-23T19:06:56Z",
+      "downloadCount": 385912,
+      "openIssuesCount": 210,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.1.2+208",
+          "publishedAt": "2026-11-23T18:32:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.1.2+208",
+        "fileName": "bloomee_tunes_android_v3.1.2+208_universal.apk",
+        "apkUrl": "https://github.com/HemantKArya/BloomeeTunes/releases/download/v3.1.2%2B208/bloomee_tunes_android_v3.1.2%2B208_universal.apk",
+        "size": 62139676,
+        "publishedAt": "2026-11-23T18:32:00Z"
+      },
+      "latestReleaseDate": "2026-11-23T18:32:00Z",
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago",
+      "trendingScore": 102.69,
+      "iconUrl": "https://raw.githubusercontent.com/HemantKArya/BloomeeTunes/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "file-transfer",
         "local-media-player",
         "music-audio",
         "trending"
@@ -1261,8 +1725,8 @@
       "description": "Your music is infinite with Stash. Connect your service & experience the joy of music. Free and open source forever. ",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/rawnaldclark/Stash",
-      "stargazersCount": 1956,
-      "forksCount": 74,
+      "stargazersCount": 1970,
+      "forksCount": 76,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -1285,30 +1749,30 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/rawnaldclark/Stash/releases{/id}",
-      "updatedAt": "2026-12-17T07:53:21Z",
+      "updatedAt": "2026-12-19T06:06:28Z",
       "createdAt": "2026-03-25T13:56:36Z",
-      "pushedAt": "2026-12-17T10:16:44Z",
-      "downloadCount": 252533,
-      "openIssuesCount": 37,
+      "pushedAt": "2026-12-18T14:30:53Z",
+      "downloadCount": 256889,
+      "openIssuesCount": 30,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.9.127",
-          "publishedAt": "2026-12-13T15:02:09Z"
+          "tag": "v0.9.128",
+          "publishedAt": "2026-12-18T14:55:06Z"
         }
       },
       "androidApk": {
-        "tag": "v0.9.127",
+        "tag": "v0.9.128",
         "fileName": "Stash.apk",
-        "apkUrl": "https://github.com/rawnaldclark/Stash/releases/download/v0.9.127/Stash.apk",
-        "size": 83503894,
-        "publishedAt": "2026-12-13T15:02:09Z"
+        "apkUrl": "https://github.com/rawnaldclark/Stash/releases/download/v0.9.128/Stash.apk",
+        "size": 83683926,
+        "publishedAt": "2026-12-18T14:55:06Z"
       },
-      "latestReleaseDate": "2026-12-13T15:02:09Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 195.07,
+      "latestReleaseDate": "2026-12-18T14:55:06Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 195.01,
       "iconUrl": "https://raw.githubusercontent.com/rawnaldclark/Stash/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "internet",
@@ -1318,6 +1782,66 @@
         "online-media-player",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 951357857,
+      "name": "NipaPlay-Reload",
+      "fullName": "AimesSoft/NipaPlay-Reload",
+      "owner": {
+        "login": "AimesSoft",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/269911947?v=4"
+      },
+      "description": "NipaPlay-Reload 是一个现代化的跨平台本地视频播放器，支持 Windows、macOS、Linux、Android 和 iOS。集成了弹幕显示、多格式字幕支持、多音频轨道切换，新番查看等功能，支持挂载Emby/Jellyfin媒体库。采用 Flutter +rust开发，提供统一的用户体验。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AimesSoft/NipaPlay-Reload",
+      "stargazersCount": 1929,
+      "forksCount": 137,
+      "language": "Dart",
+      "topics": [
+        "bangumi",
+        "dandanplay",
+        "danmaku",
+        "dart",
+        "flutter",
+        "mpv",
+        "nipaplay",
+        "rust",
+        "video"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AimesSoft/NipaPlay-Reload/releases{/id}",
+      "updatedAt": "2026-12-18T20:24:47Z",
+      "createdAt": "2025-03-19T14:54:12Z",
+      "pushedAt": "2026-12-14T06:54:24Z",
+      "downloadCount": 84741,
+      "openIssuesCount": 58,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.11.13",
+          "publishedAt": "2026-12-10T06:20:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.11.13",
+        "fileName": "NipaPlay-1.11.13-Android-universal.apk",
+        "apkUrl": "https://github.com/AimesSoft/NipaPlay-Reload/releases/download/v1.11.13/NipaPlay-1.11.13-Android-universal.apk",
+        "size": 208585766,
+        "publishedAt": "2026-12-10T06:20:59Z"
+      },
+      "latestReleaseDate": "2026-12-10T06:20:59Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 70.38,
+      "iconUrl": "https://raw.githubusercontent.com/AimesSoft/NipaPlay-Reload/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
       ]
     },
     {
@@ -1331,8 +1855,8 @@
       "description": "优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/NihilDigit/piko",
-      "stargazersCount": 1871,
-      "forksCount": 95,
+      "stargazersCount": 1895,
+      "forksCount": 98,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -1348,10 +1872,10 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/NihilDigit/piko/releases{/id}",
-      "updatedAt": "2026-12-17T11:55:52Z",
+      "updatedAt": "2026-12-19T06:53:59Z",
       "createdAt": "2026-09-18T17:14:07Z",
       "pushedAt": "2026-12-17T05:39:18Z",
-      "downloadCount": 146675,
+      "downloadCount": 151825,
       "openIssuesCount": 30,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1369,9 +1893,9 @@
         "publishedAt": "2026-12-07T20:01:14Z"
       },
       "latestReleaseDate": "2026-12-07T20:01:14Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 448.45,
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 444.48,
       "iconUrl": "https://raw.githubusercontent.com/NihilDigit/piko/main/docs/icon.png",
       "categories": [
         "cloud-storage",
@@ -1379,6 +1903,433 @@
         "video-players",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 840501891,
+      "name": "App",
+      "fullName": "Jellify-Music/App",
+      "owner": {
+        "login": "Jellify-Music",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/211732408?v=4"
+      },
+      "description": "A cross-platform, free and open source music player for Jellyfin, powered by React Native",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Jellify-Music/App",
+      "stargazersCount": 1893,
+      "forksCount": 78,
+      "language": "TypeScript",
+      "topics": [
+        "android-auto",
+        "blurhash",
+        "carplay",
+        "fastlane",
+        "jellify",
+        "jellyfin",
+        "music-player",
+        "nitro",
+        "react",
+        "react-native",
+        "react-native-mmkv",
+        "react-native-track-player",
+        "tamagui",
+        "tanstack-query",
+        "typescript",
+        "zustand"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Jellify-Music/App/releases{/id}",
+      "updatedAt": "2026-12-15T17:24:20Z",
+      "createdAt": "2024-08-09T21:22:59Z",
+      "pushedAt": "2026-12-17T03:43:18Z",
+      "downloadCount": 58957,
+      "openIssuesCount": 152,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.4.2",
+          "publishedAt": "2026-11-27T20:10:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.4.2",
+        "fileName": "Jellify-1.4.2-app-universal-release.apk",
+        "apkUrl": "https://github.com/Jellify-Music/App/releases/download/1.4.2/Jellify-1.4.2-app-universal-release.apk",
+        "size": 159111943,
+        "publishedAt": "2026-11-27T20:10:09Z"
+      },
+      "latestReleaseDate": "2026-11-27T20:10:09Z",
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 53.97,
+      "iconUrl": "https://raw.githubusercontent.com/Jellify-Music/App/main/android/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "online-media-player",
+        "trending"
+      ]
+    },
+    {
+      "id": 462770331,
+      "name": "media-kit",
+      "fullName": "media-kit/media-kit",
+      "owner": {
+        "login": "media-kit",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/129732734?v=4"
+      },
+      "description": "Cross-platform video player & audio player for Flutter & Dart.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/media-kit/media-kit",
+      "stargazersCount": 1865,
+      "forksCount": 561,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "audio",
+        "audio-player",
+        "c",
+        "cpp",
+        "dart",
+        "flutter",
+        "ios",
+        "java",
+        "libmpv",
+        "linux",
+        "macos",
+        "media-player",
+        "obj-c",
+        "swift",
+        "video",
+        "video-player",
+        "web",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/media-kit/media-kit/releases{/id}",
+      "updatedAt": "2026-12-17T02:33:43Z",
+      "createdAt": "2022-02-23T14:30:01Z",
+      "pushedAt": "2026-11-23T16:01:25Z",
+      "downloadCount": 29912,
+      "openIssuesCount": 386,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "media_kit-v1.1.10",
+          "publishedAt": "2023-10-19T17:18:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "media_kit-v1.1.10",
+        "fileName": "media_kit_test_android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/media-kit/media-kit/releases/download/media_kit-v1.1.10/media_kit_test_android-arm64-v8a.apk",
+        "size": 13342399,
+        "publishedAt": "2023-10-19T17:18:13Z"
+      },
+      "latestReleaseDate": "2023-10-19T17:18:13Z",
+      "releaseRecency": 1156,
+      "releaseRecencyText": "Released 1156 days ago",
+      "trendingScore": 51.21,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "trending"
+      ]
+    },
+    {
+      "id": 1253003471,
+      "name": "md3Music",
+      "fullName": "zzyoxml/md3Music",
+      "owner": {
+        "login": "zzyoxml",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/137420502?v=4"
+      },
+      "description": "酷狗概念版 第三方音乐播放器 Flutter + Rust   ",
+      "defaultBranch": "rust-local-force",
+      "htmlUrl": "https://github.com/zzyoxml/md3Music",
+      "stargazersCount": 1815,
+      "forksCount": 106,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-tv",
+        "flutter",
+        "kugou",
+        "material3",
+        "music-player",
+        "rust",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/zzyoxml/md3Music/releases{/id}",
+      "updatedAt": "2026-12-19T04:56:50Z",
+      "createdAt": "2026-05-29T04:27:00Z",
+      "pushedAt": "2026-12-19T03:21:58Z",
+      "downloadCount": 85318,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.5.0",
+          "publishedAt": "2026-12-07T01:11:52Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.5.0",
+        "fileName": "MD3Music-6.5.0-apple-music-arm64-v8a.apk",
+        "apkUrl": "https://github.com/zzyoxml/md3Music/releases/download/v6.5.0/MD3Music-6.5.0-apple-music-arm64-v8a.apk",
+        "size": 19286763,
+        "publishedAt": "2026-12-07T01:11:52Z"
+      },
+      "latestReleaseDate": "2026-12-07T01:11:52Z",
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "trendingScore": 194.94,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "trending"
+      ]
+    },
+    {
+      "id": 1309699761,
+      "name": "Convx",
+      "fullName": "cosmictaserdev-creator/Convx",
+      "owner": {
+        "login": "cosmictaserdev-creator",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/278399831?v=4"
+      },
+      "description": "A free, open-source Android music player for YouTube Music with an iOS-style Liquid Glass interface, synced lyrics, Automix and Listen Together.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/cosmictaserdev-creator/Convx",
+      "stargazersCount": 1680,
+      "forksCount": 103,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "automix",
+        "exoplayer",
+        "ios-design",
+        "jetpack-compose",
+        "kotlin",
+        "liquid-glass",
+        "lyrics",
+        "media3",
+        "music-player",
+        "open-source",
+        "streaming",
+        "youtube-music"
+      ],
+      "releasesUrl": "https://api.github.com/repos/cosmictaserdev-creator/Convx/releases{/id}",
+      "updatedAt": "2026-12-18T17:53:49Z",
+      "createdAt": "2026-07-23T08:19:17Z",
+      "pushedAt": "2026-12-19T02:04:19Z",
+      "downloadCount": 141539,
+      "openIssuesCount": 106,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.2",
+          "publishedAt": "2026-08-15T07:36:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.2",
+        "fileName": "convx-v1.5.2.apk",
+        "apkUrl": "https://github.com/cosmictaserdev-creator/Convx/releases/download/v1.5.2/convx-v1.5.2.apk",
+        "size": 42941838,
+        "publishedAt": "2026-08-15T07:36:45Z"
+      },
+      "latestReleaseDate": "2026-08-15T07:36:45Z",
+      "releaseRecency": 126,
+      "releaseRecencyText": "Released 126 days ago",
+      "trendingScore": 326.03,
+      "iconUrl": "https://raw.githubusercontent.com/cosmictaserdev-creator/Convx/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1029760678,
+      "name": "tempus",
+      "fullName": "eddyizm/tempus",
+      "owner": {
+        "login": "eddyizm",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/12236892?v=4"
+      },
+      "description": "An open source and lightweight music client for Subsonic, designed and built natively for Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/eddyizm/tempus",
+      "stargazersCount": 1494,
+      "forksCount": 203,
+      "language": "Java",
+      "topics": [
+        "android",
+        "foss",
+        "java",
+        "kotlin-android",
+        "material3",
+        "materialyou",
+        "media3",
+        "music",
+        "music-player",
+        "offline",
+        "open-source",
+        "selfhosted",
+        "subsonic",
+        "subsonic-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/eddyizm/tempus/releases{/id}",
+      "updatedAt": "2026-12-18T06:25:32Z",
+      "createdAt": "2025-07-31T14:28:25Z",
+      "pushedAt": "2026-12-19T02:01:06Z",
+      "downloadCount": 165680,
+      "openIssuesCount": 204,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.34.0",
+          "publishedAt": "2026-12-10T05:34:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.34.0",
+        "fileName": "app-degoogled-release.apk",
+        "apkUrl": "https://github.com/eddyizm/tempus/releases/download/v4.34.0/app-degoogled-release.apk",
+        "size": 11246861,
+        "publishedAt": "2026-12-10T05:34:19Z"
+      },
+      "latestReleaseDate": "2026-12-10T05:34:19Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 146.17,
+      "iconUrl": "https://raw.githubusercontent.com/eddyizm/tempus/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "online-media-player",
+        "trending"
+      ]
+    },
+    {
+      "id": 274418928,
+      "name": "fintunes",
+      "fullName": "leinelissen/fintunes",
+      "owner": {
+        "login": "leinelissen",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/10154841?v=4"
+      },
+      "description": "🎵 A gorgeous Jellyfin audio streaming app for iOS and Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/leinelissen/fintunes",
+      "stargazersCount": 1432,
+      "forksCount": 63,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "ios",
+        "jellyfin",
+        "mobile-app",
+        "music-player",
+        "react-native"
+      ],
+      "releasesUrl": "https://api.github.com/repos/leinelissen/fintunes/releases{/id}",
+      "updatedAt": "2026-12-14T03:17:33Z",
+      "createdAt": "2020-06-23T13:53:28Z",
+      "pushedAt": "2026-07-17T16:31:59Z",
+      "downloadCount": 15826,
+      "openIssuesCount": 121,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.6",
+          "publishedAt": "2025-08-04T22:53:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.6",
+        "fileName": "fintunes-v2.4.6.apk",
+        "apkUrl": "https://github.com/leinelissen/fintunes/releases/download/v2.4.6/fintunes-v2.4.6.apk",
+        "size": 126534242,
+        "publishedAt": "2025-08-04T22:53:34Z"
+      },
+      "latestReleaseDate": "2025-08-04T22:53:34Z",
+      "releaseRecency": 501,
+      "releaseRecencyText": "Released 501 days ago",
+      "trendingScore": 26.09,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 637416550,
+      "name": "azusa-player-mobile",
+      "fullName": "lovegaoshi/azusa-player-mobile",
+      "owner": {
+        "login": "lovegaoshi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/106490582?v=4"
+      },
+      "description": "移动端的抽象b站音乐播放器",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/lovegaoshi/azusa-player-mobile",
+      "stargazersCount": 1410,
+      "forksCount": 61,
+      "language": "TypeScript",
+      "topics": [
+        "bilibili",
+        "music-player",
+        "react-native"
+      ],
+      "releasesUrl": "https://api.github.com/repos/lovegaoshi/azusa-player-mobile/releases{/id}",
+      "updatedAt": "2026-12-18T06:42:17Z",
+      "createdAt": "2023-05-07T13:48:51Z",
+      "pushedAt": "2026-12-18T21:59:41Z",
+      "downloadCount": 86291,
+      "openIssuesCount": 11,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.4.3",
+          "publishedAt": "2026-11-22T16:37:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.4.3",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/lovegaoshi/azusa-player-mobile/releases/download/v4.4.3/app-arm64-v8a-release.apk",
+        "size": 111443954,
+        "publishedAt": "2026-11-22T16:37:02Z"
+      },
+      "latestReleaseDate": "2026-11-22T16:37:02Z",
+      "releaseRecency": 26,
+      "releaseRecencyText": "Released 26 days ago",
+      "trendingScore": 21.35,
+      "iconUrl": "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/master/android/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "trending"
       ]
     },
     {
@@ -1418,11 +2369,11 @@
         "rss"
       ],
       "releasesUrl": "https://api.github.com/repos/SkyD666/PodAura/releases{/id}",
-      "updatedAt": "2026-12-17T08:12:08Z",
+      "updatedAt": "2026-12-18T18:11:05Z",
       "createdAt": "2024-02-07T16:20:43Z",
-      "pushedAt": "2026-12-14T17:50:44Z",
-      "downloadCount": 13196,
-      "openIssuesCount": 19,
+      "pushedAt": "2026-12-17T15:58:27Z",
+      "downloadCount": 13295,
+      "openIssuesCount": 20,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1439,9 +2390,9 @@
         "publishedAt": "2026-11-15T16:36:10Z"
       },
       "latestReleaseDate": "2026-11-15T16:36:10Z",
-      "releaseRecency": 31,
-      "releaseRecencyText": "Released 31 days ago",
-      "trendingScore": 93.66,
+      "releaseRecency": 33,
+      "releaseRecencyText": "Released 33 days ago",
+      "trendingScore": 93.61,
       "iconUrl": "https://raw.githubusercontent.com/SkyD666/PodAura/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "internet",
@@ -1450,6 +2401,72 @@
         "video-players",
         "news",
         "podcast",
+        "trending"
+      ]
+    },
+    {
+      "id": 1406602606,
+      "name": "BiliSail",
+      "fullName": "CKopoer/BiliSail",
+      "owner": {
+        "login": "CKopoer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/52709412?v=4"
+      },
+      "description": "A cross-platform Bilibili third-party client focused on viewing experience | 跨平台B站第三方客户端 - 专注观看体验",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/CKopoer/BiliSail",
+      "stargazersCount": 1269,
+      "forksCount": 65,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "bilibili",
+        "bilibili-app",
+        "bilibili-client",
+        "cross-platform",
+        "danmaku",
+        "dart",
+        "desktop-app",
+        "flutter",
+        "ios",
+        "linux",
+        "macos",
+        "mpv",
+        "third-party-client",
+        "video-player",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CKopoer/BiliSail/releases{/id}",
+      "updatedAt": "2026-12-19T06:15:03Z",
+      "createdAt": "2026-10-06T02:39:01Z",
+      "pushedAt": "2026-12-19T07:23:01Z",
+      "downloadCount": 24218,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.3+9",
+          "publishedAt": "2026-12-18T17:49:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.3+9",
+        "fileName": "BiliSail-1.3.3+9-android-arm64.apk",
+        "apkUrl": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.3%2B9/BiliSail-1.3.3%2B9-android-arm64.apk",
+        "size": 78228791,
+        "publishedAt": "2026-12-18T17:49:28Z"
+      },
+      "latestReleaseDate": "2026-12-18T17:49:28Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 370.97,
+      "iconUrl": "https://raw.githubusercontent.com/CKopoer/BiliSail/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
         "trending"
       ]
     },
@@ -1464,7 +2481,7 @@
       "description": "Video & Audio downloader for Android with web browser and player. M3U8 and MPD supported, live stream supported, using youtube-dlp and custom mp4/mp3/m3u8/mpd downloader, cookies supported, HTTP & SOCKS proxy chains supported, encrypted DNS, Adblocker with lists managenment",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/alexch33/super-video-downloader",
-      "stargazersCount": 1056,
+      "stargazersCount": 1058,
       "forksCount": 140,
       "language": "Kotlin",
       "topics": [
@@ -1489,10 +2506,10 @@
         "youtube-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/alexch33/super-video-downloader/releases{/id}",
-      "updatedAt": "2026-12-17T12:18:20Z",
+      "updatedAt": "2026-12-19T00:23:36Z",
       "createdAt": "2024-08-16T13:33:09Z",
       "pushedAt": "2026-12-16T10:41:10Z",
-      "downloadCount": 127172,
+      "downloadCount": 127591,
       "openIssuesCount": 13,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1510,9 +2527,9 @@
         "publishedAt": "2026-12-06T07:59:18Z"
       },
       "latestReleaseDate": "2026-12-06T07:59:18Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 64.79,
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "trendingScore": 64.78,
       "iconUrl": "https://raw.githubusercontent.com/alexch33/super-video-downloader/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "browser",
@@ -1540,8 +2557,8 @@
       "description": "Native Android TV IPTV player — Kotlin, Compose for TV, ExoPlayer + mpv. Xtream, M3U and Stalker portals, EPG, catch-up TV, profiles and downloads.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ahXN00/OwnTV",
-      "stargazersCount": 977,
-      "forksCount": 234,
+      "stargazersCount": 982,
+      "forksCount": 237,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -1565,36 +2582,207 @@
         "xtream-codes"
       ],
       "releasesUrl": "https://api.github.com/repos/ahXN00/OwnTV/releases{/id}",
-      "updatedAt": "2026-12-16T11:36:49Z",
+      "updatedAt": "2026-12-19T04:13:19Z",
       "createdAt": "2026-06-11T03:13:01Z",
-      "pushedAt": "2026-12-16T22:28:30Z",
-      "downloadCount": 164537,
+      "pushedAt": "2026-12-18T10:25:02Z",
+      "downloadCount": 167363,
       "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v5.2.2",
-          "publishedAt": "2026-11-09T13:38:44Z"
+          "tag": "v5.2.3",
+          "publishedAt": "2026-12-18T10:36:05Z"
         }
       },
       "androidApk": {
-        "tag": "v5.2.2",
-        "fileName": "OwnTV-v5.2.2.apk",
-        "apkUrl": "https://github.com/ahXN00/OwnTV/releases/download/v5.2.2/OwnTV-v5.2.2.apk",
-        "size": 59475133,
-        "publishedAt": "2026-11-09T13:38:44Z"
+        "tag": "v5.2.3",
+        "fileName": "OwnTV-v5.2.3.apk",
+        "apkUrl": "https://github.com/ahXN00/OwnTV/releases/download/v5.2.3/OwnTV-v5.2.3.apk",
+        "size": 62767924,
+        "publishedAt": "2026-12-18T10:36:05Z"
       },
-      "latestReleaseDate": "2026-11-09T13:38:44Z",
-      "releaseRecency": 37,
-      "releaseRecencyText": "Released 37 days ago",
-      "trendingScore": 172.39,
+      "latestReleaseDate": "2026-12-18T10:36:05Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 171.83,
       "iconUrl": null,
       "categories": [
         "local-media-player",
         "video-players",
         "online-media-player",
         "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 950825672,
+      "name": "mobile-app",
+      "fullName": "music-assistant/mobile-app",
+      "owner": {
+        "login": "music-assistant",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/71128003?v=4"
+      },
+      "description": "The (official) Music Assistant Mobile app is a cross-platform client application designed for Android and iOS. Developed using Kotlin Multiplatform (KMP) and Compose Multiplatform frameworks, this project aims to provide a unified codebase for seamless music management across multiple platforms.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/music-assistant/mobile-app",
+      "stargazersCount": 813,
+      "forksCount": 104,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "home-assistant",
+        "ios",
+        "ios-app",
+        "kotlin",
+        "kotlin-multiplatform",
+        "media-player",
+        "mobile-app",
+        "music",
+        "music-assistant",
+        "music-player",
+        "official",
+        "official-app",
+        "selfhosted"
+      ],
+      "releasesUrl": "https://api.github.com/repos/music-assistant/mobile-app/releases{/id}",
+      "updatedAt": "2026-12-19T03:20:34Z",
+      "createdAt": "2025-03-18T18:35:26Z",
+      "pushedAt": "2026-12-18T23:03:47Z",
+      "downloadCount": 79306,
+      "openIssuesCount": 31,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android-v1.0.0",
+          "publishedAt": "2026-12-09T15:23:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android-v1.0.0",
+        "fileName": "music-assistant-1.0.0.apk",
+        "apkUrl": "https://github.com/music-assistant/mobile-app/releases/download/android-v1.0.0/music-assistant-1.0.0.apk",
+        "size": 73311088,
+        "publishedAt": "2026-12-09T15:23:57Z"
+      },
+      "latestReleaseDate": "2026-12-09T15:23:57Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 128.41,
+      "iconUrl": "https://raw.githubusercontent.com/music-assistant/mobile-app/main/composeApp/src/androidMain/ic_launcher-playstore.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "remote-controller",
+        "trending"
+      ]
+    },
+    {
+      "id": 408710882,
+      "name": "Phonograph_Plus",
+      "fullName": "chr56/Phonograph_Plus",
+      "owner": {
+        "login": "chr56",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/30681738?v=4"
+      },
+      "description": "Yet another independent fork of kabouzeid/Phonograph -- a  revived classic material designed music player for Android",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/chr56/Phonograph_Plus",
+      "stargazersCount": 754,
+      "forksCount": 44,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "kotlin",
+        "kotlin-android",
+        "material-design",
+        "music",
+        "music-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/chr56/Phonograph_Plus/releases{/id}",
+      "updatedAt": "2026-12-17T11:39:33Z",
+      "createdAt": "2021-09-21T06:26:56Z",
+      "pushedAt": "2026-12-14T11:55:44Z",
+      "downloadCount": 68063,
+      "openIssuesCount": 110,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.3",
+          "publishedAt": "2026-12-10T05:26:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.3",
+        "fileName": "PhonographPlus_2.0.3_LegacyStableRelease.apk",
+        "apkUrl": "https://github.com/chr56/Phonograph_Plus/releases/download/v2.0.3/PhonographPlus_2.0.3_LegacyStableRelease.apk",
+        "size": 5801094,
+        "publishedAt": "2026-12-10T05:26:11Z"
+      },
+      "latestReleaseDate": "2026-12-10T05:26:11Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 101.87,
+      "iconUrl": "https://raw.githubusercontent.com/chr56/Phonograph_Plus/dev/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "trending"
+      ]
+    },
+    {
+      "id": 778461825,
+      "name": "Music",
+      "fullName": "MissingCore/Music",
+      "owner": {
+        "login": "MissingCore",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/164785725?v=4"
+      },
+      "description": "A Nothing inspired local music player.",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/MissingCore/Music",
+      "stargazersCount": 700,
+      "forksCount": 56,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "expo",
+        "music-player",
+        "nothing",
+        "react-native"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MissingCore/Music/releases{/id}",
+      "updatedAt": "2026-12-18T16:36:23Z",
+      "createdAt": "2024-03-27T19:15:44Z",
+      "pushedAt": "2026-12-18T23:11:50Z",
+      "downloadCount": 52029,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.10.0",
+          "publishedAt": "2026-12-18T23:31:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.10.0",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/MissingCore/Music/releases/download/v3.10.0/app-arm64-v8a-release.apk",
+        "size": 47875730,
+        "publishedAt": "2026-12-18T23:31:23Z"
+      },
+      "latestReleaseDate": "2026-12-18T23:31:23Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 24.06,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "music-audio",
         "trending"
       ]
     },
@@ -1662,6 +2850,250 @@
       ]
     },
     {
+      "id": 1050830292,
+      "name": "sylvakru",
+      "fullName": "AfalpHy/sylvakru",
+      "owner": {
+        "login": "AfalpHy",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/76269898?v=4"
+      },
+      "description": "A cross-platform music player for local and self-hosted libraries, built with Flutter",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AfalpHy/sylvakru",
+      "stargazersCount": 630,
+      "forksCount": 52,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "emby",
+        "flutter",
+        "ios",
+        "linux",
+        "macos",
+        "music",
+        "music-player",
+        "navidrome",
+        "self-hosted",
+        "webdav",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AfalpHy/sylvakru/releases{/id}",
+      "updatedAt": "2026-12-17T02:54:26Z",
+      "createdAt": "2025-09-05T02:29:42Z",
+      "pushedAt": "2026-11-24T04:12:00Z",
+      "downloadCount": 18200,
+      "openIssuesCount": 21,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.6.1",
+          "publishedAt": "2026-11-09T11:24:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.6.1",
+        "fileName": "sylvakru-4.6.1-arm64-v8a.apk",
+        "apkUrl": "https://github.com/AfalpHy/sylvakru/releases/download/v4.6.1/sylvakru-4.6.1-arm64-v8a.apk",
+        "size": 73457319,
+        "publishedAt": "2026-11-09T11:24:11Z"
+      },
+      "latestReleaseDate": "2026-11-09T11:24:11Z",
+      "releaseRecency": 39,
+      "releaseRecencyText": "Released 39 days ago",
+      "trendingScore": 54.81,
+      "iconUrl": "https://raw.githubusercontent.com/AfalpHy/sylvakru/main/android/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "cloud-storage",
+        "local-media-player",
+        "music-audio",
+        "online-media-player",
+        "trending"
+      ]
+    },
+    {
+      "id": 1126055746,
+      "name": "Musly",
+      "fullName": "dddevid/Musly",
+      "owner": {
+        "login": "dddevid",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/141579210?v=4"
+      },
+      "description": "A beautiful Flutter music streaming client for Subsonic-compatible servers with a modern Apple Music-inspired UI.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/dddevid/Musly",
+      "stargazersCount": 606,
+      "forksCount": 51,
+      "language": "Dart",
+      "topics": [
+        "airsonic",
+        "airsonic-client",
+        "android",
+        "android-auto",
+        "apple-music-ui",
+        "cross-platform",
+        "dart",
+        "flutter",
+        "gonic",
+        "ios",
+        "linux",
+        "macos",
+        "music-player",
+        "navidrome-client",
+        "opensource-music-client",
+        "subsonic",
+        "subsonic-client",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dddevid/Musly/releases{/id}",
+      "updatedAt": "2026-12-16T18:00:21Z",
+      "createdAt": "2026-01-01T01:26:23Z",
+      "pushedAt": "2026-12-19T04:26:13Z",
+      "downloadCount": 53678,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.0",
+          "publishedAt": "2026-12-08T16:59:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/dddevid/Musly/releases/download/v2.1.0/app-release.apk",
+        "size": 122028138,
+        "publishedAt": "2026-12-08T16:59:41Z"
+      },
+      "latestReleaseDate": "2026-12-08T16:59:41Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 62.43,
+      "iconUrl": "https://raw.githubusercontent.com/dddevid/Musly/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1157865223,
+      "name": "otter-music",
+      "fullName": "DJChanahCJD/otter-music",
+      "owner": {
+        "login": "DJChanahCJD",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/145645808?v=4"
+      },
+      "description": "基于 React + Capacitor 的免费音乐 App，支持多音源搜索、网易云登录、主流平台歌单导入，以及 B 站音源搜索播放，安装包仅 2.5 MB。基于 GD Studio's Online Music Platform API。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/DJChanahCJD/otter-music",
+      "stargazersCount": 539,
+      "forksCount": 76,
+      "language": "TypeScript",
+      "topics": [
+        "alist",
+        "android-app",
+        "bilibili",
+        "capacitor",
+        "free-music",
+        "music-player",
+        "netease-music",
+        "react"
+      ],
+      "releasesUrl": "https://api.github.com/repos/DJChanahCJD/otter-music/releases{/id}",
+      "updatedAt": "2026-12-19T05:46:50Z",
+      "createdAt": "2026-02-14T12:26:20Z",
+      "pushedAt": "2026-12-06T08:53:29Z",
+      "downloadCount": 55822,
+      "openIssuesCount": 19,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.7.11",
+          "publishedAt": "2026-12-06T08:57:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.7.11",
+        "fileName": "otter-music-v2.7.11-release-signed.apk",
+        "apkUrl": "https://github.com/DJChanahCJD/otter-music/releases/download/v2.7.11/otter-music-v2.7.11-release-signed.apk",
+        "size": 2629396,
+        "publishedAt": "2026-12-06T08:57:48Z"
+      },
+      "latestReleaseDate": "2026-12-06T08:57:48Z",
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "trendingScore": 35.11,
+      "iconUrl": "https://raw.githubusercontent.com/DJChanahCJD/otter-music/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "trending"
+      ]
+    },
+    {
+      "id": 744397364,
+      "name": "MonsterMusic",
+      "fullName": "ZTFtrue/MonsterMusic",
+      "owner": {
+        "login": "ZTFtrue",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/13563890?v=4"
+      },
+      "description": "A music player on android platform, developed by Android composer",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/ZTFtrue/MonsterMusic",
+      "stargazersCount": 533,
+      "forksCount": 35,
+      "language": "Java",
+      "topics": [
+        "android-app",
+        "composer",
+        "exoplayer",
+        "f-droid",
+        "fdroid",
+        "jectpack",
+        "jectpack-compose",
+        "music-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ZTFtrue/MonsterMusic/releases{/id}",
+      "updatedAt": "2026-12-18T16:24:26Z",
+      "createdAt": "2024-01-17T08:07:21Z",
+      "pushedAt": "2026-12-16T11:02:22Z",
+      "downloadCount": 5157,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.1.86",
+          "publishedAt": "2026-11-11T15:06:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.1.86",
+        "fileName": "app-universal-release.apk",
+        "apkUrl": "https://github.com/ZTFtrue/MonsterMusic/releases/download/0.1.86/app-universal-release.apk",
+        "size": 13906348,
+        "publishedAt": "2026-11-11T15:06:43Z"
+      },
+      "latestReleaseDate": "2026-11-11T15:06:43Z",
+      "releaseRecency": 37,
+      "releaseRecencyText": "Released 37 days ago",
+      "trendingScore": 47.0,
+      "iconUrl": "https://raw.githubusercontent.com/ZTFtrue/MonsterMusic/master/metadata/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "trending"
+      ]
+    },
+    {
       "id": 1328301514,
       "name": "MeloX-Android",
       "fullName": "MeloX-Third/MeloX-Android",
@@ -1672,7 +3104,7 @@
       "description": "A third-party music client based on MeloX, styled after Apple Music and featuring unique functions.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/MeloX-Third/MeloX-Android",
-      "stargazersCount": 517,
+      "stargazersCount": 520,
       "forksCount": 47,
       "language": "Kotlin",
       "topics": [
@@ -1690,11 +3122,11 @@
         "youtube-music"
       ],
       "releasesUrl": "https://api.github.com/repos/MeloX-Third/MeloX-Android/releases{/id}",
-      "updatedAt": "2026-12-17T10:07:43Z",
+      "updatedAt": "2026-12-19T05:46:26Z",
       "createdAt": "2026-08-09T00:53:09Z",
-      "pushedAt": "2026-12-17T04:24:19Z",
-      "downloadCount": 17720,
-      "openIssuesCount": 20,
+      "pushedAt": "2026-12-18T15:08:53Z",
+      "downloadCount": 17872,
+      "openIssuesCount": 21,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1711,14 +3143,70 @@
         "publishedAt": "2026-12-12T14:39:37Z"
       },
       "latestReleaseDate": "2026-12-12T14:39:37Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 130.79,
       "iconUrl": "https://raw.githubusercontent.com/MeloX-Third/MeloX-Android/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "local-media-player",
         "music-audio",
         "online-media-player",
+        "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1211210192,
+      "name": "SmartisanMusic-Revived",
+      "fullName": "Mangi-11/SmartisanMusic-Revived",
+      "owner": {
+        "login": "Mangi-11",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/247280748?v=4"
+      },
+      "description": "逆向复活锤子音乐，使用现代 Android 技术栈重写",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Mangi-11/SmartisanMusic-Revived",
+      "stargazersCount": 476,
+      "forksCount": 24,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "jetpack-compose",
+        "media3-exoplayer",
+        "music-player",
+        "reverse-engineering",
+        "smartisan-music",
+        "smartisan-os"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Mangi-11/SmartisanMusic-Revived/releases{/id}",
+      "updatedAt": "2026-12-19T01:36:22Z",
+      "createdAt": "2026-04-15T07:07:21Z",
+      "pushedAt": "2026-09-10T01:50:38Z",
+      "downloadCount": 4361,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.0",
+          "publishedAt": "2026-09-10T02:08:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.0",
+        "fileName": "SmartisanMusic-Revived-0.3.0.apk",
+        "apkUrl": "https://github.com/Mangi-11/SmartisanMusic-Revived/releases/download/v0.3.0/SmartisanMusic-Revived-0.3.0.apk",
+        "size": 6834121,
+        "publishedAt": "2026-09-10T02:08:41Z"
+      },
+      "latestReleaseDate": "2026-09-10T02:08:41Z",
+      "releaseRecency": 100,
+      "releaseRecencyText": "Released 100 days ago",
+      "trendingScore": 81.39,
+      "iconUrl": "https://raw.githubusercontent.com/Mangi-11/SmartisanMusic-Revived/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
+        "trending"
       ]
     },
     {
@@ -1774,6 +3262,188 @@
       ]
     },
     {
+      "id": 1452857988,
+      "name": "AuraPlayer",
+      "fullName": "ColdP/AuraPlayer",
+      "owner": {
+        "login": "ColdP",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/43920256?v=4"
+      },
+      "description": "Modern Android music player built with Kotlin, MIUIX and Backdrop. Combining local music and NetEase Cloud Music with rich lyrics, playlists, downloads, and a fluid, adaptive playback experience.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ColdP/AuraPlayer",
+      "stargazersCount": 392,
+      "forksCount": 19,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "audio-player",
+        "backdrop",
+        "local-player",
+        "local-players",
+        "miuix",
+        "music",
+        "music-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ColdP/AuraPlayer/releases{/id}",
+      "updatedAt": "2026-12-18T19:57:02Z",
+      "createdAt": "2026-11-10T15:41:56Z",
+      "pushedAt": "2026-12-13T16:45:11Z",
+      "downloadCount": 5518,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.2",
+          "publishedAt": "2026-12-09T16:20:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.2",
+        "fileName": "AuraPlayer-v1.0.2.apk",
+        "apkUrl": "https://github.com/ColdP/AuraPlayer/releases/download/v1.0.2/AuraPlayer-v1.0.2.apk",
+        "size": 14519990,
+        "publishedAt": "2026-12-09T16:20:25Z"
+      },
+      "latestReleaseDate": "2026-12-09T16:20:25Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 270.32,
+      "iconUrl": "https://raw.githubusercontent.com/ColdP/AuraPlayer/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "trending"
+      ]
+    },
+    {
+      "id": 774580896,
+      "name": "Classipod",
+      "fullName": "adeeteya/Classipod",
+      "owner": {
+        "login": "adeeteya",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/62930521?v=4"
+      },
+      "description": "A local music player app designed to capture the nostalgic essence of the iconic iPod Classic.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/adeeteya/Classipod",
+      "stargazersCount": 387,
+      "forksCount": 53,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "android-development",
+        "collaborate",
+        "emulator",
+        "flutter",
+        "flutter-app",
+        "flutter-apps",
+        "flutter-examples",
+        "github-pages",
+        "hacktoberfest",
+        "hacktoberfest-accepted",
+        "ipod-classic",
+        "ipod-music",
+        "music",
+        "music-player",
+        "music-player-application",
+        "riverpod",
+        "simulator"
+      ],
+      "releasesUrl": "https://api.github.com/repos/adeeteya/Classipod/releases{/id}",
+      "updatedAt": "2026-12-19T04:13:15Z",
+      "createdAt": "2024-03-19T19:54:43Z",
+      "pushedAt": "2026-12-11T15:10:02Z",
+      "downloadCount": 19434,
+      "openIssuesCount": 27,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.1.0",
+          "publishedAt": "2026-10-01T16:43:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.1.0",
+        "fileName": "Classipod-Android.apk",
+        "apkUrl": "https://github.com/adeeteya/Classipod/releases/download/2.1.0/Classipod-Android.apk",
+        "size": 69335518,
+        "publishedAt": "2026-10-01T16:43:42Z"
+      },
+      "latestReleaseDate": "2026-10-01T16:43:42Z",
+      "releaseRecency": 78,
+      "releaseRecencyText": "Released 78 days ago",
+      "trendingScore": 44.71,
+      "iconUrl": "https://raw.githubusercontent.com/adeeteya/Classipod/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "trending"
+      ]
+    },
+    {
+      "id": 1449303828,
+      "name": "ReChord",
+      "fullName": "dabestakoh/ReChord",
+      "owner": {
+        "login": "dabestakoh",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/118287120?v=4"
+      },
+      "description": "ReChord — Open-source Android music player built on BitChord (GPL-3.0), Mochy Music's Vinyl and Poster skins, Auris' startup optimizations and Audio Fidelity scoring, focused on bit-perfect USB DAC audio, local Hi-Res libraries, and adaptive layouts.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dabestakoh/ReChord",
+      "stargazersCount": 350,
+      "forksCount": 46,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "music-player",
+        "musicapp",
+        "musicapplication"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dabestakoh/ReChord/releases{/id}",
+      "updatedAt": "2026-12-19T07:16:46Z",
+      "createdAt": "2026-11-07T11:43:27Z",
+      "pushedAt": "2026-12-18T14:33:23Z",
+      "downloadCount": 127312,
+      "openIssuesCount": 27,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.30.0",
+          "publishedAt": "2026-12-18T14:33:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.30.0",
+        "fileName": "ReChord-v1.30.0_arm64-v8a.apk",
+        "apkUrl": "https://github.com/dabestakoh/ReChord/releases/download/v1.30.0/ReChord-v1.30.0_arm64-v8a.apk",
+        "size": 83995106,
+        "publishedAt": "2026-12-18T14:33:24Z"
+      },
+      "latestReleaseDate": "2026-12-18T14:33:24Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 230.73,
+      "iconUrl": "https://raw.githubusercontent.com/dabestakoh/ReChord/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "connectivity",
+        "local-media-player",
+        "music-audio",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1464456367,
       "name": "VisionMPV",
       "fullName": "sunweike/VisionMPV",
@@ -1784,8 +3454,8 @@
       "description": "视界 MPV · 全平台杜比视界播放器：Windows、macOS（Apple 芯片 / Intel）、Apple TV、iPhone / iPad、Android、Android TV、Linux，Xbox 版上架审核中。双层 FEL 本机合成与单层直通、HDR 与全景声、海报墙片库、蓝光原盘、网盘 / NAS / Emby / Jellyfin、电视直播、手机遥控",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/sunweike/VisionMPV",
-      "stargazersCount": 310,
-      "forksCount": 13,
+      "stargazersCount": 337,
+      "forksCount": 14,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -1810,30 +3480,30 @@
         "xbox"
       ],
       "releasesUrl": "https://api.github.com/repos/sunweike/VisionMPV/releases{/id}",
-      "updatedAt": "2026-12-17T12:43:58Z",
+      "updatedAt": "2026-12-19T07:27:19Z",
       "createdAt": "2026-11-19T17:26:22Z",
-      "pushedAt": "2026-12-17T12:20:53Z",
-      "downloadCount": 40772,
-      "openIssuesCount": 1,
+      "pushedAt": "2026-12-18T18:51:37Z",
+      "downloadCount": 44397,
+      "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.38.27",
-          "publishedAt": "2026-12-17T12:20:53Z"
+          "tag": "v1.38.28",
+          "publishedAt": "2026-12-18T18:51:37Z"
         }
       },
       "androidApk": {
-        "tag": "v1.38.27",
-        "fileName": "VisionMPV-Android-v1.38.27.apk",
-        "apkUrl": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.27/VisionMPV-Android-v1.38.27.apk",
-        "size": 98611609,
-        "publishedAt": "2026-12-17T12:20:53Z"
+        "tag": "v1.38.28",
+        "fileName": "VisionMPV-Android-v1.38.28.apk",
+        "apkUrl": "https://github.com/sunweike/VisionMPV/releases/download/v1.38.28/VisionMPV-Android-v1.38.28.apk",
+        "size": 98773361,
+        "publishedAt": "2026-12-18T18:51:37Z"
       },
-      "latestReleaseDate": "2026-12-17T12:20:53Z",
+      "latestReleaseDate": "2026-12-18T18:51:37Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 269.63,
+      "trendingScore": 272.41,
       "iconUrl": null,
       "categories": [
         "cloud-storage",
@@ -1847,57 +3517,73 @@
       ]
     },
     {
-      "id": 1449303828,
-      "name": "ReChord",
-      "fullName": "dabestakoh/ReChord",
+      "id": 985361691,
+      "name": "N-Zik",
+      "fullName": "N-Zik-Group/N-Zik",
       "owner": {
-        "login": "dabestakoh",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/118287120?v=4"
+        "login": "N-Zik-Group",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/292738521?v=4"
       },
-      "description": "ReChord — Open-source Android music player built on BitChord (GPL-3.0), Mochy Music's Vinyl and Poster skins, Auris' startup optimizations and Audio Fidelity scoring, focused on bit-perfect USB DAC audio, local Hi-Res libraries, and adaptive layouts.",
+      "description": "A multilingual YouTube Music frontend for Android, focused on performance, UI/UX refinements, feature expansion, and long-term support.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/dabestakoh/ReChord",
-      "stargazersCount": 304,
-      "forksCount": 43,
+      "htmlUrl": "https://github.com/N-Zik-Group/N-Zik",
+      "stargazersCount": 321,
+      "forksCount": 12,
       "language": "Kotlin",
       "topics": [
         "android",
         "android-app",
         "android-application",
+        "compose",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-multiplatform",
+        "local-server",
+        "multilingual",
         "music-player",
-        "musicapp",
-        "musicapplication"
+        "n-zik",
+        "open-source",
+        "self-hosted",
+        "youtube",
+        "youtube-api",
+        "youtube-dl",
+        "youtube-downloader",
+        "youtube-music",
+        "youtube-player",
+        "youtube-video"
       ],
-      "releasesUrl": "https://api.github.com/repos/dabestakoh/ReChord/releases{/id}",
-      "updatedAt": "2026-12-17T09:34:10Z",
-      "createdAt": "2026-11-07T11:43:27Z",
-      "pushedAt": "2026-12-17T11:03:04Z",
-      "downloadCount": 105398,
-      "openIssuesCount": 29,
+      "releasesUrl": "https://api.github.com/repos/N-Zik-Group/N-Zik/releases{/id}",
+      "updatedAt": "2026-12-17T13:52:59Z",
+      "createdAt": "2025-05-17T15:48:29Z",
+      "pushedAt": "2026-12-19T07:09:58Z",
+      "downloadCount": 100675,
+      "openIssuesCount": 32,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.21.3",
-          "publishedAt": "2026-12-14T15:00:44Z"
+          "tag": "v8.7.3",
+          "publishedAt": "2026-11-18T00:01:49Z"
         }
       },
       "androidApk": {
-        "tag": "v1.21.3",
-        "fileName": "ReChord-v1.21.3_arm64-v8a.apk",
-        "apkUrl": "https://github.com/dabestakoh/ReChord/releases/download/v1.21.3/ReChord-v1.21.3_arm64-v8a.apk",
-        "size": 81276007,
-        "publishedAt": "2026-12-14T15:00:44Z"
+        "tag": "v8.7.3",
+        "fileName": "N-Zik-foss.apk",
+        "apkUrl": "https://github.com/N-Zik-Group/N-Zik/releases/download/v8.7.3/N-Zik-foss.apk",
+        "size": 59558327,
+        "publishedAt": "2026-11-18T00:01:49Z"
       },
-      "latestReleaseDate": "2026-12-14T15:00:44Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/dabestakoh/ReChord/main/app/src/main/ic_launcher-playstore.png",
+      "latestReleaseDate": "2026-11-18T00:01:49Z",
+      "releaseRecency": 31,
+      "releaseRecencyText": "Released 31 days ago",
+      "trendingScore": 110.07,
+      "iconUrl": "https://raw.githubusercontent.com/N-Zik-Group/N-Zik/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
-        "connectivity",
         "local-media-player",
         "music-audio",
-        "new-releases"
+        "video-players",
+        "online-media-player",
+        "trending"
       ]
     },
     {
@@ -2010,27 +3696,28 @@
       "releasesUrl": "https://api.github.com/repos/MakD/AFinity/releases{/id}",
       "updatedAt": "2026-12-17T06:17:44Z",
       "createdAt": "2025-10-01T10:50:36Z",
-      "pushedAt": "2026-12-17T09:16:32Z",
-      "downloadCount": 32180,
-      "openIssuesCount": 16,
+      "pushedAt": "2026-12-19T06:44:25Z",
+      "downloadCount": 32652,
+      "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.12.12-beta",
-          "publishedAt": "2026-12-13T17:03:26Z"
+          "tag": "v0.12.13-beta",
+          "publishedAt": "2026-12-18T17:18:47Z"
         }
       },
       "androidApk": {
-        "tag": "v0.12.12-beta",
-        "fileName": "afinity-v0.12.12-beta-arm64-v8a-release.apk",
-        "apkUrl": "https://github.com/MakD/AFinity/releases/download/v0.12.12-beta/afinity-v0.12.12-beta-arm64-v8a-release.apk",
-        "size": 36681465,
-        "publishedAt": "2026-12-13T17:03:26Z"
+        "tag": "v0.12.13-beta",
+        "fileName": "afinity-v0.12.13-beta-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/MakD/AFinity/releases/download/v0.12.13-beta/afinity-v0.12.13-beta-arm64-v8a-release.apk",
+        "size": 35395268,
+        "publishedAt": "2026-12-18T17:18:47Z"
       },
-      "latestReleaseDate": "2026-12-13T17:03:26Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
+      "latestReleaseDate": "2026-12-18T17:18:47Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 139.18,
       "iconUrl": "https://raw.githubusercontent.com/MakD/AFinity/master/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "local-media-player",
@@ -2038,6 +3725,7 @@
         "music-audio",
         "video-players",
         "online-media-player",
+        "trending",
         "new-releases"
       ]
     },
@@ -2080,14 +3768,12 @@
       "latestReleaseDate": "2026-12-17T02:05:22Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 14.0,
       "iconUrl": "https://raw.githubusercontent.com/sumingyd/guangyu/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "local-media-player",
         "video-players",
         "online-media-player",
         "streaming-app",
-        "trending",
         "new-releases"
       ]
     },
@@ -2297,6 +3983,68 @@
       ]
     },
     {
+      "id": 579442409,
+      "name": "Felicity",
+      "fullName": "Hamza417/Felicity",
+      "owner": {
+        "login": "Hamza417",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/23103729?v=4"
+      },
+      "description": "Premium audiophile grade offline music player with native DSP, Visualizer, 10-Band Equalizer, Parametric Equalizer with PreAmp and Milkdrop support, currently in initial alpha testing.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Hamza417/Felicity",
+      "stargazersCount": 264,
+      "forksCount": 28,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "audiophile",
+        "dsp",
+        "exoplayer",
+        "ffmpeg",
+        "java",
+        "kotlin",
+        "milkdrop",
+        "music-player",
+        "opengl",
+        "parametric-equalizer",
+        "visualizer"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Hamza417/Felicity/releases{/id}",
+      "updatedAt": "2026-12-18T11:38:17Z",
+      "createdAt": "2022-12-17T17:59:21Z",
+      "pushedAt": "2026-12-19T04:47:16Z",
+      "downloadCount": 9149,
+      "openIssuesCount": 50,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.0.37_alpha",
+          "publishedAt": "2026-12-14T15:11:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.0.37_alpha",
+        "fileName": "felicity-foss-universal.apk",
+        "apkUrl": "https://github.com/Hamza417/Felicity/releases/download/0.0.37_alpha/felicity-foss-universal.apk",
+        "size": 39591232,
+        "publishedAt": "2026-12-14T15:11:12Z"
+      },
+      "latestReleaseDate": "2026-12-14T15:11:12Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 72.61,
+      "iconUrl": "https://raw.githubusercontent.com/Hamza417/Felicity/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "trending"
+      ]
+    },
+    {
       "id": 1343236442,
       "name": "InterTune",
       "fullName": "ItzSkyeYT/InterTune",
@@ -2378,7 +4126,7 @@
       "description": "Android audio player that tracks the listening progress of your audio books and podcasts",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/flackbash/AudioAnchor",
-      "stargazersCount": 251,
+      "stargazersCount": 252,
       "forksCount": 54,
       "language": "Java",
       "topics": [
@@ -2388,10 +4136,10 @@
         "audiobook-player"
       ],
       "releasesUrl": "https://api.github.com/repos/flackbash/AudioAnchor/releases{/id}",
-      "updatedAt": "2026-12-11T01:45:04Z",
+      "updatedAt": "2026-12-17T15:46:17Z",
       "createdAt": "2019-02-27T14:12:52Z",
       "pushedAt": "2026-11-18T09:55:42Z",
-      "downloadCount": 5323,
+      "downloadCount": 5343,
       "openIssuesCount": 49,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2409,9 +4157,9 @@
         "publishedAt": "2026-10-18T15:45:26Z"
       },
       "latestReleaseDate": "2026-10-18T15:45:26Z",
-      "releaseRecency": 59,
-      "releaseRecencyText": "Released 59 days ago",
-      "trendingScore": 41.76,
+      "releaseRecency": 61,
+      "releaseRecencyText": "Released 61 days ago",
+      "trendingScore": 41.77,
       "iconUrl": "https://raw.githubusercontent.com/flackbash/AudioAnchor/master/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -2422,51 +4170,63 @@
       ]
     },
     {
-      "id": 949723981,
-      "name": "William-Player",
-      "fullName": "chenweiliang6/William-Player",
+      "id": 1101228006,
+      "name": "Ensemble",
+      "fullName": "CollotsSpot/Ensemble",
       "owner": {
-        "login": "chenweiliang6",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/152827141?v=4"
+        "login": "CollotsSpot",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/62449370?v=4"
       },
-      "description": "一款适配📱 Android Phone 📺Android TV以及Windows的视频播放器，功能页面使用uniapp+vue3开发，播放器使用安卓原生kotlin以及mpv开发，支持云播放(天翼云盘、夸克网盘和Webdav)，支持刮削影视元信息，支持IPTV播放，优雅打造私人影视库。界面简洁纯净，操作简单。",
+      "description": "A minimalistic Android client for Music Assistant - stream your music library to your phone or control playback on any connected speaker",
       "defaultBranch": "master",
-      "htmlUrl": "https://github.com/chenweiliang6/William-Player",
-      "stargazersCount": 238,
-      "forksCount": 19,
-      "language": "Vue",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/chenweiliang6/William-Player/releases{/id}",
-      "updatedAt": "2026-12-15T08:41:00Z",
-      "createdAt": "2025-03-17T03:13:41Z",
-      "pushedAt": "2026-11-17T02:16:00Z",
-      "downloadCount": 1060,
-      "openIssuesCount": 15,
+      "htmlUrl": "https://github.com/CollotsSpot/Ensemble",
+      "stargazersCount": 229,
+      "forksCount": 11,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-app",
+        "dart",
+        "flutter",
+        "home-assistant",
+        "material-design",
+        "mobile-app",
+        "music-assistant",
+        "music-player",
+        "music-streaming",
+        "open-source",
+        "selfhosted"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CollotsSpot/Ensemble/releases{/id}",
+      "updatedAt": "2026-12-17T13:48:34Z",
+      "createdAt": "2025-11-21T11:27:17Z",
+      "pushedAt": "2026-08-25T20:41:36Z",
+      "downloadCount": 56092,
+      "openIssuesCount": 29,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "1.5.0",
-          "publishedAt": "2026-03-19T08:48:40Z"
+          "tag": "v3.0.4-beta",
+          "publishedAt": "2026-02-20T06:51:01Z"
         }
       },
       "androidApk": {
-        "tag": "1.5.0",
-        "fileName": "app-mobile.apk",
-        "apkUrl": "https://github.com/chenweiliang6/William-Player/releases/download/1.5.0/app-mobile.apk",
-        "size": 22778000,
-        "publishedAt": "2026-03-19T08:48:40Z"
+        "tag": "v3.0.4-beta",
+        "fileName": "ensemble-v3.0.4-beta.apk",
+        "apkUrl": "https://github.com/CollotsSpot/Ensemble/releases/download/v3.0.4-beta/ensemble-v3.0.4-beta.apk",
+        "size": 74778386,
+        "publishedAt": "2026-02-20T06:51:01Z"
       },
-      "latestReleaseDate": "2026-03-19T08:48:40Z",
-      "releaseRecency": 273,
-      "releaseRecencyText": "Released 273 days ago",
-      "trendingScore": 15.44,
-      "iconUrl": null,
+      "latestReleaseDate": "2026-02-20T06:51:01Z",
+      "releaseRecency": 302,
+      "releaseRecencyText": "Released 302 days ago",
+      "trendingScore": 41.68,
+      "iconUrl": "https://raw.githubusercontent.com/CollotsSpot/Ensemble/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
-        "cloud-storage",
         "local-media-player",
-        "video-players",
-        "online-media-player",
+        "music-audio",
+        "remote-controller",
         "streaming-app",
         "trending"
       ]
@@ -2508,10 +4268,10 @@
         "zig"
       ],
       "releasesUrl": "https://api.github.com/repos/OpalPlayer/OpalPlayer/releases{/id}",
-      "updatedAt": "2026-12-16T04:51:33Z",
+      "updatedAt": "2026-12-19T06:41:42Z",
       "createdAt": "2026-04-06T20:23:13Z",
-      "pushedAt": "2026-12-15T22:17:16Z",
-      "downloadCount": 8314,
+      "pushedAt": "2026-12-19T00:30:19Z",
+      "downloadCount": 8474,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2529,9 +4289,9 @@
         "publishedAt": "2026-12-06T13:14:38Z"
       },
       "latestReleaseDate": "2026-12-06T13:14:38Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 22.4,
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "trendingScore": 22.27,
       "iconUrl": null,
       "categories": [
         "ai-chat",
@@ -2549,6 +4309,57 @@
       ]
     },
     {
+      "id": 873003603,
+      "name": "SPICaMusic_Android",
+      "fullName": "yangSpica27/SPICaMusic_Android",
+      "owner": {
+        "login": "yangSpica27",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/38589186?v=4"
+      },
+      "description": "现代化 Android 音乐播放器 | Jetpack Compose + Media3 + Koin",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yangSpica27/SPICaMusic_Android",
+      "stargazersCount": 201,
+      "forksCount": 24,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "jetpack-compose",
+        "kotlin-android",
+        "music-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yangSpica27/SPICaMusic_Android/releases{/id}",
+      "updatedAt": "2026-12-19T06:07:23Z",
+      "createdAt": "2024-10-15T12:52:04Z",
+      "pushedAt": "2026-12-18T15:15:42Z",
+      "downloadCount": 4189,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "V3.7.10",
+          "publishedAt": "2026-12-13T06:06:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "V3.7.10",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/yangSpica27/SPICaMusic_Android/releases/download/V3.7.10/app-release.apk",
+        "size": 14514326,
+        "publishedAt": "2026-12-13T06:06:48Z"
+      },
+      "latestReleaseDate": "2026-12-13T06:06:48Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 92.06,
+      "iconUrl": "https://raw.githubusercontent.com/yangSpica27/SPICaMusic_Android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
+        "trending"
+      ]
+    },
+    {
       "id": 1427067642,
       "name": "vlc-redesign",
       "fullName": "KuchiSofts/vlc-redesign",
@@ -2559,7 +4370,7 @@
       "description": "VLC Media Player Redesign (unofficial): VLC 4 with the interface designed by Juxtopposed (CC BY 4.0), for Windows, Linux, macOS and Android, and Juxto Media Player for Samsung TVs. The real VLC engine and codecs. Not affiliated with VideoLAN.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/KuchiSofts/vlc-redesign",
-      "stargazersCount": 175,
+      "stargazersCount": 183,
       "forksCount": 12,
       "language": "C",
       "topics": [
@@ -2585,11 +4396,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/KuchiSofts/vlc-redesign/releases{/id}",
-      "updatedAt": "2026-12-17T04:28:21Z",
+      "updatedAt": "2026-12-19T02:42:16Z",
       "createdAt": "2026-10-20T13:30:49Z",
-      "pushedAt": "2026-12-17T12:47:45Z",
-      "downloadCount": 24732,
-      "openIssuesCount": 2,
+      "pushedAt": "2026-12-19T05:06:54Z",
+      "downloadCount": 26495,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -2606,9 +4417,9 @@
         "publishedAt": "2026-12-14T13:14:17Z"
       },
       "latestReleaseDate": "2026-12-14T13:14:17Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 81.4,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 82.03,
       "iconUrl": null,
       "categories": [
         "connectivity",
@@ -2655,7 +4466,7 @@
       "updatedAt": "2026-11-29T22:57:48Z",
       "createdAt": "2025-01-12T06:10:28Z",
       "pushedAt": "2026-11-01T01:58:30Z",
-      "downloadCount": 28106,
+      "downloadCount": 28220,
       "openIssuesCount": 19,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2673,15 +4484,193 @@
         "publishedAt": "2026-09-01T12:55:47Z"
       },
       "latestReleaseDate": "2026-09-01T12:55:47Z",
-      "releaseRecency": 107,
-      "releaseRecencyText": "Released 107 days ago",
-      "trendingScore": 318.64,
+      "releaseRecency": 108,
+      "releaseRecencyText": "Released 108 days ago",
+      "trendingScore": 318.63,
       "iconUrl": "https://raw.githubusercontent.com/samyak2403/Simple-Tube/main/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "local-media-player",
         "music-audio",
         "video-players",
         "online-media-player",
+        "trending"
+      ]
+    },
+    {
+      "id": 110600205,
+      "name": "music-player",
+      "fullName": "Anrimian/music-player",
+      "owner": {
+        "login": "Anrimian",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/8379914?v=4"
+      },
+      "description": "Music player for Android with optional cloud sync. This repository holds the source of the Offline version.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Anrimian/music-player",
+      "stargazersCount": 151,
+      "forksCount": 28,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "audio-player",
+        "java",
+        "kotlin",
+        "mp3-player",
+        "music",
+        "music-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Anrimian/music-player/releases{/id}",
+      "updatedAt": "2026-12-19T03:21:49Z",
+      "createdAt": "2017-11-13T20:47:25Z",
+      "pushedAt": "2026-10-15T15:10:38Z",
+      "downloadCount": 3386,
+      "openIssuesCount": 195,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.3",
+          "publishedAt": "2026-09-05T10:39:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.3",
+        "fileName": "com.github.anrimian.musicplayer.lite-v1.0.3-b.m4-l3.-nowear-legacy-release.apk",
+        "apkUrl": "https://github.com/Anrimian/music-player/releases/download/v1.0.3/com.github.anrimian.musicplayer.lite-v1.0.3-b.m4-l3.-nowear-legacy-release.apk",
+        "size": 5581580,
+        "publishedAt": "2026-09-05T10:39:37Z"
+      },
+      "latestReleaseDate": "2026-09-05T10:39:37Z",
+      "releaseRecency": 104,
+      "releaseRecencyText": "Released 104 days ago",
+      "trendingScore": 51.91,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "trending"
+      ]
+    },
+    {
+      "id": 897055286,
+      "name": "Cubic-Music",
+      "fullName": "cybruGhost/Cubic-Music",
+      "owner": {
+        "login": "cybruGhost",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/113809799?v=4"
+      },
+      "description": "Your music  Your freedom.. A clean, Music app for Android  and a smooth, modern experience",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/cybruGhost/Cubic-Music",
+      "stargazersCount": 150,
+      "forksCount": 14,
+      "language": "Kotlin",
+      "topics": [
+        "adfree",
+        "adfree-player",
+        "adfree-youtube-tv",
+        "adfreeyoutube",
+        "android",
+        "android-app",
+        "karaoke",
+        "music-downloader",
+        "music-player",
+        "offline-music",
+        "open-source",
+        "spotify",
+        "youtube-music"
+      ],
+      "releasesUrl": "https://api.github.com/repos/cybruGhost/Cubic-Music/releases{/id}",
+      "updatedAt": "2026-12-15T17:23:35Z",
+      "createdAt": "2024-12-01T23:51:15Z",
+      "pushedAt": "2026-12-18T22:05:24Z",
+      "downloadCount": 46450,
+      "openIssuesCount": 23,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.0.4",
+          "publishedAt": "2026-12-18T22:05:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.0.4",
+        "fileName": "Cubic-Music-full.apk",
+        "apkUrl": "https://github.com/cybruGhost/Cubic-Music/releases/download/v3.0.4/Cubic-Music-full.apk",
+        "size": 51249427,
+        "publishedAt": "2026-12-18T22:05:24Z"
+      },
+      "latestReleaseDate": "2026-12-18T22:05:24Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 64.02,
+      "iconUrl": "https://raw.githubusercontent.com/cybruGhost/Cubic-Music/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "online-media-player",
+        "trending"
+      ]
+    },
+    {
+      "id": 363864670,
+      "name": "music_player_lite",
+      "fullName": "ap-atul/music_player_lite",
+      "owner": {
+        "login": "ap-atul",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/35269424?v=4"
+      },
+      "description": "An elegant and lightweight music player for android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ap-atul/music_player_lite",
+      "stargazersCount": 146,
+      "forksCount": 27,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "android-audio-player",
+        "android-music-player",
+        "audio-player",
+        "dark-mode",
+        "equalizer",
+        "light-mode",
+        "lightweight",
+        "music-app",
+        "music-player",
+        "music-player-lite"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ap-atul/music_player_lite/releases{/id}",
+      "updatedAt": "2026-12-11T17:02:51Z",
+      "createdAt": "2021-05-03T08:29:53Z",
+      "pushedAt": "2026-10-04T16:25:28Z",
+      "downloadCount": 9149,
+      "openIssuesCount": 14,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.17",
+          "publishedAt": "2025-04-27T13:53:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.17",
+        "fileName": "mplite.apk",
+        "apkUrl": "https://github.com/ap-atul/music_player_lite/releases/download/v0.17/mplite.apk",
+        "size": 2037629,
+        "publishedAt": "2025-04-27T13:53:04Z"
+      },
+      "latestReleaseDate": "2025-04-27T13:53:04Z",
+      "releaseRecency": 600,
+      "releaseRecencyText": "Released 600 days ago",
+      "trendingScore": 41.42,
+      "iconUrl": "https://raw.githubusercontent.com/ap-atul/music_player_lite/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
         "trending"
       ]
     },
@@ -2696,8 +4685,8 @@
       "description": "Open-source music player for Android for Spotify, YouTube Music and local files, music only: no podcasts, videos or Canvas. Uses Spotify's own Android protocols, documented in protocol/.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/jean-voila/Spotifeur",
-      "stargazersCount": 140,
-      "forksCount": 11,
+      "stargazersCount": 141,
+      "forksCount": 12,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -2722,11 +4711,11 @@
         "spotify-client"
       ],
       "releasesUrl": "https://api.github.com/repos/jean-voila/Spotifeur/releases{/id}",
-      "updatedAt": "2026-12-17T13:27:28Z",
+      "updatedAt": "2026-12-18T03:29:24Z",
       "createdAt": "2026-11-08T16:39:57Z",
       "pushedAt": "2026-12-06T08:11:17Z",
-      "downloadCount": 8066,
-      "openIssuesCount": 33,
+      "downloadCount": 8297,
+      "openIssuesCount": 34,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -2743,9 +4732,9 @@
         "publishedAt": "2026-11-28T17:05:23Z"
       },
       "latestReleaseDate": "2026-11-28T17:05:23Z",
-      "releaseRecency": 18,
-      "releaseRecencyText": "Released 18 days ago",
-      "trendingScore": 139.68,
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 169.5,
       "iconUrl": "https://raw.githubusercontent.com/jean-voila/Spotifeur/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "draw",
@@ -2755,6 +4744,66 @@
         "online-media-player",
         "podcast",
         "theming",
+        "trending"
+      ]
+    },
+    {
+      "id": 1096882323,
+      "name": "OnePlayer",
+      "fullName": "googol-apps/OnePlayer",
+      "owner": {
+        "login": "googol-apps",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/46754437?v=4"
+      },
+      "description": "One Player is an offline‑first, all‑in‑one, all‑format native Android Media player designed to be your universal hub for music and video. Built for Android devices, it delivers effortless playback across every format — MP4, MKV, AVI, MOV, FLV, WMV, WEBM, FLAC, MP3, AAC, OGG, WAV, AVC, HEVC (H.265), HD, SD, 4K, 8K, and more",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/googol-apps/OnePlayer",
+      "stargazersCount": 120,
+      "forksCount": 11,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "audio-player",
+        "exoplayer",
+        "jetpack-compose",
+        "music-player",
+        "oneplayer",
+        "video-player",
+        "video-streaming"
+      ],
+      "releasesUrl": "https://api.github.com/repos/googol-apps/OnePlayer/releases{/id}",
+      "updatedAt": "2026-12-17T02:11:44Z",
+      "createdAt": "2025-11-15T05:40:33Z",
+      "pushedAt": "2026-12-12T16:32:41Z",
+      "downloadCount": 6305,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.9.0",
+          "publishedAt": "2026-12-12T16:32:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.9.0",
+        "fileName": "app-community-release-unsigned-signed.apk",
+        "apkUrl": "https://github.com/googol-apps/OnePlayer/releases/download/v1.9.0/app-community-release-unsigned-signed.apk",
+        "size": 11259464,
+        "publishedAt": "2026-12-12T16:32:42Z"
+      },
+      "latestReleaseDate": "2026-12-12T16:32:42Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 93.02,
+      "iconUrl": "https://raw.githubusercontent.com/googol-apps/OnePlayer/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "video-players",
         "trending"
       ]
     },
@@ -2770,7 +4819,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/vantaflow/ultra-tv",
       "stargazersCount": 117,
-      "forksCount": 29,
+      "forksCount": 28,
       "language": "Kotlin",
       "topics": [
         "android-tv",
@@ -2791,10 +4840,10 @@
         "xtream-codes"
       ],
       "releasesUrl": "https://api.github.com/repos/vantaflow/ultra-tv/releases{/id}",
-      "updatedAt": "2026-12-16T22:37:07Z",
+      "updatedAt": "2026-12-18T02:01:35Z",
       "createdAt": "2026-05-11T23:14:02Z",
       "pushedAt": "2026-12-14T16:32:01Z",
-      "downloadCount": 36802,
+      "downloadCount": 37294,
       "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2812,9 +4861,9 @@
         "publishedAt": "2026-12-05T20:49:31Z"
       },
       "latestReleaseDate": "2026-12-05T20:49:31Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 35.68,
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 35.59,
       "iconUrl": "https://raw.githubusercontent.com/vantaflow/ultra-tv/main/docs/logo.png",
       "categories": [
         "connectivity",
@@ -2824,6 +4873,64 @@
         "streaming-app",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1391088377,
+      "name": "downtify-android",
+      "fullName": "henriquesebastiao/downtify-android",
+      "owner": {
+        "login": "henriquesebastiao",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/85202803?v=4"
+      },
+      "description": "Android client for Downtify",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/henriquesebastiao/downtify-android",
+      "stargazersCount": 103,
+      "forksCount": 29,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "downtify",
+        "kotlin",
+        "material-3-expressive",
+        "material-design",
+        "material3",
+        "music",
+        "music-player",
+        "player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/henriquesebastiao/downtify-android/releases{/id}",
+      "updatedAt": "2026-12-18T17:08:48Z",
+      "createdAt": "2026-09-27T16:00:54Z",
+      "pushedAt": "2026-12-01T04:18:49Z",
+      "downloadCount": 2933,
+      "openIssuesCount": 53,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.0",
+          "publishedAt": "2026-11-01T13:03:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.0",
+        "fileName": "downtify-v0.3.0.apk",
+        "apkUrl": "https://github.com/henriquesebastiao/downtify-android/releases/download/v0.3.0/downtify-v0.3.0.apk",
+        "size": 26275329,
+        "publishedAt": "2026-11-01T13:03:02Z"
+      },
+      "latestReleaseDate": "2026-11-01T13:03:02Z",
+      "releaseRecency": 47,
+      "releaseRecencyText": "Released 47 days ago",
+      "trendingScore": 97.12,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "trending"
       ]
     },
     {
@@ -2950,6 +5057,138 @@
       ]
     },
     {
+      "id": 1411715994,
+      "name": "melarka",
+      "fullName": "aaronsuns/melarka",
+      "owner": {
+        "login": "aaronsuns",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2472284?v=4"
+      },
+      "description": "Self-hosted music server for a family, with native iPhone and Android apps: songs from YouTube or your own files, synced lyrics, car autoplay, offline favorites",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/aaronsuns/melarka",
+      "stargazersCount": 93,
+      "forksCount": 5,
+      "language": "Go",
+      "topics": [
+        "android-app",
+        "docker",
+        "family",
+        "golang",
+        "homelab",
+        "ios-app",
+        "kotlin",
+        "lyrics",
+        "music-player",
+        "music-server",
+        "music-streaming",
+        "offline-music",
+        "react",
+        "self-hosted",
+        "selfhosted",
+        "sidestore",
+        "spotify-alternative",
+        "swiftui",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/aaronsuns/melarka/releases{/id}",
+      "updatedAt": "2026-12-14T10:07:57Z",
+      "createdAt": "2026-10-09T11:13:29Z",
+      "pushedAt": "2026-12-18T20:24:36Z",
+      "downloadCount": 428,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.33",
+          "publishedAt": "2026-12-17T22:45:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.33",
+        "fileName": "Melarka-0.2.33.apk",
+        "apkUrl": "https://github.com/aaronsuns/melarka/releases/download/v0.2.33/Melarka-0.2.33.apk",
+        "size": 2724300,
+        "publishedAt": "2026-12-17T22:45:08Z"
+      },
+      "latestReleaseDate": "2026-12-17T22:45:08Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 36.57,
+      "iconUrl": "https://raw.githubusercontent.com/aaronsuns/melarka/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "internet",
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "trending"
+      ]
+    },
+    {
+      "id": 1302680128,
+      "name": "SoundCloud-Android",
+      "fullName": "okeydw/SoundCloud-Android",
+      "owner": {
+        "login": "okeydw",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/191901722?v=4"
+      },
+      "description": "🎵 Лучший неофициальный SoundCloud мультиплатформенный клиент  | БЕЗ РЕКЛАМЫ | БЕЗ КАПЧИ | БЕЗ ЦЕНЗУРЫ | ДОСТУПНО В РОССИИ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/okeydw/SoundCloud-Android",
+      "stargazersCount": 82,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-music-player",
+        "music",
+        "music-app",
+        "music-player",
+        "music-streaming",
+        "soundcloud",
+        "soundcloud-alternative",
+        "soundcloud-client",
+        "soundcloud-music",
+        "soundcloud-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/okeydw/SoundCloud-Android/releases{/id}",
+      "updatedAt": "2026-12-18T14:43:26Z",
+      "createdAt": "2026-07-16T11:07:29Z",
+      "pushedAt": "2026-12-15T12:29:38Z",
+      "downloadCount": 25408,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.5.0",
+          "publishedAt": "2026-12-15T10:53:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.5.0",
+        "fileName": "SoundCloud-Full-v0.5.0.apk",
+        "apkUrl": "https://github.com/okeydw/SoundCloud-Android/releases/download/v0.5.0/SoundCloud-Full-v0.5.0.apk",
+        "size": 62439312,
+        "publishedAt": "2026-12-15T10:53:37Z"
+      },
+      "latestReleaseDate": "2026-12-15T10:53:37Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 38.58,
+      "iconUrl": "https://raw.githubusercontent.com/okeydw/SoundCloud-Android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "online-media-player",
+        "trending"
+      ]
+    },
+    {
       "id": 1334877458,
       "name": "MetroVerse",
       "fullName": "RizkLee/MetroVerse",
@@ -2986,7 +5225,7 @@
       "updatedAt": "2026-12-17T07:09:55Z",
       "createdAt": "2026-08-15T07:16:11Z",
       "pushedAt": "2026-12-16T04:12:50Z",
-      "downloadCount": 3464,
+      "downloadCount": 3511,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3004,9 +5243,9 @@
         "publishedAt": "2026-12-16T04:21:49Z"
       },
       "latestReleaseDate": "2026-12-16T04:21:49Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 58.81,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 58.63,
       "iconUrl": "https://raw.githubusercontent.com/RizkLee/MetroVerse/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "internet",
@@ -3048,7 +5287,7 @@
       "updatedAt": "2026-12-13T23:55:56Z",
       "createdAt": "2025-08-09T14:12:46Z",
       "pushedAt": "2026-11-18T08:41:38Z",
-      "downloadCount": 1615,
+      "downloadCount": 1654,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3066,9 +5305,9 @@
         "publishedAt": "2026-11-18T08:51:41Z"
       },
       "latestReleaseDate": "2026-11-18T08:51:41Z",
-      "releaseRecency": 29,
-      "releaseRecencyText": "Released 29 days ago",
-      "trendingScore": 32.71,
+      "releaseRecency": 30,
+      "releaseRecencyText": "Released 30 days ago",
+      "trendingScore": 32.7,
       "iconUrl": "https://raw.githubusercontent.com/Azare77/sound_center/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -3235,7 +5474,7 @@
       "updatedAt": "2026-12-10T03:58:36Z",
       "createdAt": "2026-02-15T07:32:30Z",
       "pushedAt": "2026-12-10T12:17:57Z",
-      "downloadCount": 4695,
+      "downloadCount": 4745,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3253,9 +5492,9 @@
         "publishedAt": "2026-12-08T05:24:29Z"
       },
       "latestReleaseDate": "2026-12-08T05:24:29Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 31.74,
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 30.79,
       "iconUrl": "https://raw.githubusercontent.com/dereferencex/prysm/main/assets/images/icon.png",
       "categories": [
         "local-media-player",
@@ -3306,28 +5545,28 @@
       "releasesUrl": "https://api.github.com/repos/raulshma/jellyplay/releases{/id}",
       "updatedAt": "2026-12-16T17:42:45Z",
       "createdAt": "2026-05-03T09:44:49Z",
-      "pushedAt": "2026-12-16T23:04:21Z",
-      "downloadCount": 4511,
-      "openIssuesCount": 4,
+      "pushedAt": "2026-12-18T10:06:19Z",
+      "downloadCount": 4585,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.11.18",
-          "publishedAt": "2026-12-08T10:40:49Z"
+          "tag": "v0.12.0",
+          "publishedAt": "2026-12-18T09:43:11Z"
         }
       },
       "androidApk": {
-        "tag": "v0.11.18",
-        "fileName": "jellyplay-v0.11.18-phone-store-universal.apk",
-        "apkUrl": "https://github.com/raulshma/jellyplay/releases/download/v0.11.18/jellyplay-v0.11.18-phone-store-universal.apk",
-        "size": 433460593,
-        "publishedAt": "2026-12-08T10:40:49Z"
+        "tag": "v0.12.0",
+        "fileName": "jellyplay-v0.12.0-phone-store-universal.apk",
+        "apkUrl": "https://github.com/raulshma/jellyplay/releases/download/v0.12.0/jellyplay-v0.12.0-phone-store-universal.apk",
+        "size": 435848477,
+        "publishedAt": "2026-12-18T09:43:11Z"
       },
-      "latestReleaseDate": "2026-12-08T10:40:49Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 73.56,
+      "latestReleaseDate": "2026-12-18T09:43:11Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 73.54,
       "iconUrl": "https://raw.githubusercontent.com/raulshma/jellyplay/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -3351,7 +5590,7 @@
       "description": "Yumeiro (夢色) — a free, open-source Android media hub: local music & video player, IPTV playlists, anime tracking (AniList/MAL) and CloudStream extensions, with signed, verifiable releases.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/siamform/yumeiro",
-      "stargazersCount": 48,
+      "stargazersCount": 50,
       "forksCount": 10,
       "language": "Kotlin",
       "topics": [
@@ -3372,30 +5611,30 @@
         "video-player"
       ],
       "releasesUrl": "https://api.github.com/repos/siamform/yumeiro/releases{/id}",
-      "updatedAt": "2026-12-15T16:45:21Z",
+      "updatedAt": "2026-12-18T16:47:17Z",
       "createdAt": "2026-11-07T16:46:45Z",
-      "pushedAt": "2026-12-17T12:58:16Z",
-      "downloadCount": 15157,
-      "openIssuesCount": 1,
+      "pushedAt": "2026-12-19T06:32:48Z",
+      "downloadCount": 15766,
+      "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.6.4",
-          "publishedAt": "2026-12-13T05:37:30Z"
+          "tag": "v2.7.1",
+          "publishedAt": "2026-12-18T21:42:23Z"
         }
       },
       "androidApk": {
-        "tag": "v2.6.4",
-        "fileName": "Yumeiro-TV-v2.6.4-arm64-v8a.tv.apk",
-        "apkUrl": "https://github.com/siamform/yumeiro/releases/download/v2.6.4/Yumeiro-TV-v2.6.4-arm64-v8a.tv.apk",
-        "size": 61025128,
-        "publishedAt": "2026-12-13T05:37:30Z"
+        "tag": "v2.7.1",
+        "fileName": "Yumeiro-TV-v2.7.1-arm64-v8a.tv.apk",
+        "apkUrl": "https://github.com/siamform/yumeiro/releases/download/v2.7.1/Yumeiro-TV-v2.7.1-arm64-v8a.tv.apk",
+        "size": 64042896,
+        "publishedAt": "2026-12-18T21:42:23Z"
       },
-      "latestReleaseDate": "2026-12-13T05:37:30Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 90.62,
+      "latestReleaseDate": "2026-12-18T21:42:23Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 90.39,
       "iconUrl": "https://raw.githubusercontent.com/siamform/yumeiro/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "local-media-player",
@@ -3407,6 +5646,211 @@
         "theming",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1324325983,
+      "name": "Terminus",
+      "fullName": "Onesoulmoon/Terminus",
+      "owner": {
+        "login": "Onesoulmoon",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/193755329?v=4"
+      },
+      "description": "Cyberpunked theme Android music player that drawn inspiration from Terminal/ASCII aesthetic. Play offline, customize theme and monitor your listening stats.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Onesoulmoon/Terminus",
+      "stargazersCount": 49,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "ascii",
+        "ascii-graphics",
+        "customizable",
+        "customization",
+        "cyberpunks",
+        "java",
+        "kotlin",
+        "kotlin-android",
+        "kotlin-language",
+        "monitoring",
+        "music",
+        "music-player",
+        "offline-first",
+        "terminal-theme",
+        "terminal-ui"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Onesoulmoon/Terminus/releases{/id}",
+      "updatedAt": "2026-12-16T21:05:18Z",
+      "createdAt": "2026-08-05T17:41:05Z",
+      "pushedAt": "2026-12-10T08:59:36Z",
+      "downloadCount": 230,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.5.0",
+          "publishedAt": "2026-08-05T20:22:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.5.0",
+        "fileName": "Terminus.apk",
+        "apkUrl": "https://github.com/Onesoulmoon/Terminus/releases/download/2.5.0/Terminus.apk",
+        "size": 74736441,
+        "publishedAt": "2026-08-05T20:22:42Z"
+      },
+      "latestReleaseDate": "2026-08-05T20:22:42Z",
+      "releaseRecency": 135,
+      "releaseRecencyText": "Released 135 days ago",
+      "trendingScore": 59.26,
+      "iconUrl": "https://raw.githubusercontent.com/Onesoulmoon/Terminus/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "development",
+        "local-media-player",
+        "music-audio",
+        "theming",
+        "trending"
+      ]
+    },
+    {
+      "id": 1341825764,
+      "name": "Auralis",
+      "fullName": "Shreyanshh071/Auralis",
+      "owner": {
+        "login": "Shreyanshh071",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/319473344?v=4"
+      },
+      "description": "Open-source music player for Android, Windows and macOS with synced lyrics, library sync and Listen Together.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Shreyanshh071/Auralis",
+      "stargazersCount": 48,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "auralis",
+        "compose-multiplatform",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "lyrics",
+        "macos",
+        "material-3",
+        "material-ui",
+        "material3",
+        "music-player",
+        "newpipe",
+        "open-source",
+        "windows",
+        "youtube-music",
+        "youtube-music-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Shreyanshh071/Auralis/releases{/id}",
+      "updatedAt": "2026-12-12T18:57:28Z",
+      "createdAt": "2026-08-21T13:11:37Z",
+      "pushedAt": "2026-12-19T06:13:57Z",
+      "downloadCount": 3340,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.4.5",
+          "publishedAt": "2026-12-14T04:17:10Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.4.5",
+        "fileName": "Auralis-v1.1.4.5-universal.apk",
+        "apkUrl": "https://github.com/Shreyanshh071/Auralis/releases/download/v1.1.4.5/Auralis-v1.1.4.5-universal.apk",
+        "size": 44020048,
+        "publishedAt": "2026-12-14T04:17:10Z"
+      },
+      "latestReleaseDate": "2026-12-14T04:17:10Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 72.07,
+      "iconUrl": "https://raw.githubusercontent.com/Shreyanshh071/Auralis/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "trending"
+      ]
+    },
+    {
+      "id": 1103212626,
+      "name": "zemer-app",
+      "fullName": "ZemerTeam/zemer-app",
+      "owner": {
+        "login": "ZemerTeam",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/262700051?v=4"
+      },
+      "description": "Kosher YouTube Music client for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ZemerTeam/zemer-app",
+      "stargazersCount": 46,
+      "forksCount": 20,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "audio-player",
+        "content-filtering",
+        "innertube",
+        "jetpack-compose",
+        "jewish",
+        "kosher",
+        "kotlin",
+        "kotlin-android",
+        "material-design",
+        "material3",
+        "media3",
+        "music",
+        "music-player",
+        "streaming",
+        "youtube",
+        "youtube-music",
+        "youtube-music-client",
+        "ytmusic"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ZemerTeam/zemer-app/releases{/id}",
+      "updatedAt": "2026-12-14T12:50:00Z",
+      "createdAt": "2025-11-24T15:19:43Z",
+      "pushedAt": "2026-12-13T20:20:29Z",
+      "downloadCount": 5155,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v41",
+          "publishedAt": "2026-11-02T21:40:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v41",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/ZemerTeam/zemer-app/releases/download/v41/app-release.apk",
+        "size": 11282053,
+        "publishedAt": "2026-11-02T21:40:08Z"
+      },
+      "latestReleaseDate": "2026-11-02T21:40:08Z",
+      "releaseRecency": 46,
+      "releaseRecencyText": "Released 46 days ago",
+      "trendingScore": 66.37,
+      "iconUrl": "https://raw.githubusercontent.com/ZemerTeam/zemer-app/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
       ]
     },
     {
@@ -3455,9 +5899,9 @@
         "publishedAt": "2026-11-16T20:50:25Z"
       },
       "latestReleaseDate": "2026-11-16T20:50:25Z",
-      "releaseRecency": 30,
-      "releaseRecencyText": "Released 30 days ago",
-      "trendingScore": 19.04,
+      "releaseRecency": 32,
+      "releaseRecencyText": "Released 32 days ago",
+      "trendingScore": 19.01,
       "iconUrl": null,
       "categories": [
         "local-media-player",
@@ -3465,6 +5909,68 @@
         "online-media-player",
         "podcast",
         "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 1350718705,
+      "name": "SMusic",
+      "fullName": "devxrohan/SMusic",
+      "owner": {
+        "login": "devxrohan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/230184387?v=4"
+      },
+      "description": "SMusic — Advanced Open-Source YouTube Music Client for Android with Immersive Players, Multi-Source Modules, Lyrics, and Modern Material 3 UI",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/devxrohan/SMusic",
+      "stargazersCount": 43,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "adfree-player",
+        "android",
+        "android-app",
+        "audio-player",
+        "kotlin-android",
+        "lyrics",
+        "music",
+        "music-library",
+        "opensource",
+        "smusic",
+        "ytmusic",
+        "ytmusicapi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/devxrohan/SMusic/releases{/id}",
+      "updatedAt": "2026-12-16T12:43:08Z",
+      "createdAt": "2026-08-29T16:00:28Z",
+      "pushedAt": "2026-12-15T16:19:48Z",
+      "downloadCount": 4004,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.0+12",
+          "publishedAt": "2026-12-15T14:59:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.0+12",
+        "fileName": "SMusic-v2.4.0.apk",
+        "apkUrl": "https://github.com/devxrohan/SMusic/releases/download/v2.4.0%2B12/SMusic-v2.4.0.apk",
+        "size": 18688738,
+        "publishedAt": "2026-12-15T14:59:18Z"
+      },
+      "latestReleaseDate": "2026-12-15T14:59:18Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 51.75,
+      "iconUrl": "https://raw.githubusercontent.com/devxrohan/SMusic/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
         "trending"
       ]
     },
@@ -3479,7 +5985,7 @@
       "description": "Learn Japanese from the shows you love: a video player with a dictionary built into the subtitles. macOS, Windows, Linux, Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/finchett/Mizune",
-      "stargazersCount": 37,
+      "stargazersCount": 41,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -3492,11 +5998,11 @@
         "mpv"
       ],
       "releasesUrl": "https://api.github.com/repos/finchett/Mizune/releases{/id}",
-      "updatedAt": "2026-12-16T14:27:09Z",
+      "updatedAt": "2026-12-18T15:50:56Z",
       "createdAt": "2026-09-20T04:35:53Z",
-      "pushedAt": "2026-12-17T10:40:46Z",
-      "downloadCount": 4500,
-      "openIssuesCount": 7,
+      "pushedAt": "2026-12-19T05:21:38Z",
+      "downloadCount": 4689,
+      "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -3513,9 +6019,9 @@
         "publishedAt": "2026-12-14T13:39:01Z"
       },
       "latestReleaseDate": "2026-12-14T13:39:01Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 48.41,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 49.11,
       "iconUrl": null,
       "categories": [
         "local-media-player",
@@ -3524,6 +6030,116 @@
         "translation-dictionary",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1461858763,
+      "name": "Kate",
+      "fullName": "jhaiian/Kate",
+      "owner": {
+        "login": "jhaiian",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/233434694?v=4"
+      },
+      "description": "Open-source local music player with synced lyrics and customizable themes",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jhaiian/Kate",
+      "stargazersCount": 39,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "andorid",
+        "kotlin",
+        "kotlin-android",
+        "music-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jhaiian/Kate/releases{/id}",
+      "updatedAt": "2026-12-12T15:16:35Z",
+      "createdAt": "2026-11-17T19:10:57Z",
+      "pushedAt": "2026-12-15T12:03:19Z",
+      "downloadCount": 1419,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.1",
+          "publishedAt": "2026-12-14T14:18:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.1",
+        "fileName": "Kate-1.0.1-universal.apk",
+        "apkUrl": "https://github.com/jhaiian/Kate/releases/download/v1.0.1/Kate-1.0.1-universal.apk",
+        "size": 19035870,
+        "publishedAt": "2026-12-14T14:18:37Z"
+      },
+      "latestReleaseDate": "2026-12-14T14:18:37Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 59.16,
+      "iconUrl": null,
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "trending"
+      ]
+    },
+    {
+      "id": 1366835707,
+      "name": "just-player-pro",
+      "fullName": "Zain-Imam/just-player-pro",
+      "owner": {
+        "login": "Zain-Imam",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/156766852?v=4"
+      },
+      "description": "Dual-engine Android video player with Media3 + mpv, built for touch and TV remotes. Plays anything you throw at it.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Zain-Imam/just-player-pro",
+      "stargazersCount": 35,
+      "forksCount": 3,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-tv",
+        "exoplayer",
+        "java",
+        "kotlin-android",
+        "libmpv",
+        "media3",
+        "mpv",
+        "subtitles",
+        "video-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Zain-Imam/just-player-pro/releases{/id}",
+      "updatedAt": "2026-12-18T21:03:33Z",
+      "createdAt": "2026-09-12T01:26:07Z",
+      "pushedAt": "2026-12-17T21:13:10Z",
+      "downloadCount": 2277,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.5.0",
+          "publishedAt": "2026-12-17T20:47:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.5.0",
+        "fileName": "just-player-pro-5.5.0-universal.apk",
+        "apkUrl": "https://github.com/Zain-Imam/just-player-pro/releases/download/v5.5.0/just-player-pro-5.5.0-universal.apk",
+        "size": 79273125,
+        "publishedAt": "2026-12-17T20:47:22Z"
+      },
+      "latestReleaseDate": "2026-12-17T20:47:22Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 53.14,
+      "iconUrl": "https://raw.githubusercontent.com/Zain-Imam/just-player-pro/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "local-media-player",
+        "video-players",
+        "trending"
       ]
     },
     {
@@ -3553,7 +6169,7 @@
       "updatedAt": "2026-12-11T00:08:59Z",
       "createdAt": "2026-10-13T09:23:12Z",
       "pushedAt": "2026-10-20T15:31:38Z",
-      "downloadCount": 2640,
+      "downloadCount": 2656,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3571,9 +6187,9 @@
         "publishedAt": "2026-10-20T15:30:44Z"
       },
       "latestReleaseDate": "2026-10-20T15:30:44Z",
-      "releaseRecency": 57,
-      "releaseRecencyText": "Released 57 days ago",
-      "trendingScore": 40.08,
+      "releaseRecency": 59,
+      "releaseRecencyText": "Released 59 days ago",
+      "trendingScore": 38.23,
       "iconUrl": null,
       "categories": [
         "local-media-player",
@@ -3623,28 +6239,28 @@
       "releasesUrl": "https://api.github.com/repos/florinp93/Zerk-Play-2.0/releases{/id}",
       "updatedAt": "2026-12-16T13:07:51Z",
       "createdAt": "2026-10-27T09:22:46Z",
-      "pushedAt": "2026-12-17T07:31:17Z",
-      "downloadCount": 1352,
+      "pushedAt": "2026-12-18T21:24:57Z",
+      "downloadCount": 1438,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2-beta.32",
-          "publishedAt": "2026-12-16T20:01:17Z"
+          "tag": "v2-beta.33.1",
+          "publishedAt": "2026-12-18T21:24:54Z"
         }
       },
       "androidApk": {
-        "tag": "v2-beta.32",
+        "tag": "v2-beta.33.1",
         "fileName": "ZerkPlay-Public-Android.apk",
-        "apkUrl": "https://github.com/florinp93/Zerk-Play-2.0/releases/download/v2-beta.32/ZerkPlay-Public-Android.apk",
-        "size": 75386711,
-        "publishedAt": "2026-12-16T20:01:17Z"
+        "apkUrl": "https://github.com/florinp93/Zerk-Play-2.0/releases/download/v2-beta.33.1/ZerkPlay-Public-Android.apk",
+        "size": 87821974,
+        "publishedAt": "2026-12-18T21:24:54Z"
       },
-      "latestReleaseDate": "2026-12-16T20:01:17Z",
+      "latestReleaseDate": "2026-12-18T21:24:54Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 23.63,
+      "trendingScore": 23.46,
       "iconUrl": "https://raw.githubusercontent.com/florinp93/Zerk-Play-2.0/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "local-media-player",
@@ -3654,6 +6270,60 @@
         "streaming-app",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1202745937,
+      "name": "resonance-app",
+      "fullName": "rasalhagu3/resonance-app",
+      "owner": {
+        "login": "rasalhagu3",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/134583362?v=4"
+      },
+      "description": "M3 Music player for Android 8.0 and newer",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/rasalhagu3/resonance-app",
+      "stargazersCount": 21,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "foss",
+        "kotlin-android",
+        "material-design",
+        "material-ui",
+        "music-player",
+        "open-source"
+      ],
+      "releasesUrl": "https://api.github.com/repos/rasalhagu3/resonance-app/releases{/id}",
+      "updatedAt": "2026-11-11T11:46:06Z",
+      "createdAt": "2026-04-06T11:01:00Z",
+      "pushedAt": "2026-11-01T15:01:21Z",
+      "downloadCount": 2883,
+      "openIssuesCount": 11,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.0.0",
+          "publishedAt": "2026-10-17T13:00:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.0.0",
+        "fileName": "resonance-3.0.0-foss-release.apk",
+        "apkUrl": "https://github.com/rasalhagu3/resonance-app/releases/download/v3.0.0/resonance-3.0.0-foss-release.apk",
+        "size": 6299812,
+        "publishedAt": "2026-10-17T13:00:30Z"
+      },
+      "latestReleaseDate": "2026-10-17T13:00:30Z",
+      "releaseRecency": 62,
+      "releaseRecencyText": "Released 62 days ago",
+      "trendingScore": 32.98,
+      "iconUrl": "https://raw.githubusercontent.com/rasalhagu3/resonance-app/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "trending"
       ]
     },
     {
@@ -3667,7 +6337,7 @@
       "description": "IPTV player for Mac, Windows, Android and Android TV: Xtream Codes and M3U, instant search, built-in mpv player, subtitles, Picture in Picture, catch-up. Open source, GPL-3.0.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Goelir/IPTVMac",
-      "stargazersCount": 19,
+      "stargazersCount": 20,
       "forksCount": 4,
       "language": "Swift",
       "topics": [
@@ -3693,10 +6363,10 @@
         "xtream-codes"
       ],
       "releasesUrl": "https://api.github.com/repos/Goelir/IPTVMac/releases{/id}",
-      "updatedAt": "2026-12-05T09:40:12Z",
+      "updatedAt": "2026-12-17T21:45:53Z",
       "createdAt": "2026-10-05T15:50:45Z",
       "pushedAt": "2026-12-11T14:24:00Z",
-      "downloadCount": 21179,
+      "downloadCount": 22029,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3714,10 +6384,10 @@
         "publishedAt": "2026-11-13T08:44:32Z"
       },
       "latestReleaseDate": "2026-11-13T08:44:32Z",
-      "releaseRecency": 34,
-      "releaseRecencyText": "Released 34 days ago",
-      "trendingScore": 23.96,
-      "iconUrl": "https://raw.githubusercontent.com/Goelir/IPTVMac/main/docs/logo.png",
+      "releaseRecency": 35,
+      "releaseRecencyText": "Released 35 days ago",
+      "trendingScore": 25.41,
+      "iconUrl": null,
       "categories": [
         "local-media-player",
         "video-players",
@@ -3737,8 +6407,8 @@
       "description": "影视仓：为电视和电视盒子遥控器设计的 Android 影视播放器，兼容 TVBox 配置，支持点播、直播、弹幕、网盘、DLNA 投屏。Android TV / TV box media player.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LuckyWDGS/YingShiCang",
-      "stargazersCount": 17,
-      "forksCount": 8,
+      "stargazersCount": 19,
+      "forksCount": 7,
       "language": "Java",
       "topics": [
         "android",
@@ -3760,30 +6430,30 @@
         "yingshicang"
       ],
       "releasesUrl": "https://api.github.com/repos/LuckyWDGS/YingShiCang/releases{/id}",
-      "updatedAt": "2026-12-16T05:39:24Z",
+      "updatedAt": "2026-12-18T16:05:24Z",
       "createdAt": "2026-09-20T02:57:24Z",
-      "pushedAt": "2026-12-16T01:58:03Z",
-      "downloadCount": 4823,
-      "openIssuesCount": 0,
+      "pushedAt": "2026-12-18T07:36:51Z",
+      "downloadCount": 5898,
+      "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v3.7.4",
-          "publishedAt": "2026-12-16T01:59:35Z"
+          "tag": "v3.7.5",
+          "publishedAt": "2026-12-18T06:44:04Z"
         }
       },
       "androidApk": {
-        "tag": "v3.7.4",
-        "fileName": "YingShiCang-3.7.4-tv-arm64-v8a.apk",
-        "apkUrl": "https://github.com/LuckyWDGS/YingShiCang/releases/download/v3.7.4/YingShiCang-3.7.4-tv-arm64-v8a.apk",
-        "size": 52049785,
-        "publishedAt": "2026-12-16T01:59:35Z"
+        "tag": "v3.7.5",
+        "fileName": "YingShiCang-3.7.5-tv-arm64-v8a.apk",
+        "apkUrl": "https://github.com/LuckyWDGS/YingShiCang/releases/download/v3.7.5/YingShiCang-3.7.5-tv-arm64-v8a.apk",
+        "size": 52053881,
+        "publishedAt": "2026-12-18T06:44:04Z"
       },
-      "latestReleaseDate": "2026-12-16T01:59:35Z",
+      "latestReleaseDate": "2026-12-18T06:44:04Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "trendingScore": 43.86,
+      "trendingScore": 44.22,
       "iconUrl": "https://raw.githubusercontent.com/LuckyWDGS/YingShiCang/main/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "connectivity",

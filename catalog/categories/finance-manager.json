@@ -4,9 +4,65 @@
   "name": "Finance Manager",
   "stringKey": "cat_name_finance_manager",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 5,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 16,
   "repositories": [
+    {
+      "id": 406570392,
+      "name": "Cashew",
+      "fullName": "jameskokoska/Cashew",
+      "owner": {
+        "login": "jameskokoska",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50821962?v=4"
+      },
+      "description": "💸 An app created to help users manage a budget and purchases",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jameskokoska/Cashew",
+      "stargazersCount": 4903,
+      "forksCount": 897,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "budget-app",
+        "budgeting",
+        "finance",
+        "flutter",
+        "ios",
+        "sql",
+        "ui-design",
+        "webapp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jameskokoska/Cashew/releases{/id}",
+      "updatedAt": "2026-12-19T06:41:48Z",
+      "createdAt": "2021-09-15T01:12:54Z",
+      "pushedAt": "2026-03-09T01:35:16Z",
+      "downloadCount": 29250,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "5.3.4+396",
+          "publishedAt": "2024-07-01T14:25:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "5.3.4+396",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/jameskokoska/Cashew/releases/download/5.3.4%2B396/app-release.apk",
+        "size": 42509732,
+        "publishedAt": "2024-07-01T14:25:36Z"
+      },
+      "latestReleaseDate": "2024-07-01T14:25:36Z",
+      "releaseRecency": 900,
+      "releaseRecencyText": "Released 900 days ago",
+      "trendingScore": 71.05,
+      "iconUrl": null,
+      "categories": [
+        "finance-manager",
+        "trending"
+      ]
+    },
     {
       "id": 335558932,
       "name": "kitchenowl",
@@ -18,8 +74,8 @@
       "description": "KitchenOwl is a self-hosted grocery list and recipe manager. The backend is made with Flask and the frontend with Flutter. Easily add items to your shopping list before you go shopping. You can also create recipes and add items based on what you want to cook.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/TomBursch/kitchenowl",
-      "stargazersCount": 3942,
-      "forksCount": 300,
+      "stargazersCount": 3949,
+      "forksCount": 304,
       "language": "Dart",
       "topics": [
         "android",
@@ -34,11 +90,11 @@
         "self-hosted"
       ],
       "releasesUrl": "https://api.github.com/repos/TomBursch/kitchenowl/releases{/id}",
-      "updatedAt": "2026-12-17T15:08:39Z",
+      "updatedAt": "2026-12-18T20:59:48Z",
       "createdAt": "2021-02-03T08:39:06Z",
       "pushedAt": "2026-11-30T00:02:14Z",
-      "downloadCount": 30810,
-      "openIssuesCount": 368,
+      "downloadCount": 31356,
+      "openIssuesCount": 374,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -55,14 +111,316 @@
         "publishedAt": "2026-11-30T00:17:09Z"
       },
       "latestReleaseDate": "2026-11-30T00:17:09Z",
-      "releaseRecency": 17,
-      "releaseRecencyText": "Released 17 days ago",
-      "trendingScore": 76.79,
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 96.84,
       "iconUrl": "https://raw.githubusercontent.com/TomBursch/kitchenowl/main/metadata/en-US/images/icon.png",
       "categories": [
         "finance-manager",
         "recipe-manager",
         "shopping-list",
+        "trending"
+      ]
+    },
+    {
+      "id": 1051440251,
+      "name": "BeeCount",
+      "fullName": "TNT-Likely/BeeCount",
+      "owner": {
+        "login": "TNT-Likely",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9278923?v=4"
+      },
+      "description": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TNT-Likely/BeeCount",
+      "stargazersCount": 3084,
+      "forksCount": 432,
+      "language": "Dart",
+      "topics": [
+        "accounting",
+        "ai",
+        "android",
+        "bookkeeping",
+        "chinese",
+        "expense-tracker",
+        "finance-app",
+        "flutter",
+        "ios",
+        "local-first",
+        "mcp",
+        "offline-first",
+        "personal-finance",
+        "privacy-first",
+        "self-hosted",
+        "supabase",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TNT-Likely/BeeCount/releases{/id}",
+      "updatedAt": "2026-12-19T07:13:48Z",
+      "createdAt": "2025-09-06T02:15:06Z",
+      "pushedAt": "2026-12-14T11:57:16Z",
+      "downloadCount": 64921,
+      "openIssuesCount": 173,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "4.1.1",
+          "publishedAt": "2026-12-04T13:00:10Z"
+        }
+      },
+      "androidApk": {
+        "tag": "4.1.1",
+        "fileName": "beecount-4.1.1-universal.apk",
+        "apkUrl": "https://github.com/TNT-Likely/BeeCount/releases/download/4.1.1/beecount-4.1.1-universal.apk",
+        "size": 55649061,
+        "publishedAt": "2026-12-04T13:00:10Z"
+      },
+      "latestReleaseDate": "2026-12-04T13:00:10Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 176.51,
+      "iconUrl": "https://raw.githubusercontent.com/TNT-Likely/BeeCount/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "ai-chat",
+        "cloud-storage",
+        "finance-manager",
+        "trending"
+      ]
+    },
+    {
+      "id": 532977861,
+      "name": "sossoldi",
+      "fullName": "RIP-Comm/sossoldi",
+      "owner": {
+        "login": "RIP-Comm",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/109904319?v=4"
+      },
+      "description": "\"Sossoldi\" is a wealth management / personal finance / Net Worth tracking app, made with Flutter.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/RIP-Comm/sossoldi",
+      "stargazersCount": 1416,
+      "forksCount": 223,
+      "language": "Dart",
+      "topics": [
+        "dart",
+        "flutter",
+        "personal-finance",
+        "wealth-management"
+      ],
+      "releasesUrl": "https://api.github.com/repos/RIP-Comm/sossoldi/releases{/id}",
+      "updatedAt": "2026-12-16T14:25:38Z",
+      "createdAt": "2022-09-05T16:26:53Z",
+      "pushedAt": "2026-12-15T22:47:40Z",
+      "downloadCount": 529,
+      "openIssuesCount": 32,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.0.0",
+          "publishedAt": "2026-08-20T20:59:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.0.0",
+        "fileName": "sossoldi-1.0.0-arm64.apk",
+        "apkUrl": "https://github.com/RIP-Comm/sossoldi/releases/download/1.0.0/sossoldi-1.0.0-arm64.apk",
+        "size": 27167763,
+        "publishedAt": "2026-08-20T20:59:47Z"
+      },
+      "latestReleaseDate": "2026-08-20T20:59:47Z",
+      "releaseRecency": 120,
+      "releaseRecencyText": "Released 120 days ago",
+      "trendingScore": 25.1,
+      "iconUrl": null,
+      "categories": [
+        "finance-manager",
+        "trending"
+      ]
+    },
+    {
+      "id": 465182638,
+      "name": "abacus",
+      "fullName": "victorbalssa/abacus",
+      "owner": {
+        "login": "victorbalssa",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/12813321?v=4"
+      },
+      "description": "Abacus: Firefly III mobile application.",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/victorbalssa/abacus",
+      "stargazersCount": 859,
+      "forksCount": 79,
+      "language": "TypeScript",
+      "topics": [
+        "abacus",
+        "abacusforfireflyiii",
+        "android",
+        "application",
+        "expo",
+        "finance",
+        "firefly",
+        "firefly-iii",
+        "firefly3",
+        "fireflyiii",
+        "ios",
+        "ipad",
+        "mobile",
+        "react-native",
+        "redux",
+        "tablet"
+      ],
+      "releasesUrl": "https://api.github.com/repos/victorbalssa/abacus/releases{/id}",
+      "updatedAt": "2026-12-18T19:31:48Z",
+      "createdAt": "2022-03-02T06:21:45Z",
+      "pushedAt": "2026-02-09T03:27:16Z",
+      "downloadCount": 3628,
+      "openIssuesCount": 47,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.25.0",
+          "publishedAt": "2025-10-13T20:46:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.25.0",
+        "fileName": "abacus-universal-0.25.0.apk",
+        "apkUrl": "https://github.com/victorbalssa/abacus/releases/download/0.25.0/abacus-universal-0.25.0.apk",
+        "size": 158803665,
+        "publishedAt": "2025-10-13T20:46:23Z"
+      },
+      "latestReleaseDate": "2025-10-13T20:46:23Z",
+      "releaseRecency": 431,
+      "releaseRecencyText": "Released 431 days ago",
+      "trendingScore": 27.8,
+      "iconUrl": null,
+      "categories": [
+        "finance-manager",
+        "trending"
+      ]
+    },
+    {
+      "id": 500278038,
+      "name": "GreenStash",
+      "fullName": "Pool-Of-Tears/GreenStash",
+      "owner": {
+        "login": "Pool-Of-Tears",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/77682878?v=4"
+      },
+      "description": "Simple FOSS android app to help you plan and manage your savings goals easily and establish the habit of saving money.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Pool-Of-Tears/GreenStash",
+      "stargazersCount": 794,
+      "forksCount": 72,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "dagger-hilt",
+        "fdroid",
+        "finance",
+        "finance-management",
+        "kotlin",
+        "kotlin-android",
+        "kotlin-coroutines",
+        "material-design",
+        "material-ui",
+        "material-you",
+        "money-manager",
+        "mvvm",
+        "productivity",
+        "room-database",
+        "savings",
+        "tracking"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Pool-Of-Tears/GreenStash/releases{/id}",
+      "updatedAt": "2026-12-17T13:37:05Z",
+      "createdAt": "2022-06-06T03:24:36Z",
+      "pushedAt": "2026-08-15T05:52:33Z",
+      "downloadCount": 10412,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.4.0",
+          "publishedAt": "2026-05-24T09:07:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.4.0",
+        "fileName": "GreenStash-v4.4.0.apk",
+        "apkUrl": "https://github.com/Pool-Of-Tears/GreenStash/releases/download/v4.4.0/GreenStash-v4.4.0.apk",
+        "size": 7207888,
+        "publishedAt": "2026-05-24T09:07:54Z"
+      },
+      "latestReleaseDate": "2026-05-24T09:07:54Z",
+      "releaseRecency": 208,
+      "releaseRecencyText": "Released 208 days ago",
+      "trendingScore": 72.58,
+      "iconUrl": "https://raw.githubusercontent.com/Pool-Of-Tears/GreenStash/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "finance-manager",
+        "habit-tracker",
+        "money",
+        "theming",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 609907466,
+      "name": "waterfly-iii",
+      "fullName": "dreautall/waterfly-iii",
+      "owner": {
+        "login": "dreautall",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/109872040?v=4"
+      },
+      "description": "Unofficial Android App for Firefly III, a free and open source personal finance manager.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/dreautall/waterfly-iii",
+      "stargazersCount": 748,
+      "forksCount": 76,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "application",
+        "firefly-iii",
+        "fireflyiii",
+        "flutter",
+        "material-design-3"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dreautall/waterfly-iii/releases{/id}",
+      "updatedAt": "2026-12-18T08:45:32Z",
+      "createdAt": "2023-03-05T15:44:04Z",
+      "pushedAt": "2026-12-14T19:14:15Z",
+      "downloadCount": 27109,
+      "openIssuesCount": 47,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.0",
+          "publishedAt": "2026-10-25T21:39:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.0",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/dreautall/waterfly-iii/releases/download/v1.3.0/app-arm64-v8a-release.apk",
+        "size": 32676871,
+        "publishedAt": "2026-10-25T21:39:25Z"
+      },
+      "latestReleaseDate": "2026-10-25T21:39:25Z",
+      "releaseRecency": 54,
+      "releaseRecencyText": "Released 54 days ago",
+      "trendingScore": 31.81,
+      "iconUrl": "https://raw.githubusercontent.com/dreautall/waterfly-iii/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "finance-manager",
         "trending"
       ]
     },
@@ -180,6 +538,266 @@
       ]
     },
     {
+      "id": 695031784,
+      "name": "RecurringExpenseTracker",
+      "fullName": "DennisBauer/RecurringExpenseTracker",
+      "owner": {
+        "login": "DennisBauer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/37552885?v=4"
+      },
+      "description": "A Material You recurring expense tracker, allowing you to keep track of your monthly spending.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/DennisBauer/RecurringExpenseTracker",
+      "stargazersCount": 410,
+      "forksCount": 47,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "expense-manager",
+        "expense-tracker",
+        "expense-tracker-app",
+        "expensetracker",
+        "kotlin",
+        "kotlin-android",
+        "kotlin-coroutines",
+        "kotlin-multiplatform",
+        "material-design",
+        "material-ui",
+        "materialyou",
+        "money",
+        "money-management",
+        "money-manager",
+        "money-tracker",
+        "multiplatform-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/DennisBauer/RecurringExpenseTracker/releases{/id}",
+      "updatedAt": "2026-12-14T03:12:55Z",
+      "createdAt": "2023-09-22T07:53:39Z",
+      "pushedAt": "2026-12-17T20:30:25Z",
+      "downloadCount": 15384,
+      "openIssuesCount": 30,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.21.5",
+          "publishedAt": "2026-11-16T17:10:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.21.5",
+        "fileName": "RecurringExpenseTracker_0.21.5.apk",
+        "apkUrl": "https://github.com/DennisBauer/RecurringExpenseTracker/releases/download/v0.21.5/RecurringExpenseTracker_0.21.5.apk",
+        "size": 4180551,
+        "publishedAt": "2026-11-16T17:10:03Z"
+      },
+      "latestReleaseDate": "2026-11-16T17:10:03Z",
+      "releaseRecency": 32,
+      "releaseRecencyText": "Released 32 days ago",
+      "trendingScore": 70.93,
+      "iconUrl": "https://raw.githubusercontent.com/DennisBauer/RecurringExpenseTracker/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "finance-manager",
+        "money",
+        "trending"
+      ]
+    },
+    {
+      "id": 1119995174,
+      "name": "Cashiro",
+      "fullName": "ritesh-kanwar/Cashiro",
+      "owner": {
+        "login": "ritesh-kanwar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/219125821?v=4"
+      },
+      "description": "Cashiro is a comprehensive financial tracking manager that Turn bank SMS and PDF Statements into a clean, searchable money timeline with on-device AI assistance. 100% private, no cloud processing.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ritesh-kanwar/Cashiro",
+      "stargazersCount": 221,
+      "forksCount": 57,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "budget-tracker",
+        "expense-tracker",
+        "finance-management",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "mediapipe",
+        "on-device-ai",
+        "pdf-parser",
+        "sms-parser"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ritesh-kanwar/Cashiro/releases{/id}",
+      "updatedAt": "2026-12-13T16:26:49Z",
+      "createdAt": "2025-12-20T09:05:36Z",
+      "pushedAt": "2026-09-29T18:04:55Z",
+      "downloadCount": 5081,
+      "openIssuesCount": 110,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.61",
+          "publishedAt": "2026-04-11T19:53:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.61",
+        "fileName": "Cashiro-fdroid-v2.1.61-universal.apk",
+        "apkUrl": "https://github.com/ritesh-kanwar/Cashiro/releases/download/v2.1.61/Cashiro-fdroid-v2.1.61-universal.apk",
+        "size": 64345872,
+        "publishedAt": "2026-04-11T19:53:24Z"
+      },
+      "latestReleaseDate": "2026-04-11T19:53:24Z",
+      "releaseRecency": 251,
+      "releaseRecencyText": "Released 251 days ago",
+      "trendingScore": 58.18,
+      "iconUrl": "https://raw.githubusercontent.com/ritesh-kanwar/Cashiro/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "ai-chat",
+        "finance-manager",
+        "money",
+        "phone-sms",
+        "trending"
+      ]
+    },
+    {
+      "id": 1399358177,
+      "name": "rikkahub-agent-pure",
+      "fullName": "wuyhong715/rikkahub-agent-pure",
+      "owner": {
+        "login": "wuyhong715",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/335854888?v=4"
+      },
+      "description": "RikkaHub Agent · Pure — an Android AI agent that survives long runs. Independent hardening pass on the rikkahub on-device agent: usage ledger & budgets, on-demand tools, expert sub-agents, cold memory, chained workflows. Kotlin/Compose, Shizuku/Termux/MCP. QQ group 1030362371.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/wuyhong715/rikkahub-agent-pure",
+      "stargazersCount": 100,
+      "forksCount": 18,
+      "language": "Kotlin",
+      "topics": [
+        "agent-framework",
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "android-app",
+        "anthropic",
+        "automation",
+        "device-automation",
+        "jetpack-compose",
+        "kotlin",
+        "llm",
+        "llm-agent",
+        "local-ai",
+        "mcp",
+        "ollama",
+        "on-device-ai",
+        "openai",
+        "rikkahub",
+        "shizuku",
+        "termux"
+      ],
+      "releasesUrl": "https://api.github.com/repos/wuyhong715/rikkahub-agent-pure/releases{/id}",
+      "updatedAt": "2026-12-15T12:40:47Z",
+      "createdAt": "2026-10-01T06:58:56Z",
+      "pushedAt": "2026-10-31T06:08:34Z",
+      "downloadCount": 4929,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.4-moxw",
+          "publishedAt": "2026-10-30T07:55:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.8.4-moxw",
+        "fileName": "MoxwAgent-0.8.4-universal.apk",
+        "apkUrl": "https://github.com/wuyhong715/rikkahub-agent-pure/releases/download/v0.8.4-moxw/MoxwAgent-0.8.4-universal.apk",
+        "size": 87515620,
+        "publishedAt": "2026-10-30T07:55:23Z"
+      },
+      "latestReleaseDate": "2026-10-30T07:55:23Z",
+      "releaseRecency": 49,
+      "releaseRecencyText": "Released 49 days ago",
+      "trendingScore": 80.32,
+      "iconUrl": "https://raw.githubusercontent.com/wuyhong715/rikkahub-agent-pure/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "ai-chat",
+        "app-manager",
+        "development",
+        "finance-manager",
+        "security",
+        "system",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 1381162334,
+      "name": "Tally-android",
+      "fullName": "IamAndelib/Tally-android",
+      "owner": {
+        "login": "IamAndelib",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/88821308?v=4"
+      },
+      "description": "A pocket notebook for your money: one tap per expense, every currency, fully offline. No ads, no tracking, no internet permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/IamAndelib/Tally-android",
+      "stargazersCount": 84,
+      "forksCount": 12,
+      "language": "JavaScript",
+      "topics": [
+        "android-app",
+        "expense-tracker",
+        "fdroid",
+        "material-you",
+        "money-manager",
+        "offline-first",
+        "open-source",
+        "personal-finance",
+        "privacy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/IamAndelib/Tally-android/releases{/id}",
+      "updatedAt": "2026-12-18T06:46:23Z",
+      "createdAt": "2026-09-22T08:59:37Z",
+      "pushedAt": "2026-12-17T23:41:19Z",
+      "downloadCount": 2259,
+      "openIssuesCount": 23,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.8",
+          "publishedAt": "2026-12-17T23:41:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.8",
+        "fileName": "Tally-v1.5.8.apk",
+        "apkUrl": "https://github.com/IamAndelib/Tally-android/releases/download/v1.5.8/Tally-v1.5.8.apk",
+        "size": 948372,
+        "publishedAt": "2026-12-17T23:41:20Z"
+      },
+      "latestReleaseDate": "2026-12-17T23:41:20Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 19.31,
+      "iconUrl": null,
+      "categories": [
+        "finance-manager",
+        "internet",
+        "money",
+        "note",
+        "security",
+        "theming",
+        "trending"
+      ]
+    },
+    {
       "id": 1358141270,
       "name": "actua",
       "fullName": "azimul-kabir/actua",
@@ -190,7 +808,7 @@
       "description": "Native Android client for Actual Budget, with standalone offline support.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/azimul-kabir/actua",
-      "stargazersCount": 80,
+      "stargazersCount": 82,
       "forksCount": 5,
       "language": "Kotlin",
       "topics": [
@@ -206,11 +824,11 @@
         "finance"
       ],
       "releasesUrl": "https://api.github.com/repos/azimul-kabir/actua/releases{/id}",
-      "updatedAt": "2026-12-16T13:56:54Z",
+      "updatedAt": "2026-12-19T02:22:41Z",
       "createdAt": "2026-09-05T11:56:02Z",
-      "pushedAt": "2026-12-17T04:08:04Z",
-      "downloadCount": 4287,
-      "openIssuesCount": 2,
+      "pushedAt": "2026-12-19T06:41:03Z",
+      "downloadCount": 4313,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -227,83 +845,133 @@
         "publishedAt": "2026-12-13T05:51:52Z"
       },
       "latestReleaseDate": "2026-12-13T05:51:52Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 47.77,
       "iconUrl": "https://raw.githubusercontent.com/azimul-kabir/actua/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "finance-manager",
+        "trending",
         "new-releases"
       ]
     },
     {
-      "id": 1071825985,
-      "name": "airo",
-      "fullName": "DevelopersCoffee/airo",
+      "id": 1283898719,
+      "name": "PalmNote",
+      "fullName": "PickGear/PalmNote",
       "owner": {
-        "login": "DevelopersCoffee",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/68541615?v=4"
+        "login": "PickGear",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/105359810?v=4"
       },
-      "description": "Airo - open-source super app: AI chat, personal finance, TV & music, games, reading. Local-first, Flutter. Includes Airo TV for Android TV.",
+      "description": "PalmNote —— 本地优先（local-first）的生活记录应用：记账、物品管理、生活规划与离线密码本。数据全部保存在本机，无需注册、无需联网，支持中英文。",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/DevelopersCoffee/airo",
-      "stargazersCount": 20,
-      "forksCount": 2,
-      "language": "Dart",
+      "htmlUrl": "https://github.com/PickGear/PalmNote",
+      "stargazersCount": 38,
+      "forksCount": 5,
+      "language": "Kotlin",
       "topics": [
-        "android-tv",
-        "community",
-        "dart",
-        "developers-coffee",
-        "discord",
-        "flutter",
-        "iptv",
-        "iptv-player",
+        "android",
+        "android-app",
+        "bookkeeping",
+        "budget",
+        "coroutines",
+        "expense-tracker",
+        "hilt",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
         "local-first",
-        "m3u",
-        "monorepo",
-        "on-device-ai",
-        "open-source",
+        "material3",
+        "mvvm",
+        "offline-first",
+        "password-manager",
+        "password-vault",
         "personal-finance",
-        "rust",
-        "super-app",
-        "superapp"
+        "privacy",
+        "room"
       ],
-      "releasesUrl": "https://api.github.com/repos/DevelopersCoffee/airo/releases{/id}",
-      "updatedAt": "2026-12-04T12:57:26Z",
-      "createdAt": "2025-10-07T21:36:54Z",
-      "pushedAt": "2026-12-15T11:12:54Z",
-      "downloadCount": 1409,
-      "openIssuesCount": 308,
+      "releasesUrl": "https://api.github.com/repos/PickGear/PalmNote/releases{/id}",
+      "updatedAt": "2026-12-18T15:20:17Z",
+      "createdAt": "2026-06-29T10:39:32Z",
+      "pushedAt": "2026-11-06T10:21:25Z",
+      "downloadCount": 565,
+      "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "aika-stream-v0.0.2",
-          "publishedAt": "2026-09-22T03:15:19Z"
+          "tag": "v1.4.1",
+          "publishedAt": "2026-10-10T19:33:59Z"
         }
       },
       "androidApk": {
-        "tag": "aika-stream-v0.0.2",
-        "fileName": "Airo-TV-0.0.2-universal.apk",
-        "apkUrl": "https://github.com/DevelopersCoffee/airo/releases/download/aika-stream-v0.0.2/Airo-TV-0.0.2-universal.apk",
-        "size": 62017328,
-        "publishedAt": "2026-09-22T03:15:19Z"
+        "tag": "v1.4.1",
+        "fileName": "PalmNote-1.4.1.apk",
+        "apkUrl": "https://github.com/PickGear/PalmNote/releases/download/v1.4.1/PalmNote-1.4.1.apk",
+        "size": 73718714,
+        "publishedAt": "2026-10-10T19:33:59Z"
       },
-      "latestReleaseDate": "2026-09-22T03:15:19Z",
-      "releaseRecency": 86,
-      "releaseRecencyText": "Released 86 days ago",
-      "trendingScore": 15.69,
+      "latestReleaseDate": "2026-10-10T19:33:59Z",
+      "releaseRecency": 69,
+      "releaseRecencyText": "Released 69 days ago",
+      "trendingScore": 64.42,
       "iconUrl": null,
       "categories": [
-        "ai-chat",
         "finance-manager",
-        "games",
-        "messaging",
-        "music-audio",
-        "video-players",
-        "online-media-player",
-        "reading",
-        "streaming-app",
+        "password-2fa",
+        "security",
+        "trending"
+      ]
+    },
+    {
+      "id": 209854281,
+      "name": "open_money_tracker",
+      "fullName": "xorum-io/open_money_tracker",
+      "owner": {
+        "login": "xorum-io",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/55319617?v=4"
+      },
+      "description": "Personal accounting application.",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/xorum-io/open_money_tracker",
+      "stargazersCount": 28,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "java",
+        "kotlin",
+        "kotlin-android"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xorum-io/open_money_tracker/releases{/id}",
+      "updatedAt": "2026-12-18T10:43:33Z",
+      "createdAt": "2019-09-20T18:16:36Z",
+      "pushedAt": "2026-03-26T21:26:58Z",
+      "downloadCount": 273,
+      "openIssuesCount": 16,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.1",
+          "publishedAt": "2019-09-25T19:14:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.1",
+        "fileName": "app-free-release.apk",
+        "apkUrl": "https://github.com/xorum-io/open_money_tracker/releases/download/v2.1.1/app-free-release.apk",
+        "size": 3590657,
+        "publishedAt": "2019-09-25T19:14:35Z"
+      },
+      "latestReleaseDate": "2019-09-25T19:14:35Z",
+      "releaseRecency": 2641,
+      "releaseRecencyText": "Released 2641 days ago",
+      "trendingScore": 48.21,
+      "iconUrl": "https://raw.githubusercontent.com/xorum-io/open_money_tracker/dev/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "finance-manager",
+        "money",
         "trending"
       ]
     }

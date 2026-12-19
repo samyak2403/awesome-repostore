@@ -4,8 +4,8 @@
   "name": "Bookmark",
   "stringKey": "cat_name_bookmark",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 1,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 2,
   "repositories": [
     {
       "id": 491202920,
@@ -19,7 +19,7 @@
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/mhss1/MyBrain",
       "stargazersCount": 2266,
-      "forksCount": 201,
+      "forksCount": 202,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -45,7 +45,7 @@
       "updatedAt": "2026-12-17T10:28:03Z",
       "createdAt": "2022-05-11T17:06:31Z",
       "pushedAt": "2026-12-05T11:36:41Z",
-      "downloadCount": 23295,
+      "downloadCount": 23433,
       "openIssuesCount": 86,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -63,9 +63,9 @@
         "publishedAt": "2026-12-05T11:36:42Z"
       },
       "latestReleaseDate": "2026-12-05T11:36:42Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago",
-      "trendingScore": 74.98,
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 117.94,
       "iconUrl": "https://raw.githubusercontent.com/mhss1/MyBrain/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "ai-chat",
@@ -75,6 +75,58 @@
         "security",
         "task",
         "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1265774718,
+      "name": "Savr",
+      "fullName": "qeiq/Savr",
+      "owner": {
+        "login": "qeiq",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/83723952?v=4"
+      },
+      "description": "Savr - A clean , modern  bookmark manager app made with Jetpack Compose on top of Material You",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/qeiq/Savr",
+      "stargazersCount": 202,
+      "forksCount": 11,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "kotlin-multiplatform"
+      ],
+      "releasesUrl": "https://api.github.com/repos/qeiq/Savr/releases{/id}",
+      "updatedAt": "2026-12-16T16:46:38Z",
+      "createdAt": "2026-06-11T04:23:57Z",
+      "pushedAt": "2026-09-13T05:38:54Z",
+      "downloadCount": 13100,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.8",
+          "publishedAt": "2026-09-13T05:43:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.8",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/qeiq/Savr/releases/download/v1.3.8/app-release.apk",
+        "size": 14012722,
+        "publishedAt": "2026-09-13T05:43:19Z"
+      },
+      "latestReleaseDate": "2026-09-13T05:43:19Z",
+      "releaseRecency": 97,
+      "releaseRecencyText": "Released 97 days ago",
+      "trendingScore": 97.15,
+      "iconUrl": "https://raw.githubusercontent.com/qeiq/Savr/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "bookmark",
         "trending"
       ]
     }

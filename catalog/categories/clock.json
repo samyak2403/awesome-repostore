@@ -4,65 +4,77 @@
   "name": "Clock",
   "stringKey": "cat_name_clock",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 33,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 35,
   "repositories": [
     {
-      "id": 1010952567,
-      "name": "Tomato",
-      "fullName": "nsh07/Tomato",
+      "id": 78243781,
+      "name": "super-productivity",
+      "fullName": "super-productivity/super-productivity",
       "owner": {
-        "login": "nsh07",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/66912344?v=4"
+        "login": "super-productivity",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/215719836?v=4"
       },
-      "description": "Minimalist, data-oriented pomodoro timer for Android and Desktop based on Material 3 Expressive",
-      "defaultBranch": "dev",
-      "htmlUrl": "https://github.com/nsh07/Tomato",
-      "stargazersCount": 1591,
-      "forksCount": 103,
-      "language": "Kotlin",
+      "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/super-productivity/super-productivity",
+      "stargazersCount": 24759,
+      "forksCount": 2500,
+      "language": "TypeScript",
       "topics": [
         "android",
-        "compose-multiplatform",
-        "desktop-app",
-        "hacktoberfest",
-        "jetpack-compose",
-        "kotlin-multiplatform",
-        "material-3-expressive",
-        "material3",
-        "material3-expressive",
+        "flowmodoro",
+        "flowtime",
+        "habit-tracker",
+        "ios",
+        "issue-tracker",
+        "linux",
+        "local-first",
+        "macos",
+        "open-source",
         "pomodoro",
-        "pomodoro-clock",
-        "pomodoro-timer"
+        "pomodoro-timer",
+        "privacy",
+        "productivity",
+        "task-manager",
+        "time-tracker",
+        "time-tracking",
+        "to-do-list",
+        "todo",
+        "windows"
       ],
-      "releasesUrl": "https://api.github.com/repos/nsh07/Tomato/releases{/id}",
-      "updatedAt": "2026-12-16T13:26:56Z",
-      "createdAt": "2025-06-30T04:58:06Z",
-      "pushedAt": "2026-12-10T20:02:36Z",
-      "downloadCount": 35738,
-      "openIssuesCount": 57,
+      "releasesUrl": "https://api.github.com/repos/super-productivity/super-productivity/releases{/id}",
+      "updatedAt": "2026-12-19T07:42:05Z",
+      "createdAt": "2017-01-06T22:30:58Z",
+      "pushedAt": "2026-12-18T22:35:15Z",
+      "downloadCount": 1859787,
+      "openIssuesCount": 1330,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.0.1",
-          "publishedAt": "2026-09-19T15:48:19Z"
+          "tag": "v20.4.0",
+          "publishedAt": "2026-12-18T18:39:45Z"
         }
       },
       "androidApk": {
-        "tag": "v2.0.1",
-        "fileName": "tomato-v2.0.1-release.apk",
-        "apkUrl": "https://github.com/nsh07/Tomato/releases/download/v2.0.1/tomato-v2.0.1-release.apk",
-        "size": 6050950,
-        "publishedAt": "2026-09-19T15:48:19Z"
+        "tag": "v20.4.0",
+        "fileName": "app-play-release.apk",
+        "apkUrl": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/app-play-release.apk",
+        "size": 19163929,
+        "publishedAt": "2026-12-18T18:39:45Z"
       },
-      "latestReleaseDate": "2026-09-19T15:48:19Z",
-      "releaseRecency": 88,
-      "releaseRecencyText": "Released 88 days ago",
-      "trendingScore": 117.48,
-      "iconUrl": "https://raw.githubusercontent.com/nsh07/Tomato/dev/fastlane/metadata/android/en-US/images/icon.png",
+      "latestReleaseDate": "2026-12-18T18:39:45Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "popularityScore": 29759,
+      "iconUrl": "https://raw.githubusercontent.com/super-productivity/super-productivity/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "clock",
+        "habit-tracker",
+        "security",
+        "task",
+        "time",
         "productivity",
         "trending"
       ]
@@ -78,8 +90,8 @@
       "description": "Customizable, privacy‑first, open-source clock app inspired by AOSP DeskClock",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/BlackyHawky/Clock",
-      "stargazersCount": 1256,
-      "forksCount": 110,
+      "stargazersCount": 1258,
+      "forksCount": 111,
       "language": "Java",
       "topics": [
         "alarm",
@@ -104,11 +116,11 @@
         "widget"
       ],
       "releasesUrl": "https://api.github.com/repos/BlackyHawky/Clock/releases{/id}",
-      "updatedAt": "2026-12-17T13:17:30Z",
+      "updatedAt": "2026-12-19T04:56:16Z",
       "createdAt": "2022-01-22T13:29:52Z",
-      "pushedAt": "2026-12-16T20:39:22Z",
-      "downloadCount": 114882,
-      "openIssuesCount": 18,
+      "pushedAt": "2026-12-17T21:12:52Z",
+      "downloadCount": 115273,
+      "openIssuesCount": 19,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -125,72 +137,14 @@
         "publishedAt": "2026-12-01T22:05:30Z"
       },
       "latestReleaseDate": "2026-12-01T22:05:30Z",
-      "releaseRecency": 15,
-      "releaseRecencyText": "Released 15 days ago",
-      "trendingScore": 59.03,
+      "releaseRecency": 17,
+      "releaseRecencyText": "Released 17 days ago",
+      "trendingScore": 52.05,
       "iconUrl": "https://raw.githubusercontent.com/BlackyHawky/Clock/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "clock",
         "security",
         "time",
-        "trending"
-      ]
-    },
-    {
-      "id": 736712598,
-      "name": "snaptick",
-      "fullName": "vishal2376/snaptick",
-      "owner": {
-        "login": "vishal2376",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/38159691?v=4"
-      },
-      "description": "Snaptick is an MVVM Jetpack Compose app, offering ad-free task management with a built-in pomodoro timer to help you organize your daily plans",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/vishal2376/snaptick",
-      "stargazersCount": 774,
-      "forksCount": 54,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "androidjetpack",
-        "app",
-        "jetpack-compose",
-        "kotlin",
-        "mvvm",
-        "pomodoro",
-        "task",
-        "todo"
-      ],
-      "releasesUrl": "https://api.github.com/repos/vishal2376/snaptick/releases{/id}",
-      "updatedAt": "2026-12-17T05:14:30Z",
-      "createdAt": "2023-12-28T16:52:42Z",
-      "pushedAt": "2026-11-06T03:18:16Z",
-      "downloadCount": 14401,
-      "openIssuesCount": 26,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v4.2",
-          "publishedAt": "2026-07-26T09:50:37Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v4.2",
-        "fileName": "snaptick.4.2.apk",
-        "apkUrl": "https://github.com/vishal2376/snaptick/releases/download/v4.2/snaptick.4.2.apk",
-        "size": 7662240,
-        "publishedAt": "2026-07-26T09:50:37Z"
-      },
-      "latestReleaseDate": "2026-07-26T09:50:37Z",
-      "releaseRecency": 144,
-      "releaseRecencyText": "Released 144 days ago",
-      "trendingScore": 75.28,
-      "iconUrl": "https://raw.githubusercontent.com/vishal2376/snaptick/master/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "clock",
-        "task",
-        "productivity",
         "trending"
       ]
     },
@@ -272,8 +226,8 @@
       "updatedAt": "2026-12-15T10:56:55Z",
       "createdAt": "2022-06-28T06:09:40Z",
       "pushedAt": "2026-12-16T00:57:21Z",
-      "downloadCount": 48016,
-      "openIssuesCount": 106,
+      "downloadCount": 48187,
+      "openIssuesCount": 107,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -290,9 +244,9 @@
         "publishedAt": "2026-01-30T20:47:19Z"
       },
       "latestReleaseDate": "2026-01-30T20:47:19Z",
-      "releaseRecency": 320,
-      "releaseRecencyText": "Released 320 days ago",
-      "trendingScore": 60.14,
+      "releaseRecency": 322,
+      "releaseRecencyText": "Released 322 days ago",
+      "trendingScore": 52.13,
       "iconUrl": "https://raw.githubusercontent.com/FossifyOrg/Clock/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "clock",
@@ -312,7 +266,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/you-apps/ClockYou",
       "stargazersCount": 721,
-      "forksCount": 45,
+      "forksCount": 46,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -320,11 +274,11 @@
         "kotlin"
       ],
       "releasesUrl": "https://api.github.com/repos/you-apps/ClockYou/releases{/id}",
-      "updatedAt": "2026-12-15T15:01:23Z",
+      "updatedAt": "2026-12-18T23:11:33Z",
       "createdAt": "2023-04-06T10:09:33Z",
-      "pushedAt": "2026-12-14T11:20:29Z",
-      "downloadCount": 33172,
-      "openIssuesCount": 16,
+      "pushedAt": "2026-12-18T12:56:00Z",
+      "downloadCount": 33468,
+      "openIssuesCount": 19,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -341,15 +295,78 @@
         "publishedAt": "2026-12-11T10:46:55Z"
       },
       "latestReleaseDate": "2026-12-11T10:46:55Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
-      "trendingScore": 61.67,
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 53.67,
       "iconUrl": "https://raw.githubusercontent.com/you-apps/ClockYou/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "clock",
         "security",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 323636677,
+      "name": "Cofi",
+      "fullName": "rozPierog/Cofi",
+      "owner": {
+        "login": "rozPierog",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/23499434?v=4"
+      },
+      "description": "Free and open-source coffee brew timer. Customizable time settings and an easy-to-use interface. Perfect cup every time.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/rozPierog/Cofi",
+      "stargazersCount": 447,
+      "forksCount": 38,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "android-development",
+        "coffee",
+        "hacktoberfest",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "open-source",
+        "opensource",
+        "timer",
+        "timer-application",
+        "wear-os",
+        "wearos"
+      ],
+      "releasesUrl": "https://api.github.com/repos/rozPierog/Cofi/releases{/id}",
+      "updatedAt": "2026-12-05T18:07:21Z",
+      "createdAt": "2020-12-22T13:40:27Z",
+      "pushedAt": "2026-06-23T20:04:52Z",
+      "downloadCount": 3921,
+      "openIssuesCount": 35,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.21.5",
+          "publishedAt": "2024-05-17T12:57:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.21.5",
+        "fileName": "app-full-release.apk",
+        "apkUrl": "https://github.com/rozPierog/Cofi/releases/download/v1.21.5/app-full-release.apk",
+        "size": 3326678,
+        "publishedAt": "2024-05-17T12:57:41Z"
+      },
+      "latestReleaseDate": "2024-05-17T12:57:41Z",
+      "releaseRecency": 945,
+      "releaseRecencyText": "Released 945 days ago",
+      "trendingScore": 79.07,
+      "iconUrl": "https://raw.githubusercontent.com/rozPierog/Cofi/main/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "clock",
+        "time",
+        "trending"
       ]
     },
     {
@@ -370,9 +387,9 @@
       "releasesUrl": "https://api.github.com/repos/sweakpl/qralarm-android/releases{/id}",
       "updatedAt": "2026-12-17T11:51:38Z",
       "createdAt": "2022-03-20T14:07:55Z",
-      "pushedAt": "2026-12-12T07:59:30Z",
-      "downloadCount": 14762,
-      "openIssuesCount": 14,
+      "pushedAt": "2026-12-18T14:35:25Z",
+      "downloadCount": 14774,
+      "openIssuesCount": 15,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -389,9 +406,9 @@
         "publishedAt": "2026-12-09T03:30:53Z"
       },
       "latestReleaseDate": "2026-12-09T03:30:53Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 34.18,
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 29.18,
       "iconUrl": "https://raw.githubusercontent.com/sweakpl/qralarm-android/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "clock",
@@ -411,7 +428,7 @@
       "description": "Launch any app or trigger quick actions from the status bar or anywhere on your screen.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Earendel-lab/Tapbar",
-      "stargazersCount": 342,
+      "stargazersCount": 343,
       "forksCount": 12,
       "language": "Kotlin",
       "topics": [
@@ -428,10 +445,10 @@
         "tasker"
       ],
       "releasesUrl": "https://api.github.com/repos/Earendel-lab/Tapbar/releases{/id}",
-      "updatedAt": "2026-12-16T17:25:51Z",
+      "updatedAt": "2026-12-17T17:26:46Z",
       "createdAt": "2026-09-21T12:48:24Z",
       "pushedAt": "2026-12-15T09:00:32Z",
-      "downloadCount": 15499,
+      "downloadCount": 15560,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -449,9 +466,9 @@
         "publishedAt": "2026-10-18T03:46:36Z"
       },
       "latestReleaseDate": "2026-10-18T03:46:36Z",
-      "releaseRecency": 60,
-      "releaseRecencyText": "Released 60 days ago",
-      "trendingScore": 129.62,
+      "releaseRecency": 62,
+      "releaseRecencyText": "Released 62 days ago",
+      "trendingScore": 120.95,
       "iconUrl": "https://raw.githubusercontent.com/Earendel-lab/Tapbar/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "clock",
@@ -498,7 +515,7 @@
       "updatedAt": "2026-11-23T21:29:54Z",
       "createdAt": "2020-10-20T20:37:08Z",
       "pushedAt": "2026-05-12T18:34:49Z",
-      "downloadCount": 5626,
+      "downloadCount": 5631,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -516,9 +533,9 @@
         "publishedAt": "2025-07-02T05:34:56Z"
       },
       "latestReleaseDate": "2025-07-02T05:34:56Z",
-      "releaseRecency": 533,
-      "releaseRecencyText": "Released 533 days ago",
-      "trendingScore": 49.98,
+      "releaseRecency": 535,
+      "releaseRecencyText": "Released 535 days ago",
+      "trendingScore": 41.98,
       "iconUrl": "https://raw.githubusercontent.com/Hamza417/Positional/master/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "clock",
@@ -548,7 +565,7 @@
       "updatedAt": "2026-12-14T02:25:41Z",
       "createdAt": "2026-11-06T00:06:20Z",
       "pushedAt": "2026-11-15T07:11:21Z",
-      "downloadCount": 5409,
+      "downloadCount": 5429,
       "openIssuesCount": 61,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -566,9 +583,9 @@
         "publishedAt": "2026-11-15T07:11:23Z"
       },
       "latestReleaseDate": "2026-11-15T07:11:23Z",
-      "releaseRecency": 32,
-      "releaseRecencyText": "Released 32 days ago",
-      "trendingScore": 132.44,
+      "releaseRecency": 34,
+      "releaseRecencyText": "Released 34 days ago",
+      "trendingScore": 122.67,
       "iconUrl": "https://raw.githubusercontent.com/linzin86/LinzinDeskClock/main/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "clock",
@@ -599,7 +616,7 @@
       "updatedAt": "2026-12-14T08:53:45Z",
       "createdAt": "2025-05-17T06:40:25Z",
       "pushedAt": "2026-06-15T01:14:21Z",
-      "downloadCount": 5142,
+      "downloadCount": 5145,
       "openIssuesCount": 22,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -617,9 +634,9 @@
         "publishedAt": "2025-07-30T06:22:03Z"
       },
       "latestReleaseDate": "2025-07-30T06:22:03Z",
-      "releaseRecency": 505,
-      "releaseRecencyText": "Released 505 days ago",
-      "trendingScore": 49.6,
+      "releaseRecency": 507,
+      "releaseRecencyText": "Released 507 days ago",
+      "trendingScore": 40.57,
       "iconUrl": "https://raw.githubusercontent.com/Arijit-05/Fomodoro/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "clock",
@@ -655,7 +672,7 @@
       "updatedAt": "2026-12-11T11:49:48Z",
       "createdAt": "2021-09-28T21:02:20Z",
       "pushedAt": "2026-12-11T16:09:21Z",
-      "downloadCount": 7586,
+      "downloadCount": 7636,
       "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -673,9 +690,9 @@
         "publishedAt": "2026-11-17T16:22:35Z"
       },
       "latestReleaseDate": "2026-11-17T16:22:35Z",
-      "releaseRecency": 29,
-      "releaseRecencyText": "Released 29 days ago",
-      "trendingScore": 49.75,
+      "releaseRecency": 31,
+      "releaseRecencyText": "Released 31 days ago",
+      "trendingScore": 41.75,
       "iconUrl": "https://raw.githubusercontent.com/schorschii/FsClock-Android/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "clock",
@@ -722,7 +739,7 @@
       "updatedAt": "2026-12-11T09:02:28Z",
       "createdAt": "2025-03-09T17:43:49Z",
       "pushedAt": "2026-11-23T19:30:41Z",
-      "downloadCount": 3580,
+      "downloadCount": 3606,
       "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -740,9 +757,9 @@
         "publishedAt": "2026-11-20T04:43:26Z"
       },
       "latestReleaseDate": "2026-11-20T04:43:26Z",
-      "releaseRecency": 27,
-      "releaseRecencyText": "Released 27 days ago",
-      "trendingScore": 23.07,
+      "releaseRecency": 29,
+      "releaseRecencyText": "Released 29 days ago",
+      "trendingScore": 32.05,
       "iconUrl": "https://raw.githubusercontent.com/ronynn/karui/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "browser",
@@ -781,7 +798,7 @@
       "updatedAt": "2026-12-10T17:40:59Z",
       "createdAt": "2025-05-27T21:11:30Z",
       "pushedAt": "2026-12-17T08:04:44Z",
-      "downloadCount": 5131,
+      "downloadCount": 5142,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -799,9 +816,9 @@
         "publishedAt": "2026-10-17T12:41:40Z"
       },
       "latestReleaseDate": "2026-10-17T12:41:40Z",
-      "releaseRecency": 61,
-      "releaseRecencyText": "Released 61 days ago",
-      "trendingScore": 64.89,
+      "releaseRecency": 62,
+      "releaseRecencyText": "Released 62 days ago",
+      "trendingScore": 78.66,
       "iconUrl": "https://raw.githubusercontent.com/nx-d1frnt/ClockDesk/master/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "clock",
@@ -831,7 +848,7 @@
       "updatedAt": "2026-11-23T09:32:03Z",
       "createdAt": "2024-02-04T05:09:35Z",
       "pushedAt": "2026-04-27T12:42:25Z",
-      "downloadCount": 9927,
+      "downloadCount": 9941,
       "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -849,9 +866,9 @@
         "publishedAt": "2026-01-08T22:31:43Z"
       },
       "latestReleaseDate": "2026-01-08T22:31:43Z",
-      "releaseRecency": 342,
-      "releaseRecencyText": "Released 342 days ago",
-      "trendingScore": 52.7,
+      "releaseRecency": 344,
+      "releaseRecencyText": "Released 344 days ago",
+      "trendingScore": 44.7,
       "iconUrl": "https://raw.githubusercontent.com/meenbeese/Chronos/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "clock",
@@ -897,8 +914,8 @@
       "releasesUrl": "https://api.github.com/repos/Romaxa55/MegaV_Public/releases{/id}",
       "updatedAt": "2026-12-17T14:03:44Z",
       "createdAt": "2025-07-26T04:48:56Z",
-      "pushedAt": "2026-12-17T15:01:51Z",
-      "downloadCount": 17162,
+      "pushedAt": "2026-12-19T07:40:18Z",
+      "downloadCount": 17245,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -916,9 +933,9 @@
         "publishedAt": "2026-12-05T23:18:53Z"
       },
       "latestReleaseDate": "2026-12-05T23:18:53Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 28.52,
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 24.5,
       "iconUrl": null,
       "categories": [
         "clock",
@@ -941,34 +958,34 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/samuelbeckman/expressive-clock",
       "stargazersCount": 103,
-      "forksCount": 15,
+      "forksCount": 16,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/samuelbeckman/expressive-clock/releases{/id}",
       "updatedAt": "2026-12-16T05:41:10Z",
       "createdAt": "2026-10-11T23:11:01Z",
-      "pushedAt": "2026-12-17T09:12:52Z",
-      "downloadCount": 4704,
-      "openIssuesCount": 9,
+      "pushedAt": "2026-12-18T12:09:10Z",
+      "downloadCount": 4974,
+      "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.1.26",
-          "publishedAt": "2026-12-17T09:12:57Z"
+          "tag": "v0.1.28",
+          "publishedAt": "2026-12-18T12:09:15Z"
         }
       },
       "androidApk": {
-        "tag": "v0.1.26",
-        "fileName": "ExpressiveClock-v0.1.26.apk",
-        "apkUrl": "https://github.com/samuelbeckman/expressive-clock/releases/download/v0.1.26/ExpressiveClock-v0.1.26.apk",
-        "size": 8234493,
-        "publishedAt": "2026-12-17T09:12:57Z"
+        "tag": "v0.1.28",
+        "fileName": "ExpressiveClock-v0.1.28.apk",
+        "apkUrl": "https://github.com/samuelbeckman/expressive-clock/releases/download/v0.1.28/ExpressiveClock-v0.1.28.apk",
+        "size": 8235393,
+        "publishedAt": "2026-12-18T12:09:15Z"
       },
-      "latestReleaseDate": "2026-12-17T09:12:57Z",
+      "latestReleaseDate": "2026-12-18T12:09:15Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 61.21,
+      "trendingScore": 55.29,
       "iconUrl": null,
       "categories": [
         "clock",
@@ -996,7 +1013,7 @@
       "updatedAt": "2026-12-03T13:07:34Z",
       "createdAt": "2018-04-29T03:05:26Z",
       "pushedAt": "2026-10-11T03:02:37Z",
-      "downloadCount": 2621,
+      "downloadCount": 2635,
       "openIssuesCount": 16,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1014,10 +1031,10 @@
         "publishedAt": "2026-10-11T03:02:38Z"
       },
       "latestReleaseDate": "2026-10-11T03:02:38Z",
-      "releaseRecency": 67,
-      "releaseRecencyText": "Released 67 days ago",
-      "trendingScore": 30.35,
-      "iconUrl": "https://raw.githubusercontent.com/gabeg805/NFC-Alarm-Clock/main/fastlane/metadata/android/en-US/images/icon.png",
+      "releaseRecency": 69,
+      "releaseRecencyText": "Released 69 days ago",
+      "trendingScore": 25.35,
+      "iconUrl": "https://raw.githubusercontent.com/gabeg805/NFC-Alarm-Clock/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
       "categories": [
         "clock",
         "connectivity",
@@ -1052,7 +1069,7 @@
       "updatedAt": "2026-12-16T13:54:36Z",
       "createdAt": "2026-10-10T01:31:05Z",
       "pushedAt": "2026-11-09T00:25:08Z",
-      "downloadCount": 2230,
+      "downloadCount": 2266,
       "openIssuesCount": 10,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1070,9 +1087,9 @@
         "publishedAt": "2026-11-09T00:25:09Z"
       },
       "latestReleaseDate": "2026-11-09T00:25:09Z",
-      "releaseRecency": 38,
-      "releaseRecencyText": "Released 38 days ago",
-      "trendingScore": 46.12,
+      "releaseRecency": 40,
+      "releaseRecencyText": "Released 40 days ago",
+      "trendingScore": 41.57,
       "iconUrl": null,
       "categories": [
         "clock",
@@ -1118,11 +1135,11 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/SysAdminDoc/AlarmClockXtreme/releases{/id}",
-      "updatedAt": "2026-12-13T14:49:43Z",
+      "updatedAt": "2026-12-18T20:22:22Z",
       "createdAt": "2026-02-22T02:03:08Z",
-      "pushedAt": "2026-12-16T17:32:02Z",
-      "downloadCount": 3681,
-      "openIssuesCount": 12,
+      "pushedAt": "2026-12-18T23:37:45Z",
+      "downloadCount": 3736,
+      "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1139,9 +1156,9 @@
         "publishedAt": "2026-12-06T05:02:23Z"
       },
       "latestReleaseDate": "2026-12-06T05:02:23Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 83.23,
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 70.2,
       "iconUrl": null,
       "categories": [
         "clock",
@@ -1179,7 +1196,7 @@
       "updatedAt": "2026-11-17T13:57:30Z",
       "createdAt": "2017-06-14T17:25:56Z",
       "pushedAt": "2026-06-05T10:20:54Z",
-      "downloadCount": 1673,
+      "downloadCount": 1674,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1197,9 +1214,9 @@
         "publishedAt": "2023-10-02T11:11:06Z"
       },
       "latestReleaseDate": "2023-10-02T11:11:06Z",
-      "releaseRecency": 1172,
-      "releaseRecencyText": "Released 1172 days ago",
-      "trendingScore": 45.26,
+      "releaseRecency": 1173,
+      "releaseRecencyText": "Released 1173 days ago",
+      "trendingScore": 38.21,
       "iconUrl": "https://raw.githubusercontent.com/ashutoshgngwr/10-bitClockWidget/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "clock",
@@ -1232,7 +1249,7 @@
       "updatedAt": "2026-10-21T16:26:05Z",
       "createdAt": "2020-10-10T08:41:36Z",
       "pushedAt": "2026-08-15T17:56:23Z",
-      "downloadCount": 1736,
+      "downloadCount": 1739,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1250,9 +1267,9 @@
         "publishedAt": "2026-08-15T18:07:30Z"
       },
       "latestReleaseDate": "2026-08-15T18:07:30Z",
-      "releaseRecency": 123,
-      "releaseRecencyText": "Released 123 days ago",
-      "trendingScore": 48.29,
+      "releaseRecency": 125,
+      "releaseRecencyText": "Released 125 days ago",
+      "trendingScore": 40.29,
       "iconUrl": "https://raw.githubusercontent.com/WrichikBasu/ShakeAlarmClock/master/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "clock",
@@ -1289,7 +1306,7 @@
       "updatedAt": "2026-12-14T18:25:35Z",
       "createdAt": "2026-07-28T15:13:00Z",
       "pushedAt": "2026-10-24T07:36:26Z",
-      "downloadCount": 2805,
+      "downloadCount": 2867,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1307,9 +1324,9 @@
         "publishedAt": "2026-09-07T14:23:45Z"
       },
       "latestReleaseDate": "2026-09-07T14:23:45Z",
-      "releaseRecency": 101,
-      "releaseRecencyText": "Released 101 days ago",
-      "trendingScore": 64.46,
+      "releaseRecency": 102,
+      "releaseRecencyText": "Released 102 days ago",
+      "trendingScore": 55.41,
       "iconUrl": "https://raw.githubusercontent.com/metehankaygsz/dashline/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "clock",
@@ -1365,9 +1382,9 @@
         "publishedAt": "2025-04-30T14:16:30Z"
       },
       "latestReleaseDate": "2025-04-30T14:16:30Z",
-      "releaseRecency": 596,
-      "releaseRecencyText": "Released 596 days ago",
-      "trendingScore": 43.69,
+      "releaseRecency": 597,
+      "releaseRecencyText": "Released 597 days ago",
+      "trendingScore": 36.68,
       "iconUrl": "https://raw.githubusercontent.com/amitmerchant1990/night-clock/master/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "clock",
@@ -1386,7 +1403,7 @@
       "description": "1-Tap Status Bar & System Icon Hider for Android powered by Shizuku. Hide clock, battery, and icons with zero root.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/sachinmandawi/CleanBar",
-      "stargazersCount": 46,
+      "stargazersCount": 47,
       "forksCount": 4,
       "language": "Kotlin",
       "topics": [
@@ -1400,30 +1417,30 @@
         "systemui"
       ],
       "releasesUrl": "https://api.github.com/repos/sachinmandawi/CleanBar/releases{/id}",
-      "updatedAt": "2026-12-16T09:51:45Z",
+      "updatedAt": "2026-12-17T15:47:49Z",
       "createdAt": "2026-08-23T20:50:58Z",
-      "pushedAt": "2026-10-17T19:41:24Z",
-      "downloadCount": 6439,
-      "openIssuesCount": 8,
+      "pushedAt": "2026-12-18T23:31:59Z",
+      "downloadCount": 6594,
+      "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.4.0",
-          "publishedAt": "2026-10-17T19:37:43Z"
+          "tag": "v1.5.0",
+          "publishedAt": "2026-12-18T23:32:34Z"
         }
       },
       "androidApk": {
-        "tag": "v1.4.0",
-        "fileName": "CleanBar-v1.4.0.apk",
-        "apkUrl": "https://github.com/sachinmandawi/CleanBar/releases/download/v1.4.0/CleanBar-v1.4.0.apk",
-        "size": 1410893,
-        "publishedAt": "2026-10-17T19:37:43Z"
+        "tag": "v1.5.0",
+        "fileName": "CleanBar-v1.5.0.apk",
+        "apkUrl": "https://github.com/sachinmandawi/CleanBar/releases/download/v1.5.0/CleanBar-v1.5.0.apk",
+        "size": 1443873,
+        "publishedAt": "2026-12-18T23:32:34Z"
       },
-      "latestReleaseDate": "2026-10-17T19:37:43Z",
-      "releaseRecency": 60,
-      "releaseRecencyText": "Released 60 days ago",
-      "trendingScore": 87.0,
+      "latestReleaseDate": "2026-12-18T23:32:34Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 74.03,
       "iconUrl": null,
       "categories": [
         "app-manager",
@@ -1453,7 +1470,7 @@
       "updatedAt": "2026-12-14T12:45:16Z",
       "createdAt": "2026-11-06T22:15:36Z",
       "pushedAt": "2026-11-07T02:05:40Z",
-      "downloadCount": 1364,
+      "downloadCount": 1375,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1471,12 +1488,78 @@
         "publishedAt": "2026-11-07T02:05:41Z"
       },
       "latestReleaseDate": "2026-11-07T02:05:41Z",
-      "releaseRecency": 40,
-      "releaseRecencyText": "Released 40 days ago",
-      "trendingScore": 27.5,
+      "releaseRecency": 42,
+      "releaseRecencyText": "Released 42 days ago",
+      "trendingScore": 25.48,
       "iconUrl": null,
       "categories": [
         "clock",
+        "weather",
+        "trending"
+      ]
+    },
+    {
+      "id": 1346683510,
+      "name": "lululemon-mirror-repurpose",
+      "fullName": "TimStewartJ/lululemon-mirror-repurpose",
+      "owner": {
+        "login": "TimStewartJ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/37033036?v=4"
+      },
+      "description": "Software-only revival of the discontinued Lululemon MIRROR fitness mirror (aka lululemon Studio Mirror, originally by Mirror.co): replacement Android home app with clock, weather and photo dashboards, phone web controls, Wi-Fi setup, LAN OTA updates with rollback, and FCast casting. Original Qualcomm units; no mainboard swap.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose",
+      "stargazersCount": 39,
+      "forksCount": 3,
+      "language": "Python",
+      "topics": [
+        "android",
+        "e-waste",
+        "fcast",
+        "home-assistant",
+        "ifc6309",
+        "lululemon-mirror",
+        "lululemon-mirror-smartmirror",
+        "lululemon-studio-mirror",
+        "magic-mirror",
+        "mirror-fitness",
+        "msm8916",
+        "repurpose",
+        "right-to-repair",
+        "smart-mirror"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TimStewartJ/lululemon-mirror-repurpose/releases{/id}",
+      "updatedAt": "2026-12-17T18:17:51Z",
+      "createdAt": "2026-08-25T22:30:44Z",
+      "pushedAt": "2026-12-16T17:37:21Z",
+      "downloadCount": 162,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.0",
+          "publishedAt": "2026-10-01T16:04:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.0",
+        "fileName": "mirror-home-2.2.0.apk",
+        "apkUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose/releases/download/v2.2.0/mirror-home-2.2.0.apk",
+        "size": 4435410,
+        "publishedAt": "2026-10-01T16:04:43Z"
+      },
+      "latestReleaseDate": "2026-10-01T16:04:43Z",
+      "releaseRecency": 78,
+      "releaseRecencyText": "Released 78 days ago",
+      "trendingScore": 26.78,
+      "iconUrl": null,
+      "categories": [
+        "clock",
+        "connectivity",
+        "remote-controller",
+        "sports-health",
+        "unit-converter",
         "weather",
         "trending"
       ]
@@ -1521,7 +1604,7 @@
       "updatedAt": "2026-12-16T16:09:31Z",
       "createdAt": "2026-10-26T18:59:47Z",
       "pushedAt": "2026-11-11T16:09:00Z",
-      "downloadCount": 1603,
+      "downloadCount": 1621,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1539,9 +1622,9 @@
         "publishedAt": "2026-11-11T15:36:47Z"
       },
       "latestReleaseDate": "2026-11-11T15:36:47Z",
-      "releaseRecency": 35,
-      "releaseRecencyText": "Released 35 days ago",
-      "trendingScore": 93.9,
+      "releaseRecency": 37,
+      "releaseRecencyText": "Released 37 days ago",
+      "trendingScore": 80.34,
       "iconUrl": "https://raw.githubusercontent.com/DarkAspect1/Lucid-Alarm/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "clock",
@@ -1550,68 +1633,64 @@
       ]
     },
     {
-      "id": 1346683510,
-      "name": "lululemon-mirror-repurpose",
-      "fullName": "TimStewartJ/lululemon-mirror-repurpose",
+      "id": 478249469,
+      "name": "hangman-compose",
+      "fullName": "RajashekarRaju/hangman-compose",
       "owner": {
-        "login": "TimStewartJ",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/37033036?v=4"
+        "login": "RajashekarRaju",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25173010?v=4"
       },
-      "description": "Software-only revival of the discontinued Lululemon MIRROR fitness mirror (aka lululemon Studio Mirror, originally by Mirror.co): replacement Android home app with clock, weather and photo dashboards, phone web controls, Wi-Fi setup, LAN OTA updates with rollback, and FCast casting. Original Qualcomm units; no mainboard swap.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose",
+      "description": "🎮 Kotlin Multiplatform Hangman (Android, Desktop, Web, iOS) built with Compose Multiplatform. Modular architecture with shared game engine, dynamic word catalog (DSL), responsive layouts, custom creepy-themed UI + animations, cross-platform audio, hints/timer/difficulty modes, persistent settings/history, automated CI/CD deployed to GitHub pages.",
+      "defaultBranch": "development",
+      "htmlUrl": "https://github.com/RajashekarRaju/hangman-compose",
       "stargazersCount": 38,
-      "forksCount": 3,
-      "language": "Python",
+      "forksCount": 8,
+      "language": "Kotlin",
       "topics": [
-        "android",
-        "e-waste",
-        "fcast",
-        "home-assistant",
-        "ifc6309",
-        "lululemon-mirror",
-        "lululemon-mirror-smartmirror",
-        "lululemon-studio-mirror",
-        "magic-mirror",
-        "mirror-fitness",
-        "msm8916",
-        "repurpose",
-        "right-to-repair",
-        "smart-mirror"
+        "compose-android",
+        "compose-multiplatform",
+        "cross-platform",
+        "desktop-app",
+        "hangman-game",
+        "ios-app",
+        "jetpack-components",
+        "jetpack-compose",
+        "koin-injection",
+        "kotlin-android",
+        "kotlin-multiplatform",
+        "material3-compose-ui",
+        "wasm",
+        "webassembly"
       ],
-      "releasesUrl": "https://api.github.com/repos/TimStewartJ/lululemon-mirror-repurpose/releases{/id}",
-      "updatedAt": "2026-12-11T23:55:29Z",
-      "createdAt": "2026-08-25T22:30:44Z",
-      "pushedAt": "2026-12-16T17:37:21Z",
-      "downloadCount": 162,
-      "openIssuesCount": 7,
+      "releasesUrl": "https://api.github.com/repos/RajashekarRaju/hangman-compose/releases{/id}",
+      "updatedAt": "2026-12-01T07:53:26Z",
+      "createdAt": "2022-04-05T18:17:06Z",
+      "pushedAt": "2026-03-12T07:51:34Z",
+      "downloadCount": 216,
+      "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.2.0",
-          "publishedAt": "2026-10-01T16:04:43Z"
+          "tag": "v0.3.0",
+          "publishedAt": "2026-03-06T06:53:25Z"
         }
       },
       "androidApk": {
-        "tag": "v2.2.0",
-        "fileName": "mirror-home-2.2.0.apk",
-        "apkUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose/releases/download/v2.2.0/mirror-home-2.2.0.apk",
-        "size": 4435410,
-        "publishedAt": "2026-10-01T16:04:43Z"
+        "tag": "v0.3.0",
+        "fileName": "hangman-android.apk",
+        "apkUrl": "https://github.com/RajashekarRaju/hangman-compose/releases/download/v0.3.0/hangman-android.apk",
+        "size": 13869512,
+        "publishedAt": "2026-03-06T06:53:25Z"
       },
-      "latestReleaseDate": "2026-10-01T16:04:43Z",
-      "releaseRecency": 76,
-      "releaseRecencyText": "Released 76 days ago",
-      "trendingScore": 30.73,
-      "iconUrl": null,
+      "latestReleaseDate": "2026-03-06T06:53:25Z",
+      "releaseRecency": 288,
+      "releaseRecencyText": "Released 288 days ago",
+      "trendingScore": 60.33,
+      "iconUrl": "https://raw.githubusercontent.com/RajashekarRaju/hangman-compose/development/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "clock",
-        "connectivity",
-        "remote-controller",
-        "sports-health",
-        "unit-converter",
-        "weather",
+        "music-audio",
         "trending"
       ]
     },
@@ -1627,7 +1706,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/rbouaf/material-clock",
       "stargazersCount": 36,
-      "forksCount": 30,
+      "forksCount": 31,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -1655,7 +1734,7 @@
       "updatedAt": "2026-12-15T11:55:03Z",
       "createdAt": "2026-08-14T11:36:20Z",
       "pushedAt": "2026-08-14T11:52:16Z",
-      "downloadCount": 302,
+      "downloadCount": 306,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1673,9 +1752,9 @@
         "publishedAt": "2026-08-14T11:52:18Z"
       },
       "latestReleaseDate": "2026-08-14T11:52:18Z",
-      "releaseRecency": 125,
-      "releaseRecencyText": "Released 125 days ago",
-      "trendingScore": 74.76,
+      "releaseRecency": 126,
+      "releaseRecencyText": "Released 126 days ago",
+      "trendingScore": 63.71,
       "iconUrl": null,
       "categories": [
         "clock",
@@ -1711,7 +1790,7 @@
       "updatedAt": "2026-12-02T12:56:42Z",
       "createdAt": "2026-10-21T11:19:09Z",
       "pushedAt": "2026-12-14T12:54:07Z",
-      "downloadCount": 539,
+      "downloadCount": 549,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1729,9 +1808,9 @@
         "publishedAt": "2026-11-01T17:53:46Z"
       },
       "latestReleaseDate": "2026-11-01T17:53:46Z",
-      "releaseRecency": 45,
-      "releaseRecencyText": "Released 45 days ago",
-      "trendingScore": 38.95,
+      "releaseRecency": 47,
+      "releaseRecencyText": "Released 47 days ago",
+      "trendingScore": 33.79,
       "iconUrl": null,
       "categories": [
         "clock",
@@ -1785,9 +1864,9 @@
         "publishedAt": "2026-12-14T02:48:36Z"
       },
       "latestReleaseDate": "2026-12-14T02:48:36Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 51.83,
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 39.2,
       "iconUrl": null,
       "categories": [
         "clock",
@@ -1816,7 +1895,7 @@
       "updatedAt": "2026-12-02T10:35:28Z",
       "createdAt": "2024-02-20T10:18:39Z",
       "pushedAt": "2026-11-26T11:14:34Z",
-      "downloadCount": 3724,
+      "downloadCount": 3736,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1834,13 +1913,73 @@
         "publishedAt": "2026-11-21T17:42:28Z"
       },
       "latestReleaseDate": "2026-11-21T17:42:28Z",
-      "releaseRecency": 25,
-      "releaseRecencyText": "Released 25 days ago",
-      "trendingScore": 30.47,
-      "iconUrl": "https://raw.githubusercontent.com/ldeso/blitz/master/metadata/en-US/images/icon.png",
+      "releaseRecency": 27,
+      "releaseRecencyText": "Released 27 days ago",
+      "trendingScore": 25.47,
+      "iconUrl": null,
       "categories": [
         "clock",
         "games",
+        "trending"
+      ]
+    },
+    {
+      "id": 1401706265,
+      "name": "virgube",
+      "fullName": "mukunjin/virgube",
+      "owner": {
+        "login": "mukunjin",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/193701936?v=4"
+      },
+      "description": "An open-source, clean, and lightweight native Android timer for 3x3 Rubik's cubes, developed using Kotlin and Jetpack Compose.一款开源、简洁、轻量的 Android 原生三阶魔方计时器，采用 Kotlin + Jetpack Compose 开发。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mukunjin/virgube",
+      "stargazersCount": 24,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "kotlin-native",
+        "rubiks-cube",
+        "rubiks-cube-3x3",
+        "rubiks-cube-scrambler",
+        "rubiks-cube-solver",
+        "rubiks-cube-timer",
+        "rubikscube"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mukunjin/virgube/releases{/id}",
+      "updatedAt": "2026-11-15T03:51:49Z",
+      "createdAt": "2026-10-02T12:43:37Z",
+      "pushedAt": "2026-10-17T13:53:01Z",
+      "downloadCount": 39,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-10-17T14:01:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "virgube-1.0.0.apk",
+        "apkUrl": "https://github.com/mukunjin/virgube/releases/download/v1.0.0/virgube-1.0.0.apk",
+        "size": 8616848,
+        "publishedAt": "2026-10-17T14:01:35Z"
+      },
+      "latestReleaseDate": "2026-10-17T14:01:35Z",
+      "releaseRecency": 62,
+      "releaseRecencyText": "Released 62 days ago",
+      "trendingScore": 70.74,
+      "iconUrl": "https://raw.githubusercontent.com/mukunjin/virgube/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "clock",
         "trending"
       ]
     },
@@ -1884,7 +2023,7 @@
       "updatedAt": "2026-12-09T00:55:21Z",
       "createdAt": "2026-06-23T08:04:29Z",
       "pushedAt": "2026-07-15T18:11:10Z",
-      "downloadCount": 645,
+      "downloadCount": 652,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1902,9 +2041,9 @@
         "publishedAt": "2026-06-28T09:32:28Z"
       },
       "latestReleaseDate": "2026-06-28T09:32:28Z",
-      "releaseRecency": 172,
-      "releaseRecencyText": "Released 172 days ago",
-      "trendingScore": 62.86,
+      "releaseRecency": 173,
+      "releaseRecencyText": "Released 173 days ago",
+      "trendingScore": 62.85,
       "iconUrl": "https://raw.githubusercontent.com/agupta07505/Tsuzuku/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "clock",

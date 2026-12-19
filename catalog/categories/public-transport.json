@@ -4,9 +4,59 @@
   "name": "Public Transport",
   "stringKey": "cat_name_public_transport",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
   "totalCount": 8,
   "repositories": [
+    {
+      "id": 12641222,
+      "name": "Transportr",
+      "fullName": "grote/Transportr",
+      "owner": {
+        "login": "grote",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/244947?v=4"
+      },
+      "description": "Free Public Transport Assistant without Ads or Tracking",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/grote/Transportr",
+      "stargazersCount": 1176,
+      "forksCount": 207,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "map",
+        "public-transportation"
+      ],
+      "releasesUrl": "https://api.github.com/repos/grote/Transportr/releases{/id}",
+      "updatedAt": "2026-12-18T13:16:25Z",
+      "createdAt": "2013-09-06T10:00:57Z",
+      "pushedAt": "2026-10-30T18:25:13Z",
+      "downloadCount": 10656,
+      "openIssuesCount": 117,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.2.3",
+          "publishedAt": "2024-12-07T19:36:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.2.3",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/grote/Transportr/releases/download/2.2.3/app-release.apk",
+        "size": 18499749,
+        "publishedAt": "2024-12-07T19:36:07Z"
+      },
+      "latestReleaseDate": "2024-12-07T19:36:07Z",
+      "releaseRecency": 741,
+      "releaseRecencyText": "Released 741 days ago",
+      "trendingScore": 24.85,
+      "iconUrl": "https://raw.githubusercontent.com/grote/Transportr/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "public-transport",
+        "trending"
+      ]
+    },
     {
       "id": 38433456,
       "name": "metrodroid",
@@ -41,7 +91,7 @@
       "updatedAt": "2026-12-14T13:54:03Z",
       "createdAt": "2015-07-02T13:10:08Z",
       "pushedAt": "2026-10-02T11:38:05Z",
-      "downloadCount": 8074,
+      "downloadCount": 8089,
       "openIssuesCount": 80,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -59,8 +109,8 @@
         "publishedAt": "2025-11-14T02:32:39Z"
       },
       "latestReleaseDate": "2025-11-14T02:32:39Z",
-      "releaseRecency": 398,
-      "releaseRecencyText": "Released 398 days ago",
+      "releaseRecency": 400,
+      "releaseRecencyText": "Released 400 days ago",
       "trendingScore": 43.23,
       "iconUrl": null,
       "categories": [
@@ -125,7 +175,7 @@
       "description": "The official Android app for OneBusAway",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/OneBusAway/onebusaway-android",
-      "stargazersCount": 585,
+      "stargazersCount": 586,
       "forksCount": 414,
       "language": "Kotlin",
       "topics": [
@@ -137,10 +187,10 @@
         "transit"
       ],
       "releasesUrl": "https://api.github.com/repos/OneBusAway/onebusaway-android/releases{/id}",
-      "updatedAt": "2026-12-14T15:17:46Z",
+      "updatedAt": "2026-12-18T03:13:35Z",
       "createdAt": "2011-06-10T01:07:10Z",
       "pushedAt": "2026-12-14T21:57:31Z",
-      "downloadCount": 9126,
+      "downloadCount": 9393,
       "openIssuesCount": 211,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -158,64 +208,11 @@
         "publishedAt": "2024-11-03T15:14:52Z"
       },
       "latestReleaseDate": "2024-11-03T15:14:52Z",
-      "releaseRecency": 774,
-      "releaseRecencyText": "Released 774 days ago",
-      "trendingScore": 45.06,
+      "releaseRecency": 775,
+      "releaseRecencyText": "Released 775 days ago",
+      "trendingScore": 45.07,
       "iconUrl": "https://raw.githubusercontent.com/OneBusAway/onebusaway-android/main/onebusaway-android/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
-        "public-transport",
-        "trending"
-      ]
-    },
-    {
-      "id": 234996274,
-      "name": "nfsee",
-      "fullName": "nfcim/nfsee",
-      "owner": {
-        "login": "nfcim",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/38403267?v=4"
-      },
-      "description": "Read your Transit/Bank/ID cards on Android/iOS phone with NFSee App",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/nfcim/nfsee",
-      "stargazersCount": 308,
-      "forksCount": 34,
-      "language": "Dart",
-      "topics": [
-        "flutter",
-        "flutter-app",
-        "nfc",
-        "nfc-reader",
-        "nfc-tag"
-      ],
-      "releasesUrl": "https://api.github.com/repos/nfcim/nfsee/releases{/id}",
-      "updatedAt": "2026-12-09T00:58:54Z",
-      "createdAt": "2020-01-20T01:32:55Z",
-      "pushedAt": "2026-03-01T16:09:12Z",
-      "downloadCount": 2622,
-      "openIssuesCount": 15,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.4.0+20400",
-          "publishedAt": "2025-01-16T14:35:35Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.4.0+20400",
-        "fileName": "app-debug.apk",
-        "apkUrl": "https://github.com/nfcim/nfsee/releases/download/v2.4.0%2B20400/app-debug.apk",
-        "size": 203039802,
-        "publishedAt": "2025-01-16T14:35:35Z"
-      },
-      "latestReleaseDate": "2025-01-16T14:35:35Z",
-      "releaseRecency": 700,
-      "releaseRecencyText": "Released 700 days ago",
-      "trendingScore": 16.83,
-      "iconUrl": "https://raw.githubusercontent.com/nfcim/nfsee/master/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "connectivity",
         "public-transport",
         "trending"
       ]
@@ -232,7 +229,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ImNoammm/Kav",
       "stargazersCount": 93,
-      "forksCount": 16,
+      "forksCount": 17,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -257,9 +254,9 @@
       "releasesUrl": "https://api.github.com/repos/ImNoammm/Kav/releases{/id}",
       "updatedAt": "2026-12-16T08:54:53Z",
       "createdAt": "2026-09-09T08:10:55Z",
-      "pushedAt": "2026-12-17T17:00:56Z",
-      "downloadCount": 7844,
-      "openIssuesCount": 3,
+      "pushedAt": "2026-12-18T15:55:13Z",
+      "downloadCount": 7745,
+      "openIssuesCount": 15,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -276,9 +273,9 @@
         "publishedAt": "2026-12-16T22:26:36Z"
       },
       "latestReleaseDate": "2026-12-16T22:26:36Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 84.79,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 84.6,
       "iconUrl": "https://raw.githubusercontent.com/ImNoammm/Kav/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "calendar-agenda",
@@ -314,9 +311,9 @@
       "releasesUrl": "https://api.github.com/repos/mtransitapps/mtransit-for-android/releases{/id}",
       "updatedAt": "2026-11-12T15:53:48Z",
       "createdAt": "2014-09-30T18:11:34Z",
-      "pushedAt": "2026-12-17T15:04:25Z",
-      "downloadCount": 2236,
-      "openIssuesCount": 78,
+      "pushedAt": "2026-12-19T02:15:22Z",
+      "downloadCount": 2243,
+      "openIssuesCount": 80,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -333,8 +330,8 @@
         "publishedAt": "2026-10-31T13:43:01Z"
       },
       "latestReleaseDate": "2026-10-31T13:43:01Z",
-      "releaseRecency": 47,
-      "releaseRecencyText": "Released 47 days ago",
+      "releaseRecency": 48,
+      "releaseRecencyText": "Released 48 days ago",
       "trendingScore": 40.12,
       "iconUrl": null,
       "categories": [
@@ -368,8 +365,8 @@
       "releasesUrl": "https://api.github.com/repos/TrafArch/TrafArch/releases{/id}",
       "updatedAt": "2026-12-14T09:34:48Z",
       "createdAt": "2026-10-12T04:30:22Z",
-      "pushedAt": "2026-12-17T16:53:26Z",
-      "downloadCount": 431,
+      "pushedAt": "2026-12-19T06:56:15Z",
+      "downloadCount": 438,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -387,10 +384,10 @@
         "publishedAt": "2026-11-28T12:03:02Z"
       },
       "latestReleaseDate": "2026-11-28T12:03:02Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago",
-      "trendingScore": 26.82,
-      "iconUrl": "https://raw.githubusercontent.com/TrafArch/TrafArch/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 26.47,
+      "iconUrl": null,
       "categories": [
         "connectivity",
         "public-transport",
@@ -425,7 +422,7 @@
       "updatedAt": "2026-12-17T03:46:52Z",
       "createdAt": "2026-11-11T05:18:08Z",
       "pushedAt": "2026-12-16T13:50:12Z",
-      "downloadCount": 158,
+      "downloadCount": 159,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -443,9 +440,9 @@
         "publishedAt": "2026-12-16T13:50:07Z"
       },
       "latestReleaseDate": "2026-12-16T13:50:07Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 78.78,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 78.11,
       "iconUrl": null,
       "categories": [
         "public-transport",

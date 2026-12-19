@@ -4,8 +4,8 @@
   "name": "Social Network",
   "stringKey": "cat_name_social_network",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 6,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 11,
   "repositories": [
     {
       "id": 23427654,
@@ -19,7 +19,7 @@
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/spacecowboy/Feeder",
       "stargazersCount": 3191,
-      "forksCount": 237,
+      "forksCount": 238,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -33,9 +33,9 @@
       "releasesUrl": "https://api.github.com/repos/spacecowboy/Feeder/releases{/id}",
       "updatedAt": "2026-12-17T12:18:22Z",
       "createdAt": "2014-08-28T12:50:32Z",
-      "pushedAt": "2026-12-15T21:31:19Z",
-      "downloadCount": 217445,
-      "openIssuesCount": 257,
+      "pushedAt": "2026-12-18T22:42:57Z",
+      "downloadCount": 217911,
+      "openIssuesCount": 254,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -52,15 +52,142 @@
         "publishedAt": "2026-11-22T21:12:10Z"
       },
       "latestReleaseDate": "2026-11-22T21:12:10Z",
-      "releaseRecency": 24,
-      "releaseRecencyText": "Released 24 days ago",
-      "trendingScore": 66.2,
+      "releaseRecency": 26,
+      "releaseRecencyText": "Released 26 days ago",
+      "trendingScore": 113.2,
       "iconUrl": "https://raw.githubusercontent.com/spacecowboy/Feeder/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "internet",
         "news",
         "reading",
         "social-network",
+        "trending"
+      ]
+    },
+    {
+      "id": 652400579,
+      "name": "voyager",
+      "fullName": "aeharding/voyager",
+      "owner": {
+        "login": "aeharding",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2166114?v=4"
+      },
+      "description": "Voyager — a beautiful app for Lemmy and Piefed",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/aeharding/voyager",
+      "stargazersCount": 1853,
+      "forksCount": 179,
+      "language": "TypeScript",
+      "topics": [
+        "activitypub",
+        "android-app",
+        "capacitor",
+        "fediverse",
+        "ionic",
+        "ios-app",
+        "lemmy",
+        "link-aggregator",
+        "piefed",
+        "pwa",
+        "reactjs",
+        "universal-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/aeharding/voyager/releases{/id}",
+      "updatedAt": "2026-12-17T23:41:49Z",
+      "createdAt": "2023-06-12T02:02:54Z",
+      "pushedAt": "2026-12-14T07:35:10Z",
+      "downloadCount": 100368,
+      "openIssuesCount": 260,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.49.1",
+          "publishedAt": "2026-09-13T05:07:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.49.1",
+        "fileName": "Voyager-Android-2.49.1.apk",
+        "apkUrl": "https://github.com/aeharding/voyager/releases/download/2.49.1/Voyager-Android-2.49.1.apk",
+        "size": 8378734,
+        "publishedAt": "2026-09-13T05:07:24Z"
+      },
+      "latestReleaseDate": "2026-09-13T05:07:24Z",
+      "releaseRecency": 97,
+      "releaseRecencyText": "Released 97 days ago",
+      "trendingScore": 28.82,
+      "iconUrl": "https://raw.githubusercontent.com/aeharding/voyager/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "forum",
+        "social-network",
+        "trending"
+      ]
+    },
+    {
+      "id": 171051201,
+      "name": "zeus",
+      "fullName": "ZeusLN/zeus",
+      "owner": {
+        "login": "ZeusLN",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/47701173?v=4"
+      },
+      "description": "A mobile Bitcoin wallet fit for the gods. ⚡️ Est. 563345",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/ZeusLN/zeus",
+      "stargazersCount": 1411,
+      "forksCount": 273,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "bitcoin",
+        "cashu",
+        "core-lightning",
+        "cryptocurrency",
+        "ecash",
+        "ios",
+        "ldk",
+        "lightning",
+        "lightning-network",
+        "lnd",
+        "lndhub",
+        "micropayments",
+        "nostr",
+        "payments",
+        "react-native",
+        "self-custody",
+        "typescript"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ZeusLN/zeus/releases{/id}",
+      "updatedAt": "2026-12-18T21:13:31Z",
+      "createdAt": "2019-02-16T20:58:09Z",
+      "pushedAt": "2026-12-18T21:33:43Z",
+      "downloadCount": 110622,
+      "openIssuesCount": 659,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v13.2.5",
+          "publishedAt": "2026-11-16T15:01:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v13.2.5",
+        "fileName": "zeus-v13.2.5-universal.apk",
+        "apkUrl": "https://github.com/ZeusLN/zeus/releases/download/v13.2.5/zeus-v13.2.5-universal.apk",
+        "size": 206807143,
+        "publishedAt": "2026-11-16T15:01:11Z"
+      },
+      "latestReleaseDate": "2026-11-16T15:01:11Z",
+      "releaseRecency": 32,
+      "releaseRecencyText": "Released 32 days ago",
+      "trendingScore": 21.86,
+      "iconUrl": null,
+      "categories": [
+        "money",
+        "social-network",
+        "wallet",
         "trending"
       ]
     },
@@ -90,8 +217,8 @@
       "updatedAt": "2026-12-16T07:47:11Z",
       "createdAt": "2022-01-01T22:35:56Z",
       "pushedAt": "2026-12-07T22:38:26Z",
-      "downloadCount": 50931,
-      "openIssuesCount": 172,
+      "downloadCount": 51086,
+      "openIssuesCount": 173,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -108,9 +235,9 @@
         "publishedAt": "2026-07-21T13:03:06Z"
       },
       "latestReleaseDate": "2026-07-21T13:03:06Z",
-      "releaseRecency": 149,
-      "releaseRecencyText": "Released 149 days ago",
-      "trendingScore": 54.87,
+      "releaseRecency": 150,
+      "releaseRecencyText": "Released 150 days ago",
+      "trendingScore": 54.86,
       "iconUrl": "https://raw.githubusercontent.com/LemmyNet/jerboa/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "forum",
@@ -147,8 +274,8 @@
       "updatedAt": "2026-12-10T19:26:29Z",
       "createdAt": "2023-06-11T16:03:16Z",
       "pushedAt": "2026-12-14T12:14:23Z",
-      "downloadCount": 64127,
-      "openIssuesCount": 274,
+      "downloadCount": 64376,
+      "openIssuesCount": 275,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -165,9 +292,9 @@
         "publishedAt": "2026-01-07T04:11:20Z"
       },
       "latestReleaseDate": "2026-01-07T04:11:20Z",
-      "releaseRecency": 344,
-      "releaseRecencyText": "Released 344 days ago",
-      "trendingScore": 61.06,
+      "releaseRecency": 346,
+      "releaseRecencyText": "Released 346 days ago",
+      "trendingScore": 43.04,
       "iconUrl": "https://raw.githubusercontent.com/thunder-app/thunder/develop/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "forum",
@@ -224,6 +351,120 @@
       ]
     },
     {
+      "id": 730223323,
+      "name": "pixelix",
+      "fullName": "ghostbyte-dev/pixelix",
+      "owner": {
+        "login": "ghostbyte-dev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/205984854?v=4"
+      },
+      "description": "Mobile app for Pixelfed and Vernissage",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/ghostbyte-dev/pixelix",
+      "stargazersCount": 369,
+      "forksCount": 32,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "ghostbyte",
+        "ios-app",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-multiplatform",
+        "pixelfed",
+        "pixelix",
+        "vernissage"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ghostbyte-dev/pixelix/releases{/id}",
+      "updatedAt": "2026-12-18T05:05:09Z",
+      "createdAt": "2023-12-11T13:15:49Z",
+      "pushedAt": "2026-12-19T00:59:57Z",
+      "downloadCount": 12794,
+      "openIssuesCount": 43,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.2.2",
+          "publishedAt": "2026-09-20T21:10:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.2.2",
+        "fileName": "pixelix_v5.2.2.apk",
+        "apkUrl": "https://github.com/ghostbyte-dev/pixelix/releases/download/v5.2.2/pixelix_v5.2.2.apk",
+        "size": 9398717,
+        "publishedAt": "2026-09-20T21:10:49Z"
+      },
+      "latestReleaseDate": "2026-09-20T21:10:49Z",
+      "releaseRecency": 89,
+      "releaseRecencyText": "Released 89 days ago",
+      "trendingScore": 79.69,
+      "iconUrl": "https://raw.githubusercontent.com/ghostbyte-dev/pixelix/dev/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "social-network",
+        "trending"
+      ]
+    },
+    {
+      "id": 686600057,
+      "name": "pachli-android",
+      "fullName": "pachli/pachli-android",
+      "owner": {
+        "login": "pachli",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/143730247?v=4"
+      },
+      "description": "The Pachli Android app",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/pachli/pachli-android",
+      "stargazersCount": 271,
+      "forksCount": 34,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "kotlin",
+        "kotlin-android",
+        "mastodon",
+        "mastodon-client",
+        "mastodon-social-network",
+        "paging3",
+        "social-media"
+      ],
+      "releasesUrl": "https://api.github.com/repos/pachli/pachli-android/releases{/id}",
+      "updatedAt": "2026-12-18T14:22:50Z",
+      "createdAt": "2023-09-03T10:44:58Z",
+      "pushedAt": "2026-12-18T22:37:28Z",
+      "downloadCount": 11287,
+      "openIssuesCount": 211,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.11.0",
+          "publishedAt": "2026-11-29T14:04:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.11.0",
+        "fileName": "Pachli_3.11.0_58_c8cb6317_blueGithub_release-signed.apk",
+        "apkUrl": "https://github.com/pachli/pachli-android/releases/download/v3.11.0/Pachli_3.11.0_58_c8cb6317_blueGithub_release-signed.apk",
+        "size": 34177408,
+        "publishedAt": "2026-11-29T14:04:28Z"
+      },
+      "latestReleaseDate": "2026-11-29T14:04:28Z",
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 98.51,
+      "iconUrl": "https://raw.githubusercontent.com/pachli/pachli-android/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "messaging",
+        "social-network",
+        "trending"
+      ]
+    },
+    {
       "id": 664480223,
       "name": "MastodonRedirect",
       "fullName": "zacharee/MastodonRedirect",
@@ -242,7 +483,7 @@
       "updatedAt": "2026-12-01T02:06:19Z",
       "createdAt": "2023-07-10T04:33:23Z",
       "pushedAt": "2026-12-14T18:37:22Z",
-      "downloadCount": 33417,
+      "downloadCount": 34221,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -260,9 +501,9 @@
         "publishedAt": "2026-12-14T18:37:23Z"
       },
       "latestReleaseDate": "2026-12-14T18:37:23Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 27.44,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 27.43,
       "iconUrl": null,
       "categories": [
         "forum",
@@ -318,6 +559,67 @@
       "categories": [
         "social-network",
         "new-releases"
+      ]
+    },
+    {
+      "id": 838072610,
+      "name": "RaccoonForFriendica",
+      "fullName": "LiveFastEatTrashRaccoon/RaccoonForFriendica",
+      "owner": {
+        "login": "LiveFastEatTrashRaccoon",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/177485257?v=4"
+      },
+      "description": "A Kotlin Multiplatform client for Mastodon and Friendica",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica",
+      "stargazersCount": 102,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "compose-multiplatform",
+        "compose-ui",
+        "coroutines",
+        "fediverse-client",
+        "friendica",
+        "jetbrains-compose",
+        "kotlin",
+        "kotlin-multiplatform",
+        "mastodon",
+        "mastodon-app",
+        "mastodon-client",
+        "mvi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/LiveFastEatTrashRaccoon/RaccoonForFriendica/releases{/id}",
+      "updatedAt": "2026-12-13T17:48:07Z",
+      "createdAt": "2024-08-04T21:23:55Z",
+      "pushedAt": "2026-12-18T18:06:17Z",
+      "downloadCount": 5426,
+      "openIssuesCount": 32,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.2.3",
+          "publishedAt": "2026-12-16T22:20:15Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.2.3",
+        "fileName": "RaccoonForFriendica-universal-release.apk",
+        "apkUrl": "https://github.com/LiveFastEatTrashRaccoon/RaccoonForFriendica/releases/download/1.2.3/RaccoonForFriendica-universal-release.apk",
+        "size": 21450313,
+        "publishedAt": "2026-12-16T22:20:15Z"
+      },
+      "latestReleaseDate": "2026-12-16T22:20:15Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 71.36,
+      "iconUrl": "https://raw.githubusercontent.com/LiveFastEatTrashRaccoon/RaccoonForFriendica/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "messaging",
+        "social-network",
+        "trending"
       ]
     }
   ]

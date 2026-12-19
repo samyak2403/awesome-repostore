@@ -4,8 +4,8 @@
   "name": "File Encryption & Vault",
   "stringKey": "cat_name_file_encryption",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 10,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 18,
   "repositories": [
     {
       "id": 560284721,
@@ -18,8 +18,8 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ente/ente",
-      "stargazersCount": 31132,
-      "forksCount": 2000,
+      "stargazersCount": 31171,
+      "forksCount": 2009,
       "language": "Dart",
       "topics": [
         "2fa",
@@ -41,11 +41,11 @@
         "zero-knowledge"
       ],
       "releasesUrl": "https://api.github.com/repos/ente/ente/releases{/id}",
-      "updatedAt": "2026-12-17T12:28:35Z",
+      "updatedAt": "2026-12-19T07:47:25Z",
       "createdAt": "2022-11-01T06:10:25Z",
-      "pushedAt": "2026-12-17T11:30:26Z",
-      "downloadCount": 1551953,
-      "openIssuesCount": 195,
+      "pushedAt": "2026-12-19T07:06:59Z",
+      "downloadCount": 1560499,
+      "openIssuesCount": 203,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -62,15 +62,86 @@
         "publishedAt": "2026-12-14T08:58:41Z"
       },
       "latestReleaseDate": "2026-12-14T08:58:41Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "popularityScore": 35132,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "popularityScore": 35189,
       "iconUrl": null,
       "categories": [
         "file-encryption",
         "gallery",
         "password-2fa",
-        "security"
+        "security",
+        "trending"
+      ]
+    },
+    {
+      "id": 85371712,
+      "name": "brook",
+      "fullName": "txthinking/brook",
+      "owner": {
+        "login": "txthinking",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1241807?v=4"
+      },
+      "description": "A cross-platform programmable network tool",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/txthinking/brook",
+      "stargazersCount": 15219,
+      "forksCount": 2353,
+      "language": "Go",
+      "topics": [
+        "android",
+        "cross-platform",
+        "decryption",
+        "encryption",
+        "ios",
+        "linux",
+        "macos",
+        "mitm",
+        "network-analysis",
+        "network-monitoring",
+        "network-programming",
+        "network-security",
+        "openwrt",
+        "packet-capture",
+        "proxy",
+        "socks5",
+        "tls",
+        "vpn",
+        "windows",
+        "zero-configuration"
+      ],
+      "releasesUrl": "https://api.github.com/repos/txthinking/brook/releases{/id}",
+      "updatedAt": "2026-12-19T02:28:52Z",
+      "createdAt": "2017-03-18T03:00:28Z",
+      "pushedAt": "2026-11-25T10:15:03Z",
+      "downloadCount": 16855,
+      "openIssuesCount": 25,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v20270101",
+          "publishedAt": "2026-09-14T04:56:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v20270101",
+        "fileName": "Brook.apk",
+        "apkUrl": "https://github.com/txthinking/brook/releases/download/v20270101/Brook.apk",
+        "size": 150474019,
+        "publishedAt": "2026-09-14T04:56:56Z"
+      },
+      "latestReleaseDate": "2026-09-14T04:56:56Z",
+      "releaseRecency": 96,
+      "releaseRecencyText": "Released 96 days ago",
+      "trendingScore": 130.43,
+      "iconUrl": null,
+      "categories": [
+        "file-encryption",
+        "network-analyzer",
+        "tools",
+        "vpn",
+        "trending"
       ]
     },
     {
@@ -84,8 +155,8 @@
       "description": "A free, secure and open source app for Android to manage your 2-step verification tokens.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/beemdevelopment/Aegis",
-      "stargazersCount": 13844,
-      "forksCount": 648,
+      "stargazersCount": 13866,
+      "forksCount": 650,
       "language": "Java",
       "topics": [
         "2fa",
@@ -99,10 +170,10 @@
         "totp"
       ],
       "releasesUrl": "https://api.github.com/repos/beemdevelopment/Aegis/releases{/id}",
-      "updatedAt": "2026-12-17T11:59:00Z",
+      "updatedAt": "2026-12-19T07:21:07Z",
       "createdAt": "2016-08-15T19:10:31Z",
       "pushedAt": "2026-11-27T12:25:54Z",
-      "downloadCount": 345237,
+      "downloadCount": 346915,
       "openIssuesCount": 132,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -120,9 +191,9 @@
         "publishedAt": "2026-09-06T10:31:12Z"
       },
       "latestReleaseDate": "2026-09-06T10:31:12Z",
-      "releaseRecency": 102,
-      "releaseRecencyText": "Released 102 days ago",
-      "trendingScore": 105.35,
+      "releaseRecency": 103,
+      "releaseRecencyText": "Released 103 days ago",
+      "trendingScore": 133.42,
       "iconUrl": "https://raw.githubusercontent.com/beemdevelopment/Aegis/master/metadata/en-US/images/icon.png",
       "categories": [
         "file-encryption",
@@ -141,8 +212,8 @@
       "description": "Lightweight vault and password manager for Android, KeePassDX allows editing encrypted data in a single file in KeePass format and fill in the forms in a secure way.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Kunzisoft/KeePassDX",
-      "stargazersCount": 7937,
-      "forksCount": 468,
+      "stargazersCount": 7942,
+      "forksCount": 469,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -162,11 +233,11 @@
         "vault"
       ],
       "releasesUrl": "https://api.github.com/repos/Kunzisoft/KeePassDX/releases{/id}",
-      "updatedAt": "2026-12-17T10:52:59Z",
+      "updatedAt": "2026-12-19T01:52:49Z",
       "createdAt": "2017-10-17T09:08:57Z",
       "pushedAt": "2026-12-13T12:11:17Z",
-      "downloadCount": 518525,
-      "openIssuesCount": 583,
+      "downloadCount": 522071,
+      "openIssuesCount": 589,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -183,9 +254,9 @@
         "publishedAt": "2026-12-13T12:18:24Z"
       },
       "latestReleaseDate": "2026-12-13T12:18:24Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 79.41,
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 107.43,
       "iconUrl": null,
       "categories": [
         "file-encryption",
@@ -204,8 +275,8 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/capcom6/android-sms-gateway",
-      "stargazersCount": 6133,
-      "forksCount": 1110,
+      "stargazersCount": 6135,
+      "forksCount": 1111,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -222,36 +293,231 @@
         "ttl"
       ],
       "releasesUrl": "https://api.github.com/repos/capcom6/android-sms-gateway/releases{/id}",
-      "updatedAt": "2026-12-17T08:14:35Z",
+      "updatedAt": "2026-12-18T19:56:53Z",
       "createdAt": "2022-06-15T15:41:39Z",
-      "pushedAt": "2026-12-17T07:13:29Z",
-      "downloadCount": 118734,
-      "openIssuesCount": 33,
+      "pushedAt": "2026-12-18T23:58:12Z",
+      "downloadCount": 120355,
+      "openIssuesCount": 30,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.80.0",
-          "publishedAt": "2026-12-15T01:56:47Z"
+          "tag": "v1.80.1",
+          "publishedAt": "2026-12-16T05:24:12Z"
         }
       },
       "androidApk": {
-        "tag": "v1.80.0",
+        "tag": "v1.80.1",
         "fileName": "app-insecure.apk",
-        "apkUrl": "https://github.com/capcom6/android-sms-gateway/releases/download/v1.80.0/app-insecure.apk",
-        "size": 16651378,
-        "publishedAt": "2026-12-15T01:56:47Z"
+        "apkUrl": "https://github.com/capcom6/android-sms-gateway/releases/download/v1.80.1/app-insecure.apk",
+        "size": 16917897,
+        "publishedAt": "2026-12-16T05:24:12Z"
       },
-      "latestReleaseDate": "2026-12-15T01:56:47Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 106.57,
+      "latestReleaseDate": "2026-12-16T05:24:12Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 134.5,
       "iconUrl": "https://raw.githubusercontent.com/capcom6/android-sms-gateway/master/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "file-encryption",
         "phone-sms",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1204488303,
+      "name": "solomd",
+      "fullName": "zhitongblog/solomd",
+      "owner": {
+        "login": "zhitongblog",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/257219176?v=4"
+      },
+      "description": "A markdown editor — and the bridge to your LLM. Local-first, MIT, ~15 MB. Bundled MCP server lets Claude Code / Codex / Cursor drive your vault directly. 14 AI providers BYOK.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/zhitongblog/solomd",
+      "stargazersCount": 1970,
+      "forksCount": 150,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "android",
+        "autogit",
+        "byok",
+        "cross-platform",
+        "ios",
+        "knowledge-base",
+        "local-first",
+        "markdown",
+        "markdown-editor",
+        "mcp",
+        "mcp-server",
+        "mdzip",
+        "note-taking",
+        "obsidian-alternative",
+        "tauri",
+        "typora-alternative",
+        "vue",
+        "whiteboard",
+        "wikilinks"
+      ],
+      "releasesUrl": "https://api.github.com/repos/zhitongblog/solomd/releases{/id}",
+      "updatedAt": "2026-12-19T05:43:40Z",
+      "createdAt": "2026-04-08T03:52:45Z",
+      "pushedAt": "2026-12-17T14:53:31Z",
+      "downloadCount": 157442,
+      "openIssuesCount": 39,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.6.2",
+          "publishedAt": "2026-12-17T14:53:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.6.2",
+        "fileName": "SoloMD_5.6.2_universal.apk",
+        "apkUrl": "https://github.com/zhitongblog/solomd/releases/download/v5.6.2/SoloMD_5.6.2_universal.apk",
+        "size": 98650631,
+        "publishedAt": "2026-12-17T14:53:13Z"
+      },
+      "latestReleaseDate": "2026-12-17T14:53:13Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 175.51,
+      "iconUrl": "https://raw.githubusercontent.com/zhitongblog/solomd/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "ai-chat",
+        "draw",
+        "file-encryption",
+        "note",
+        "text-editor",
+        "writing",
+        "trending"
+      ]
+    },
+    {
+      "id": 441945943,
+      "name": "open-android-backup",
+      "fullName": "mrrfv/open-android-backup",
+      "owner": {
+        "login": "mrrfv",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/92185687?v=4"
+      },
+      "description": "Back up your device without vendor lock-ins, using insecure software or root. Supports encryption and compression out of the box. Works cross-platform.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/mrrfv/open-android-backup",
+      "stargazersCount": 1473,
+      "forksCount": 69,
+      "language": "CSS",
+      "topics": [
+        "adb",
+        "android",
+        "android-app",
+        "android-backup",
+        "backup",
+        "backup-script",
+        "bash-script",
+        "flutter",
+        "flutter-app",
+        "flutter-apps",
+        "linux",
+        "macos",
+        "phone-backup",
+        "privacy",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mrrfv/open-android-backup/releases{/id}",
+      "updatedAt": "2026-12-18T17:33:29Z",
+      "createdAt": "2021-12-26T17:22:12Z",
+      "pushedAt": "2026-12-05T07:50:31Z",
+      "downloadCount": 34258,
+      "openIssuesCount": 49,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.4",
+          "publishedAt": "2026-11-13T13:15:33Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.4",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/mrrfv/open-android-backup/releases/download/v1.2.4/app-arm64-v8a-release.apk",
+        "size": 17010065,
+        "publishedAt": "2026-11-13T13:15:33Z"
+      },
+      "latestReleaseDate": "2026-11-13T13:15:33Z",
+      "releaseRecency": 35,
+      "releaseRecencyText": "Released 35 days ago",
+      "trendingScore": 61.2,
+      "iconUrl": "https://raw.githubusercontent.com/mrrfv/open-android-backup/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "cloud-storage",
+        "development",
+        "file-encryption",
+        "security",
+        "trending"
+      ]
+    },
+    {
+      "id": 287088448,
+      "name": "Photok",
+      "fullName": "leonlatsch/Photok",
+      "owner": {
+        "login": "leonlatsch",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50983026?v=4"
+      },
+      "description": "Private photo vault for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/leonlatsch/Photok",
+      "stargazersCount": 1039,
+      "forksCount": 107,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "app",
+        "encryption",
+        "image",
+        "kotlin",
+        "photos",
+        "safe",
+        "security"
+      ],
+      "releasesUrl": "https://api.github.com/repos/leonlatsch/Photok/releases{/id}",
+      "updatedAt": "2026-12-18T07:41:25Z",
+      "createdAt": "2020-08-12T18:33:56Z",
+      "pushedAt": "2026-12-12T20:22:51Z",
+      "downloadCount": 34995,
+      "openIssuesCount": 66,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "3.11.0",
+          "publishedAt": "2026-12-12T18:25:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "3.11.0",
+        "fileName": "photok-3.11.0-foss.apk",
+        "apkUrl": "https://github.com/leonlatsch/Photok/releases/download/3.11.0/photok-3.11.0-foss.apk",
+        "size": 15230378,
+        "publishedAt": "2026-12-12T18:25:42Z"
+      },
+      "latestReleaseDate": "2026-12-12T18:25:42Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 80.96,
+      "iconUrl": "https://raw.githubusercontent.com/leonlatsch/Photok/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "file-encryption",
+        "gallery",
+        "security",
+        "trending"
       ]
     },
     {
@@ -308,6 +574,71 @@
       ]
     },
     {
+      "id": 1046834415,
+      "name": "trudido",
+      "fullName": "dominikmuellr/trudido",
+      "owner": {
+        "login": "dominikmuellr",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/178881644?v=4"
+      },
+      "description": "Simple tasks. Secure notes. Made in Europe.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dominikmuellr/trudido",
+      "stargazersCount": 259,
+      "forksCount": 14,
+      "language": "Dart",
+      "topics": [
+        "android-app",
+        "dart",
+        "encryption",
+        "europe",
+        "european",
+        "flutter",
+        "markdown",
+        "material-design",
+        "material-ui",
+        "minimal",
+        "mobile-development",
+        "notes",
+        "open-source-app",
+        "todo-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dominikmuellr/trudido/releases{/id}",
+      "updatedAt": "2026-12-15T08:04:03Z",
+      "createdAt": "2025-08-29T09:51:42Z",
+      "pushedAt": "2026-07-08T12:05:14Z",
+      "downloadCount": 6441,
+      "openIssuesCount": 16,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.5",
+          "publishedAt": "2026-05-04T06:36:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.5",
+        "fileName": "arm64-1.3.5.apk",
+        "apkUrl": "https://github.com/dominikmuellr/trudido/releases/download/v1.3.5/arm64-1.3.5.apk",
+        "size": 29875475,
+        "publishedAt": "2026-05-04T06:36:32Z"
+      },
+      "latestReleaseDate": "2026-05-04T06:36:32Z",
+      "releaseRecency": 229,
+      "releaseRecencyText": "Released 229 days ago",
+      "trendingScore": 20.88,
+      "iconUrl": "https://raw.githubusercontent.com/dominikmuellr/trudido/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "file-encryption",
+        "note",
+        "task",
+        "writing",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
       "id": 903001486,
       "name": "Calculator-Hide-Files",
       "fullName": "Binondi/Calculator-Hide-Files",
@@ -337,30 +668,30 @@
         "secure-storage"
       ],
       "releasesUrl": "https://api.github.com/repos/Binondi/Calculator-Hide-Files/releases{/id}",
-      "updatedAt": "2026-12-17T01:00:01Z",
+      "updatedAt": "2026-12-17T19:19:27Z",
       "createdAt": "2024-12-13T18:03:32Z",
-      "pushedAt": "2026-12-17T16:22:19Z",
-      "downloadCount": 13084,
-      "openIssuesCount": 3,
+      "pushedAt": "2026-12-19T07:04:51Z",
+      "downloadCount": 13455,
+      "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.1.9",
-          "publishedAt": "2026-12-13T12:51:10Z"
+          "tag": "v2.1.11",
+          "publishedAt": "2026-12-18T17:09:35Z"
         }
       },
       "androidApk": {
-        "tag": "v2.1.9",
+        "tag": "v2.1.11",
         "fileName": "app-release.apk",
-        "apkUrl": "https://github.com/Binondi/Calculator-Hide-Files/releases/download/v2.1.9/app-release.apk",
-        "size": 5662560,
-        "publishedAt": "2026-12-13T12:51:10Z"
+        "apkUrl": "https://github.com/Binondi/Calculator-Hide-Files/releases/download/v2.1.11/app-release.apk",
+        "size": 5687386,
+        "publishedAt": "2026-12-18T17:09:35Z"
       },
-      "latestReleaseDate": "2026-12-13T12:51:10Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 54.49,
+      "latestReleaseDate": "2026-12-18T17:09:35Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 54.48,
       "iconUrl": "https://raw.githubusercontent.com/Binondi/Calculator-Hide-Files/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "file-encryption",
@@ -436,6 +767,185 @@
       ]
     },
     {
+      "id": 1062013606,
+      "name": "PassVault",
+      "fullName": "jksalcedo/PassVault",
+      "owner": {
+        "login": "jksalcedo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/196589192?v=4"
+      },
+      "description": "A secure, lightweight, & offline password manager for Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/jksalcedo/PassVault",
+      "stargazersCount": 130,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "aes-encryption",
+        "android-app",
+        "android-keystore",
+        "argon2",
+        "bitwarden",
+        "credential-manager",
+        "keepass",
+        "offline-first",
+        "password",
+        "password-generator",
+        "password-manager",
+        "vault"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jksalcedo/PassVault/releases{/id}",
+      "updatedAt": "2026-12-06T05:53:43Z",
+      "createdAt": "2025-09-22T17:29:35Z",
+      "pushedAt": "2026-12-15T08:42:23Z",
+      "downloadCount": 5625,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.5",
+          "publishedAt": "2026-12-04T09:02:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.5",
+        "fileName": "PassVault-v2.2.5-b47-universal-release-signed.apk",
+        "apkUrl": "https://github.com/jksalcedo/PassVault/releases/download/v2.2.5/PassVault-v2.2.5-b47-universal-release-signed.apk",
+        "size": 5292281,
+        "publishedAt": "2026-12-04T09:02:59Z"
+      },
+      "latestReleaseDate": "2026-12-04T09:02:59Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 41.31,
+      "iconUrl": "https://raw.githubusercontent.com/jksalcedo/PassVault/master/metadata/en-US/images/icon.png",
+      "categories": [
+        "file-encryption",
+        "password-2fa",
+        "trending"
+      ]
+    },
+    {
+      "id": 457362078,
+      "name": "NextcloudPasswords",
+      "fullName": "hegocre/NextcloudPasswords",
+      "owner": {
+        "login": "hegocre",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/15657088?v=4"
+      },
+      "description": "Secure app for viewing passwords for the Nextcloud Passwords app. Supports end-to-end encryption.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/hegocre/NextcloudPasswords",
+      "stargazersCount": 91,
+      "forksCount": 10,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "nextcloud",
+        "password-manager"
+      ],
+      "releasesUrl": "https://api.github.com/repos/hegocre/NextcloudPasswords/releases{/id}",
+      "updatedAt": "2026-12-14T09:17:03Z",
+      "createdAt": "2022-02-09T13:06:17Z",
+      "pushedAt": "2026-12-13T15:28:20Z",
+      "downloadCount": 4269,
+      "openIssuesCount": 20,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.1",
+          "publishedAt": "2026-09-14T18:27:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.1",
+        "fileName": "nextcloud_passwords-v1.2.1-universal-release.apk",
+        "apkUrl": "https://github.com/hegocre/NextcloudPasswords/releases/download/v1.2.1/nextcloud_passwords-v1.2.1-universal-release.apk",
+        "size": 13804897,
+        "publishedAt": "2026-09-14T18:27:20Z"
+      },
+      "latestReleaseDate": "2026-09-14T18:27:20Z",
+      "releaseRecency": 95,
+      "releaseRecencyText": "Released 95 days ago",
+      "trendingScore": 61.03,
+      "iconUrl": "https://raw.githubusercontent.com/hegocre/NextcloudPasswords/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "cloud-storage",
+        "file-encryption",
+        "password-2fa",
+        "trending"
+      ]
+    },
+    {
+      "id": 1364832121,
+      "name": "OpenFlux-Android",
+      "fullName": "damnurmum/OpenFlux-Android",
+      "owner": {
+        "login": "damnurmum",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/177800305?v=4"
+      },
+      "description": "Android app for OpenFlux, an encrypted tunnel that looks like collaborative document editing (Yandex Docs, Mail.ru, Cups.online, Avito, Telemost and more): tunnel or SOCKS5 client, exit node on the phone and a VPS node wizard.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/damnurmum/OpenFlux-Android",
+      "stargazersCount": 79,
+      "forksCount": 8,
+      "language": "Java",
+      "topics": [
+        "aes-256-gcm",
+        "android",
+        "android-app",
+        "encrypted-tunnel",
+        "encryption",
+        "golang",
+        "java",
+        "kotlin",
+        "networking",
+        "openflux",
+        "privacy",
+        "proxy",
+        "self-hosted",
+        "tunnel"
+      ],
+      "releasesUrl": "https://api.github.com/repos/damnurmum/OpenFlux-Android/releases{/id}",
+      "updatedAt": "2026-12-18T18:48:13Z",
+      "createdAt": "2026-09-10T19:44:13Z",
+      "pushedAt": "2026-11-30T20:16:30Z",
+      "downloadCount": 11159,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.0",
+          "publishedAt": "2026-10-24T13:57:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.0",
+        "fileName": "OpenFlux-android-universal-release.apk",
+        "apkUrl": "https://github.com/damnurmum/OpenFlux-Android/releases/download/v1.2.0/OpenFlux-android-universal-release.apk",
+        "size": 52324705,
+        "publishedAt": "2026-10-24T13:57:45Z"
+      },
+      "latestReleaseDate": "2026-10-24T13:57:45Z",
+      "releaseRecency": 55,
+      "releaseRecencyText": "Released 55 days ago",
+      "trendingScore": 55.96,
+      "iconUrl": null,
+      "categories": [
+        "email",
+        "file-encryption",
+        "security",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
       "id": 1415531804,
       "name": "MaiCord",
       "fullName": "maj113/MaiCord",
@@ -495,7 +1005,6 @@
       "latestReleaseDate": "2026-12-16T13:30:51Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "trendingScore": 60.15,
       "iconUrl": null,
       "categories": [
         "file-encryption",
@@ -503,7 +1012,6 @@
         "video-players",
         "theming",
         "voice-video-chat",
-        "trending",
         "new-releases"
       ]
     },
@@ -559,7 +1067,6 @@
       "latestReleaseDate": "2026-12-13T21:40:57Z",
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 7.42,
       "iconUrl": "https://raw.githubusercontent.com/VitalikPro13/HOLLOW/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "file-encryption",
@@ -567,7 +1074,6 @@
         "video-players",
         "security",
         "voice-video-chat",
-        "trending",
         "new-releases"
       ]
     },
@@ -606,7 +1112,7 @@
       "updatedAt": "2026-12-14T13:38:04Z",
       "createdAt": "2026-10-14T05:08:54Z",
       "pushedAt": "2026-12-09T10:41:03Z",
-      "downloadCount": 382,
+      "downloadCount": 387,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -624,9 +1130,9 @@
         "publishedAt": "2026-12-09T10:53:32Z"
       },
       "latestReleaseDate": "2026-12-09T10:53:32Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 70.06,
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 69.94,
       "iconUrl": "https://raw.githubusercontent.com/javimentallab/MorseLightCrypt/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "file-encryption",

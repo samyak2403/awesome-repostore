@@ -4,9 +4,118 @@
   "name": "Wallet",
   "stringKey": "cat_name_wallet",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 6,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 9,
   "repositories": [
+    {
+      "id": 117463191,
+      "name": "BlueWallet",
+      "fullName": "BlueWallet/BlueWallet",
+      "owner": {
+        "login": "BlueWallet",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/43582003?v=4"
+      },
+      "description": "Bitcoin wallet for iOS & Android. Built with React Native ",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/BlueWallet/BlueWallet",
+      "stargazersCount": 3388,
+      "forksCount": 1094,
+      "language": "TypeScript",
+      "topics": [
+        "bitcoin",
+        "bitcoinjs",
+        "blockchain",
+        "cryptocurrency",
+        "react-native",
+        "reactnative"
+      ],
+      "releasesUrl": "https://api.github.com/repos/BlueWallet/BlueWallet/releases{/id}",
+      "updatedAt": "2026-12-17T20:33:49Z",
+      "createdAt": "2018-01-14T20:14:02Z",
+      "pushedAt": "2026-12-19T01:48:18Z",
+      "downloadCount": 137661,
+      "openIssuesCount": 494,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v8.0.4",
+          "publishedAt": "2026-11-30T09:43:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v8.0.4",
+        "fileName": "BlueWallet-8.0.4-1793805164.apk",
+        "apkUrl": "https://github.com/BlueWallet/BlueWallet/releases/download/v8.0.4/BlueWallet-8.0.4-1793805164.apk",
+        "size": 79221793,
+        "publishedAt": "2026-11-30T09:43:08Z"
+      },
+      "latestReleaseDate": "2026-11-30T09:43:08Z",
+      "releaseRecency": 18,
+      "releaseRecencyText": "Released 18 days ago",
+      "trendingScore": 23.79,
+      "iconUrl": "https://raw.githubusercontent.com/BlueWallet/BlueWallet/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "categories": [
+        "money",
+        "wallet",
+        "trending"
+      ]
+    },
+    {
+      "id": 141427485,
+      "name": "metamask-mobile",
+      "fullName": "MetaMask/metamask-mobile",
+      "owner": {
+        "login": "MetaMask",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/11744586?v=4"
+      },
+      "description": "Mobile web browser providing access to websites that use the Ethereum blockchain",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MetaMask/metamask-mobile",
+      "stargazersCount": 3097,
+      "forksCount": 1705,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "dapps-browser",
+        "ios",
+        "javascript",
+        "metamask",
+        "react-native",
+        "web3"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MetaMask/metamask-mobile/releases{/id}",
+      "updatedAt": "2026-12-18T16:02:47Z",
+      "createdAt": "2018-07-18T11:47:08Z",
+      "pushedAt": "2026-12-19T07:38:54Z",
+      "downloadCount": 790752,
+      "openIssuesCount": 2082,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v8.23.0",
+          "publishedAt": "2026-12-08T14:35:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v8.23.0",
+        "fileName": "metamask-production-main-8.23.0-8260.apk",
+        "apkUrl": "https://github.com/MetaMask/metamask-mobile/releases/download/v8.23.0/metamask-production-main-8.23.0-8260.apk",
+        "size": 397662379,
+        "publishedAt": "2026-12-08T14:35:22Z"
+      },
+      "latestReleaseDate": "2026-12-08T14:35:22Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 47.14,
+      "iconUrl": "https://raw.githubusercontent.com/MetaMask/metamask-mobile/main/android/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "browser",
+        "wallet",
+        "trending"
+      ]
+    },
     {
       "id": 430749584,
       "name": "app-monorepo",
@@ -18,7 +127,7 @@
       "description": "Secure, open source and community driven crypto wallet runs on all platforms and trusted by millions.",
       "defaultBranch": "x",
       "htmlUrl": "https://github.com/OneKeyHQ/app-monorepo",
-      "stargazersCount": 2494,
+      "stargazersCount": 2496,
       "forksCount": 554,
       "language": "TypeScript",
       "topics": [
@@ -43,11 +152,11 @@
         "web"
       ],
       "releasesUrl": "https://api.github.com/repos/OneKeyHQ/app-monorepo/releases{/id}",
-      "updatedAt": "2026-12-17T05:52:55Z",
+      "updatedAt": "2026-12-19T01:27:16Z",
       "createdAt": "2021-11-22T14:54:51Z",
-      "pushedAt": "2026-12-17T12:28:38Z",
-      "downloadCount": 388235,
-      "openIssuesCount": 177,
+      "pushedAt": "2026-12-19T06:46:54Z",
+      "downloadCount": 390883,
+      "openIssuesCount": 168,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -64,13 +173,82 @@
         "publishedAt": "2026-12-02T15:26:11Z"
       },
       "latestReleaseDate": "2026-12-02T15:26:11Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago",
+      "releaseRecency": 16,
+      "releaseRecencyText": "Released 16 days ago",
+      "trendingScore": 60.95,
       "iconUrl": null,
       "categories": [
         "money",
         "wallet",
+        "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 171051201,
+      "name": "zeus",
+      "fullName": "ZeusLN/zeus",
+      "owner": {
+        "login": "ZeusLN",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/47701173?v=4"
+      },
+      "description": "A mobile Bitcoin wallet fit for the gods. ⚡️ Est. 563345",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/ZeusLN/zeus",
+      "stargazersCount": 1411,
+      "forksCount": 273,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "bitcoin",
+        "cashu",
+        "core-lightning",
+        "cryptocurrency",
+        "ecash",
+        "ios",
+        "ldk",
+        "lightning",
+        "lightning-network",
+        "lnd",
+        "lndhub",
+        "micropayments",
+        "nostr",
+        "payments",
+        "react-native",
+        "self-custody",
+        "typescript"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ZeusLN/zeus/releases{/id}",
+      "updatedAt": "2026-12-18T21:13:31Z",
+      "createdAt": "2019-02-16T20:58:09Z",
+      "pushedAt": "2026-12-18T21:33:43Z",
+      "downloadCount": 110622,
+      "openIssuesCount": 659,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v13.2.5",
+          "publishedAt": "2026-11-16T15:01:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v13.2.5",
+        "fileName": "zeus-v13.2.5-universal.apk",
+        "apkUrl": "https://github.com/ZeusLN/zeus/releases/download/v13.2.5/zeus-v13.2.5-universal.apk",
+        "size": 206807143,
+        "publishedAt": "2026-11-16T15:01:11Z"
+      },
+      "latestReleaseDate": "2026-11-16T15:01:11Z",
+      "releaseRecency": 32,
+      "releaseRecencyText": "Released 32 days ago",
+      "trendingScore": 21.86,
+      "iconUrl": null,
+      "categories": [
+        "money",
+        "social-network",
+        "wallet",
+        "trending"
       ]
     },
     {

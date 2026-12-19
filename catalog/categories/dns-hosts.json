@@ -4,9 +4,62 @@
   "name": "DNS & Hosts",
   "stringKey": "cat_name_dns_hosts",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 14,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 23,
   "repositories": [
+    {
+      "id": 5057173,
+      "name": "AdAway",
+      "fullName": "AdAway/AdAway",
+      "owner": {
+        "login": "AdAway",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/20455853?v=4"
+      },
+      "description": "AdAway is a free and open source ad blocker for Android. ",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/AdAway/AdAway",
+      "stargazersCount": 9758,
+      "forksCount": 742,
+      "language": "C",
+      "topics": [
+        "ad-blocker",
+        "android",
+        "blocker",
+        "hosts",
+        "vpn"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AdAway/AdAway/releases{/id}",
+      "updatedAt": "2026-12-19T01:13:55Z",
+      "createdAt": "2012-07-15T15:34:47Z",
+      "pushedAt": "2026-11-11T10:34:54Z",
+      "downloadCount": 2760324,
+      "openIssuesCount": 678,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.1.4",
+          "publishedAt": "2024-10-27T14:19:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.1.4",
+        "fileName": "AdAway-6.1.4-20241027.apk",
+        "apkUrl": "https://github.com/AdAway/AdAway/releases/download/v6.1.4/AdAway-6.1.4-20241027.apk",
+        "size": 13955875,
+        "publishedAt": "2024-10-27T14:19:54Z"
+      },
+      "latestReleaseDate": "2024-10-27T14:19:54Z",
+      "releaseRecency": 782,
+      "releaseRecencyText": "Released 782 days ago",
+      "trendingScore": 57.04,
+      "iconUrl": "https://raw.githubusercontent.com/AdAway/AdAway/master/metadata/en-US/images/icon.png",
+      "categories": [
+        "dns-hosts",
+        "vpn",
+        "trending"
+      ]
+    },
     {
       "id": 270683546,
       "name": "rethink-app",
@@ -18,8 +71,8 @@
       "description": "DNS over HTTPS / DNS over Tor / DNSCrypt client, WireGuard proxifier, firewall, and connection tracker for Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/celzero/rethink-app",
-      "stargazersCount": 6143,
-      "forksCount": 408,
+      "stargazersCount": 6154,
+      "forksCount": 410,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -40,11 +93,11 @@
         "wireguard"
       ],
       "releasesUrl": "https://api.github.com/repos/celzero/rethink-app/releases{/id}",
-      "updatedAt": "2026-12-17T07:53:19Z",
+      "updatedAt": "2026-12-19T07:31:30Z",
       "createdAt": "2020-06-08T13:41:18Z",
-      "pushedAt": "2026-12-16T19:51:37Z",
-      "downloadCount": 316341,
-      "openIssuesCount": 690,
+      "pushedAt": "2026-12-17T16:52:51Z",
+      "downloadCount": 317878,
+      "openIssuesCount": 691,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -61,9 +114,9 @@
         "publishedAt": "2026-10-13T20:51:16Z"
       },
       "latestReleaseDate": "2026-10-13T20:51:16Z",
-      "releaseRecency": 64,
-      "releaseRecencyText": "Released 64 days ago",
-      "trendingScore": 83.58,
+      "releaseRecency": 66,
+      "releaseRecencyText": "Released 66 days ago",
+      "trendingScore": 111.63,
       "iconUrl": "https://raw.githubusercontent.com/celzero/rethink-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "dns-hosts",
@@ -83,15 +136,15 @@
       "description": "AndroidHttpCapture网络诊断工具 是一款Android手机抓包软件 主要功能包括：手机端抓包、PING/DNS/TraceRoute诊断、抓包HAR数据上传分享。你也可以看成是Android版的\"Fiddler\" \\(^o^)/~",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/JZ-Darkal/AndroidHttpCapture",
-      "stargazersCount": 4610,
+      "stargazersCount": 4611,
       "forksCount": 856,
       "language": "Java",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/JZ-Darkal/AndroidHttpCapture/releases{/id}",
-      "updatedAt": "2026-12-14T17:51:45Z",
+      "updatedAt": "2026-12-19T05:33:29Z",
       "createdAt": "2016-10-15T19:48:00Z",
       "pushedAt": "2026-05-07T15:24:24Z",
-      "downloadCount": 11121,
+      "downloadCount": 11128,
       "openIssuesCount": 42,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -109,13 +162,72 @@
         "publishedAt": "2017-06-02T07:19:36Z"
       },
       "latestReleaseDate": "2017-06-02T07:19:36Z",
-      "releaseRecency": 3485,
-      "releaseRecencyText": "Released 3485 days ago",
+      "releaseRecency": 3487,
+      "releaseRecencyText": "Released 3487 days ago",
       "trendingScore": 44.82,
       "iconUrl": "https://raw.githubusercontent.com/JZ-Darkal/AndroidHttpCapture/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "dns-hosts",
         "network-analyzer",
+        "trending"
+      ]
+    },
+    {
+      "id": 74214783,
+      "name": "blokada",
+      "fullName": "blokadaorg/blokada",
+      "owner": {
+        "login": "blokadaorg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25770275?v=4"
+      },
+      "description": "The official repo for Blokada apps.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/blokadaorg/blokada",
+      "stargazersCount": 3272,
+      "forksCount": 233,
+      "language": "Dart",
+      "topics": [
+        "adblocker",
+        "adblocking",
+        "android",
+        "blocker",
+        "blokada",
+        "dns",
+        "ios",
+        "privacy",
+        "security",
+        "vpn"
+      ],
+      "releasesUrl": "https://api.github.com/repos/blokadaorg/blokada/releases{/id}",
+      "updatedAt": "2026-12-16T23:26:16Z",
+      "createdAt": "2016-11-19T14:52:07Z",
+      "pushedAt": "2026-12-18T11:26:34Z",
+      "downloadCount": 3109770,
+      "openIssuesCount": 207,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android.v5.23.2.1",
+          "publishedAt": "2023-05-25T09:00:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android.v5.23.2.1",
+        "fileName": "app-escaped-android.v5.23.2.1.apk",
+        "apkUrl": "https://github.com/blokadaorg/blokada/releases/download/android.v5.23.2.1/app-escaped-android.v5.23.2.1.apk",
+        "size": 21498182,
+        "publishedAt": "2023-05-25T09:00:46Z"
+      },
+      "latestReleaseDate": "2023-05-25T09:00:46Z",
+      "releaseRecency": 1303,
+      "releaseRecencyText": "Released 1303 days ago",
+      "trendingScore": 54.78,
+      "iconUrl": "https://raw.githubusercontent.com/blokadaorg/blokada/main/android/app/src/main/ic_launcher-playstore.png",
+      "categories": [
+        "dns-hosts",
+        "security",
+        "vpn",
         "trending"
       ]
     },
@@ -130,15 +242,15 @@
       "description": "a V2RayNG with Fragment , DoH , Rotating Configs , & free VPN servers",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/GFW-knocker/MahsaNG",
-      "stargazersCount": 3226,
+      "stargazersCount": 3227,
       "forksCount": 325,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/GFW-knocker/MahsaNG/releases{/id}",
-      "updatedAt": "2026-12-17T06:02:25Z",
+      "updatedAt": "2026-12-18T14:34:29Z",
       "createdAt": "2023-05-23T11:58:41Z",
-      "pushedAt": "2026-12-15T18:07:52Z",
-      "downloadCount": 1780190,
+      "pushedAt": "2026-12-17T15:20:03Z",
+      "downloadCount": 1780843,
       "openIssuesCount": 131,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -156,9 +268,9 @@
         "publishedAt": "2026-11-29T07:24:59Z"
       },
       "latestReleaseDate": "2026-11-29T07:24:59Z",
-      "releaseRecency": 18,
-      "releaseRecencyText": "Released 18 days ago",
-      "trendingScore": 65.48,
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 65.46,
       "iconUrl": null,
       "categories": [
         "dns-hosts",
@@ -177,8 +289,8 @@
       "description": "Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/pass-with-high-score/blockads-android",
-      "stargazersCount": 3071,
-      "forksCount": 196,
+      "stargazersCount": 3083,
+      "forksCount": 197,
       "language": "Kotlin",
       "topics": [
         "adblocker",
@@ -200,11 +312,11 @@
         "wireguard"
       ],
       "releasesUrl": "https://api.github.com/repos/pass-with-high-score/blockads-android/releases{/id}",
-      "updatedAt": "2026-12-17T12:09:46Z",
+      "updatedAt": "2026-12-19T07:17:32Z",
       "createdAt": "2026-02-10T04:35:15Z",
-      "pushedAt": "2026-12-16T16:05:27Z",
-      "downloadCount": 213175,
-      "openIssuesCount": 45,
+      "pushedAt": "2026-12-17T16:18:06Z",
+      "downloadCount": 224614,
+      "openIssuesCount": 46,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -221,9 +333,9 @@
         "publishedAt": "2026-11-29T14:10:13Z"
       },
       "latestReleaseDate": "2026-11-29T14:10:13Z",
-      "releaseRecency": 17,
-      "releaseRecencyText": "Released 17 days ago",
-      "trendingScore": 250.13,
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 296.63,
       "iconUrl": "https://raw.githubusercontent.com/pass-with-high-score/blockads-android/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "dns-hosts",
@@ -245,8 +357,8 @@
       "description": null,
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/kota-zo/Orpheon",
-      "stargazersCount": 2555,
-      "forksCount": 202,
+      "stargazersCount": 2567,
+      "forksCount": 206,
       "language": "Kotlin",
       "topics": [
         "ad-free",
@@ -266,11 +378,11 @@
         "spotui"
       ],
       "releasesUrl": "https://api.github.com/repos/kota-zo/Orpheon/releases{/id}",
-      "updatedAt": "2026-12-17T12:12:19Z",
+      "updatedAt": "2026-12-19T00:28:29Z",
       "createdAt": "2026-10-14T13:01:34Z",
       "pushedAt": "2026-11-17T09:17:34Z",
-      "downloadCount": 84270,
-      "openIssuesCount": 229,
+      "downloadCount": 86501,
+      "openIssuesCount": 231,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -287,9 +399,9 @@
         "publishedAt": "2026-11-17T09:29:28Z"
       },
       "latestReleaseDate": "2026-11-17T09:29:28Z",
-      "releaseRecency": 30,
-      "releaseRecencyText": "Released 30 days ago",
-      "trendingScore": 859.11,
+      "releaseRecency": 31,
+      "releaseRecencyText": "Released 31 days ago",
+      "trendingScore": 837.85,
       "iconUrl": null,
       "categories": [
         "dns-hosts",
@@ -310,7 +422,7 @@
       "description": "Video & Audio downloader for Android with web browser and player. M3U8 and MPD supported, live stream supported, using youtube-dlp and custom mp4/mp3/m3u8/mpd downloader, cookies supported, HTTP & SOCKS proxy chains supported, encrypted DNS, Adblocker with lists managenment",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/alexch33/super-video-downloader",
-      "stargazersCount": 1056,
+      "stargazersCount": 1058,
       "forksCount": 140,
       "language": "Kotlin",
       "topics": [
@@ -335,10 +447,10 @@
         "youtube-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/alexch33/super-video-downloader/releases{/id}",
-      "updatedAt": "2026-12-17T12:18:20Z",
+      "updatedAt": "2026-12-19T00:23:36Z",
       "createdAt": "2024-08-16T13:33:09Z",
       "pushedAt": "2026-12-16T10:41:10Z",
-      "downloadCount": 127172,
+      "downloadCount": 127591,
       "openIssuesCount": 13,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -356,9 +468,9 @@
         "publishedAt": "2026-12-06T07:59:18Z"
       },
       "latestReleaseDate": "2026-12-06T07:59:18Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 64.79,
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "trendingScore": 64.78,
       "iconUrl": "https://raw.githubusercontent.com/alexch33/super-video-downloader/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "browser",
@@ -447,6 +559,190 @@
       ]
     },
     {
+      "id": 948390891,
+      "name": "Athena",
+      "fullName": "Kin69/Athena",
+      "owner": {
+        "login": "Kin69",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/109698804?v=4"
+      },
+      "description": "Athena is a Material You (Material 3) firewall and ad blocker that works seamlessly on both rooted and non-rooted devices.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Kin69/Athena",
+      "stargazersCount": 765,
+      "forksCount": 45,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "dns",
+        "dynamic-colo",
+        "firewall",
+        "foss",
+        "kotlin",
+        "kotlin-android",
+        "material",
+        "mvvm",
+        "network",
+        "opensource",
+        "packets",
+        "privacy",
+        "protection",
+        "root",
+        "secure",
+        "security",
+        "vpn"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Kin69/Athena/releases{/id}",
+      "updatedAt": "2026-12-18T08:14:31Z",
+      "createdAt": "2025-03-14T08:56:31Z",
+      "pushedAt": "2026-12-17T22:31:17Z",
+      "downloadCount": 49374,
+      "openIssuesCount": 45,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.8",
+          "publishedAt": "2026-01-18T13:36:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.8",
+        "fileName": "Athena.apk",
+        "apkUrl": "https://github.com/Kin69/Athena/releases/download/1.8/Athena.apk",
+        "size": 6320684,
+        "publishedAt": "2026-01-18T13:36:44Z"
+      },
+      "latestReleaseDate": "2026-01-18T13:36:44Z",
+      "releaseRecency": 334,
+      "releaseRecencyText": "Released 334 days ago",
+      "trendingScore": 110.76,
+      "iconUrl": "https://raw.githubusercontent.com/Kin69/Athena/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "dns-hosts",
+        "firewall",
+        "network-analyzer",
+        "security",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
+      "id": 541560413,
+      "name": "adguard-home-manager",
+      "fullName": "JGeek00/adguard-home-manager",
+      "owner": {
+        "login": "JGeek00",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/47545344?v=4"
+      },
+      "description": "AdGuard Home client created with Flutter",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/JGeek00/adguard-home-manager",
+      "stargazersCount": 510,
+      "forksCount": 50,
+      "language": "Dart",
+      "topics": [
+        "adblocker",
+        "adguard",
+        "adguardhome",
+        "android",
+        "dnsproxy",
+        "flutter",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/JGeek00/adguard-home-manager/releases{/id}",
+      "updatedAt": "2026-12-17T12:57:34Z",
+      "createdAt": "2022-09-26T11:53:20Z",
+      "pushedAt": "2026-11-26T01:08:01Z",
+      "downloadCount": 16794,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.23.0_(157)",
+          "publishedAt": "2026-11-26T01:17:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.23.0_(157)",
+        "fileName": "AdGuardHome_2.23.0_Android.apk",
+        "apkUrl": "https://github.com/JGeek00/adguard-home-manager/releases/download/2.23.0_%28157%29/AdGuardHome_2.23.0_Android.apk",
+        "size": 84717610,
+        "publishedAt": "2026-11-26T01:17:08Z"
+      },
+      "latestReleaseDate": "2026-11-26T01:17:08Z",
+      "releaseRecency": 23,
+      "releaseRecencyText": "Released 23 days ago",
+      "trendingScore": 23.61,
+      "iconUrl": null,
+      "categories": [
+        "dns-hosts",
+        "trending"
+      ]
+    },
+    {
+      "id": 1219844781,
+      "name": "DNSToggle",
+      "fullName": "ELowry/DNSToggle",
+      "owner": {
+        "login": "ELowry",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7792033?v=4"
+      },
+      "description": "A small Android app to easily toggle Private DNS through Quick Settings",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ELowry/DNSToggle",
+      "stargazersCount": 192,
+      "forksCount": 12,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "android-tv",
+        "automation",
+        "private-dns",
+        "quick-settings-tile",
+        "quicksetting-tiles",
+        "quicksettings",
+        "shizuku",
+        "shizuku-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ELowry/DNSToggle/releases{/id}",
+      "updatedAt": "2026-12-19T05:41:30Z",
+      "createdAt": "2026-04-24T09:22:23Z",
+      "pushedAt": "2026-12-14T13:29:28Z",
+      "downloadCount": 7904,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.2.3",
+          "publishedAt": "2026-12-14T13:44:31Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.2.3",
+        "fileName": "dns_toggle_v3.2.3.apk",
+        "apkUrl": "https://github.com/ELowry/DNSToggle/releases/download/v3.2.3/dns_toggle_v3.2.3.apk",
+        "size": 2260595,
+        "publishedAt": "2026-12-14T13:44:31Z"
+      },
+      "latestReleaseDate": "2026-12-14T13:44:31Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 53.13,
+      "iconUrl": "https://raw.githubusercontent.com/ELowry/DNSToggle/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "dns-hosts",
+        "system",
+        "tools",
+        "trending"
+      ]
+    },
+    {
       "id": 1415893183,
       "name": "tv-remote",
       "fullName": "HoangTran0410/tv-remote",
@@ -457,7 +753,7 @@
       "description": "Take back your Android TV / Google TV: a home screen with no ads, debloat with undo, and a remote on your phone, computer or any browser. No root, no cloud, no account.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/HoangTran0410/tv-remote",
-      "stargazersCount": 168,
+      "stargazersCount": 170,
       "forksCount": 37,
       "language": "Kotlin",
       "topics": [
@@ -482,30 +778,30 @@
         "tcl"
       ],
       "releasesUrl": "https://api.github.com/repos/HoangTran0410/tv-remote/releases{/id}",
-      "updatedAt": "2026-12-16T19:09:12Z",
+      "updatedAt": "2026-12-19T07:10:58Z",
       "createdAt": "2026-10-12T17:00:54Z",
-      "pushedAt": "2026-12-17T11:54:34Z",
-      "downloadCount": 1196123,
+      "pushedAt": "2026-12-18T05:51:52Z",
+      "downloadCount": 1240546,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.63.3",
-          "publishedAt": "2026-12-16T10:56:06Z"
+          "tag": "v0.63.4",
+          "publishedAt": "2026-12-18T01:56:20Z"
         }
       },
       "androidApk": {
-        "tag": "v0.63.3",
+        "tag": "v0.63.4",
         "fileName": "tv-apps.apk",
-        "apkUrl": "https://github.com/HoangTran0410/tv-remote/releases/download/v0.63.3/tv-apps.apk",
-        "size": 139531,
-        "publishedAt": "2026-12-16T10:56:06Z"
+        "apkUrl": "https://github.com/HoangTran0410/tv-remote/releases/download/v0.63.4/tv-apps.apk",
+        "size": 139526,
+        "publishedAt": "2026-12-18T01:56:20Z"
       },
-      "latestReleaseDate": "2026-12-16T10:56:06Z",
+      "latestReleaseDate": "2026-12-18T01:56:20Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "trendingScore": 91.69,
+      "trendingScore": 90.75,
       "iconUrl": null,
       "categories": [
         "browser",
@@ -562,8 +858,8 @@
       "releasesUrl": "https://api.github.com/repos/Romaxa55/MegaV_Public/releases{/id}",
       "updatedAt": "2026-12-17T14:03:44Z",
       "createdAt": "2025-07-26T04:48:56Z",
-      "pushedAt": "2026-12-17T15:01:51Z",
-      "downloadCount": 17162,
+      "pushedAt": "2026-12-19T07:40:18Z",
+      "downloadCount": 17245,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -581,9 +877,9 @@
         "publishedAt": "2026-12-05T23:18:53Z"
       },
       "latestReleaseDate": "2026-12-05T23:18:53Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 28.52,
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 24.5,
       "iconUrl": null,
       "categories": [
         "clock",
@@ -693,7 +989,7 @@
       "updatedAt": "2026-12-15T06:23:32Z",
       "createdAt": "2024-03-21T04:41:32Z",
       "pushedAt": "2026-12-03T11:43:28Z",
-      "downloadCount": 319,
+      "downloadCount": 356,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -711,10 +1007,10 @@
         "publishedAt": "2026-12-03T11:43:28Z"
       },
       "latestReleaseDate": "2026-12-03T11:43:28Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago",
-      "trendingScore": 26.94,
-      "iconUrl": "https://raw.githubusercontent.com/bitscoper/bitscoper_cyberkit/main/fastlane/metadata/android/en-US/images/icon.png",
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
+      "trendingScore": 26.93,
+      "iconUrl": "https://raw.githubusercontent.com/bitscoper/bitscoper_cyberkit/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "connectivity",
         "dns-hosts",
@@ -723,6 +1019,145 @@
         "translation-dictionary",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1196253657,
+      "name": "Github-direct",
+      "fullName": "FxxkLocation/Github-direct",
+      "owner": {
+        "login": "FxxkLocation",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/269217784?v=4"
+      },
+      "description": "Android Root/LSPosed networking module with fail-open DNS/TLS routing, IPv4/IPv6 support, and strict security boundaries.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/FxxkLocation/Github-direct",
+      "stargazersCount": 81,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "dns",
+        "dns-over-https",
+        "github",
+        "iptables",
+        "ipv6",
+        "kernelsu",
+        "kotlin",
+        "libxposed",
+        "lsposed",
+        "magisk",
+        "nat64",
+        "networking",
+        "root",
+        "tls",
+        "vpn",
+        "xposed",
+        "xposed-module"
+      ],
+      "releasesUrl": "https://api.github.com/repos/FxxkLocation/Github-direct/releases{/id}",
+      "updatedAt": "2026-12-14T18:28:25Z",
+      "createdAt": "2026-03-30T14:17:06Z",
+      "pushedAt": "2026-11-20T07:14:19Z",
+      "downloadCount": 888,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.1.1",
+          "publishedAt": "2026-08-30T09:04:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.1.1",
+        "fileName": "Github-direct-1.1.1.apk",
+        "apkUrl": "https://github.com/FxxkLocation/Github-direct/releases/download/1.1.1/Github-direct-1.1.1.apk",
+        "size": 13622396,
+        "publishedAt": "2026-08-30T09:04:56Z"
+      },
+      "latestReleaseDate": "2026-08-30T09:04:56Z",
+      "releaseRecency": 110,
+      "releaseRecencyText": "Released 110 days ago",
+      "trendingScore": 44.16,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "dns-hosts",
+        "firewall",
+        "navigation",
+        "security",
+        "system",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
+      "id": 1447784799,
+      "name": "Clean-Your-Mobile",
+      "fullName": "0xgh0stri13y/Clean-Your-Mobile",
+      "owner": {
+        "login": "0xgh0stri13y",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/176040599?v=4"
+      },
+      "description": "Your phone, minus the bloat. Debloat right on your phone via the Shizuku app (no PC needed) or from a computer over Wi-Fi/USB. Strip ads, bloatware, and telemetry—zero root, fully reversible.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/0xgh0stri13y/Clean-Your-Mobile",
+      "stargazersCount": 68,
+      "forksCount": 4,
+      "language": "Python",
+      "topics": [
+        "adb",
+        "adblock",
+        "android",
+        "android-app",
+        "android-debloater",
+        "bloatware-removal",
+        "claude-code",
+        "debloat",
+        "oneplus",
+        "pixel",
+        "privacy",
+        "samsung",
+        "shizuku",
+        "telemetry",
+        "xiaomi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/0xgh0stri13y/Clean-Your-Mobile/releases{/id}",
+      "updatedAt": "2026-12-16T09:56:14Z",
+      "createdAt": "2026-11-06T03:26:38Z",
+      "pushedAt": "2026-12-10T09:35:57Z",
+      "downloadCount": 837,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.0",
+          "publishedAt": "2026-12-10T09:36:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.0",
+        "fileName": "CYM-v0.3.0.apk",
+        "apkUrl": "https://github.com/0xgh0stri13y/Clean-Your-Mobile/releases/download/v0.3.0/CYM-v0.3.0.apk",
+        "size": 4715807,
+        "publishedAt": "2026-12-10T09:36:07Z"
+      },
+      "latestReleaseDate": "2026-12-10T09:36:07Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 43.63,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "app-manager",
+        "connectivity",
+        "development",
+        "dns-hosts",
+        "security",
+        "trending"
       ]
     },
     {
@@ -834,6 +1269,79 @@
       ]
     },
     {
+      "id": 1458676296,
+      "name": "Aurex-Browser",
+      "fullName": "aman-nitb-cse/Aurex-Browser",
+      "owner": {
+        "login": "aman-nitb-cse",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/195530095?v=4"
+      },
+      "description": "Fast, privacy-focused Android browser with a built-in ad blocker, smart popup guard, media player and universal video downloader. Built with Kotlin and Jetpack Compose.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/aman-nitb-cse/Aurex-Browser",
+      "stargazersCount": 44,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "adblock",
+        "adblocker",
+        "android",
+        "android-app",
+        "android-application",
+        "browser",
+        "dark-mode",
+        "ffmpeg",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "open-source",
+        "opensource",
+        "picture-in-picture",
+        "picture-in-picture-android",
+        "privacy",
+        "video-downloadhelper",
+        "web-browser",
+        "yt-dlp",
+        "yt-dlp-gui"
+      ],
+      "releasesUrl": "https://api.github.com/repos/aman-nitb-cse/Aurex-Browser/releases{/id}",
+      "updatedAt": "2026-12-17T12:15:32Z",
+      "createdAt": "2026-11-15T10:19:48Z",
+      "pushedAt": "2026-12-13T19:54:38Z",
+      "downloadCount": 6468,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.2.0",
+          "publishedAt": "2026-12-11T17:18:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.2.0",
+        "fileName": "aurex-browser.apk",
+        "apkUrl": "https://github.com/aman-nitb-cse/Aurex-Browser/releases/download/v4.2.0/aurex-browser.apk",
+        "size": 64837981,
+        "publishedAt": "2026-12-11T17:18:11Z"
+      },
+      "latestReleaseDate": "2026-12-11T17:18:11Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 93.67,
+      "iconUrl": "https://raw.githubusercontent.com/aman-nitb-cse/Aurex-Browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "browser",
+        "dns-hosts",
+        "file-transfer",
+        "internet",
+        "multimedia",
+        "video-players",
+        "security",
+        "trending"
+      ]
+    },
+    {
       "id": 1385967867,
       "name": "SysReadout-Launcher",
       "fullName": "AndSni/SysReadout-Launcher",
@@ -844,7 +1352,7 @@
       "description": "Minimal Android launcher that turns your home screen into a live, terminal-style system monitor: status rows, processes, connections, DNS, battery drain, CRT effects. SRL for short.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/AndSni/SysReadout-Launcher",
-      "stargazersCount": 42,
+      "stargazersCount": 43,
       "forksCount": 14,
       "language": "Kotlin",
       "topics": [
@@ -865,11 +1373,11 @@
         "terminal"
       ],
       "releasesUrl": "https://api.github.com/repos/AndSni/SysReadout-Launcher/releases{/id}",
-      "updatedAt": "2026-12-17T13:25:47Z",
+      "updatedAt": "2026-12-18T01:27:34Z",
       "createdAt": "2026-09-24T16:50:54Z",
       "pushedAt": "2026-12-17T08:50:35Z",
-      "downloadCount": 2103,
-      "openIssuesCount": 0,
+      "downloadCount": 2172,
+      "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -886,8 +1394,8 @@
         "publishedAt": "2026-12-17T08:47:02Z"
       },
       "latestReleaseDate": "2026-12-17T08:47:02Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
       "trendingScore": 76.12,
       "iconUrl": "https://raw.githubusercontent.com/AndSni/SysReadout-Launcher/main/metadata/en-US/images/icon.png",
       "categories": [
@@ -901,6 +1409,65 @@
         "productivity",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1273491759,
+      "name": "Sponsor-Skip",
+      "fullName": "jaival-11/Sponsor-Skip",
+      "owner": {
+        "login": "jaival-11",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/251092232?v=4"
+      },
+      "description": "SponsorBlock for native android - no mod, no root needed",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jaival-11/Sponsor-Skip",
+      "stargazersCount": 34,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "adblock",
+        "adblocker",
+        "android",
+        "kotlin",
+        "kotlin-android",
+        "sponsorblock",
+        "sponsored-segments",
+        "youtube",
+        "youtube-video",
+        "youtube-videos"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jaival-11/Sponsor-Skip/releases{/id}",
+      "updatedAt": "2026-12-15T18:06:41Z",
+      "createdAt": "2026-06-18T15:17:48Z",
+      "pushedAt": "2026-09-30T02:09:44Z",
+      "downloadCount": 1945,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.2",
+          "publishedAt": "2026-07-30T18:30:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.2",
+        "fileName": "SponsorSkip-1.2.2.apk",
+        "apkUrl": "https://github.com/jaival-11/Sponsor-Skip/releases/download/v1.2.2/SponsorSkip-1.2.2.apk",
+        "size": 6553726,
+        "publishedAt": "2026-07-30T18:30:49Z"
+      },
+      "latestReleaseDate": "2026-07-30T18:30:49Z",
+      "releaseRecency": 141,
+      "releaseRecencyText": "Released 141 days ago",
+      "trendingScore": 53.72,
+      "iconUrl": "https://raw.githubusercontent.com/jaival-11/Sponsor-Skip/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "dns-hosts",
+        "video-players",
+        "online-media-player",
+        "trending"
       ]
     }
   ]

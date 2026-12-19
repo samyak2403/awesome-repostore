@@ -4,8 +4,8 @@
   "name": "Graphics",
   "stringKey": "cat_name_graphics",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 15,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 22,
   "repositories": [
     {
       "id": 15634981,
@@ -18,8 +18,8 @@
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/godotengine/godot",
-      "stargazersCount": 122324,
-      "forksCount": 27997,
+      "stargazersCount": 122460,
+      "forksCount": 28026,
       "language": "C++",
       "topics": [
         "game-development",
@@ -31,11 +31,11 @@
         "open-source"
       ],
       "releasesUrl": "https://api.github.com/repos/godotengine/godot/releases{/id}",
-      "updatedAt": "2026-12-17T12:23:43Z",
+      "updatedAt": "2026-12-19T07:21:12Z",
       "createdAt": "2014-01-04T16:05:36Z",
-      "pushedAt": "2026-12-17T10:22:19Z",
-      "downloadCount": 29626492,
-      "openIssuesCount": 19225,
+      "pushedAt": "2026-12-18T21:57:18Z",
+      "downloadCount": 30059613,
+      "openIssuesCount": 19251,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -52,13 +52,74 @@
         "publishedAt": "2026-12-10T19:16:23Z"
       },
       "latestReleaseDate": "2026-12-10T19:16:23Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
-      "trendingScore": 532.34,
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 532.69,
       "iconUrl": null,
       "categories": [
         "development",
         "graphics",
+        "trending"
+      ]
+    },
+    {
+      "id": 143455116,
+      "name": "filament",
+      "fullName": "google/filament",
+      "owner": {
+        "login": "google",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4"
+      },
+      "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/google/filament",
+      "stargazersCount": 20907,
+      "forksCount": 2335,
+      "language": "C++",
+      "topics": [
+        "3d-graphics",
+        "android",
+        "gltf",
+        "gltf-viewer",
+        "graphics",
+        "metal",
+        "opengl",
+        "opengl-es",
+        "pbr",
+        "real-time",
+        "vulkan",
+        "wasm",
+        "webgl"
+      ],
+      "releasesUrl": "https://api.github.com/repos/google/filament/releases{/id}",
+      "updatedAt": "2026-12-19T06:47:29Z",
+      "createdAt": "2018-08-03T17:26:00Z",
+      "pushedAt": "2026-12-18T18:49:11Z",
+      "downloadCount": 611164,
+      "openIssuesCount": 215,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.82.0",
+          "publishedAt": "2026-12-14T20:46:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.82.0",
+        "fileName": "filament-gltf-viewer-v1.82.0-android.apk",
+        "apkUrl": "https://github.com/google/filament/releases/download/v1.82.0/filament-gltf-viewer-v1.82.0-android.apk",
+        "size": 40776605,
+        "publishedAt": "2026-12-14T20:46:42Z"
+      },
+      "latestReleaseDate": "2026-12-14T20:46:42Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 181.69,
+      "iconUrl": null,
+      "categories": [
+        "graphics",
+        "time",
         "trending"
       ]
     },
@@ -73,8 +134,8 @@
       "description": "🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/T8RIN/ImageToolbox",
-      "stargazersCount": 16113,
-      "forksCount": 717,
+      "stargazersCount": 16140,
+      "forksCount": 718,
       "language": "Kotlin",
       "topics": [
         "ai",
@@ -99,10 +160,10 @@
         "upscaling"
       ],
       "releasesUrl": "https://api.github.com/repos/T8RIN/ImageToolbox/releases{/id}",
-      "updatedAt": "2026-12-17T11:23:21Z",
+      "updatedAt": "2026-12-19T07:19:14Z",
       "createdAt": "2022-04-06T20:06:28Z",
-      "pushedAt": "2026-12-17T03:17:52Z",
-      "downloadCount": 702928,
+      "pushedAt": "2026-12-19T02:07:59Z",
+      "downloadCount": 708096,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -120,9 +181,9 @@
         "publishedAt": "2026-09-04T20:59:32Z"
       },
       "latestReleaseDate": "2026-09-04T20:59:32Z",
-      "releaseRecency": 103,
-      "releaseRecencyText": "Released 103 days ago",
-      "trendingScore": 235.91,
+      "releaseRecency": 105,
+      "releaseRecencyText": "Released 105 days ago",
+      "trendingScore": 279.0,
       "iconUrl": "https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "ai-chat",
@@ -145,8 +206,8 @@
       "description": "Aves is a gallery and metadata explorer app, built for Android with Flutter.",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/deckerst/aves",
-      "stargazersCount": 5678,
-      "forksCount": 277,
+      "stargazersCount": 5684,
+      "forksCount": 279,
       "language": "Dart",
       "topics": [
         "android",
@@ -167,10 +228,10 @@
         "xmp"
       ],
       "releasesUrl": "https://api.github.com/repos/deckerst/aves/releases{/id}",
-      "updatedAt": "2026-12-17T12:18:15Z",
+      "updatedAt": "2026-12-18T17:41:23Z",
       "createdAt": "2019-08-04T08:30:52Z",
-      "pushedAt": "2026-12-16T15:05:08Z",
-      "downloadCount": 633634,
+      "pushedAt": "2026-12-18T23:10:20Z",
+      "downloadCount": 641915,
       "openIssuesCount": 172,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -188,15 +249,16 @@
         "publishedAt": "2026-12-05T12:00:16Z"
       },
       "latestReleaseDate": "2026-12-05T12:00:16Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago",
-      "popularityScore": 6232,
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 87.21,
       "iconUrl": "https://raw.githubusercontent.com/deckerst/aves/develop/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "file-transfer",
         "gallery",
         "graphics",
-        "location-tracker"
+        "location-tracker",
+        "trending"
       ]
     },
     {
@@ -210,8 +272,8 @@
       "description": "Termux X-server add-on.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/termux/termux-x11",
-      "stargazersCount": 5356,
-      "forksCount": 879,
+      "stargazersCount": 5369,
+      "forksCount": 880,
       "language": "Java",
       "topics": [
         "android",
@@ -221,10 +283,10 @@
         "x11"
       ],
       "releasesUrl": "https://api.github.com/repos/termux/termux-x11/releases{/id}",
-      "updatedAt": "2026-12-17T12:10:07Z",
+      "updatedAt": "2026-12-19T04:12:58Z",
       "createdAt": "2019-08-25T23:51:04Z",
       "pushedAt": "2026-12-15T00:57:45Z",
-      "downloadCount": 6747,
+      "downloadCount": 10091,
       "openIssuesCount": 28,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -242,9 +304,9 @@
         "publishedAt": "2026-12-13T21:16:18Z"
       },
       "latestReleaseDate": "2026-12-13T21:16:18Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 68.12,
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 92.19,
       "iconUrl": null,
       "categories": [
         "development",
@@ -263,7 +325,7 @@
       "description": "Android-Iconics - Use any icon font, or vector (.svg) as drawable in your application.",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/mikepenz/Android-Iconics",
-      "stargazersCount": 5275,
+      "stargazersCount": 5274,
       "forksCount": 612,
       "language": "Kotlin",
       "topics": [
@@ -289,10 +351,10 @@
         "weather-icons"
       ],
       "releasesUrl": "https://api.github.com/repos/mikepenz/Android-Iconics/releases{/id}",
-      "updatedAt": "2026-12-17T07:42:10Z",
+      "updatedAt": "2026-12-18T16:06:08Z",
       "createdAt": "2014-11-01T19:43:56Z",
       "pushedAt": "2026-12-07T13:38:11Z",
-      "downloadCount": 7924,
+      "downloadCount": 8102,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -310,11 +372,71 @@
         "publishedAt": "2026-08-20T17:43:16Z"
       },
       "latestReleaseDate": "2026-08-20T17:43:16Z",
-      "releaseRecency": 118,
-      "releaseRecencyText": "Released 118 days ago",
-      "trendingScore": 57.83,
+      "releaseRecency": 120,
+      "releaseRecencyText": "Released 120 days ago",
+      "trendingScore": 87.81,
       "iconUrl": "https://raw.githubusercontent.com/mikepenz/Android-Iconics/develop/app/src/main/ic_launcher-web.png",
       "categories": [
+        "graphics",
+        "trending"
+      ]
+    },
+    {
+      "id": 1450012790,
+      "name": "S2Arm",
+      "fullName": "jhaizhou-ops/S2Arm",
+      "owner": {
+        "login": "jhaizhou-ops",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/258432107?v=4"
+      },
+      "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jhaizhou-ops/S2Arm",
+      "stargazersCount": 5133,
+      "forksCount": 761,
+      "language": "C#",
+      "topics": [
+        "android",
+        "apple-silicon",
+        "arm64",
+        "game-porting",
+        "ios",
+        "ipados",
+        "macos",
+        "metal",
+        "s2arm",
+        "static-recompilation",
+        "switch",
+        "vulkan"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jhaizhou-ops/S2Arm/releases{/id}",
+      "updatedAt": "2026-12-19T07:39:06Z",
+      "createdAt": "2026-11-08T05:49:46Z",
+      "pushedAt": "2026-12-19T07:26:20Z",
+      "downloadCount": 199742,
+      "openIssuesCount": 1276,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.3",
+          "publishedAt": "2026-12-14T04:29:05Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.8.3",
+        "fileName": "S2Arm-Android.apk",
+        "apkUrl": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm-Android.apk",
+        "size": 62656385,
+        "publishedAt": "2026-12-14T04:29:05Z"
+      },
+      "latestReleaseDate": "2026-12-14T04:29:05Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 2533.9,
+      "iconUrl": null,
+      "categories": [
+        "games",
         "graphics",
         "trending"
       ]
@@ -330,16 +452,16 @@
       "description": "DroidDesk turns your Android phone into a real Linux desktop using Termux, Termux X11, TUR, and Proot. Run VS Code, Firefox, LibreOffice, Blender, and more with X11 or VNC support for monitor setup.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/orailnoor/DroidDesk",
-      "stargazersCount": 5054,
-      "forksCount": 458,
+      "stargazersCount": 5064,
+      "forksCount": 459,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/orailnoor/DroidDesk/releases{/id}",
-      "updatedAt": "2026-12-17T06:20:03Z",
+      "updatedAt": "2026-12-19T05:36:20Z",
       "createdAt": "2026-04-20T14:17:25Z",
       "pushedAt": "2026-10-27T10:16:32Z",
-      "downloadCount": 58362,
-      "openIssuesCount": 98,
+      "downloadCount": 59110,
+      "openIssuesCount": 99,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -356,9 +478,9 @@
         "publishedAt": "2026-10-14T02:40:53Z"
       },
       "latestReleaseDate": "2026-10-14T02:40:53Z",
-      "releaseRecency": 64,
-      "releaseRecencyText": "Released 64 days ago",
-      "trendingScore": 441.17,
+      "releaseRecency": 66,
+      "releaseRecencyText": "Released 66 days ago",
+      "trendingScore": 438.51,
       "iconUrl": null,
       "categories": [
         "browser",
@@ -379,7 +501,7 @@
       "description": "A rootless Xposed framework that embeds Vector into an app by patching its APK — no root, no Zygisk.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/JingMatrix/LSPatch",
-      "stargazersCount": 4572,
+      "stargazersCount": 4585,
       "forksCount": 230,
       "language": "Kotlin",
       "topics": [
@@ -389,10 +511,10 @@
         "xposed-framework"
       ],
       "releasesUrl": "https://api.github.com/repos/JingMatrix/LSPatch/releases{/id}",
-      "updatedAt": "2026-12-17T12:11:00Z",
+      "updatedAt": "2026-12-19T06:09:39Z",
       "createdAt": "2023-05-28T10:10:09Z",
       "pushedAt": "2026-11-15T23:59:07Z",
-      "downloadCount": 302605,
+      "downloadCount": 305104,
       "openIssuesCount": 17,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -410,13 +532,155 @@
         "publishedAt": "2026-08-23T17:06:14Z"
       },
       "latestReleaseDate": "2026-08-23T17:06:14Z",
-      "releaseRecency": 115,
-      "releaseRecencyText": "Released 115 days ago",
-      "trendingScore": 98.39,
+      "releaseRecency": 117,
+      "releaseRecencyText": "Released 117 days ago",
+      "trendingScore": 105.54,
       "iconUrl": null,
       "categories": [
         "graphics",
         "system",
+        "trending"
+      ]
+    },
+    {
+      "id": 1466700014,
+      "name": "KuroCat",
+      "fullName": "qianyiai/KuroCat",
+      "owner": {
+        "login": "qianyiai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/77205788?v=4"
+      },
+      "description": "KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/qianyiai/KuroCat",
+      "stargazersCount": 3519,
+      "forksCount": 445,
+      "language": "TypeScript",
+      "topics": [
+        "3d",
+        "ai-companion",
+        "android",
+        "bongo-cat",
+        "bongocat",
+        "claude-code",
+        "codex",
+        "cross-platform",
+        "desktop-pet",
+        "keyboard-visualizer",
+        "kurocat",
+        "linux",
+        "macos",
+        "mcp",
+        "obs-studio",
+        "open-source",
+        "rust",
+        "tauri",
+        "typing-cat",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/qianyiai/KuroCat/releases{/id}",
+      "updatedAt": "2026-12-19T06:20:05Z",
+      "createdAt": "2026-11-21T15:49:31Z",
+      "pushedAt": "2026-12-18T14:40:33Z",
+      "downloadCount": 454289,
+      "openIssuesCount": 91,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.2.3",
+          "publishedAt": "2026-12-09T18:13:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.2.3",
+        "fileName": "KuroCat-v5.2.3-android.apk",
+        "apkUrl": "https://github.com/qianyiai/KuroCat/releases/download/v5.2.3/KuroCat-v5.2.3-android.apk",
+        "size": 7567083,
+        "publishedAt": "2026-12-09T18:13:37Z"
+      },
+      "latestReleaseDate": "2026-12-09T18:13:37Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 2658.67,
+      "iconUrl": "https://raw.githubusercontent.com/qianyiai/KuroCat/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "ai-chat",
+        "graphics",
+        "trending"
+      ]
+    },
+    {
+      "id": 1166837809,
+      "name": "ReadAny",
+      "fullName": "codedogQBY/ReadAny",
+      "owner": {
+        "login": "codedogQBY",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50551207?v=4"
+      },
+      "description": "AI-powered cross-platform e-book reader with semantic search, RAG chat, local vector store, notes, TTS, and WebDAV sync.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/codedogQBY/ReadAny",
+      "stargazersCount": 3100,
+      "forksCount": 270,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "anthropic",
+        "ebook-reader",
+        "embeddings",
+        "epub-reader",
+        "expo",
+        "knowledge-management",
+        "llm",
+        "local-first",
+        "ollama",
+        "openai",
+        "rag",
+        "react",
+        "react-native",
+        "semantic-search",
+        "sqlite",
+        "tauri",
+        "tts",
+        "typescript",
+        "vector-search"
+      ],
+      "releasesUrl": "https://api.github.com/repos/codedogQBY/ReadAny/releases{/id}",
+      "updatedAt": "2026-12-19T07:16:25Z",
+      "createdAt": "2026-02-25T16:59:27Z",
+      "pushedAt": "2026-12-02T14:42:40Z",
+      "downloadCount": 104728,
+      "openIssuesCount": 475,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.7",
+          "publishedAt": "2026-11-29T11:16:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.7",
+        "fileName": "ReadAny-1.3.7.apk",
+        "apkUrl": "https://github.com/codedogQBY/ReadAny/releases/download/v1.3.7/ReadAny-1.3.7.apk",
+        "size": 87710466,
+        "publishedAt": "2026-11-29T11:16:30Z"
+      },
+      "latestReleaseDate": "2026-11-29T11:16:30Z",
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 219.46,
+      "iconUrl": null,
+      "categories": [
+        "ai-chat",
+        "cloud-storage",
+        "ebook-reader",
+        "graphics",
+        "messaging",
+        "note",
+        "reading",
+        "productivity",
         "trending"
       ]
     },
@@ -456,7 +720,7 @@
       "updatedAt": "2026-12-13T03:28:29Z",
       "createdAt": "2013-11-29T10:46:53Z",
       "pushedAt": "2026-10-29T14:16:36Z",
-      "downloadCount": 1801,
+      "downloadCount": 2041,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -474,8 +738,8 @@
         "publishedAt": "2026-09-27T16:30:05Z"
       },
       "latestReleaseDate": "2026-09-27T16:30:05Z",
-      "releaseRecency": 80,
-      "releaseRecencyText": "Released 80 days ago",
+      "releaseRecency": 82,
+      "releaseRecencyText": "Released 82 days ago",
       "trendingScore": 68.13,
       "iconUrl": null,
       "categories": [
@@ -545,6 +809,74 @@
       "categories": [
         "graphics",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1299682787,
+      "name": "CalibRaw",
+      "fullName": "Duecki1/CalibRaw",
+      "owner": {
+        "login": "Duecki1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/77442285?v=4"
+      },
+      "description": "Free, open-source RAW editor for Linux, Android, Windows and macOS. GPU-accelerated, non-destructive, with masks, HDR merge and local AI.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Duecki1/CalibRaw",
+      "stargazersCount": 426,
+      "forksCount": 38,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "android-app",
+        "editing",
+        "egui",
+        "foss",
+        "gpu",
+        "gpu-acceleration",
+        "image-processing",
+        "linux",
+        "macos",
+        "masks",
+        "photo-editing",
+        "photo-editor",
+        "photo-management",
+        "photography",
+        "raw",
+        "raw-editor",
+        "rust",
+        "wgpu",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Duecki1/CalibRaw/releases{/id}",
+      "updatedAt": "2026-12-18T09:39:16Z",
+      "createdAt": "2026-07-13T19:53:20Z",
+      "pushedAt": "2026-12-19T03:09:35Z",
+      "downloadCount": 2391,
+      "openIssuesCount": 20,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.1",
+          "publishedAt": "2026-12-15T01:56:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6.1",
+        "fileName": "CalibRaw-release-arm64-v8a.apk",
+        "apkUrl": "https://github.com/Duecki1/CalibRaw/releases/download/v1.6.1/CalibRaw-release-arm64-v8a.apk",
+        "size": 86005164,
+        "publishedAt": "2026-12-15T01:56:06Z"
+      },
+      "latestReleaseDate": "2026-12-15T01:56:06Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 83.92,
+      "iconUrl": "https://raw.githubusercontent.com/Duecki1/CalibRaw/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "ai-chat",
+        "graphics",
+        "trending"
       ]
     },
     {
@@ -640,7 +972,7 @@
       "updatedAt": "2026-11-23T21:29:54Z",
       "createdAt": "2020-10-20T20:37:08Z",
       "pushedAt": "2026-05-12T18:34:49Z",
-      "downloadCount": 5626,
+      "downloadCount": 5631,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -658,9 +990,9 @@
         "publishedAt": "2025-07-02T05:34:56Z"
       },
       "latestReleaseDate": "2025-07-02T05:34:56Z",
-      "releaseRecency": 533,
-      "releaseRecencyText": "Released 533 days ago",
-      "trendingScore": 49.98,
+      "releaseRecency": 535,
+      "releaseRecencyText": "Released 535 days ago",
+      "trendingScore": 41.98,
       "iconUrl": "https://raw.githubusercontent.com/Hamza417/Positional/master/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "clock",
@@ -668,6 +1000,60 @@
         "location-tracker",
         "navigation",
         "time",
+        "trending"
+      ]
+    },
+    {
+      "id": 154842617,
+      "name": "darkest-pixel-dungeon",
+      "fullName": "egoal/darkest-pixel-dungeon",
+      "owner": {
+        "login": "egoal",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/14007848?v=4"
+      },
+      "description": "Traditional roguelike game with pixel-art graphics and simple interface ",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/egoal/darkest-pixel-dungeon",
+      "stargazersCount": 128,
+      "forksCount": 19,
+      "language": "Kotlin",
+      "topics": [
+        "game",
+        "kotlin-android",
+        "kotlin-game-development",
+        "mobile-game",
+        "pixel-art",
+        "pixel-dungeon"
+      ],
+      "releasesUrl": "https://api.github.com/repos/egoal/darkest-pixel-dungeon/releases{/id}",
+      "updatedAt": "2026-12-15T22:37:59Z",
+      "createdAt": "2018-10-26T13:55:29Z",
+      "pushedAt": "2026-09-18T14:40:19Z",
+      "downloadCount": 26310,
+      "openIssuesCount": 27,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.0",
+          "publishedAt": "2026-09-18T14:40:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.8.0",
+        "fileName": "Darkest.Pixel.Dungeon.v0.8.0c.apk",
+        "apkUrl": "https://github.com/egoal/darkest-pixel-dungeon/releases/download/v0.8.0/Darkest.Pixel.Dungeon.v0.8.0c.apk",
+        "size": 28451100,
+        "publishedAt": "2026-09-18T14:40:19Z"
+      },
+      "latestReleaseDate": "2026-09-18T14:40:19Z",
+      "releaseRecency": 91,
+      "releaseRecencyText": "Released 91 days ago",
+      "trendingScore": 35.86,
+      "iconUrl": null,
+      "categories": [
+        "games",
+        "graphics",
         "trending"
       ]
     },
@@ -701,7 +1087,7 @@
       "updatedAt": "2026-12-14T23:16:47Z",
       "createdAt": "2026-05-04T16:28:11Z",
       "pushedAt": "2026-12-03T20:06:02Z",
-      "downloadCount": 8581,
+      "downloadCount": 8633,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -719,9 +1105,9 @@
         "publishedAt": "2026-12-03T18:01:10Z"
       },
       "latestReleaseDate": "2026-12-03T18:01:10Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago",
-      "trendingScore": 54.28,
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
+      "trendingScore": 54.23,
       "iconUrl": "https://raw.githubusercontent.com/kxxoling/FloatDeck/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "graphics",
@@ -729,6 +1115,67 @@
         "wallpaper",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 1417166685,
+      "name": "Meshwise",
+      "fullName": "doesthings/Meshwise",
+      "owner": {
+        "login": "doesthings",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/304099160?v=4"
+      },
+      "description": "Fast, free and open-source 3D model viewer for Android: STL, OBJ, 3MF, STEP, IGES. Section cuts, measuring, wall thickness, weight estimates. No ads, no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/doesthings/Meshwise",
+      "stargazersCount": 28,
+      "forksCount": 1,
+      "language": "C++",
+      "topics": [
+        "3d-printing",
+        "3d-printing-software",
+        "3d-printing-tools",
+        "3d-viewer",
+        "3d-viewers",
+        "android",
+        "cad",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "open-cascade",
+        "opengl-es",
+        "step-viewer",
+        "stl-viewer"
+      ],
+      "releasesUrl": "https://api.github.com/repos/doesthings/Meshwise/releases{/id}",
+      "updatedAt": "2026-12-16T04:48:14Z",
+      "createdAt": "2026-10-13T13:53:36Z",
+      "pushedAt": "2026-12-09T22:07:35Z",
+      "downloadCount": 608,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.0",
+          "publishedAt": "2026-12-09T22:07:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.0",
+        "fileName": "Meshwise-1.4.0-universal.apk",
+        "apkUrl": "https://github.com/doesthings/Meshwise/releases/download/v1.4.0/Meshwise-1.4.0-universal.apk",
+        "size": 32293816,
+        "publishedAt": "2026-12-09T22:07:35Z"
+      },
+      "latestReleaseDate": "2026-12-09T22:07:35Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 64.48,
+      "iconUrl": null,
+      "categories": [
+        "graphics",
+        "trending"
       ]
     },
     {
@@ -759,7 +1206,7 @@
       "updatedAt": "2026-12-15T12:00:54Z",
       "createdAt": "2026-08-22T04:54:48Z",
       "pushedAt": "2026-12-08T16:38:06Z",
-      "downloadCount": 272,
+      "downloadCount": 273,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -777,10 +1224,10 @@
         "publishedAt": "2026-10-01T06:58:56Z"
       },
       "latestReleaseDate": "2026-10-01T06:58:56Z",
-      "releaseRecency": 77,
-      "releaseRecencyText": "Released 77 days ago",
-      "trendingScore": 51.93,
-      "iconUrl": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Calculator/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+      "releaseRecency": 79,
+      "releaseRecencyText": "Released 79 days ago",
+      "trendingScore": 41.87,
+      "iconUrl": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Calculator/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "calculator",
         "graphics",
@@ -816,7 +1263,7 @@
       "updatedAt": "2026-12-17T10:07:36Z",
       "createdAt": "2026-11-10T08:28:31Z",
       "pushedAt": "2026-12-03T12:06:10Z",
-      "downloadCount": 323,
+      "downloadCount": 341,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -834,9 +1281,9 @@
         "publishedAt": "2026-12-03T12:06:29Z"
       },
       "latestReleaseDate": "2026-12-03T12:06:29Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago",
-      "trendingScore": 44.19,
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
+      "trendingScore": 43.95,
       "iconUrl": null,
       "categories": [
         "battery",
@@ -874,7 +1321,7 @@
       "updatedAt": "2026-12-17T14:13:14Z",
       "createdAt": "2026-09-22T20:43:00Z",
       "pushedAt": "2026-11-26T09:10:12Z",
-      "downloadCount": 390,
+      "downloadCount": 392,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -892,10 +1339,10 @@
         "publishedAt": "2026-11-26T09:10:12Z"
       },
       "latestReleaseDate": "2026-11-26T09:10:12Z",
-      "releaseRecency": 21,
-      "releaseRecencyText": "Released 21 days ago",
-      "trendingScore": 22.82,
-      "iconUrl": "https://raw.githubusercontent.com/kirinonakar/symvacas/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.webp",
+      "releaseRecency": 22,
+      "releaseRecencyText": "Released 22 days ago",
+      "trendingScore": 22.76,
+      "iconUrl": "https://raw.githubusercontent.com/kirinonakar/symvacas/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
       "categories": [
         "calculator",
         "graphics",

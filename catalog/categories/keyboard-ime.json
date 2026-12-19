@@ -4,8 +4,8 @@
   "name": "Keyboard & IME",
   "stringKey": "cat_name_keyboard_ime",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 16,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 29,
   "repositories": [
     {
       "id": 254202848,
@@ -18,8 +18,8 @@
       "description": "An open-source keyboard for Android which respects your privacy. Currently in beta.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/florisboard/florisboard",
-      "stargazersCount": 8855,
-      "forksCount": 797,
+      "stargazersCount": 8859,
+      "forksCount": 799,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -29,11 +29,11 @@
         "kotlin-android"
       ],
       "releasesUrl": "https://api.github.com/repos/florisboard/florisboard/releases{/id}",
-      "updatedAt": "2026-12-17T09:20:46Z",
+      "updatedAt": "2026-12-18T18:54:01Z",
       "createdAt": "2020-04-08T21:18:23Z",
-      "pushedAt": "2026-12-16T16:10:07Z",
-      "downloadCount": 306643,
-      "openIssuesCount": 480,
+      "pushedAt": "2026-12-19T04:39:22Z",
+      "downloadCount": 307727,
+      "openIssuesCount": 482,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -50,9 +50,9 @@
         "publishedAt": "2025-11-28T15:17:55Z"
       },
       "latestReleaseDate": "2025-11-28T15:17:55Z",
-      "releaseRecency": 383,
-      "releaseRecencyText": "Released 383 days ago",
-      "trendingScore": 122.49,
+      "releaseRecency": 385,
+      "releaseRecencyText": "Released 385 days ago",
+      "trendingScore": 166.47,
       "iconUrl": "https://raw.githubusercontent.com/florisboard/florisboard/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "keyboard-ime",
@@ -71,16 +71,16 @@
       "description": "Customizable and privacy-conscious open-source keyboard",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/HeliBorg/HeliBoard",
-      "stargazersCount": 6838,
-      "forksCount": 784,
+      "stargazersCount": 6851,
+      "forksCount": 794,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/HeliBorg/HeliBoard/releases{/id}",
-      "updatedAt": "2026-12-17T12:31:28Z",
+      "updatedAt": "2026-12-19T07:27:40Z",
       "createdAt": "2022-03-09T08:38:32Z",
       "pushedAt": "2026-11-15T21:39:09Z",
-      "downloadCount": 513692,
-      "openIssuesCount": 910,
+      "downloadCount": 515712,
+      "openIssuesCount": 911,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -97,13 +97,84 @@
         "publishedAt": "2026-10-12T17:32:37Z"
       },
       "latestReleaseDate": "2026-10-12T17:32:37Z",
-      "releaseRecency": 65,
-      "releaseRecencyText": "Released 65 days ago",
-      "popularityScore": 8406,
+      "releaseRecency": 67,
+      "releaseRecencyText": "Released 67 days ago",
+      "trendingScore": 94.52,
       "iconUrl": "https://raw.githubusercontent.com/HeliBorg/HeliBoard/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "keyboard-ime",
         "security",
+        "trending"
+      ]
+    },
+    {
+      "id": 1418204810,
+      "name": "TwinDesk",
+      "fullName": "InukaAsith/TwinDesk",
+      "owner": {
+        "login": "InukaAsith",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/70461117?v=4"
+      },
+      "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/InukaAsith/TwinDesk",
+      "stargazersCount": 6752,
+      "forksCount": 591,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "apple-ecosystem",
+        "connect",
+        "electron",
+        "file-sharing",
+        "intel-unison-alternative",
+        "ios",
+        "ios-windows",
+        "kde-connect-alternative",
+        "kvm",
+        "linux",
+        "macbook",
+        "macos",
+        "mouse-sharing",
+        "phone-link-alternative",
+        "productivity",
+        "screen-sharing",
+        "sidecar-alternative",
+        "synergy-alternative",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/InukaAsith/TwinDesk/releases{/id}",
+      "updatedAt": "2026-12-19T06:59:21Z",
+      "createdAt": "2026-10-14T01:19:02Z",
+      "pushedAt": "2026-12-15T04:15:26Z",
+      "downloadCount": 222285,
+      "openIssuesCount": 63,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.3.5",
+          "publishedAt": "2026-12-15T04:14:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.3.5",
+        "fileName": "TwinDesk-3.3.5.apk",
+        "apkUrl": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk-3.3.5.apk",
+        "size": 29958285,
+        "publishedAt": "2026-12-15T04:14:39Z"
+      },
+      "latestReleaseDate": "2026-12-15T04:14:39Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 2076.06,
+      "iconUrl": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "file-transfer",
+        "keyboard-ime",
+        "network-analyzer",
+        "tools",
+        "productivity",
         "trending"
       ]
     },
@@ -118,8 +189,8 @@
       "description": "Fcitx5 input method framework and engines ported to Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/fcitx5-android/fcitx5-android",
-      "stargazersCount": 6029,
-      "forksCount": 556,
+      "stargazersCount": 6034,
+      "forksCount": 559,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -132,11 +203,11 @@
         "keyboard"
       ],
       "releasesUrl": "https://api.github.com/repos/fcitx5-android/fcitx5-android/releases{/id}",
-      "updatedAt": "2026-12-17T09:16:57Z",
+      "updatedAt": "2026-12-18T15:52:21Z",
       "createdAt": "2021-06-10T13:53:32Z",
       "pushedAt": "2026-12-13T12:19:11Z",
-      "downloadCount": 468805,
-      "openIssuesCount": 113,
+      "downloadCount": 472236,
+      "openIssuesCount": 114,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -153,9 +224,9 @@
         "publishedAt": "2026-07-26T10:38:52Z"
       },
       "latestReleaseDate": "2026-07-26T10:38:52Z",
-      "releaseRecency": 144,
-      "releaseRecencyText": "Released 144 days ago",
-      "trendingScore": 91.84,
+      "releaseRecency": 145,
+      "releaseRecencyText": "Released 145 days ago",
+      "trendingScore": 119.83,
       "iconUrl": "https://raw.githubusercontent.com/fcitx5-android/fcitx5-android/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "keyboard-ime",
@@ -174,7 +245,7 @@
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/osfans/trime",
       "stargazersCount": 4888,
-      "forksCount": 594,
+      "forksCount": 595,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -185,11 +256,11 @@
         "rime"
       ],
       "releasesUrl": "https://api.github.com/repos/osfans/trime/releases{/id}",
-      "updatedAt": "2026-12-17T08:45:10Z",
+      "updatedAt": "2026-12-18T23:41:21Z",
       "createdAt": "2015-05-28T07:43:37Z",
-      "pushedAt": "2026-12-16T16:22:31Z",
-      "downloadCount": 217490,
-      "openIssuesCount": 111,
+      "pushedAt": "2026-12-18T16:16:37Z",
+      "downloadCount": 218070,
+      "openIssuesCount": 112,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -206,9 +277,9 @@
         "publishedAt": "2026-11-01T06:36:32Z"
       },
       "latestReleaseDate": "2026-11-01T06:36:32Z",
-      "releaseRecency": 46,
-      "releaseRecencyText": "Released 46 days ago",
-      "trendingScore": 55.16,
+      "releaseRecency": 48,
+      "releaseRecencyText": "Released 48 days ago",
+      "trendingScore": 83.15,
       "iconUrl": "https://raw.githubusercontent.com/osfans/trime/develop/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "keyboard-ime",
@@ -226,7 +297,7 @@
       "description": "语燕输入法-一款基于Rime定制开发的九键、全拼、双拼、手写、火星文等方案、支持悬浮、单手、数字行等键盘模式的中文输入法",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/gurecn/YuyanIme-android",
-      "stargazersCount": 3847,
+      "stargazersCount": 3851,
       "forksCount": 235,
       "language": "Kotlin",
       "topics": [
@@ -237,32 +308,190 @@
         "rime"
       ],
       "releasesUrl": "https://api.github.com/repos/gurecn/YuyanIme-android/releases{/id}",
-      "updatedAt": "2026-12-17T12:18:20Z",
+      "updatedAt": "2026-12-19T06:46:03Z",
       "createdAt": "2024-05-24T04:53:19Z",
-      "pushedAt": "2026-12-15T03:58:55Z",
-      "downloadCount": 91772,
-      "openIssuesCount": 382,
+      "pushedAt": "2026-12-19T05:12:32Z",
+      "downloadCount": 92175,
+      "openIssuesCount": 368,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2026.12.1",
-          "publishedAt": "2026-12-10T09:52:24Z"
+          "tag": "v2026.12.3",
+          "publishedAt": "2026-12-19T05:17:50Z"
         }
       },
       "androidApk": {
-        "tag": "v2026.12.1",
-        "fileName": "yuyanIme_20261201_release.apk",
-        "apkUrl": "https://github.com/gurecn/YuyanIme-android/releases/download/v2026.12.1/yuyanIme_20261201_release.apk",
-        "size": 56172322,
-        "publishedAt": "2026-12-10T09:52:24Z"
+        "tag": "v2026.12.3",
+        "fileName": "yuyanIme_20261203_release.apk",
+        "apkUrl": "https://github.com/gurecn/YuyanIme-android/releases/download/v2026.12.3/yuyanIme_20261203_release.apk",
+        "size": 59170021,
+        "publishedAt": "2026-12-19T05:17:50Z"
       },
-      "latestReleaseDate": "2026-12-10T09:52:24Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
-      "trendingScore": 110.11,
+      "latestReleaseDate": "2026-12-19T05:17:50Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 134.02,
       "iconUrl": null,
       "categories": [
+        "keyboard-ime",
+        "trending"
+      ]
+    },
+    {
+      "id": 797372264,
+      "name": "android-keyboard",
+      "fullName": "futo-org/android-keyboard",
+      "owner": {
+        "login": "futo-org",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/129423434?v=4"
+      },
+      "description": "Official FUTO Keyboard Issue Tracker and Source Mirror of https://gitlab.futo.org/keyboard/latinime",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/futo-org/android-keyboard",
+      "stargazersCount": 3621,
+      "forksCount": 371,
+      "language": "C++",
+      "topics": [
+        "android",
+        "futo",
+        "keyboard",
+        "offline",
+        "privacy",
+        "voice-input"
+      ],
+      "releasesUrl": "https://api.github.com/repos/futo-org/android-keyboard/releases{/id}",
+      "updatedAt": "2026-12-19T05:52:45Z",
+      "createdAt": "2024-05-07T17:45:56Z",
+      "pushedAt": "2026-12-13T07:19:26Z",
+      "downloadCount": 456386,
+      "openIssuesCount": 848,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.1.30",
+          "publishedAt": "2026-08-04T20:52:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.1.30",
+        "fileName": "keyboard-0.1.30.apk",
+        "apkUrl": "https://github.com/futo-org/android-keyboard/releases/download/0.1.30/keyboard-0.1.30.apk",
+        "size": 140230562,
+        "publishedAt": "2026-08-04T20:52:29Z"
+      },
+      "latestReleaseDate": "2026-08-04T20:52:29Z",
+      "releaseRecency": 136,
+      "releaseRecencyText": "Released 136 days ago",
+      "trendingScore": 112.83,
+      "iconUrl": null,
+      "categories": [
+        "keyboard-ime",
+        "security",
+        "trending"
+      ]
+    },
+    {
+      "id": 40026499,
+      "name": "Unexpected-Keyboard",
+      "fullName": "Julow/Unexpected-Keyboard",
+      "owner": {
+        "login": "Julow",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2310568?v=4"
+      },
+      "description": "A lightweight keyboard for Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Julow/Unexpected-Keyboard",
+      "stargazersCount": 3418,
+      "forksCount": 442,
+      "language": "Java",
+      "topics": [
+        "android",
+        "keyboard",
+        "lightweight"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Julow/Unexpected-Keyboard/releases{/id}",
+      "updatedAt": "2026-12-18T18:35:30Z",
+      "createdAt": "2015-07-31T21:59:15Z",
+      "pushedAt": "2026-12-19T00:18:05Z",
+      "downloadCount": 73790,
+      "openIssuesCount": 331,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.2.1",
+          "publishedAt": "2026-11-12T21:49:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.2.1",
+        "fileName": "Unexpected-Keyboard-release.apk",
+        "apkUrl": "https://github.com/Julow/Unexpected-Keyboard/releases/download/2.2.1/Unexpected-Keyboard-release.apk",
+        "size": 852628,
+        "publishedAt": "2026-11-12T21:49:50Z"
+      },
+      "latestReleaseDate": "2026-11-12T21:49:50Z",
+      "releaseRecency": 36,
+      "releaseRecencyText": "Released 36 days ago",
+      "trendingScore": 76.44,
+      "iconUrl": "https://raw.githubusercontent.com/Julow/Unexpected-Keyboard/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "keyboard-ime",
+        "trending"
+      ]
+    },
+    {
+      "id": 4063516,
+      "name": "AnySoftKeyboard",
+      "fullName": "AnySoftKeyboard/AnySoftKeyboard",
+      "owner": {
+        "login": "AnySoftKeyboard",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1655410?v=4"
+      },
+      "description": "Android on screen keyboard for multiple languages and NO internet access",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AnySoftKeyboard/AnySoftKeyboard",
+      "stargazersCount": 3406,
+      "forksCount": 959,
+      "language": "Java",
+      "topics": [
+        "android",
+        "anysoftkeyboard",
+        "java",
+        "language",
+        "multiple-languages",
+        "screen-keyboard"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AnySoftKeyboard/AnySoftKeyboard/releases{/id}",
+      "updatedAt": "2026-12-18T03:31:48Z",
+      "createdAt": "2012-04-18T12:38:01Z",
+      "pushedAt": "2026-12-19T04:20:19Z",
+      "downloadCount": 47099,
+      "openIssuesCount": 1081,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.13-r2",
+          "publishedAt": "2026-09-08T02:35:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.13-r2",
+        "fileName": "ime_release.apk",
+        "apkUrl": "https://github.com/AnySoftKeyboard/AnySoftKeyboard/releases/download/1.13-r2/ime_release.apk",
+        "size": 10373264,
+        "publishedAt": "2026-09-08T02:35:28Z"
+      },
+      "latestReleaseDate": "2026-09-08T02:35:28Z",
+      "releaseRecency": 102,
+      "releaseRecencyText": "Released 102 days ago",
+      "trendingScore": 76.72,
+      "iconUrl": null,
+      "categories": [
+        "internet",
         "keyboard-ime",
         "trending"
       ]
@@ -278,8 +507,8 @@
       "description": "CyIME 输入法：Android 中文输入法（Rime），26 键/九键/双拼/五笔/手写/离线语音/字幕模式。致力于做出世界上最好的输入法 | Chinese keyboard for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Cyletix/CyIME",
-      "stargazersCount": 3284,
-      "forksCount": 180,
+      "stargazersCount": 3362,
+      "forksCount": 184,
       "language": "Kotlin",
       "topics": [
         "android-keyboard",
@@ -294,30 +523,30 @@
         "t9"
       ],
       "releasesUrl": "https://api.github.com/repos/Cyletix/CyIME/releases{/id}",
-      "updatedAt": "2026-12-17T11:48:18Z",
+      "updatedAt": "2026-12-19T07:39:05Z",
       "createdAt": "2026-09-22T07:39:33Z",
-      "pushedAt": "2026-12-17T04:33:43Z",
-      "downloadCount": 107302,
-      "openIssuesCount": 412,
+      "pushedAt": "2026-12-18T14:02:20Z",
+      "downloadCount": 112458,
+      "openIssuesCount": 451,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "1.16.12",
-          "publishedAt": "2026-12-17T04:33:44Z"
+          "tag": "1.16.13",
+          "publishedAt": "2026-12-18T11:20:39Z"
         }
       },
       "androidApk": {
-        "tag": "1.16.12",
-        "fileName": "CyIME-1.16.12-full-arm64-v8a.apk",
-        "apkUrl": "https://github.com/Cyletix/CyIME/releases/download/1.16.12/CyIME-1.16.12-full-arm64-v8a.apk",
-        "size": 537506027,
-        "publishedAt": "2026-12-17T04:33:44Z"
+        "tag": "1.16.13",
+        "fileName": "CyIME-1.16.13-full-arm64-v8a.apk",
+        "apkUrl": "https://github.com/Cyletix/CyIME/releases/download/1.16.13/CyIME-1.16.13-full-arm64-v8a.apk",
+        "size": 530289621,
+        "publishedAt": "2026-12-18T11:20:39Z"
       },
-      "latestReleaseDate": "2026-12-17T04:33:44Z",
+      "latestReleaseDate": "2026-12-18T11:20:39Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 803.72,
+      "trendingScore": 804.09,
       "iconUrl": "https://raw.githubusercontent.com/Cyletix/CyIME/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "keyboard-ime",
@@ -336,8 +565,8 @@
       "description": "An Android app to remap the buttons on your devices",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/keymapperorg/KeyMapper",
-      "stargazersCount": 2945,
-      "forksCount": 286,
+      "stargazersCount": 2950,
+      "forksCount": 287,
       "language": "Kotlin",
       "topics": [
         "accessibilityservice",
@@ -358,30 +587,30 @@
         "kotlin"
       ],
       "releasesUrl": "https://api.github.com/repos/keymapperorg/KeyMapper/releases{/id}",
-      "updatedAt": "2026-12-17T00:00:55Z",
+      "updatedAt": "2026-12-18T19:16:40Z",
       "createdAt": "2018-07-16T11:30:57Z",
-      "pushedAt": "2026-12-17T12:08:59Z",
-      "downloadCount": 201455,
-      "openIssuesCount": 196,
+      "pushedAt": "2026-12-18T14:44:49Z",
+      "downloadCount": 203563,
+      "openIssuesCount": 195,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v4.7.2",
-          "publishedAt": "2026-11-25T19:18:13Z"
+          "tag": "v4.7.3",
+          "publishedAt": "2026-12-17T17:49:42Z"
         }
       },
       "androidApk": {
-        "tag": "v4.7.2",
-        "fileName": "keymapper-4.7.2-foss.apk",
-        "apkUrl": "https://github.com/keymapperorg/KeyMapper/releases/download/v4.7.2/keymapper-4.7.2-foss.apk",
-        "size": 15073006,
-        "publishedAt": "2026-11-25T19:18:13Z"
+        "tag": "v4.7.3",
+        "fileName": "keymapper-4.7.3-foss.apk",
+        "apkUrl": "https://github.com/keymapperorg/KeyMapper/releases/download/v4.7.3/keymapper-4.7.3-foss.apk",
+        "size": 15119434,
+        "publishedAt": "2026-12-17T17:49:42Z"
       },
-      "latestReleaseDate": "2026-11-25T19:18:13Z",
-      "releaseRecency": 21,
-      "releaseRecencyText": "Released 21 days ago",
-      "trendingScore": 57.15,
+      "latestReleaseDate": "2026-12-17T17:49:42Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 91.17,
       "iconUrl": "https://raw.githubusercontent.com/keymapperorg/KeyMapper/develop/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "connectivity",
@@ -400,8 +629,8 @@
       "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Akshayykadam/PixelBoard",
-      "stargazersCount": 2175,
-      "forksCount": 133,
+      "stargazersCount": 2191,
+      "forksCount": 136,
       "language": "Kotlin",
       "topics": [
         "ai-writing-tools",
@@ -423,11 +652,11 @@
         "voice-typing-app"
       ],
       "releasesUrl": "https://api.github.com/repos/Akshayykadam/PixelBoard/releases{/id}",
-      "updatedAt": "2026-12-17T11:57:18Z",
+      "updatedAt": "2026-12-19T06:47:34Z",
       "createdAt": "2026-09-17T04:23:43Z",
       "pushedAt": "2026-12-17T03:18:40Z",
-      "downloadCount": 309278,
-      "openIssuesCount": 81,
+      "downloadCount": 318301,
+      "openIssuesCount": 100,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -444,9 +673,9 @@
         "publishedAt": "2026-12-17T03:18:40Z"
       },
       "latestReleaseDate": "2026-12-17T03:18:40Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 512.02,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 535.18,
       "iconUrl": null,
       "categories": [
         "ai-chat",
@@ -455,6 +684,58 @@
         "writing",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 613567059,
+      "name": "thumb-key",
+      "fullName": "dessalines/thumb-key",
+      "owner": {
+        "login": "dessalines",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/930215?v=4"
+      },
+      "description": "A privacy-conscious Android keyboard made for your thumbs",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dessalines/thumb-key",
+      "stargazersCount": 1612,
+      "forksCount": 351,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-keyboard",
+        "keyboard"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dessalines/thumb-key/releases{/id}",
+      "updatedAt": "2026-12-19T03:10:13Z",
+      "createdAt": "2023-03-13T20:31:52Z",
+      "pushedAt": "2026-12-19T05:06:23Z",
+      "downloadCount": 82041,
+      "openIssuesCount": 44,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "6.1.1",
+          "publishedAt": "2026-12-16T19:02:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "6.1.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/dessalines/thumb-key/releases/download/6.1.1/app-release.apk",
+        "size": 9860628,
+        "publishedAt": "2026-12-16T19:02:44Z"
+      },
+      "latestReleaseDate": "2026-12-16T19:02:44Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 83.43,
+      "iconUrl": "https://raw.githubusercontent.com/dessalines/thumb-key/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "keyboard-ime",
+        "security",
+        "trending"
       ]
     },
     {
@@ -590,7 +871,7 @@
       "description": "说点啥（BiBi Keyboard）:一个基于 Kotlin 的 Android 平台的 LLM 与 ASR 语音输入法键盘应用  An LLM ASR voice input method keyboard application for the Android platform based on Kotlin",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/BryceWG/BiBi-Keyboard",
-      "stargazersCount": 968,
+      "stargazersCount": 975,
       "forksCount": 68,
       "language": "Kotlin",
       "topics": [
@@ -606,10 +887,10 @@
         "whisper"
       ],
       "releasesUrl": "https://api.github.com/repos/BryceWG/BiBi-Keyboard/releases{/id}",
-      "updatedAt": "2026-12-17T06:53:45Z",
+      "updatedAt": "2026-12-19T05:48:53Z",
       "createdAt": "2025-10-06T09:18:49Z",
-      "pushedAt": "2026-12-17T09:30:22Z",
-      "downloadCount": 66022,
+      "pushedAt": "2026-12-19T04:48:58Z",
+      "downloadCount": 66764,
       "openIssuesCount": 13,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -627,13 +908,189 @@
         "publishedAt": "2026-12-12T04:17:18Z"
       },
       "latestReleaseDate": "2026-12-12T04:17:18Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 98.52,
       "iconUrl": null,
       "categories": [
         "ai-chat",
         "keyboard-ime",
+        "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 772712436,
+      "name": "Transcribro",
+      "fullName": "soupslurpr/Transcribro",
+      "owner": {
+        "login": "soupslurpr",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/92235850?v=4"
+      },
+      "description": "Private and on-device speech recognition keyboard and service for Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/soupslurpr/Transcribro",
+      "stargazersCount": 773,
+      "forksCount": 40,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "jetpack-compose",
+        "keyboard",
+        "kotlin",
+        "kotlin-android",
+        "material-3",
+        "material-design-3",
+        "material-you",
+        "speech-recognition",
+        "speech-to-text"
+      ],
+      "releasesUrl": "https://api.github.com/repos/soupslurpr/Transcribro/releases{/id}",
+      "updatedAt": "2026-12-14T09:38:01Z",
+      "createdAt": "2024-03-15T18:31:30Z",
+      "pushedAt": "2026-11-12T14:56:22Z",
+      "downloadCount": 7721,
+      "openIssuesCount": 23,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "7",
+          "publishedAt": "2025-08-07T02:27:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "7",
+        "fileName": "Transcribro-7.apk",
+        "apkUrl": "https://github.com/soupslurpr/Transcribro/releases/download/7/Transcribro-7.apk",
+        "size": 114478857,
+        "publishedAt": "2025-08-07T02:27:49Z"
+      },
+      "latestReleaseDate": "2025-08-07T02:27:49Z",
+      "releaseRecency": 499,
+      "releaseRecencyText": "Released 499 days ago",
+      "trendingScore": 96.34,
+      "iconUrl": null,
+      "categories": [
+        "keyboard-ime",
+        "theming",
+        "trending"
+      ]
+    },
+    {
+      "id": 836734298,
+      "name": "nth-kbd",
+      "fullName": "arunk140/nth-kbd",
+      "owner": {
+        "login": "arunk140",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/8670239?v=4"
+      },
+      "description": "An Android Keyboard App themed heavily for Nothing Devices",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/arunk140/nth-kbd",
+      "stargazersCount": 307,
+      "forksCount": 9,
+      "language": "C++",
+      "topics": [
+        "android",
+        "android-app",
+        "android-keyboard",
+        "futo",
+        "java",
+        "keyboard",
+        "nothing-phone",
+        "translation"
+      ],
+      "releasesUrl": "https://api.github.com/repos/arunk140/nth-kbd/releases{/id}",
+      "updatedAt": "2026-12-15T09:51:49Z",
+      "createdAt": "2024-08-01T12:56:39Z",
+      "pushedAt": "2026-03-08T08:37:52Z",
+      "downloadCount": 59739,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.0.8",
+          "publishedAt": "2024-11-03T10:38:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.0.8",
+        "fileName": "nth-kbd-stable-release-alt-layout.apk",
+        "apkUrl": "https://github.com/arunk140/nth-kbd/releases/download/v0.0.8/nth-kbd-stable-release-alt-layout.apk",
+        "size": 146370096,
+        "publishedAt": "2024-11-03T10:38:44Z"
+      },
+      "latestReleaseDate": "2024-11-03T10:38:44Z",
+      "releaseRecency": 775,
+      "releaseRecencyText": "Released 775 days ago",
+      "trendingScore": 33.07,
+      "iconUrl": null,
+      "categories": [
+        "keyboard-ime",
+        "trending"
+      ]
+    },
+    {
+      "id": 1259742213,
+      "name": "Bluke",
+      "fullName": "arnav-kr/Bluke",
+      "owner": {
+        "login": "arnav-kr",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/72879799?v=4"
+      },
+      "description": "Bluke turns your phone into a Bluetooth mechanical keyboard, a Gamepad, Trackpad and a Multimedia remote",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/arnav-kr/Bluke",
+      "stargazersCount": 235,
+      "forksCount": 44,
+      "language": "Kotlin",
+      "topics": [
+        "andorid",
+        "android-app",
+        "bluetooth",
+        "bluetooth-hid",
+        "bluetooth-keyboard",
+        "hid",
+        "jetpack-compose",
+        "keyboard",
+        "kotlin",
+        "mechanical-keyboard",
+        "simulator",
+        "wireless-keyboard"
+      ],
+      "releasesUrl": "https://api.github.com/repos/arnav-kr/Bluke/releases{/id}",
+      "updatedAt": "2026-12-18T22:04:53Z",
+      "createdAt": "2026-06-04T20:13:49Z",
+      "pushedAt": "2026-12-14T18:44:40Z",
+      "downloadCount": 5860,
+      "openIssuesCount": 21,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.0",
+          "publishedAt": "2026-10-08T20:45:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.0",
+        "fileName": "bluke-1.1.0.apk",
+        "apkUrl": "https://github.com/arnav-kr/Bluke/releases/download/v1.1.0/bluke-1.1.0.apk",
+        "size": 4222864,
+        "publishedAt": "2026-10-08T20:45:13Z"
+      },
+      "latestReleaseDate": "2026-10-08T20:45:13Z",
+      "releaseRecency": 71,
+      "releaseRecencyText": "Released 71 days ago",
+      "trendingScore": 92.86,
+      "iconUrl": "https://raw.githubusercontent.com/arnav-kr/Bluke/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "connectivity",
+        "keyboard-ime",
+        "multimedia",
+        "trending"
       ]
     },
     {
@@ -647,7 +1104,7 @@
       "description": "Push-to-talk voice typing for Windows, macOS, Linux and Android. On-device or cloud speech recognition, AI polish with presets, a dictionary, rules and scenes, long recordings with subtitles; the phone works on its own or pairs end-to-end encrypted as the computer's microphone and keyboard.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/sunerpy/voltip",
-      "stargazersCount": 163,
+      "stargazersCount": 164,
       "forksCount": 17,
       "language": "Rust",
       "topics": [
@@ -673,10 +1130,10 @@
         "voice-typing"
       ],
       "releasesUrl": "https://api.github.com/repos/sunerpy/voltip/releases{/id}",
-      "updatedAt": "2026-12-17T16:13:47Z",
+      "updatedAt": "2026-12-18T20:45:58Z",
       "createdAt": "2026-09-27T15:08:15Z",
       "pushedAt": "2026-12-13T04:55:36Z",
-      "downloadCount": 9630,
+      "downloadCount": 9842,
       "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -694,9 +1151,9 @@
         "publishedAt": "2026-12-03T00:36:43Z"
       },
       "latestReleaseDate": "2026-12-03T00:36:43Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago",
-      "trendingScore": 75.25,
+      "releaseRecency": 16,
+      "releaseRecencyText": "Released 16 days ago",
+      "trendingScore": 75.0,
       "iconUrl": null,
       "categories": [
         "ai-chat",
@@ -705,6 +1162,186 @@
         "productivity",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 376077568,
+      "name": "Android.EweSticker",
+      "fullName": "FredHappyface/Android.EweSticker",
+      "owner": {
+        "login": "FredHappyface",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/41634689?v=4"
+      },
+      "description": "EweSticker is an Android sticker keyboard application, specifically designed for sharing a wide variety of custom stickers in supported messaging apps. This project draws inspiration from the uSticker project and is a fork of the woosticker repository.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/FredHappyface/Android.EweSticker",
+      "stargazersCount": 161,
+      "forksCount": 17,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-keyboard",
+        "kotlin",
+        "sticker-board",
+        "sticker-keyboard",
+        "stickers",
+        "usticker",
+        "woosticker"
+      ],
+      "releasesUrl": "https://api.github.com/repos/FredHappyface/Android.EweSticker/releases{/id}",
+      "updatedAt": "2026-12-13T18:24:29Z",
+      "createdAt": "2021-06-11T16:05:25Z",
+      "pushedAt": "2026-06-07T14:40:41Z",
+      "downloadCount": 8316,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "20250217",
+          "publishedAt": "2025-02-17T18:34:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "20250217",
+        "fileName": "com.fredhappyface.ewesticker-20250217-release.apk",
+        "apkUrl": "https://github.com/FredHappyface/Android.EweSticker/releases/download/20250217/com.fredhappyface.ewesticker-20250217-release.apk",
+        "size": 5965618,
+        "publishedAt": "2025-02-17T18:34:38Z"
+      },
+      "latestReleaseDate": "2025-02-17T18:34:38Z",
+      "releaseRecency": 669,
+      "releaseRecencyText": "Released 669 days ago",
+      "trendingScore": 39.6,
+      "iconUrl": "https://raw.githubusercontent.com/FredHappyface/Android.EweSticker/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "keyboard-ime",
+        "messaging",
+        "trending"
+      ]
+    },
+    {
+      "id": 297873852,
+      "name": "GuilelessBopomofo",
+      "fullName": "hiroshiyui/GuilelessBopomofo",
+      "owner": {
+        "login": "hiroshiyui",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/620662?v=4"
+      },
+      "description": "Guileless Bopomofo - A Bopomofo (Zhuyin) software keyboard (aka input method editor) on Android, which is utilizing libchewing for intelligent phonetic processing. 樸實注音鍵盤是 Android 平台上的注音符號軟體鍵盤（輸入法編輯器），藉由新酷音輸入法程式庫的輔助，提供自動選字處理機能。",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/hiroshiyui/GuilelessBopomofo",
+      "stargazersCount": 141,
+      "forksCount": 15,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "bopomofo-keyboard",
+        "input-method",
+        "libchewing",
+        "ndk"
+      ],
+      "releasesUrl": "https://api.github.com/repos/hiroshiyui/GuilelessBopomofo/releases{/id}",
+      "updatedAt": "2026-12-05T03:27:56Z",
+      "createdAt": "2020-09-23T06:25:26Z",
+      "pushedAt": "2026-12-18T08:08:53Z",
+      "downloadCount": 11775,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "5.3.6",
+          "publishedAt": "2026-12-18T03:07:31Z"
+        }
+      },
+      "androidApk": {
+        "tag": "5.3.6",
+        "fileName": "org.ghostsinthelab.apps.guilelessbopomofo_v5.3.6-release.apk",
+        "apkUrl": "https://github.com/hiroshiyui/GuilelessBopomofo/releases/download/5.3.6/org.ghostsinthelab.apps.guilelessbopomofo_v5.3.6-release.apk",
+        "size": 13863636,
+        "publishedAt": "2026-12-18T03:07:31Z"
+      },
+      "latestReleaseDate": "2026-12-18T03:07:31Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 60.93,
+      "iconUrl": "https://raw.githubusercontent.com/hiroshiyui/GuilelessBopomofo/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "keyboard-ime",
+        "trending"
+      ]
+    },
+    {
+      "id": 1365671317,
+      "name": "edgepad",
+      "fullName": "akshit-bansal11/edgepad",
+      "owner": {
+        "login": "akshit-bansal11",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/164723482?v=4"
+      },
+      "description": "Turn an Android phone into a trackpad, remote and control deck for a Windows, Mac or Linux laptop. Corner dials, keyboard, gamepad, presenter, file transfer, clipboard and stats. No account, no server, no cloud.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/akshit-bansal11/edgepad",
+      "stargazersCount": 128,
+      "forksCount": 14,
+      "language": "C#",
+      "topics": [
+        "android",
+        "android-app",
+        "bluetooth",
+        "bluetooth-classic",
+        "csharp",
+        "dotnet",
+        "file-transfer",
+        "gamepad",
+        "kotlin",
+        "linux",
+        "macos",
+        "media-controls",
+        "remote-control",
+        "rfcomm",
+        "touchpad",
+        "trackpad",
+        "virtual-keyboard",
+        "windows",
+        "winforms"
+      ],
+      "releasesUrl": "https://api.github.com/repos/akshit-bansal11/edgepad/releases{/id}",
+      "updatedAt": "2026-12-18T21:07:37Z",
+      "createdAt": "2026-09-11T08:37:10Z",
+      "pushedAt": "2026-12-19T07:28:53Z",
+      "downloadCount": 5279,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.4.4",
+          "publishedAt": "2026-12-17T10:07:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.4.4",
+        "fileName": "Edgepad-5.4.4.apk",
+        "apkUrl": "https://github.com/akshit-bansal11/edgepad/releases/download/v5.4.4/Edgepad-5.4.4.apk",
+        "size": 5492522,
+        "publishedAt": "2026-12-17T10:07:08Z"
+      },
+      "latestReleaseDate": "2026-12-17T10:07:08Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 68.12,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "file-transfer",
+        "keyboard-ime",
+        "remote-controller",
+        "tools",
+        "trending"
       ]
     },
     {
@@ -760,6 +1397,144 @@
       ]
     },
     {
+      "id": 1268822517,
+      "name": "GKME",
+      "fullName": "4zyz4/GKME",
+      "owner": {
+        "login": "4zyz4",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/133503200?v=4"
+      },
+      "description": "Turn your Android phone into a virtual gamepad — or a virtual keyboard and mouse! Supports WiFi LAN, direct USB, and direct Bluetooth connections.把你的 Android 手机模拟为虚拟手柄！也可以是虚拟键盘、鼠标！支持 WiFi 局域网、USB 直连与蓝牙直连。",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/4zyz4/GKME",
+      "stargazersCount": 103,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "adb",
+        "android",
+        "android-app",
+        "bluetooth",
+        "bluetooth-hid",
+        "dualsense",
+        "gamepad",
+        "gamepad-emulator",
+        "haptics",
+        "hid",
+        "input-emulation",
+        "keyboard",
+        "kotlin",
+        "mouse",
+        "nintendo-switch",
+        "shizuku",
+        "uinput",
+        "usb",
+        "virtual-gamepad",
+        "websocket"
+      ],
+      "releasesUrl": "https://api.github.com/repos/4zyz4/GKME/releases{/id}",
+      "updatedAt": "2026-12-19T06:48:02Z",
+      "createdAt": "2026-06-14T01:22:41Z",
+      "pushedAt": "2026-12-19T07:34:27Z",
+      "downloadCount": 9563,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "4.12.2",
+          "publishedAt": "2026-12-19T07:10:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "4.12.2",
+        "fileName": "GKME-4.12.2.apk",
+        "apkUrl": "https://github.com/4zyz4/GKME/releases/download/4.12.2/GKME-4.12.2.apk",
+        "size": 16717355,
+        "publishedAt": "2026-12-19T07:10:28Z"
+      },
+      "latestReleaseDate": "2026-12-19T07:10:28Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 82.96,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "connectivity",
+        "development",
+        "keyboard-ime",
+        "trending"
+      ]
+    },
+    {
+      "id": 1418933032,
+      "name": "vitRemote",
+      "fullName": "vitvu/vitRemote",
+      "owner": {
+        "login": "vitvu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/76816707?v=4"
+      },
+      "description": "View and control your Android phone from any browser on your LAN - low-latency H.264 screen streaming, real-time touch, keyboard input. No root, no ADB, ~1.4 MB.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/vitvu/vitRemote",
+      "stargazersCount": 91,
+      "forksCount": 36,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility-service",
+        "android",
+        "android-app",
+        "h264",
+        "kotlin",
+        "lan",
+        "media-source-extensions",
+        "mediaprojection",
+        "no-root",
+        "remote-control",
+        "remote-desktop",
+        "screen-mirroring",
+        "screen-sharing",
+        "webcodecs",
+        "websocket"
+      ],
+      "releasesUrl": "https://api.github.com/repos/vitvu/vitRemote/releases{/id}",
+      "updatedAt": "2026-12-19T03:52:47Z",
+      "createdAt": "2026-10-14T13:02:49Z",
+      "pushedAt": "2026-10-14T17:17:42Z",
+      "downloadCount": 5503,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-10-14T17:15:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "vitRemote-1.0.0.apk",
+        "apkUrl": "https://github.com/vitvu/vitRemote/releases/download/v1.0.0/vitRemote-1.0.0.apk",
+        "size": 1428833,
+        "publishedAt": "2026-10-14T17:15:48Z"
+      },
+      "latestReleaseDate": "2026-10-14T17:15:48Z",
+      "releaseRecency": 65,
+      "releaseRecencyText": "Released 65 days ago",
+      "trendingScore": 66.0,
+      "iconUrl": "https://raw.githubusercontent.com/vitvu/vitRemote/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "browser",
+        "development",
+        "keyboard-ime",
+        "online-media-player",
+        "remote-controller",
+        "streaming-app",
+        "time",
+        "trending"
+      ]
+    },
+    {
       "id": 1187804547,
       "name": "input-leaf",
       "fullName": "anasvhora284/input-leaf",
@@ -795,9 +1570,9 @@
       "releasesUrl": "https://api.github.com/repos/anasvhora284/input-leaf/releases{/id}",
       "updatedAt": "2026-12-16T18:47:20Z",
       "createdAt": "2026-03-21T07:26:05Z",
-      "pushedAt": "2026-12-17T06:45:42Z",
-      "downloadCount": 5193,
-      "openIssuesCount": 7,
+      "pushedAt": "2026-12-18T12:19:00Z",
+      "downloadCount": 5318,
+      "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -814,11 +1589,13 @@
         "publishedAt": "2026-12-16T09:21:03Z"
       },
       "latestReleaseDate": "2026-12-16T09:21:03Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 44.37,
       "iconUrl": "https://raw.githubusercontent.com/anasvhora284/input-leaf/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "keyboard-ime",
+        "trending",
         "new-releases"
       ]
     },
@@ -909,7 +1686,7 @@
       "updatedAt": "2026-12-13T12:16:35Z",
       "createdAt": "2024-11-29T10:42:57Z",
       "pushedAt": "2026-12-07T12:14:47Z",
-      "downloadCount": 755,
+      "downloadCount": 756,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -927,8 +1704,8 @@
         "publishedAt": "2026-12-07T11:38:43Z"
       },
       "latestReleaseDate": "2026-12-07T11:38:43Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
       "trendingScore": 31.63,
       "iconUrl": "https://raw.githubusercontent.com/halifox/dictionary_toolbox/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [

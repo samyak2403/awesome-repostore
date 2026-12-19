@@ -4,59 +4,208 @@
   "name": "Network Analyzer",
   "stringKey": "cat_name_network_analyzer",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 10,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 25,
   "repositories": [
     {
-      "id": 1088809592,
-      "name": "Bettbox",
-      "fullName": "appshubcc/Bettbox",
+      "id": 85371712,
+      "name": "brook",
+      "fullName": "txthinking/brook",
       "owner": {
-        "login": "appshubcc",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/197630331?v=4"
+        "login": "txthinking",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1241807?v=4"
       },
-      "description": "Another Better Network Toolbox",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/appshubcc/Bettbox",
-      "stargazersCount": 5917,
-      "forksCount": 320,
-      "language": "Dart",
+      "description": "A cross-platform programmable network tool",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/txthinking/brook",
+      "stargazersCount": 15219,
+      "forksCount": 2353,
+      "language": "Go",
       "topics": [
-        "bettbox",
-        "clash",
-        "clash-meta",
-        "mihomo",
-        "mihomo-client"
+        "android",
+        "cross-platform",
+        "decryption",
+        "encryption",
+        "ios",
+        "linux",
+        "macos",
+        "mitm",
+        "network-analysis",
+        "network-monitoring",
+        "network-programming",
+        "network-security",
+        "openwrt",
+        "packet-capture",
+        "proxy",
+        "socks5",
+        "tls",
+        "vpn",
+        "windows",
+        "zero-configuration"
       ],
-      "releasesUrl": "https://api.github.com/repos/appshubcc/Bettbox/releases{/id}",
-      "updatedAt": "2026-12-17T12:25:14Z",
-      "createdAt": "2025-11-03T13:42:14Z",
-      "pushedAt": "2026-12-17T07:34:40Z",
-      "downloadCount": 902879,
-      "openIssuesCount": 55,
+      "releasesUrl": "https://api.github.com/repos/txthinking/brook/releases{/id}",
+      "updatedAt": "2026-12-19T02:28:52Z",
+      "createdAt": "2017-03-18T03:00:28Z",
+      "pushedAt": "2026-11-25T10:15:03Z",
+      "downloadCount": 16855,
+      "openIssuesCount": 25,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.20.4",
-          "publishedAt": "2026-12-09T12:14:59Z"
+          "tag": "v20270101",
+          "publishedAt": "2026-09-14T04:56:56Z"
         }
       },
       "androidApk": {
-        "tag": "v1.20.4",
-        "fileName": "Bettbox-1.20.4-android-standard-universal.apk",
-        "apkUrl": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.4/Bettbox-1.20.4-android-standard-universal.apk",
-        "size": 137370685,
-        "publishedAt": "2026-12-09T12:14:59Z"
+        "tag": "v20270101",
+        "fileName": "Brook.apk",
+        "apkUrl": "https://github.com/txthinking/brook/releases/download/v20270101/Brook.apk",
+        "size": 150474019,
+        "publishedAt": "2026-09-14T04:56:56Z"
       },
-      "latestReleaseDate": "2026-12-09T12:14:59Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "popularityScore": 6557,
-      "iconUrl": "https://raw.githubusercontent.com/appshubcc/Bettbox/main/android/app/src/main/ic_launcher-playstore.png",
+      "latestReleaseDate": "2026-09-14T04:56:56Z",
+      "releaseRecency": 96,
+      "releaseRecencyText": "Released 96 days ago",
+      "trendingScore": 130.43,
+      "iconUrl": null,
       "categories": [
+        "file-encryption",
         "network-analyzer",
-        "vpn"
+        "tools",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
+      "id": 125118418,
+      "name": "outline-apps",
+      "fullName": "OutlineFoundation/outline-apps",
+      "owner": {
+        "login": "OutlineFoundation",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/235775224?v=4"
+      },
+      "description": "Outline Client and Manager. Outline Manager makes it easy to create your own VPN server. Outline Client lets you share access to your VPN with anyone in your network, giving them access to the free and open internet.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/OutlineFoundation/outline-apps",
+      "stargazersCount": 9306,
+      "forksCount": 1475,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "chromeos",
+        "cordova",
+        "electron",
+        "ios",
+        "linux",
+        "macos",
+        "outline",
+        "outline-vpn",
+        "shadowsocks",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/OutlineFoundation/outline-apps/releases{/id}",
+      "updatedAt": "2026-12-19T01:23:15Z",
+      "createdAt": "2018-03-13T21:42:30Z",
+      "pushedAt": "2026-12-18T16:11:05Z",
+      "downloadCount": 506235,
+      "openIssuesCount": 610,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.10.0-2",
+          "publishedAt": "2023-03-03T19:17:05Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.10.0-2",
+        "fileName": "Outline-Client.apk",
+        "apkUrl": "https://github.com/OutlineFoundation/outline-apps/releases/download/v1.10.0-2/Outline-Client.apk",
+        "size": 13576347,
+        "publishedAt": "2023-03-03T19:17:05Z"
+      },
+      "latestReleaseDate": "2023-03-03T19:17:05Z",
+      "releaseRecency": 1386,
+      "releaseRecencyText": "Released 1386 days ago",
+      "trendingScore": 80.13,
+      "iconUrl": null,
+      "categories": [
+        "internet",
+        "network-analyzer",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
+      "id": 1418204810,
+      "name": "TwinDesk",
+      "fullName": "InukaAsith/TwinDesk",
+      "owner": {
+        "login": "InukaAsith",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/70461117?v=4"
+      },
+      "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/InukaAsith/TwinDesk",
+      "stargazersCount": 6752,
+      "forksCount": 591,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "apple-ecosystem",
+        "connect",
+        "electron",
+        "file-sharing",
+        "intel-unison-alternative",
+        "ios",
+        "ios-windows",
+        "kde-connect-alternative",
+        "kvm",
+        "linux",
+        "macbook",
+        "macos",
+        "mouse-sharing",
+        "phone-link-alternative",
+        "productivity",
+        "screen-sharing",
+        "sidecar-alternative",
+        "synergy-alternative",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/InukaAsith/TwinDesk/releases{/id}",
+      "updatedAt": "2026-12-19T06:59:21Z",
+      "createdAt": "2026-10-14T01:19:02Z",
+      "pushedAt": "2026-12-15T04:15:26Z",
+      "downloadCount": 222285,
+      "openIssuesCount": 63,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.3.5",
+          "publishedAt": "2026-12-15T04:14:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.3.5",
+        "fileName": "TwinDesk-3.3.5.apk",
+        "apkUrl": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.3.5/TwinDesk-3.3.5.apk",
+        "size": 29958285,
+        "publishedAt": "2026-12-15T04:14:39Z"
+      },
+      "latestReleaseDate": "2026-12-15T04:14:39Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 2076.06,
+      "iconUrl": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "file-transfer",
+        "keyboard-ime",
+        "network-analyzer",
+        "tools",
+        "productivity",
+        "trending"
       ]
     },
     {
@@ -70,8 +219,8 @@
       "description": "No-root network monitor, firewall and PCAP dumper for Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/emanuele-f/PCAPdroid",
-      "stargazersCount": 5458,
-      "forksCount": 607,
+      "stargazersCount": 5469,
+      "forksCount": 610,
       "language": "Java",
       "topics": [
         "android",
@@ -88,10 +237,10 @@
         "wireshark"
       ],
       "releasesUrl": "https://api.github.com/repos/emanuele-f/PCAPdroid/releases{/id}",
-      "updatedAt": "2026-12-17T11:48:00Z",
+      "updatedAt": "2026-12-19T05:11:51Z",
       "createdAt": "2020-01-06T18:11:27Z",
-      "pushedAt": "2026-12-04T18:47:16Z",
-      "downloadCount": 239701,
+      "pushedAt": "2026-12-18T10:31:16Z",
+      "downloadCount": 241926,
       "openIssuesCount": 48,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -109,12 +258,76 @@
         "publishedAt": "2026-11-23T17:50:00Z"
       },
       "latestReleaseDate": "2026-11-23T17:50:00Z",
-      "releaseRecency": 23,
-      "releaseRecencyText": "Released 23 days ago",
-      "trendingScore": 75.04,
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago",
+      "trendingScore": 103.1,
       "iconUrl": "https://raw.githubusercontent.com/emanuele-f/PCAPdroid/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "firewall",
+        "network-analyzer",
+        "trending"
+      ]
+    },
+    {
+      "id": 98831796,
+      "name": "FlyingCarpet",
+      "fullName": "spieglt/FlyingCarpet",
+      "owner": {
+        "login": "spieglt",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/22626146?v=4"
+      },
+      "description": "Cross-platform AirDrop. File transfer between Android, iOS, Linux, macOS, and Windows over ad hoc WiFi. No network infrastructure required, just two devices with WiFi chips (and optionally Bluetooth) in close range.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/spieglt/FlyingCarpet",
+      "stargazersCount": 5415,
+      "forksCount": 259,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "bluetooth",
+        "bluetooth-low-energy",
+        "cross-platform",
+        "f-droid",
+        "fdroid",
+        "file-transfer",
+        "ios",
+        "kotlin",
+        "linux",
+        "macos",
+        "rust",
+        "tauri",
+        "windows",
+        "wireless"
+      ],
+      "releasesUrl": "https://api.github.com/repos/spieglt/FlyingCarpet/releases{/id}",
+      "updatedAt": "2026-12-19T02:25:39Z",
+      "createdAt": "2017-07-30T23:59:30Z",
+      "pushedAt": "2026-10-24T03:48:54Z",
+      "downloadCount": 57802,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v10.0.3",
+          "publishedAt": "2026-08-06T02:50:05Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v10.0.3",
+        "fileName": "android_FlyingCarpet_10.0.3.apk",
+        "apkUrl": "https://github.com/spieglt/FlyingCarpet/releases/download/v10.0.3/android_FlyingCarpet_10.0.3.apk",
+        "size": 15242731,
+        "publishedAt": "2026-08-06T02:50:05Z"
+      },
+      "latestReleaseDate": "2026-08-06T02:50:05Z",
+      "releaseRecency": 135,
+      "releaseRecencyText": "Released 135 days ago",
+      "trendingScore": 74.59,
+      "iconUrl": null,
+      "categories": [
+        "connectivity",
+        "file-transfer",
         "network-analyzer",
         "trending"
       ]
@@ -130,7 +343,7 @@
       "description": "Android application to analyze Wi-Fi signals.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/VREMSoftwareDevelopment/WiFiAnalyzer",
-      "stargazersCount": 5188,
+      "stargazersCount": 5197,
       "forksCount": 774,
       "language": "Kotlin",
       "topics": [
@@ -140,10 +353,10 @@
         "wifi-network"
       ],
       "releasesUrl": "https://api.github.com/repos/VREMSoftwareDevelopment/WiFiAnalyzer/releases{/id}",
-      "updatedAt": "2026-12-17T12:19:01Z",
+      "updatedAt": "2026-12-19T07:32:08Z",
       "createdAt": "2015-12-09T23:37:23Z",
       "pushedAt": "2026-11-08T15:16:08Z",
-      "downloadCount": 108264,
+      "downloadCount": 108597,
       "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -161,9 +374,9 @@
         "publishedAt": "2026-07-01T12:37:27Z"
       },
       "latestReleaseDate": "2026-07-01T12:37:27Z",
-      "releaseRecency": 168,
-      "releaseRecencyText": "Released 168 days ago",
-      "trendingScore": 57.78,
+      "releaseRecency": 170,
+      "releaseRecencyText": "Released 170 days ago",
+      "trendingScore": 65.81,
       "iconUrl": "https://raw.githubusercontent.com/VREMSoftwareDevelopment/WiFiAnalyzer/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "connectivity",
@@ -182,15 +395,15 @@
       "description": "AndroidHttpCapture网络诊断工具 是一款Android手机抓包软件 主要功能包括：手机端抓包、PING/DNS/TraceRoute诊断、抓包HAR数据上传分享。你也可以看成是Android版的\"Fiddler\" \\(^o^)/~",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/JZ-Darkal/AndroidHttpCapture",
-      "stargazersCount": 4610,
+      "stargazersCount": 4611,
       "forksCount": 856,
       "language": "Java",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/JZ-Darkal/AndroidHttpCapture/releases{/id}",
-      "updatedAt": "2026-12-14T17:51:45Z",
+      "updatedAt": "2026-12-19T05:33:29Z",
       "createdAt": "2016-10-15T19:48:00Z",
       "pushedAt": "2026-05-07T15:24:24Z",
-      "downloadCount": 11121,
+      "downloadCount": 11128,
       "openIssuesCount": 42,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -208,13 +421,211 @@
         "publishedAt": "2017-06-02T07:19:36Z"
       },
       "latestReleaseDate": "2017-06-02T07:19:36Z",
-      "releaseRecency": 3485,
-      "releaseRecencyText": "Released 3485 days ago",
+      "releaseRecency": 3487,
+      "releaseRecencyText": "Released 3487 days ago",
       "trendingScore": 44.82,
       "iconUrl": "https://raw.githubusercontent.com/JZ-Darkal/AndroidHttpCapture/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "dns-hosts",
         "network-analyzer",
+        "trending"
+      ]
+    },
+    {
+      "id": 1145044985,
+      "name": "OGAM",
+      "fullName": "off-grid-ai/OGAM",
+      "owner": {
+        "login": "off-grid-ai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/295106271?v=4"
+      },
+      "description": "The Swiss Army Knife of Offline AI. Chat, see, speak, and generate images on your phone or Mac — GGUF LLMs, vision, Whisper speech-to-text, Stable Diffusion, tool calling, and local-network servers. Runs on your CPU, GPU, or NPU. No account, no API key, zero data leaves your device.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/off-grid-ai/OGAM",
+      "stargazersCount": 3921,
+      "forksCount": 406,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "edge-ai",
+        "gguf",
+        "ios",
+        "llama-cpp",
+        "local-ai",
+        "macos",
+        "mcp",
+        "mobile-ai",
+        "offline-ai",
+        "offline-llm",
+        "ondevice",
+        "ondevice-ai",
+        "privacy-first",
+        "react-native",
+        "stable-diffusion-android",
+        "tool-calling",
+        "vision-language-model",
+        "whisper-android",
+        "whisper-cpp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/off-grid-ai/OGAM/releases{/id}",
+      "updatedAt": "2026-12-19T07:08:43Z",
+      "createdAt": "2026-01-29T11:00:58Z",
+      "pushedAt": "2026-12-19T05:16:06Z",
+      "downloadCount": 135141,
+      "openIssuesCount": 153,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.0.130",
+          "publishedAt": "2026-12-04T12:02:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.0.130",
+        "fileName": "OffgridMobile-0.0.130-beta.2.apk",
+        "apkUrl": "https://github.com/off-grid-ai/OGAM/releases/download/v0.0.130/OffgridMobile-0.0.130-beta.2.apk",
+        "size": 340380628,
+        "publishedAt": "2026-12-04T12:02:59Z"
+      },
+      "latestReleaseDate": "2026-12-04T12:02:59Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 264.79,
+      "iconUrl": "https://raw.githubusercontent.com/off-grid-ai/OGAM/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "ai-chat",
+        "messaging",
+        "network-analyzer",
+        "system",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 1217102150,
+      "name": "MasterHttpRelayVPN-RUST",
+      "fullName": "therealaleph/MasterHttpRelayVPN-RUST",
+      "owner": {
+        "login": "therealaleph",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/67456590?v=4"
+      },
+      "description": "Rust port of @masterking32's MasterHttpRelayVPN — all credit to @masterking32 for the original idea and Python implementation. Free DPI bypass via a Google Apps Script relay with TLS SNI concealment. CLI + cross-platform desktop UI, HTTP + SOCKS5 proxy, no runtime deps.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/therealaleph/MasterHttpRelayVPN-RUST",
+      "stargazersCount": 3663,
+      "forksCount": 539,
+      "language": "Rust",
+      "topics": [
+        "anti-censorship",
+        "censorship-circumvention",
+        "cross-platform",
+        "desktop-app",
+        "domain-fronting",
+        "dpi-bypass",
+        "egui",
+        "google-apps-script",
+        "gui",
+        "http-proxy",
+        "iran",
+        "mitm",
+        "proxy",
+        "rust",
+        "sni",
+        "socks5",
+        "tls"
+      ],
+      "releasesUrl": "https://api.github.com/repos/therealaleph/MasterHttpRelayVPN-RUST/releases{/id}",
+      "updatedAt": "2026-12-18T11:44:31Z",
+      "createdAt": "2026-04-21T14:46:31Z",
+      "pushedAt": "2026-10-12T18:35:32Z",
+      "downloadCount": 3656918,
+      "openIssuesCount": 184,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.9.38",
+          "publishedAt": "2026-10-12T18:33:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.9.38",
+        "fileName": "mhrv-rs-android-universal-v1.9.38.apk",
+        "apkUrl": "https://github.com/therealaleph/MasterHttpRelayVPN-RUST/releases/download/v1.9.38/mhrv-rs-android-universal-v1.9.38.apk",
+        "size": 47530315,
+        "publishedAt": "2026-10-12T18:33:58Z"
+      },
+      "latestReleaseDate": "2026-10-12T18:33:58Z",
+      "releaseRecency": 67,
+      "releaseRecencyText": "Released 67 days ago",
+      "trendingScore": 313.98,
+      "iconUrl": null,
+      "categories": [
+        "network-analyzer",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
+      "id": 862412685,
+      "name": "Ghosten-Player",
+      "fullName": "GhostenEditor/Ghosten-Player",
+      "owner": {
+        "login": "GhostenEditor",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/121630113?v=4"
+      },
+      "description": "一个视频播放器，支持网盘直连、元数据刮削、IPTV、文件管理等 /   A video player that supports direct connection to network disk, metadata scraping, IPTV, file management, etc.",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/GhostenEditor/Ghosten-Player",
+      "stargazersCount": 3523,
+      "forksCount": 225,
+      "language": "Dart",
+      "topics": [
+        "aliyundrive",
+        "android-tv",
+        "emby",
+        "flutter",
+        "flutter-apps",
+        "iptv",
+        "jellyfin",
+        "player",
+        "quark",
+        "tv",
+        "video-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/GhostenEditor/Ghosten-Player/releases{/id}",
+      "updatedAt": "2026-12-18T15:11:38Z",
+      "createdAt": "2024-09-24T14:56:56Z",
+      "pushedAt": "2026-12-14T09:21:37Z",
+      "downloadCount": 91422,
+      "openIssuesCount": 60,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.7",
+          "publishedAt": "2026-09-22T15:50:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.7",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/GhostenEditor/Ghosten-Player/releases/download/v2.4.7/app-arm64-v8a-release.apk",
+        "size": 18165234,
+        "publishedAt": "2026-09-22T15:50:17Z"
+      },
+      "latestReleaseDate": "2026-09-22T15:50:17Z",
+      "releaseRecency": 87,
+      "releaseRecencyText": "Released 87 days ago",
+      "trendingScore": 93.45,
+      "iconUrl": null,
+      "categories": [
+        "multimedia",
+        "video-players",
+        "network-analyzer",
+        "online-media-player",
+        "streaming-app",
         "trending"
       ]
     },
@@ -254,7 +665,7 @@
       "updatedAt": "2026-12-13T03:28:29Z",
       "createdAt": "2013-11-29T10:46:53Z",
       "pushedAt": "2026-10-29T14:16:36Z",
-      "downloadCount": 1801,
+      "downloadCount": 2041,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -272,8 +683,8 @@
         "publishedAt": "2026-09-27T16:30:05Z"
       },
       "latestReleaseDate": "2026-09-27T16:30:05Z",
-      "releaseRecency": 80,
-      "releaseRecencyText": "Released 80 days ago",
+      "releaseRecency": 82,
+      "releaseRecencyText": "Released 82 days ago",
       "trendingScore": 68.13,
       "iconUrl": null,
       "categories": [
@@ -286,49 +697,621 @@
       ]
     },
     {
-      "id": 1196893187,
-      "name": "HyperOS-AAU",
-      "fullName": "dranehm/HyperOS-AAU",
+      "id": 948390891,
+      "name": "Athena",
+      "fullName": "Kin69/Athena",
       "owner": {
-        "login": "dranehm",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/121412756?v=4"
+        "login": "Kin69",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/109698804?v=4"
       },
-      "description": "HyperOS-AAU is an Android utility that automates the process of securing bootloader unlock slots for Xiaomi/HyperOS devices. It works by syncing with atomic clocks, measuring network delay, and sending precisely timed requests at Beijing Midnight—when unlock slots are released.",
+      "description": "Athena is a Material You (Material 3) firewall and ad blocker that works seamlessly on both rooted and non-rooted devices.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/dranehm/HyperOS-AAU",
-      "stargazersCount": 33,
-      "forksCount": 7,
-      "language": "HTML",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/dranehm/HyperOS-AAU/releases{/id}",
-      "updatedAt": "2026-12-10T17:58:07Z",
-      "createdAt": "2026-03-31T06:23:04Z",
-      "pushedAt": "2026-04-18T05:37:16Z",
-      "downloadCount": 2522,
+      "htmlUrl": "https://github.com/Kin69/Athena",
+      "stargazersCount": 765,
+      "forksCount": 45,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "dns",
+        "dynamic-colo",
+        "firewall",
+        "foss",
+        "kotlin",
+        "kotlin-android",
+        "material",
+        "mvvm",
+        "network",
+        "opensource",
+        "packets",
+        "privacy",
+        "protection",
+        "root",
+        "secure",
+        "security",
+        "vpn"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Kin69/Athena/releases{/id}",
+      "updatedAt": "2026-12-18T08:14:31Z",
+      "createdAt": "2025-03-14T08:56:31Z",
+      "pushedAt": "2026-12-17T22:31:17Z",
+      "downloadCount": 49374,
+      "openIssuesCount": 45,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.8",
+          "publishedAt": "2026-01-18T13:36:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.8",
+        "fileName": "Athena.apk",
+        "apkUrl": "https://github.com/Kin69/Athena/releases/download/1.8/Athena.apk",
+        "size": 6320684,
+        "publishedAt": "2026-01-18T13:36:44Z"
+      },
+      "latestReleaseDate": "2026-01-18T13:36:44Z",
+      "releaseRecency": 334,
+      "releaseRecencyText": "Released 334 days ago",
+      "trendingScore": 110.76,
+      "iconUrl": "https://raw.githubusercontent.com/Kin69/Athena/main/metadata/en-US/images/icon.png",
+      "categories": [
+        "dns-hosts",
+        "firewall",
+        "network-analyzer",
+        "security",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
+      "id": 374159823,
+      "name": "vernet",
+      "fullName": "osociety/vernet",
+      "owner": {
+        "login": "osociety",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/112745924?v=4"
+      },
+      "description": "Cross platform network analysis and monitoring tool ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/osociety/vernet",
+      "stargazersCount": 594,
+      "forksCount": 55,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "dart",
+        "find-devices-on-network",
+        "find-hosts-on-subnet",
+        "find-open-ports",
+        "flutter",
+        "hacktoberfest",
+        "isp",
+        "network-monitoring",
+        "network-tools",
+        "networking",
+        "ping-domain",
+        "ping-ip",
+        "scan-open-ports",
+        "subnet-scanner"
+      ],
+      "releasesUrl": "https://api.github.com/repos/osociety/vernet/releases{/id}",
+      "updatedAt": "2026-12-15T11:11:27Z",
+      "createdAt": "2021-06-05T16:18:25Z",
+      "pushedAt": "2026-12-15T15:27:05Z",
+      "downloadCount": 32601,
+      "openIssuesCount": 32,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.10.1+94",
+          "publishedAt": "2026-12-05T15:30:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.10.1+94",
+        "fileName": "Vernet-v1.10.1+94-app-arm64-v8a-dev-release.apk",
+        "apkUrl": "https://github.com/osociety/vernet/releases/download/v1.10.1%2B94/Vernet-v1.10.1%2B94-app-arm64-v8a-dev-release.apk",
+        "size": 29350616,
+        "publishedAt": "2026-12-05T15:30:55Z"
+      },
+      "latestReleaseDate": "2026-12-05T15:30:55Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 22.88,
+      "iconUrl": "https://raw.githubusercontent.com/osociety/vernet/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "categories": [
+        "network-analyzer",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 1043411548,
+      "name": "NetworkSwitch",
+      "fullName": "aunchagaonkar/NetworkSwitch",
+      "owner": {
+        "login": "aunchagaonkar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/123241965?v=4"
+      },
+      "description": "One-tap network switching for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/aunchagaonkar/NetworkSwitch",
+      "stargazersCount": 520,
+      "forksCount": 33,
+      "language": "Kotlin",
+      "topics": [
+        "4g-5g",
+        "android",
+        "android-app",
+        "hacktoberfest",
+        "jetpack-compose",
+        "material-design-3",
+        "mobile-development",
+        "network-switching",
+        "open-source",
+        "root",
+        "shizuku"
+      ],
+      "releasesUrl": "https://api.github.com/repos/aunchagaonkar/NetworkSwitch/releases{/id}",
+      "updatedAt": "2026-12-18T12:12:51Z",
+      "createdAt": "2025-08-23T19:48:10Z",
+      "pushedAt": "2026-09-27T18:53:54Z",
+      "downloadCount": 29521,
+      "openIssuesCount": 27,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.0",
+          "publishedAt": "2025-10-02T07:54:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.0",
+        "fileName": "NetworkSwitch-v1.1.0.apk",
+        "apkUrl": "https://github.com/aunchagaonkar/NetworkSwitch/releases/download/v1.1.0/NetworkSwitch-v1.1.0.apk",
+        "size": 3540843,
+        "publishedAt": "2025-10-02T07:54:57Z"
+      },
+      "latestReleaseDate": "2025-10-02T07:54:57Z",
+      "releaseRecency": 442,
+      "releaseRecencyText": "Released 442 days ago",
+      "trendingScore": 79.58,
+      "iconUrl": "https://raw.githubusercontent.com/aunchagaonkar/NetworkSwitch/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "app-manager",
+        "network-analyzer",
+        "trending"
+      ]
+    },
+    {
+      "id": 591162152,
+      "name": "HTTP-FS-file-server",
+      "fullName": "Tiarait/HTTP-FS-file-server",
+      "owner": {
+        "login": "Tiarait",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25516389?v=4"
+      },
+      "description": "This is a http, webdav server for sharing files between users on a Wi-Fi network. The online file sharing application works like a local HTTP server.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Tiarait/HTTP-FS-file-server",
+      "stargazersCount": 176,
+      "forksCount": 25,
+      "language": null,
+      "topics": [
+        "android",
+        "file-sharing",
+        "filesystem",
+        "http-server",
+        "https-server",
+        "kotlin-android",
+        "ktor-server",
+        "server",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Tiarait/HTTP-FS-file-server/releases{/id}",
+      "updatedAt": "2026-12-04T05:56:40Z",
+      "createdAt": "2023-01-20T03:52:20Z",
+      "pushedAt": "2026-09-02T19:09:58Z",
+      "downloadCount": 2736,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.2.0",
-          "publishedAt": "2026-04-18T01:42:34Z"
+          "tag": "v1.1.18",
+          "publishedAt": "2026-05-27T19:40:12Z"
         }
       },
       "androidApk": {
-        "tag": "v1.2.0",
-        "fileName": "app-release.apk",
-        "apkUrl": "https://github.com/dranehm/HyperOS-AAU/releases/download/v1.2.0/app-release.apk",
-        "size": 6926580,
-        "publishedAt": "2026-04-18T01:42:34Z"
+        "tag": "v1.1.18",
+        "fileName": "HttpFS-1.1.18-self-signed.apk",
+        "apkUrl": "https://github.com/Tiarait/HTTP-FS-file-server/releases/download/v1.1.18/HttpFS-1.1.18-self-signed.apk",
+        "size": 10673461,
+        "publishedAt": "2026-05-27T19:40:12Z"
       },
-      "latestReleaseDate": "2026-04-18T01:42:34Z",
-      "releaseRecency": 243,
-      "releaseRecencyText": "Released 243 days ago",
-      "trendingScore": 8.53,
-      "iconUrl": "https://raw.githubusercontent.com/dranehm/HyperOS-AAU/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "latestReleaseDate": "2026-05-27T19:40:12Z",
+      "releaseRecency": 205,
+      "releaseRecencyText": "Released 205 days ago",
+      "trendingScore": 31.85,
+      "iconUrl": null,
+      "categories": [
+        "cloud-storage",
+        "connectivity",
+        "file-transfer",
+        "network-analyzer",
+        "trending"
+      ]
+    },
+    {
+      "id": 1455166331,
+      "name": "BandLock",
+      "fullName": "nourddinak/BandLock",
+      "owner": {
+        "login": "nourddinak",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/123008690?v=4"
+      },
+      "description": "Lock your Android phone to 6 GHz, 5 GHz or 2.4 GHz Wi-Fi, per network, no root. Stops it jumping to the slow band of a same-name router or repeater. Smart roaming, fallback, no ads.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nourddinak/BandLock",
+      "stargazersCount": 108,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "2-4ghz",
+        "5ghz",
+        "6ghz",
+        "android",
+        "android-app",
+        "band-lock",
+        "jetpack-compose",
+        "kotlin",
+        "mesh-wifi",
+        "networking",
+        "no-root",
+        "open-source",
+        "repeater",
+        "router",
+        "shizuku",
+        "wifi",
+        "wifi-6e",
+        "wifi-7",
+        "wifi-band",
+        "wifi-roaming"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nourddinak/BandLock/releases{/id}",
+      "updatedAt": "2026-12-18T18:57:12Z",
+      "createdAt": "2026-11-12T10:45:15Z",
+      "pushedAt": "2026-12-12T10:59:37Z",
+      "downloadCount": 10736,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.0",
+          "publishedAt": "2026-12-12T10:15:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.0",
+        "fileName": "BandLock.apk",
+        "apkUrl": "https://github.com/nourddinak/BandLock/releases/download/v2.4.0/BandLock.apk",
+        "size": 5081003,
+        "publishedAt": "2026-12-12T10:15:04Z"
+      },
+      "latestReleaseDate": "2026-12-12T10:15:04Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 159.0,
+      "iconUrl": null,
+      "categories": [
+        "app-manager",
+        "connectivity",
+        "network-analyzer",
+        "trending"
+      ]
+    },
+    {
+      "id": 1117475657,
+      "name": "5G",
+      "fullName": "OpenAppsLabs/5G",
+      "owner": {
+        "login": "OpenAppsLabs",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/46411880?v=4"
+      },
+      "description": "5G - Network Mode Switcher | NR Only",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/OpenAppsLabs/5G",
+      "stargazersCount": 99,
+      "forksCount": 15,
+      "language": "Kotlin",
+      "topics": [
+        "5g",
+        "5g-nr",
+        "android",
+        "android-app",
+        "jetpack-compose",
+        "kotlin",
+        "network-switcher"
+      ],
+      "releasesUrl": "https://api.github.com/repos/OpenAppsLabs/5G/releases{/id}",
+      "updatedAt": "2026-12-11T15:11:39Z",
+      "createdAt": "2025-12-16T11:14:36Z",
+      "pushedAt": "2026-11-09T12:01:04Z",
+      "downloadCount": 9281,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.0",
+          "publishedAt": "2026-08-13T04:17:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/OpenAppsLabs/5G/releases/download/v1.4.0/app-release.apk",
+        "size": 2305634,
+        "publishedAt": "2026-08-13T04:17:07Z"
+      },
+      "latestReleaseDate": "2026-08-13T04:17:07Z",
+      "releaseRecency": 128,
+      "releaseRecencyText": "Released 128 days ago",
+      "trendingScore": 53.4,
+      "iconUrl": "https://raw.githubusercontent.com/OpenAppsLabs/5G/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "network-analyzer",
+        "trending"
+      ]
+    },
+    {
+      "id": 1169976237,
+      "name": "ZeroDroid",
+      "fullName": "theabhishekchandra/ZeroDroid",
+      "owner": {
+        "login": "theabhishekchandra",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/93418000?v=4"
+      },
+      "description": "The all-in-one Android hardware toolkit. 29 tools for wireless analysis, sensor monitoring, network scanning, and security auditing.",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/theabhishekchandra/ZeroDroid",
+      "stargazersCount": 89,
+      "forksCount": 11,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "ble-scanner",
+        "bluetooth",
+        "gps",
+        "hardware",
+        "infrared",
+        "jetpack-compose",
+        "kotlin",
+        "network-scanner",
+        "nfc",
+        "osint",
+        "penetration-testing",
+        "pentest-tools",
+        "privacy",
+        "rf-analysis",
+        "security-tools",
+        "wifi-scanner"
+      ],
+      "releasesUrl": "https://api.github.com/repos/theabhishekchandra/ZeroDroid/releases{/id}",
+      "updatedAt": "2026-12-16T09:51:45Z",
+      "createdAt": "2026-03-01T14:17:13Z",
+      "pushedAt": "2026-09-23T10:13:20Z",
+      "downloadCount": 2590,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.1",
+          "publishedAt": "2026-09-05T05:06:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.1",
+        "fileName": "ZeroDroid-v1.3.1-release.apk",
+        "apkUrl": "https://github.com/theabhishekchandra/ZeroDroid/releases/download/v1.3.1/ZeroDroid-v1.3.1-release.apk",
+        "size": 25832792,
+        "publishedAt": "2026-09-05T05:06:43Z"
+      },
+      "latestReleaseDate": "2026-09-05T05:06:43Z",
+      "releaseRecency": 105,
+      "releaseRecencyText": "Released 105 days ago",
+      "trendingScore": 58.1,
+      "iconUrl": "https://raw.githubusercontent.com/theabhishekchandra/ZeroDroid/develop/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "connectivity",
+        "location-tracker",
+        "network-analyzer",
+        "security",
         "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 123892735,
+      "name": "FastAir",
+      "fullName": "zevarc/FastAir",
+      "owner": {
+        "login": "zevarc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9083181?v=4"
+      },
+      "description": "An Android app that transfers files and instant messages between two devices without a network connection",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/zevarc/FastAir",
+      "stargazersCount": 89,
+      "forksCount": 16,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-application",
+        "kotlin",
+        "kotlin-android",
+        "wifidirect",
+        "wifip2p"
+      ],
+      "releasesUrl": "https://api.github.com/repos/zevarc/FastAir/releases{/id}",
+      "updatedAt": "2026-10-28T18:00:45Z",
+      "createdAt": "2018-03-05T09:02:12Z",
+      "pushedAt": "2026-11-24T09:07:40Z",
+      "downloadCount": 547,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.0",
+          "publishedAt": "2023-03-13T05:53:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6.0",
+        "fileName": "com.mob.lee.fastair_1.6.0_2023_03_13_13_43.apk",
+        "apkUrl": "https://github.com/zevarc/FastAir/releases/download/v1.6.0/com.mob.lee.fastair_1.6.0_2023_03_13_13_43.apk",
+        "size": 4184953,
+        "publishedAt": "2023-03-13T05:53:13Z"
+      },
+      "latestReleaseDate": "2023-03-13T05:53:13Z",
+      "releaseRecency": 1377,
+      "releaseRecencyText": "Released 1377 days ago",
+      "trendingScore": 50.33,
+      "iconUrl": "https://raw.githubusercontent.com/zevarc/FastAir/main/app/src/main/ic_launcher-web.png",
+      "categories": [
+        "network-analyzer",
+        "trending"
+      ]
+    },
+    {
+      "id": 1165087507,
+      "name": "FileExplorer",
+      "fullName": "SysAdminDoc/FileExplorer",
+      "owner": {
+        "login": "SysAdminDoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/54586742?v=4"
+      },
+      "description": "Android file manager for local storage, root, archives, network shares, and optional cloud accounts. Includes previews, transfers, vaults, and storage analysis.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SysAdminDoc/FileExplorer",
+      "stargazersCount": 69,
+      "forksCount": 8,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "archive-manager",
+        "cloud-storage",
+        "documents-provider",
+        "encrypted-vault",
+        "file-explorer",
+        "file-manager",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "oled",
+        "open-source",
+        "privacy",
+        "root",
+        "sftp",
+        "shizuku",
+        "smb",
+        "storage-analyzer",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SysAdminDoc/FileExplorer/releases{/id}",
+      "updatedAt": "2026-12-19T06:33:22Z",
+      "createdAt": "2026-02-23T20:10:48Z",
+      "pushedAt": "2026-09-26T18:30:39Z",
+      "downloadCount": 5333,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.2",
+          "publishedAt": "2026-09-05T07:25:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6.2",
+        "fileName": "FileExplorer-v1.6.2.apk",
+        "apkUrl": "https://github.com/SysAdminDoc/FileExplorer/releases/download/v1.6.2/FileExplorer-v1.6.2.apk",
+        "size": 8602164,
+        "publishedAt": "2026-09-05T07:25:58Z"
+      },
+      "latestReleaseDate": "2026-09-05T07:25:58Z",
+      "releaseRecency": 105,
+      "releaseRecencyText": "Released 105 days ago",
+      "trendingScore": 56.63,
+      "iconUrl": "https://raw.githubusercontent.com/SysAdminDoc/FileExplorer/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+      "categories": [
+        "app-manager",
+        "cloud-storage",
+        "file-transfer",
+        "network-analyzer",
+        "security",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1104784914,
+      "name": "Otic",
+      "fullName": "sakethpathike/Otic",
+      "owner": {
+        "login": "sakethpathike",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/83284398?v=4"
+      },
+      "description": "Minimal Android app to stream microphone input to the local network.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/sakethpathike/Otic",
+      "stargazersCount": 37,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-application",
+        "jetpack-compose",
+        "kotlin-android"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sakethpathike/Otic/releases{/id}",
+      "updatedAt": "2026-11-18T14:14:28Z",
+      "createdAt": "2025-11-26T17:25:09Z",
+      "pushedAt": "2026-01-05T15:09:03Z",
+      "downloadCount": 381,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "release-v1.0.1",
+          "publishedAt": "2025-12-18T15:45:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "release-v1.0.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/sakethpathike/Otic/releases/download/release-v1.0.1/app-release.apk",
+        "size": 1653623,
+        "publishedAt": "2025-12-18T15:45:29Z"
+      },
+      "latestReleaseDate": "2025-12-18T15:45:29Z",
+      "releaseRecency": 365,
+      "releaseRecencyText": "Released 365 days ago",
+      "trendingScore": 59.43,
+      "iconUrl": "https://raw.githubusercontent.com/sakethpathike/Otic/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "network-analyzer",
+        "streaming-app",
         "trending"
       ]
     },
@@ -343,7 +1326,7 @@
       "description": "📊 System monitor for Android with root or Shizuku, styled like the Windows 11 Task Manager or macOS Activity Monitor: processes, CPU, GPU, RAM, disk, network, battery, temperatures, floating monitor and game mode.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/kevxngg/monitor-root",
-      "stargazersCount": 27,
+      "stargazersCount": 32,
       "forksCount": 1,
       "language": "Kotlin",
       "topics": [
@@ -369,30 +1352,30 @@
         "xiaomi"
       ],
       "releasesUrl": "https://api.github.com/repos/kevxngg/monitor-root/releases{/id}",
-      "updatedAt": "2026-12-16T16:26:24Z",
+      "updatedAt": "2026-12-18T23:53:07Z",
       "createdAt": "2026-11-01T23:06:35Z",
-      "pushedAt": "2026-12-16T16:26:40Z",
-      "downloadCount": 156674,
+      "pushedAt": "2026-12-17T23:29:47Z",
+      "downloadCount": 170714,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "build-135",
-          "publishedAt": "2026-12-16T16:26:41Z"
+          "tag": "build-142",
+          "publishedAt": "2026-12-17T23:29:12Z"
         }
       },
       "androidApk": {
-        "tag": "build-135",
+        "tag": "build-142",
         "fileName": "MonitorRoot.apk",
-        "apkUrl": "https://github.com/kevxngg/monitor-root/releases/download/build-135/MonitorRoot.apk",
-        "size": 2198957,
-        "publishedAt": "2026-12-16T16:26:41Z"
+        "apkUrl": "https://github.com/kevxngg/monitor-root/releases/download/build-142/MonitorRoot.apk",
+        "size": 2244084,
+        "publishedAt": "2026-12-17T23:29:12Z"
       },
-      "latestReleaseDate": "2026-12-16T16:26:41Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 78.0,
+      "latestReleaseDate": "2026-12-17T23:29:12Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 79.62,
       "iconUrl": null,
       "categories": [
         "app-manager",
@@ -432,7 +1415,7 @@
       "updatedAt": "2026-12-12T19:35:51Z",
       "createdAt": "2025-10-11T17:45:00Z",
       "pushedAt": "2026-10-20T19:36:58Z",
-      "downloadCount": 2053,
+      "downloadCount": 2057,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -450,9 +1433,9 @@
         "publishedAt": "2026-10-20T19:36:59Z"
       },
       "latestReleaseDate": "2026-10-20T19:36:59Z",
-      "releaseRecency": 57,
-      "releaseRecencyText": "Released 57 days ago",
-      "trendingScore": 51.84,
+      "releaseRecency": 59,
+      "releaseRecencyText": "Released 59 days ago",
+      "trendingScore": 51.83,
       "iconUrl": "https://raw.githubusercontent.com/n1th1n-19/RTMON/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "battery",
@@ -500,10 +1483,10 @@
         "publishedAt": "2026-08-18T09:45:01Z"
       },
       "latestReleaseDate": "2026-08-18T09:45:01Z",
-      "releaseRecency": 121,
-      "releaseRecencyText": "Released 121 days ago",
-      "trendingScore": 25.67,
-      "iconUrl": "https://raw.githubusercontent.com/zenithblue-oss/DeviceInsight/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "releaseRecency": 122,
+      "releaseRecencyText": "Released 122 days ago",
+      "trendingScore": 25.54,
+      "iconUrl": "https://raw.githubusercontent.com/zenithblue-oss/DeviceInsight/master/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
       "categories": [
         "battery",
         "network-analyzer",
@@ -547,7 +1530,7 @@
       "updatedAt": "2026-12-14T13:38:04Z",
       "createdAt": "2026-10-14T05:08:54Z",
       "pushedAt": "2026-12-09T10:41:03Z",
-      "downloadCount": 382,
+      "downloadCount": 387,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -565,9 +1548,9 @@
         "publishedAt": "2026-12-09T10:53:32Z"
       },
       "latestReleaseDate": "2026-12-09T10:53:32Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 70.06,
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 69.94,
       "iconUrl": "https://raw.githubusercontent.com/javimentallab/MorseLightCrypt/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "file-encryption",

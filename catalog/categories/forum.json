@@ -4,8 +4,8 @@
   "name": "Forum",
   "stringKey": "cat_name_forum",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 17,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 20,
   "repositories": [
     {
       "id": 142456757,
@@ -18,8 +18,8 @@
       "description": "A Reddit client for Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Docile-Alligator/Infinity-For-Reddit",
-      "stargazersCount": 5553,
-      "forksCount": 546,
+      "stargazersCount": 5552,
+      "forksCount": 548,
       "language": "Java",
       "topics": [
         "android",
@@ -28,10 +28,10 @@
         "reddit-client"
       ],
       "releasesUrl": "https://api.github.com/repos/Docile-Alligator/Infinity-For-Reddit/releases{/id}",
-      "updatedAt": "2026-12-17T11:23:38Z",
+      "updatedAt": "2026-12-19T02:19:54Z",
       "createdAt": "2018-07-26T15:02:51Z",
       "pushedAt": "2026-12-16T09:14:47Z",
-      "downloadCount": 431025,
+      "downloadCount": 432108,
       "openIssuesCount": 167,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -49,12 +49,123 @@
         "publishedAt": "2026-11-19T13:59:43Z"
       },
       "latestReleaseDate": "2026-11-19T13:59:43Z",
-      "releaseRecency": 28,
-      "releaseRecencyText": "Released 28 days ago",
-      "trendingScore": 79.22,
+      "releaseRecency": 29,
+      "releaseRecencyText": "Released 29 days ago",
+      "trendingScore": 100.2,
       "iconUrl": "https://raw.githubusercontent.com/Docile-Alligator/Infinity-For-Reddit/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "forum",
+        "trending"
+      ]
+    },
+    {
+      "id": 9219388,
+      "name": "RedReader",
+      "fullName": "QuantumBadger/RedReader",
+      "owner": {
+        "login": "QuantumBadger",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2998158?v=4"
+      },
+      "description": "An unofficial open source Android app for Reddit.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/QuantumBadger/RedReader",
+      "stargazersCount": 2761,
+      "forksCount": 536,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "reddit"
+      ],
+      "releasesUrl": "https://api.github.com/repos/QuantumBadger/RedReader/releases{/id}",
+      "updatedAt": "2026-12-18T20:00:36Z",
+      "createdAt": "2013-04-04T14:00:14Z",
+      "pushedAt": "2026-10-10T15:45:39Z",
+      "downloadCount": 95219,
+      "openIssuesCount": 470,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.27",
+          "publishedAt": "2026-10-06T17:59:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.27",
+        "fileName": "RedReader-v1.27.apk",
+        "apkUrl": "https://github.com/QuantumBadger/RedReader/releases/download/v1.27/RedReader-v1.27.apk",
+        "size": 9548608,
+        "publishedAt": "2026-10-06T17:59:40Z"
+      },
+      "latestReleaseDate": "2026-10-06T17:59:40Z",
+      "releaseRecency": 73,
+      "releaseRecencyText": "Released 73 days ago",
+      "trendingScore": 51.03,
+      "iconUrl": "https://raw.githubusercontent.com/QuantumBadger/RedReader/master/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "forum",
+        "trending"
+      ]
+    },
+    {
+      "id": 652400579,
+      "name": "voyager",
+      "fullName": "aeharding/voyager",
+      "owner": {
+        "login": "aeharding",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2166114?v=4"
+      },
+      "description": "Voyager — a beautiful app for Lemmy and Piefed",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/aeharding/voyager",
+      "stargazersCount": 1853,
+      "forksCount": 179,
+      "language": "TypeScript",
+      "topics": [
+        "activitypub",
+        "android-app",
+        "capacitor",
+        "fediverse",
+        "ionic",
+        "ios-app",
+        "lemmy",
+        "link-aggregator",
+        "piefed",
+        "pwa",
+        "reactjs",
+        "universal-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/aeharding/voyager/releases{/id}",
+      "updatedAt": "2026-12-17T23:41:49Z",
+      "createdAt": "2023-06-12T02:02:54Z",
+      "pushedAt": "2026-12-14T07:35:10Z",
+      "downloadCount": 100368,
+      "openIssuesCount": 260,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.49.1",
+          "publishedAt": "2026-09-13T05:07:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.49.1",
+        "fileName": "Voyager-Android-2.49.1.apk",
+        "apkUrl": "https://github.com/aeharding/voyager/releases/download/2.49.1/Voyager-Android-2.49.1.apk",
+        "size": 8378734,
+        "publishedAt": "2026-09-13T05:07:24Z"
+      },
+      "latestReleaseDate": "2026-09-13T05:07:24Z",
+      "releaseRecency": 97,
+      "releaseRecencyText": "Released 97 days ago",
+      "trendingScore": 28.82,
+      "iconUrl": "https://raw.githubusercontent.com/aeharding/voyager/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "forum",
+        "social-network",
         "trending"
       ]
     },
@@ -69,16 +180,16 @@
       "description": "A Reddit client for Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/cygnusx-1-org/continuum",
-      "stargazersCount": 1838,
-      "forksCount": 65,
+      "stargazersCount": 1839,
+      "forksCount": 66,
       "language": "Java",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/cygnusx-1-org/continuum/releases{/id}",
-      "updatedAt": "2026-12-17T11:23:21Z",
+      "updatedAt": "2026-12-19T02:19:51Z",
       "createdAt": "2025-04-06T06:37:38Z",
       "pushedAt": "2026-12-07T02:15:47Z",
-      "downloadCount": 655628,
-      "openIssuesCount": 37,
+      "downloadCount": 656293,
+      "openIssuesCount": 38,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -95,9 +206,9 @@
         "publishedAt": "2026-11-25T22:43:13Z"
       },
       "latestReleaseDate": "2026-11-25T22:43:13Z",
-      "releaseRecency": 21,
-      "releaseRecencyText": "Released 21 days ago",
-      "trendingScore": 84.29,
+      "releaseRecency": 23,
+      "releaseRecencyText": "Released 23 days ago",
+      "trendingScore": 84.13,
       "iconUrl": "https://raw.githubusercontent.com/cygnusx-1-org/continuum/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "forum",
@@ -115,7 +226,7 @@
       "description": "A highly customizable, open-source Hacker News client.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Livinglist/Hacki",
-      "stargazersCount": 1653,
+      "stargazersCount": 1654,
       "forksCount": 136,
       "language": "Dart",
       "topics": [
@@ -132,11 +243,11 @@
         "mobile-app"
       ],
       "releasesUrl": "https://api.github.com/repos/Livinglist/Hacki/releases{/id}",
-      "updatedAt": "2026-12-16T10:44:10Z",
+      "updatedAt": "2026-12-17T18:50:17Z",
       "createdAt": "2021-12-25T03:59:50Z",
-      "pushedAt": "2026-12-16T19:13:01Z",
-      "downloadCount": 27361,
-      "openIssuesCount": 37,
+      "pushedAt": "2026-12-18T05:58:42Z",
+      "downloadCount": 27783,
+      "openIssuesCount": 38,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -153,9 +264,9 @@
         "publishedAt": "2026-10-11T00:19:28Z"
       },
       "latestReleaseDate": "2026-10-11T00:19:28Z",
-      "releaseRecency": 67,
-      "releaseRecencyText": "Released 67 days ago",
-      "trendingScore": 43.18,
+      "releaseRecency": 69,
+      "releaseRecencyText": "Released 69 days ago",
+      "trendingScore": 55.18,
       "iconUrl": "https://raw.githubusercontent.com/Livinglist/Hacki/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "forum",
@@ -189,8 +300,8 @@
       "updatedAt": "2026-12-16T07:47:11Z",
       "createdAt": "2022-01-01T22:35:56Z",
       "pushedAt": "2026-12-07T22:38:26Z",
-      "downloadCount": 50931,
-      "openIssuesCount": 172,
+      "downloadCount": 51086,
+      "openIssuesCount": 173,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -207,9 +318,9 @@
         "publishedAt": "2026-07-21T13:03:06Z"
       },
       "latestReleaseDate": "2026-07-21T13:03:06Z",
-      "releaseRecency": 149,
-      "releaseRecencyText": "Released 149 days ago",
-      "trendingScore": 54.87,
+      "releaseRecency": 150,
+      "releaseRecencyText": "Released 150 days ago",
+      "trendingScore": 54.86,
       "iconUrl": "https://raw.githubusercontent.com/LemmyNet/jerboa/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "forum",
@@ -235,9 +346,9 @@
       "releasesUrl": "https://api.github.com/repos/SimonHalvdansson/Harmonic-HN/releases{/id}",
       "updatedAt": "2026-12-13T07:55:16Z",
       "createdAt": "2023-05-23T16:36:56Z",
-      "pushedAt": "2026-12-17T07:12:46Z",
-      "downloadCount": 14689,
-      "openIssuesCount": 2,
+      "pushedAt": "2026-12-18T20:07:19Z",
+      "downloadCount": 14805,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -254,9 +365,9 @@
         "publishedAt": "2026-12-11T14:48:15Z"
       },
       "latestReleaseDate": "2026-12-11T14:48:15Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
-      "trendingScore": 41.17,
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 41.15,
       "iconUrl": "https://raw.githubusercontent.com/SimonHalvdansson/Harmonic-HN/main/metadata/en-US/images/icon.png",
       "categories": [
         "forum",
@@ -294,8 +405,8 @@
       "updatedAt": "2026-12-10T19:26:29Z",
       "createdAt": "2023-06-11T16:03:16Z",
       "pushedAt": "2026-12-14T12:14:23Z",
-      "downloadCount": 64127,
-      "openIssuesCount": 274,
+      "downloadCount": 64376,
+      "openIssuesCount": 275,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -312,9 +423,9 @@
         "publishedAt": "2026-01-07T04:11:20Z"
       },
       "latestReleaseDate": "2026-01-07T04:11:20Z",
-      "releaseRecency": 344,
-      "releaseRecencyText": "Released 344 days ago",
-      "trendingScore": 61.06,
+      "releaseRecency": 346,
+      "releaseRecencyText": "Released 346 days ago",
+      "trendingScore": 43.04,
       "iconUrl": "https://raw.githubusercontent.com/thunder-app/thunder/develop/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "forum",
@@ -394,7 +505,7 @@
       "updatedAt": "2026-11-26T12:28:49Z",
       "createdAt": "2023-06-10T17:45:40Z",
       "pushedAt": "2026-07-15T18:36:47Z",
-      "downloadCount": 29744,
+      "downloadCount": 29745,
       "openIssuesCount": 14,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -412,12 +523,71 @@
         "publishedAt": "2025-01-18T14:08:45Z"
       },
       "latestReleaseDate": "2025-01-18T14:08:45Z",
-      "releaseRecency": 698,
-      "releaseRecencyText": "Released 698 days ago",
-      "trendingScore": 28.68,
+      "releaseRecency": 699,
+      "releaseRecencyText": "Released 699 days ago",
+      "trendingScore": 28.67,
       "iconUrl": "https://raw.githubusercontent.com/KhoalaS/Infinity-For-Reddit/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "forum",
+        "trending"
+      ]
+    },
+    {
+      "id": 1025906588,
+      "name": "com.wizpizz.reddidnt",
+      "fullName": "Xposed-Modules-Repo/com.wizpizz.reddidnt",
+      "owner": {
+        "login": "Xposed-Modules-Repo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/78217009?v=4"
+      },
+      "description": "LSPosed Reddit Ad Blocker | Reddidn't",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Xposed-Modules-Repo/com.wizpizz.reddidnt",
+      "stargazersCount": 228,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "lsposed",
+        "lsposed-module",
+        "reddit",
+        "reddit-client",
+        "root",
+        "xposed",
+        "xposed-module"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Xposed-Modules-Repo/com.wizpizz.reddidnt/releases{/id}",
+      "updatedAt": "2026-11-25T23:40:44Z",
+      "createdAt": "2025-07-25T02:26:30Z",
+      "pushedAt": "2026-11-20T17:41:29Z",
+      "downloadCount": 42383,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "8-2.0.0",
+          "publishedAt": "2026-07-18T11:20:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "8-2.0.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/Xposed-Modules-Repo/com.wizpizz.reddidnt/releases/download/8-2.0.0/app-release.apk",
+        "size": 3337396,
+        "publishedAt": "2026-07-18T11:20:03Z"
+      },
+      "latestReleaseDate": "2026-07-18T11:20:03Z",
+      "releaseRecency": 153,
+      "releaseRecencyText": "Released 153 days ago",
+      "trendingScore": 58.68,
+      "iconUrl": "https://raw.githubusercontent.com/Xposed-Modules-Repo/com.wizpizz.reddidnt/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "categories": [
+        "app-manager",
+        "forum",
+        "system",
         "trending"
       ]
     },
@@ -440,7 +610,7 @@
       "updatedAt": "2026-12-01T02:06:19Z",
       "createdAt": "2023-07-10T04:33:23Z",
       "pushedAt": "2026-12-14T18:37:22Z",
-      "downloadCount": 33417,
+      "downloadCount": 34221,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -458,9 +628,9 @@
         "publishedAt": "2026-12-14T18:37:23Z"
       },
       "latestReleaseDate": "2026-12-14T18:37:23Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 27.44,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 27.43,
       "iconUrl": null,
       "categories": [
         "forum",
@@ -490,7 +660,7 @@
       "updatedAt": "2026-12-10T17:06:57Z",
       "createdAt": "2011-02-19T21:56:57Z",
       "pushedAt": "2026-12-10T16:06:35Z",
-      "downloadCount": 223,
+      "downloadCount": 225,
       "openIssuesCount": 66,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -508,10 +678,68 @@
         "publishedAt": "2020-04-01T03:03:05Z"
       },
       "latestReleaseDate": "2020-04-01T03:03:05Z",
-      "releaseRecency": 2451,
-      "releaseRecencyText": "Released 2451 days ago",
-      "trendingScore": 25.4,
-      "iconUrl": "https://raw.githubusercontent.com/Awful/Awful.apk/develop/Awful.apk/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "releaseRecency": 2453,
+      "releaseRecencyText": "Released 2453 days ago",
+      "trendingScore": 25.3,
+      "iconUrl": null,
+      "categories": [
+        "forum",
+        "trending"
+      ]
+    },
+    {
+      "id": 818029460,
+      "name": "RaccoonForLemmy",
+      "fullName": "LiveFastEatTrashRaccoon/RaccoonForLemmy",
+      "owner": {
+        "login": "LiveFastEatTrashRaccoon",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/177485257?v=4"
+      },
+      "description": "A Kotlin Multiplatform client for Lemmy",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/LiveFastEatTrashRaccoon/RaccoonForLemmy",
+      "stargazersCount": 106,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "compose-multiplatform",
+        "compose-ui",
+        "coroutines",
+        "fediverse-client",
+        "jetbrains-compose",
+        "kotlin",
+        "kotlin-multiplatform",
+        "lemmy-client",
+        "lemmy-moderation",
+        "mvi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/LiveFastEatTrashRaccoon/RaccoonForLemmy/releases{/id}",
+      "updatedAt": "2026-12-10T23:07:49Z",
+      "createdAt": "2024-06-21T00:29:47Z",
+      "pushedAt": "2026-12-14T21:37:21Z",
+      "downloadCount": 1887,
+      "openIssuesCount": 34,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.14.1",
+          "publishedAt": "2025-04-06T10:00:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.14.1",
+        "fileName": "RaccoonForLemmy-universal-release.apk",
+        "apkUrl": "https://github.com/LiveFastEatTrashRaccoon/RaccoonForLemmy/releases/download/1.14.1/RaccoonForLemmy-universal-release.apk",
+        "size": 26974862,
+        "publishedAt": "2025-04-06T10:00:18Z"
+      },
+      "latestReleaseDate": "2025-04-06T10:00:18Z",
+      "releaseRecency": 621,
+      "releaseRecencyText": "Released 621 days ago",
+      "trendingScore": 70.75,
+      "iconUrl": "https://raw.githubusercontent.com/LiveFastEatTrashRaccoon/RaccoonForLemmy/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "forum",
         "trending"
@@ -542,7 +770,7 @@
       "updatedAt": "2026-12-12T14:48:11Z",
       "createdAt": "2026-11-01T20:10:48Z",
       "pushedAt": "2026-11-01T20:32:38Z",
-      "downloadCount": 360,
+      "downloadCount": 372,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -560,9 +788,9 @@
         "publishedAt": "2026-11-01T20:11:16Z"
       },
       "latestReleaseDate": "2026-11-01T20:11:16Z",
-      "releaseRecency": 45,
-      "releaseRecencyText": "Released 45 days ago",
-      "trendingScore": 91.44,
+      "releaseRecency": 47,
+      "releaseRecencyText": "Released 47 days ago",
+      "trendingScore": 89.72,
       "iconUrl": "https://raw.githubusercontent.com/ephraimduncan/hackertube.tv/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "forum",
@@ -600,7 +828,7 @@
       "updatedAt": "2026-11-29T23:00:57Z",
       "createdAt": "2022-11-03T07:43:01Z",
       "pushedAt": "2026-06-17T14:30:25Z",
-      "downloadCount": 941,
+      "downloadCount": 942,
       "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -618,56 +846,10 @@
         "publishedAt": "2026-06-17T14:30:25Z"
       },
       "latestReleaseDate": "2026-06-17T14:30:25Z",
-      "releaseRecency": 183,
-      "releaseRecencyText": "Released 183 days ago",
+      "releaseRecency": 184,
+      "releaseRecencyText": "Released 184 days ago",
       "trendingScore": 48.46,
       "iconUrl": "https://raw.githubusercontent.com/SuhasDissa/MemerizeApp/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "forum",
-        "trending"
-      ]
-    },
-    {
-      "id": 33335017,
-      "name": "Redface",
-      "fullName": "ForumHFR/Redface",
-      "owner": {
-        "login": "ForumHFR",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/64032566?v=4"
-      },
-      "description": "Android client for HFR's forum",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/ForumHFR/Redface",
-      "stargazersCount": 43,
-      "forksCount": 21,
-      "language": "HTML",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/ForumHFR/Redface/releases{/id}",
-      "updatedAt": "2026-10-18T17:11:22Z",
-      "createdAt": "2015-04-02T22:30:22Z",
-      "pushedAt": "2026-10-24T11:36:58Z",
-      "downloadCount": 2395,
-      "openIssuesCount": 83,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v5.1.0",
-          "publishedAt": "2025-09-14T11:46:20Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v5.1.0",
-        "fileName": "redface-v5.1.0.apk",
-        "apkUrl": "https://github.com/ForumHFR/Redface/releases/download/v5.1.0/redface-v5.1.0.apk",
-        "size": 7751344,
-        "publishedAt": "2025-09-14T11:46:20Z"
-      },
-      "latestReleaseDate": "2025-09-14T11:46:20Z",
-      "releaseRecency": 459,
-      "releaseRecencyText": "Released 459 days ago",
-      "trendingScore": 5.12,
-      "iconUrl": "https://raw.githubusercontent.com/ForumHFR/Redface/master/app/src/main/ic_launcher-web.png",
       "categories": [
         "forum",
         "trending"
@@ -699,7 +881,7 @@
       "updatedAt": "2026-12-15T07:45:52Z",
       "createdAt": "2026-07-09T00:21:50Z",
       "pushedAt": "2026-12-06T06:47:20Z",
-      "downloadCount": 2979,
+      "downloadCount": 2995,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -717,9 +899,9 @@
         "publishedAt": "2026-12-06T06:43:18Z"
       },
       "latestReleaseDate": "2026-12-06T06:43:18Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 34.84,
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 34.79,
       "iconUrl": "https://raw.githubusercontent.com/Shirolin/s1er/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "forum",
@@ -745,8 +927,8 @@
       "releasesUrl": "https://api.github.com/repos/Radixtrator/Faden/releases{/id}",
       "updatedAt": "2026-12-16T10:18:23Z",
       "createdAt": "2026-11-05T03:56:02Z",
-      "pushedAt": "2026-12-17T16:47:28Z",
-      "downloadCount": 354,
+      "pushedAt": "2026-12-17T20:34:16Z",
+      "downloadCount": 381,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -764,9 +946,9 @@
         "publishedAt": "2026-12-04T19:18:44Z"
       },
       "latestReleaseDate": "2026-12-04T19:18:44Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago",
-      "trendingScore": 39.76,
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 39.09,
       "iconUrl": null,
       "categories": [
         "forum",
@@ -818,9 +1000,9 @@
         "publishedAt": "2026-07-17T05:10:08Z"
       },
       "latestReleaseDate": "2026-07-17T05:10:08Z",
-      "releaseRecency": 153,
-      "releaseRecencyText": "Released 153 days ago",
-      "trendingScore": 46.81,
+      "releaseRecency": 155,
+      "releaseRecencyText": "Released 155 days ago",
+      "trendingScore": 46.8,
       "iconUrl": "https://raw.githubusercontent.com/cubevlmu/StarForum/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "forum",
@@ -854,28 +1036,28 @@
       "releasesUrl": "https://api.github.com/repos/brealorg/subshell/releases{/id}",
       "updatedAt": "2026-12-03T22:43:35Z",
       "createdAt": "2026-09-05T15:32:09Z",
-      "pushedAt": "2026-12-17T15:58:29Z",
-      "downloadCount": 1334,
+      "pushedAt": "2026-12-19T01:02:34Z",
+      "downloadCount": 1376,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.0.14",
-          "publishedAt": "2026-12-16T05:06:12Z"
+          "tag": "v1.0.15",
+          "publishedAt": "2026-12-18T17:23:02Z"
         }
       },
       "androidApk": {
-        "tag": "v1.0.14",
-        "fileName": "Subshell-1.0.14.apk",
-        "apkUrl": "https://github.com/brealorg/subshell/releases/download/v1.0.14/Subshell-1.0.14.apk",
-        "size": 9463488,
-        "publishedAt": "2026-12-16T05:06:12Z"
+        "tag": "v1.0.15",
+        "fileName": "Subshell-1.0.15.apk",
+        "apkUrl": "https://github.com/brealorg/subshell/releases/download/v1.0.15/Subshell-1.0.15.apk",
+        "size": 9545765,
+        "publishedAt": "2026-12-18T17:23:02Z"
       },
-      "latestReleaseDate": "2026-12-16T05:06:12Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 31.93,
+      "latestReleaseDate": "2026-12-18T17:23:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 31.89,
       "iconUrl": null,
       "categories": [
         "forum",

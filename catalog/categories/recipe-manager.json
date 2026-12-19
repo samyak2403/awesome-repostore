@@ -4,8 +4,8 @@
   "name": "Recipe Manager",
   "stringKey": "cat_name_recipe_manager",
   "platform": "android",
-  "lastUpdated": "2026-12-18T07:56:27.835594Z",
-  "totalCount": 3,
+  "lastUpdated": "2026-12-19T07:39:44.870689Z",
+  "totalCount": 4,
   "repositories": [
     {
       "id": 335558932,
@@ -18,8 +18,8 @@
       "description": "KitchenOwl is a self-hosted grocery list and recipe manager. The backend is made with Flask and the frontend with Flutter. Easily add items to your shopping list before you go shopping. You can also create recipes and add items based on what you want to cook.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/TomBursch/kitchenowl",
-      "stargazersCount": 3942,
-      "forksCount": 300,
+      "stargazersCount": 3949,
+      "forksCount": 304,
       "language": "Dart",
       "topics": [
         "android",
@@ -34,11 +34,11 @@
         "self-hosted"
       ],
       "releasesUrl": "https://api.github.com/repos/TomBursch/kitchenowl/releases{/id}",
-      "updatedAt": "2026-12-17T15:08:39Z",
+      "updatedAt": "2026-12-18T20:59:48Z",
       "createdAt": "2021-02-03T08:39:06Z",
       "pushedAt": "2026-11-30T00:02:14Z",
-      "downloadCount": 30810,
-      "openIssuesCount": 368,
+      "downloadCount": 31356,
+      "openIssuesCount": 374,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -55,14 +55,71 @@
         "publishedAt": "2026-11-30T00:17:09Z"
       },
       "latestReleaseDate": "2026-11-30T00:17:09Z",
-      "releaseRecency": 17,
-      "releaseRecencyText": "Released 17 days ago",
-      "trendingScore": 76.79,
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 96.84,
       "iconUrl": "https://raw.githubusercontent.com/TomBursch/kitchenowl/main/metadata/en-US/images/icon.png",
       "categories": [
         "finance-manager",
         "recipe-manager",
         "shopping-list",
+        "trending"
+      ]
+    },
+    {
+      "id": 397373765,
+      "name": "nextcloud-cookbook",
+      "fullName": "lneugebauer/nextcloud-cookbook",
+      "owner": {
+        "login": "lneugebauer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/25110308?v=4"
+      },
+      "description": "Android client for Nextcloud Cookbook app.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/lneugebauer/nextcloud-cookbook",
+      "stargazersCount": 112,
+      "forksCount": 32,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "fastlane",
+        "kotlin",
+        "kotlin-android",
+        "ktlint",
+        "nextcloud",
+        "nextcloud-app",
+        "nextcloud-cookbook",
+        "open-source"
+      ],
+      "releasesUrl": "https://api.github.com/repos/lneugebauer/nextcloud-cookbook/releases{/id}",
+      "updatedAt": "2026-12-15T07:31:22Z",
+      "createdAt": "2021-08-17T19:45:27Z",
+      "pushedAt": "2026-11-15T20:09:05Z",
+      "downloadCount": 4253,
+      "openIssuesCount": 25,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.31.0+65",
+          "publishedAt": "2026-11-15T17:38:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.31.0+65",
+        "fileName": "app-full-release.apk",
+        "apkUrl": "https://github.com/lneugebauer/nextcloud-cookbook/releases/download/v0.31.0%2B65/app-full-release.apk",
+        "size": 8531501,
+        "publishedAt": "2026-11-15T17:38:44Z"
+      },
+      "latestReleaseDate": "2026-11-15T17:38:44Z",
+      "releaseRecency": 33,
+      "releaseRecencyText": "Released 33 days ago",
+      "trendingScore": 64.15,
+      "iconUrl": "https://raw.githubusercontent.com/lneugebauer/nextcloud-cookbook/main/fastlane/metadata/android/en-US/images/icon.png",
+      "categories": [
+        "cloud-storage",
+        "recipe-manager",
         "trending"
       ]
     },
@@ -105,12 +162,10 @@
       "latestReleaseDate": "2026-12-05T07:27:27Z",
       "releaseRecency": 12,
       "releaseRecencyText": "Released 12 days ago",
-      "trendingScore": 17.22,
       "iconUrl": "https://raw.githubusercontent.com/Walfrosch92/Mealie-Recipes-APP/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "recipe-manager",
         "shopping-list",
-        "trending",
         "new-releases"
       ]
     },
@@ -144,7 +199,7 @@
       "updatedAt": "2026-12-01T23:05:12Z",
       "createdAt": "2026-11-24T16:26:16Z",
       "pushedAt": "2026-12-14T11:28:46Z",
-      "downloadCount": 315,
+      "downloadCount": 327,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -162,9 +217,9 @@
         "publishedAt": "2026-12-14T11:28:47Z"
       },
       "latestReleaseDate": "2026-12-14T11:28:47Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 46.91,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 46.75,
       "iconUrl": null,
       "categories": [
         "connectivity",

@@ -263,6 +263,8 @@ def load_security_cache(catalog_dir: str) -> dict[str, dict]:
             apk_url = (repo.get("androidApk") or {}).get("apkUrl")
             sec = repo.get("apkSecurity")
             if apk_url and isinstance(sec, dict) and sec.get("verified") is not None:
+                if "status" not in sec:
+                    sec = {"status": "verified" if sec["verified"] else "rejected", **sec}
                 cache.setdefault(apk_url, sec)
     return cache
 

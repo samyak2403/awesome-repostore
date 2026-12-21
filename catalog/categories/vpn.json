@@ -4,7 +4,7 @@
   "name": "VPN & Proxy",
   "stringKey": "cat_name_vpn",
   "platform": "android",
-  "lastUpdated": "2026-12-20T07:48:47.918051Z",
+  "lastUpdated": "2026-12-21T08:40:13.750768Z",
   "totalCount": 62,
   "repositories": [
     {
@@ -18,8 +18,8 @@
       "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/concord-net/FlClash",
-      "stargazersCount": 71534,
-      "forksCount": 4777,
+      "stargazersCount": 71880,
+      "forksCount": 4799,
       "language": "Dart",
       "topics": [
         "clash",
@@ -33,30 +33,47 @@
         "vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/concord-net/FlClash/releases{/id}",
-      "updatedAt": "2026-12-20T07:57:15Z",
+      "updatedAt": "2026-12-21T08:41:16Z",
       "createdAt": "2023-08-15T07:47:22Z",
-      "pushedAt": "2026-12-19T22:07:10Z",
-      "downloadCount": 21912579,
-      "openIssuesCount": 193,
+      "pushedAt": "2026-12-20T18:52:49Z",
+      "downloadCount": 22031342,
+      "openIssuesCount": 220,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.9.6",
-          "publishedAt": "2026-12-15T10:39:25Z"
+          "tag": "v0.9.7",
+          "publishedAt": "2026-12-20T19:27:15Z"
         }
       },
       "androidApk": {
-        "tag": "v0.9.6",
-        "fileName": "FlClash-0.9.6-android-arm64.apk",
-        "apkUrl": "https://github.com/concord-net/FlClash/releases/download/v0.9.6/FlClash-0.9.6-android-arm64.apk",
-        "size": 49437143,
-        "publishedAt": "2026-12-15T10:39:25Z"
+        "tag": "v0.9.7",
+        "fileName": "FlClash-0.9.7-android-arm64.apk",
+        "apkUrl": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-arm64.apk",
+        "size": 49893320,
+        "publishedAt": "2026-12-20T19:27:15Z"
       },
-      "latestReleaseDate": "2026-12-15T10:39:25Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
+      "latestReleaseDate": "2026-12-20T19:27:15Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 1189.51,
       "iconUrl": "https://raw.githubusercontent.com/concord-net/FlClash/main/android/app/src/main/ic_launcher-playstore.png",
+      "apkSecurity": {
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "691d481b8d6737070501470db54590cee123d3730170466b35f1615f61a8d5ce",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T08:51:57Z"
+      },
       "categories": [
         "vpn",
         "trending",
@@ -74,8 +91,8 @@
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/2dust/v2rayNG",
-      "stargazersCount": 68083,
-      "forksCount": 8940,
+      "stargazersCount": 68149,
+      "forksCount": 8952,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -92,11 +109,11 @@
         "xtls"
       ],
       "releasesUrl": "https://api.github.com/repos/2dust/v2rayNG/releases{/id}",
-      "updatedAt": "2026-12-20T07:13:15Z",
+      "updatedAt": "2026-12-21T08:25:20Z",
       "createdAt": "2019-05-15T02:15:31Z",
       "pushedAt": "2026-12-18T09:19:20Z",
-      "downloadCount": 48855574,
-      "openIssuesCount": 33,
+      "downloadCount": 48904861,
+      "openIssuesCount": 32,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -113,9 +130,9 @@
         "publishedAt": "2026-11-01T06:59:32Z"
       },
       "latestReleaseDate": "2026-11-01T06:59:32Z",
-      "releaseRecency": 49,
-      "releaseRecencyText": "Released 49 days ago",
-      "trendingScore": 550.51,
+      "releaseRecency": 50,
+      "releaseRecencyText": "Released 50 days ago",
+      "trendingScore": 550.81,
       "iconUrl": "https://raw.githubusercontent.com/2dust/v2rayNG/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "vpn",
@@ -133,8 +150,8 @@
       "description": "翻墙-科学上网",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/bannedbook/fanqiang",
-      "stargazersCount": 59316,
-      "forksCount": 8914,
+      "stargazersCount": 59352,
+      "forksCount": 8917,
       "language": "Kotlin",
       "topics": [
         "brook",
@@ -150,10 +167,10 @@
         "v2ray"
       ],
       "releasesUrl": "https://api.github.com/repos/bannedbook/fanqiang/releases{/id}",
-      "updatedAt": "2026-12-20T06:58:00Z",
+      "updatedAt": "2026-12-21T08:31:28Z",
       "createdAt": "2015-01-14T00:34:25Z",
       "pushedAt": "2026-12-01T06:56:06Z",
-      "downloadCount": 38718,
+      "downloadCount": 38955,
       "openIssuesCount": 329,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -171,9 +188,9 @@
         "publishedAt": "2024-08-18T07:10:04Z"
       },
       "latestReleaseDate": "2024-08-18T07:10:04Z",
-      "releaseRecency": 854,
-      "releaseRecencyText": "Released 854 days ago",
-      "trendingScore": 288.22,
+      "releaseRecency": 855,
+      "releaseRecencyText": "Released 855 days ago",
+      "trendingScore": 288.32,
       "iconUrl": null,
       "categories": [
         "vpn",
@@ -191,18 +208,18 @@
       "description": "A shadowsocks client for Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/shadowsocks/shadowsocks-android",
-      "stargazersCount": 36900,
-      "forksCount": 11359,
+      "stargazersCount": 36899,
+      "forksCount": 11357,
       "language": "Kotlin",
       "topics": [
         "android",
         "shadowsocks"
       ],
       "releasesUrl": "https://api.github.com/repos/shadowsocks/shadowsocks-android/releases{/id}",
-      "updatedAt": "2026-12-20T06:48:39Z",
+      "updatedAt": "2026-12-21T08:06:02Z",
       "createdAt": "2012-12-16T13:40:29Z",
       "pushedAt": "2026-08-09T11:06:54Z",
-      "downloadCount": 7930294,
+      "downloadCount": 7930918,
       "openIssuesCount": 77,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -220,9 +237,9 @@
         "publishedAt": "2026-02-10T06:47:17Z"
       },
       "latestReleaseDate": "2026-02-10T06:47:17Z",
-      "releaseRecency": 313,
-      "releaseRecencyText": "Released 313 days ago",
-      "trendingScore": 184.25,
+      "releaseRecency": 314,
+      "releaseRecencyText": "Released 314 days ago",
+      "trendingScore": 184.22,
       "iconUrl": null,
       "categories": [
         "vpn",
@@ -240,8 +257,8 @@
       "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ersinkoc/phonebox",
-      "stargazersCount": 18476,
-      "forksCount": 1824,
+      "stargazersCount": 18769,
+      "forksCount": 1845,
       "language": "JavaScript",
       "topics": [
         "ai-coding",
@@ -266,11 +283,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/ersinkoc/phonebox/releases{/id}",
-      "updatedAt": "2026-12-20T07:53:05Z",
+      "updatedAt": "2026-12-21T08:46:03Z",
       "createdAt": "2026-11-07T16:45:16Z",
-      "pushedAt": "2026-12-19T22:38:21Z",
-      "downloadCount": 2244132,
-      "openIssuesCount": 16,
+      "pushedAt": "2026-12-21T08:31:39Z",
+      "downloadCount": 2297862,
+      "openIssuesCount": 14,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -287,10 +304,27 @@
         "publishedAt": "2026-12-19T14:50:28Z"
       },
       "latestReleaseDate": "2026-12-19T14:50:28Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "popularityScore": 22124,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "popularityScore": 22459,
       "iconUrl": null,
+      "apkSecurity": {
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "4a21c6046e7f049f7b0ff8a4b1595aa73a8459dbbda143c7ebb5bc3e966785e0",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T08:51:51Z"
+      },
       "categories": [
         "ai-chat",
         "connectivity",
@@ -342,9 +376,9 @@
       "releasesUrl": "https://api.github.com/repos/txthinking/brook/releases{/id}",
       "updatedAt": "2026-12-20T05:39:14Z",
       "createdAt": "2017-03-18T03:00:28Z",
-      "pushedAt": "2026-11-25T10:15:03Z",
-      "downloadCount": 17146,
-      "openIssuesCount": 25,
+      "pushedAt": "2026-12-21T03:25:14Z",
+      "downloadCount": 17445,
+      "openIssuesCount": 23,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -361,9 +395,9 @@
         "publishedAt": "2026-09-14T04:56:56Z"
       },
       "latestReleaseDate": "2026-09-14T04:56:56Z",
-      "releaseRecency": 97,
-      "releaseRecencyText": "Released 97 days ago",
-      "trendingScore": 130.43,
+      "releaseRecency": 98,
+      "releaseRecencyText": "Released 98 days ago",
+      "trendingScore": 130.41,
       "iconUrl": null,
       "categories": [
         "file-encryption",
@@ -395,10 +429,10 @@
         "vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/AdAway/AdAway/releases{/id}",
-      "updatedAt": "2026-12-20T04:09:56Z",
+      "updatedAt": "2026-12-20T23:28:58Z",
       "createdAt": "2012-07-15T15:34:47Z",
       "pushedAt": "2026-11-11T10:34:54Z",
-      "downloadCount": 2761723,
+      "downloadCount": 2762639,
       "openIssuesCount": 678,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -416,8 +450,8 @@
         "publishedAt": "2024-10-27T14:19:54Z"
       },
       "latestReleaseDate": "2024-10-27T14:19:54Z",
-      "releaseRecency": 783,
-      "releaseRecencyText": "Released 783 days ago",
+      "releaseRecency": 784,
+      "releaseRecencyText": "Released 784 days ago",
       "trendingScore": 57.04,
       "iconUrl": "https://raw.githubusercontent.com/AdAway/AdAway/master/metadata/en-US/images/icon.png",
       "categories": [
@@ -437,7 +471,7 @@
       "description": "Outline Client and Manager. Outline Manager makes it easy to create your own VPN server. Outline Client lets you share access to your VPN with anyone in your network, giving them access to the free and open internet.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/OutlineFoundation/outline-apps",
-      "stargazersCount": 9308,
+      "stargazersCount": 9312,
       "forksCount": 1475,
       "language": "TypeScript",
       "topics": [
@@ -454,10 +488,10 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/OutlineFoundation/outline-apps/releases{/id}",
-      "updatedAt": "2026-12-19T20:41:04Z",
+      "updatedAt": "2026-12-21T02:49:38Z",
       "createdAt": "2018-03-13T21:42:30Z",
       "pushedAt": "2026-12-18T16:11:05Z",
-      "downloadCount": 506281,
+      "downloadCount": 506328,
       "openIssuesCount": 610,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -475,9 +509,9 @@
         "publishedAt": "2023-03-03T19:17:05Z"
       },
       "latestReleaseDate": "2023-03-03T19:17:05Z",
-      "releaseRecency": 1387,
-      "releaseRecencyText": "Released 1387 days ago",
-      "trendingScore": 80.12,
+      "releaseRecency": 1388,
+      "releaseRecencyText": "Released 1388 days ago",
+      "trendingScore": 80.13,
       "iconUrl": null,
       "categories": [
         "internet",
@@ -497,8 +531,8 @@
       "description": "The Mullvad VPN client app for desktop and mobile",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mullvad/mullvadvpn-app",
-      "stargazersCount": 7890,
-      "forksCount": 590,
+      "stargazersCount": 7910,
+      "forksCount": 599,
       "language": "Rust",
       "topics": [
         "android",
@@ -511,11 +545,11 @@
         "wireguard"
       ],
       "releasesUrl": "https://api.github.com/repos/mullvad/mullvadvpn-app/releases{/id}",
-      "updatedAt": "2026-12-20T03:05:12Z",
+      "updatedAt": "2026-12-21T07:51:43Z",
       "createdAt": "2017-12-19T08:59:42Z",
-      "pushedAt": "2026-12-20T06:51:52Z",
-      "downloadCount": 3434669,
-      "openIssuesCount": 175,
+      "pushedAt": "2026-12-21T08:38:39Z",
+      "downloadCount": 3438248,
+      "openIssuesCount": 177,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -532,9 +566,9 @@
         "publishedAt": "2026-12-16T13:59:33Z"
       },
       "latestReleaseDate": "2026-12-16T13:59:33Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 75.01,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 75.11,
       "iconUrl": null,
       "categories": [
         "vpn",
@@ -552,7 +586,7 @@
       "description": "Share your VPN connection over hotspot or repeater! (root required)",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Mygod/VPNHotspot",
-      "stargazersCount": 6916,
+      "stargazersCount": 6917,
       "forksCount": 590,
       "language": "Kotlin",
       "topics": [
@@ -563,10 +597,10 @@
         "wifi-direct"
       ],
       "releasesUrl": "https://api.github.com/repos/Mygod/VPNHotspot/releases{/id}",
-      "updatedAt": "2026-12-20T03:38:45Z",
+      "updatedAt": "2026-12-21T01:26:09Z",
       "createdAt": "2018-01-03T07:38:11Z",
       "pushedAt": "2026-12-20T07:41:54Z",
-      "downloadCount": 312230,
+      "downloadCount": 312637,
       "openIssuesCount": 32,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -584,9 +618,9 @@
         "publishedAt": "2026-08-02T04:32:40Z"
       },
       "latestReleaseDate": "2026-08-02T04:32:40Z",
-      "releaseRecency": 140,
-      "releaseRecencyText": "Released 140 days ago",
-      "trendingScore": 94.26,
+      "releaseRecency": 141,
+      "releaseRecencyText": "Released 141 days ago",
+      "trendingScore": 94.25,
       "iconUrl": null,
       "categories": [
         "connectivity",
@@ -605,8 +639,8 @@
       "description": "DNS over HTTPS / DNS over Tor / DNSCrypt client, WireGuard proxifier, firewall, and connection tracker for Android.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/celzero/rethink-app",
-      "stargazersCount": 6158,
-      "forksCount": 410,
+      "stargazersCount": 6164,
+      "forksCount": 411,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -627,11 +661,11 @@
         "wireguard"
       ],
       "releasesUrl": "https://api.github.com/repos/celzero/rethink-app/releases{/id}",
-      "updatedAt": "2026-12-20T07:40:22Z",
+      "updatedAt": "2026-12-21T06:35:41Z",
       "createdAt": "2020-06-08T13:41:18Z",
       "pushedAt": "2026-12-17T16:52:51Z",
-      "downloadCount": 319074,
-      "openIssuesCount": 699,
+      "downloadCount": 320114,
+      "openIssuesCount": 705,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -648,9 +682,9 @@
         "publishedAt": "2026-10-13T20:51:16Z"
       },
       "latestReleaseDate": "2026-10-13T20:51:16Z",
-      "releaseRecency": 67,
-      "releaseRecencyText": "Released 67 days ago",
-      "trendingScore": 111.64,
+      "releaseRecency": 68,
+      "releaseRecencyText": "Released 68 days ago",
+      "trendingScore": 111.67,
       "iconUrl": "https://raw.githubusercontent.com/celzero/rethink-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "dns-hosts",
@@ -722,8 +756,8 @@
       "description": "Official ProtonVPN Android app",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/ProtonVPN/android-app",
-      "stargazersCount": 4463,
-      "forksCount": 550,
+      "stargazersCount": 4469,
+      "forksCount": 551,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -736,10 +770,10 @@
         "vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/ProtonVPN/android-app/releases{/id}",
-      "updatedAt": "2026-12-20T07:33:36Z",
+      "updatedAt": "2026-12-21T06:25:33Z",
       "createdAt": "2019-12-12T13:36:50Z",
       "pushedAt": "2026-12-15T09:13:39Z",
-      "downloadCount": 2847836,
+      "downloadCount": 2852375,
       "openIssuesCount": 88,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -757,9 +791,9 @@
         "publishedAt": "2026-12-15T09:14:17Z"
       },
       "latestReleaseDate": "2026-12-15T09:14:17Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 110.81,
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 110.85,
       "iconUrl": "https://raw.githubusercontent.com/ProtonVPN/android-app/master/metadata/en-US/images/icon.png",
       "categories": [
         "vpn",
@@ -777,8 +811,8 @@
       "description": "Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/sudiptacmd/homedroid",
-      "stargazersCount": 4201,
-      "forksCount": 391,
+      "stargazersCount": 4347,
+      "forksCount": 411,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -795,11 +829,11 @@
         "tailscale"
       ],
       "releasesUrl": "https://api.github.com/repos/sudiptacmd/homedroid/releases{/id}",
-      "updatedAt": "2026-12-20T07:46:07Z",
+      "updatedAt": "2026-12-21T08:40:00Z",
       "createdAt": "2026-09-29T16:59:42Z",
       "pushedAt": "2026-12-19T11:48:40Z",
-      "downloadCount": 86272,
-      "openIssuesCount": 58,
+      "downloadCount": 91214,
+      "openIssuesCount": 65,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -816,9 +850,9 @@
         "publishedAt": "2026-12-17T13:01:52Z"
       },
       "latestReleaseDate": "2026-12-17T13:01:52Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 1097.28,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 1120.24,
       "iconUrl": null,
       "categories": [
         "development",
@@ -841,7 +875,7 @@
       "description": "OpenVPN for Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/schwabe/ics-openvpn",
-      "stargazersCount": 4065,
+      "stargazersCount": 4067,
       "forksCount": 1402,
       "language": "C",
       "topics": [
@@ -849,10 +883,10 @@
         "openvpn"
       ],
       "releasesUrl": "https://api.github.com/repos/schwabe/ics-openvpn/releases{/id}",
-      "updatedAt": "2026-12-19T17:59:16Z",
+      "updatedAt": "2026-12-21T01:52:19Z",
       "createdAt": "2015-03-19T12:09:36Z",
       "pushedAt": "2026-12-05T13:55:20Z",
-      "downloadCount": 138182,
+      "downloadCount": 138546,
       "openIssuesCount": 38,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -870,8 +904,8 @@
         "publishedAt": "2026-10-25T15:14:37Z"
       },
       "latestReleaseDate": "2026-10-25T15:14:37Z",
-      "releaseRecency": 55,
-      "releaseRecencyText": "Released 55 days ago",
+      "releaseRecency": 56,
+      "releaseRecencyText": "Released 56 days ago",
       "trendingScore": 48.94,
       "iconUrl": null,
       "categories": [
@@ -890,8 +924,8 @@
       "description": "The Github home of Orbot: Tor on Android (Also available on gitlab!)",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/guardianproject/orbot-android",
-      "stargazersCount": 3799,
-      "forksCount": 503,
+      "stargazersCount": 3848,
+      "forksCount": 506,
       "language": "Kotlin",
       "topics": [
         "anonymity",
@@ -901,10 +935,10 @@
         "tor"
       ],
       "releasesUrl": "https://api.github.com/repos/guardianproject/orbot-android/releases{/id}",
-      "updatedAt": "2026-12-20T04:14:02Z",
+      "updatedAt": "2026-12-21T08:23:57Z",
       "createdAt": "2014-05-21T05:03:06Z",
       "pushedAt": "2026-12-13T05:51:03Z",
-      "downloadCount": 1382728,
+      "downloadCount": 1385827,
       "openIssuesCount": 98,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -922,9 +956,9 @@
         "publishedAt": "2026-12-04T19:41:13Z"
       },
       "latestReleaseDate": "2026-12-04T19:41:13Z",
-      "releaseRecency": 15,
-      "releaseRecencyText": "Released 15 days ago",
-      "trendingScore": 36.53,
+      "releaseRecency": 16,
+      "releaseRecencyText": "Released 16 days ago",
+      "trendingScore": 36.74,
       "iconUrl": null,
       "categories": [
         "security",
@@ -943,8 +977,8 @@
       "description": "Rust port of @masterking32's MasterHttpRelayVPN — all credit to @masterking32 for the original idea and Python implementation. Free DPI bypass via a Google Apps Script relay with TLS SNI concealment. CLI + cross-platform desktop UI, HTTP + SOCKS5 proxy, no runtime deps.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/therealaleph/MasterHttpRelayVPN-RUST",
-      "stargazersCount": 3662,
-      "forksCount": 539,
+      "stargazersCount": 3661,
+      "forksCount": 538,
       "language": "Rust",
       "topics": [
         "anti-censorship",
@@ -966,10 +1000,10 @@
         "tls"
       ],
       "releasesUrl": "https://api.github.com/repos/therealaleph/MasterHttpRelayVPN-RUST/releases{/id}",
-      "updatedAt": "2026-12-19T18:28:53Z",
+      "updatedAt": "2026-12-20T16:00:27Z",
       "createdAt": "2026-04-21T14:46:31Z",
       "pushedAt": "2026-10-12T18:35:32Z",
-      "downloadCount": 3657183,
+      "downloadCount": 3658844,
       "openIssuesCount": 184,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -987,9 +1021,9 @@
         "publishedAt": "2026-10-12T18:33:58Z"
       },
       "latestReleaseDate": "2026-10-12T18:33:58Z",
-      "releaseRecency": 68,
-      "releaseRecencyText": "Released 68 days ago",
-      "trendingScore": 312.64,
+      "releaseRecency": 69,
+      "releaseRecencyText": "Released 69 days ago",
+      "trendingScore": 311.32,
       "iconUrl": null,
       "categories": [
         "network-analyzer",
@@ -1008,8 +1042,8 @@
       "description": "An advanced, open-source client for WireGuard and AmneziaWG on Android.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/wgtunnel/android",
-      "stargazersCount": 3487,
-      "forksCount": 223,
+      "stargazersCount": 3493,
+      "forksCount": 225,
       "language": "Kotlin",
       "topics": [
         "amnezia-vpn",
@@ -1028,11 +1062,11 @@
         "wireguard-vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/wgtunnel/android/releases{/id}",
-      "updatedAt": "2026-12-20T02:30:33Z",
+      "updatedAt": "2026-12-21T00:53:38Z",
       "createdAt": "2023-05-24T05:14:12Z",
-      "pushedAt": "2026-12-20T04:38:27Z",
-      "downloadCount": 420619,
-      "openIssuesCount": 112,
+      "pushedAt": "2026-12-21T05:45:45Z",
+      "downloadCount": 421831,
+      "openIssuesCount": 108,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1049,9 +1083,9 @@
         "publishedAt": "2026-12-16T08:18:59Z"
       },
       "latestReleaseDate": "2026-12-16T08:18:59Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 156.4,
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 156.45,
       "iconUrl": "https://raw.githubusercontent.com/wgtunnel/android/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "vpn",
@@ -1070,7 +1104,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/blokadaorg/blokada",
       "stargazersCount": 3273,
-      "forksCount": 232,
+      "forksCount": 233,
       "language": "Dart",
       "topics": [
         "adblocker",
@@ -1087,8 +1121,8 @@
       "releasesUrl": "https://api.github.com/repos/blokadaorg/blokada/releases{/id}",
       "updatedAt": "2026-12-20T00:03:53Z",
       "createdAt": "2016-11-19T14:52:07Z",
-      "pushedAt": "2026-12-19T13:25:16Z",
-      "downloadCount": 3110270,
+      "pushedAt": "2026-12-21T07:33:24Z",
+      "downloadCount": 3110642,
       "openIssuesCount": 207,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1106,9 +1140,9 @@
         "publishedAt": "2023-05-25T09:00:46Z"
       },
       "latestReleaseDate": "2023-05-25T09:00:46Z",
-      "releaseRecency": 1304,
-      "releaseRecencyText": "Released 1304 days ago",
-      "trendingScore": 54.78,
+      "releaseRecency": 1305,
+      "releaseRecencyText": "Released 1305 days ago",
+      "trendingScore": 54.77,
       "iconUrl": "https://raw.githubusercontent.com/blokadaorg/blokada/main/android/app/src/main/ic_launcher-playstore.png",
       "categories": [
         "dns-hosts",
@@ -1128,15 +1162,15 @@
       "description": "a V2RayNG with Fragment , DoH , Rotating Configs , & free VPN servers",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/GFW-knocker/MahsaNG",
-      "stargazersCount": 3226,
+      "stargazersCount": 3228,
       "forksCount": 325,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/GFW-knocker/MahsaNG/releases{/id}",
-      "updatedAt": "2026-12-20T04:04:03Z",
+      "updatedAt": "2026-12-21T02:45:50Z",
       "createdAt": "2023-05-23T11:58:41Z",
       "pushedAt": "2026-12-17T15:20:03Z",
-      "downloadCount": 1781182,
+      "downloadCount": 1781496,
       "openIssuesCount": 131,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1154,8 +1188,8 @@
         "publishedAt": "2026-11-29T07:24:59Z"
       },
       "latestReleaseDate": "2026-11-29T07:24:59Z",
-      "releaseRecency": 21,
-      "releaseRecencyText": "Released 21 days ago",
+      "releaseRecency": 22,
+      "releaseRecencyText": "Released 22 days ago",
       "trendingScore": 65.4,
       "iconUrl": null,
       "categories": [
@@ -1175,7 +1209,7 @@
       "description": "Tailscale Android Client",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/tailscale/tailscale-android",
-      "stargazersCount": 3099,
+      "stargazersCount": 3109,
       "forksCount": 829,
       "language": "Kotlin",
       "topics": [
@@ -1187,10 +1221,10 @@
         "wireguard"
       ],
       "releasesUrl": "https://api.github.com/repos/tailscale/tailscale-android/releases{/id}",
-      "updatedAt": "2026-12-20T03:08:37Z",
+      "updatedAt": "2026-12-21T06:48:17Z",
       "createdAt": "2020-04-15T14:30:25Z",
       "pushedAt": "2026-12-18T15:18:54Z",
-      "downloadCount": 473075,
+      "downloadCount": 475892,
       "openIssuesCount": 56,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1208,9 +1242,9 @@
         "publishedAt": "2026-12-17T14:47:04Z"
       },
       "latestReleaseDate": "2026-12-17T14:47:04Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 85.41,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 85.48,
       "iconUrl": "https://raw.githubusercontent.com/tailscale/tailscale-android/main/metadata/en-US/images/icon.png",
       "categories": [
         "vpn",
@@ -1228,8 +1262,8 @@
       "description": "Block ads system-wide on Android using local VPN-based DNS filtering. No root needed. No data collection.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/pass-with-high-score/blockads-android",
-      "stargazersCount": 3092,
-      "forksCount": 196,
+      "stargazersCount": 3100,
+      "forksCount": 195,
       "language": "Kotlin",
       "topics": [
         "adblocker",
@@ -1247,15 +1281,16 @@
         "no-root",
         "privacy",
         "root",
+        "tailscasle",
         "vpn",
         "wireguard"
       ],
       "releasesUrl": "https://api.github.com/repos/pass-with-high-score/blockads-android/releases{/id}",
-      "updatedAt": "2026-12-20T06:58:58Z",
+      "updatedAt": "2026-12-21T08:07:16Z",
       "createdAt": "2026-02-10T04:35:15Z",
-      "pushedAt": "2026-12-20T06:30:50Z",
-      "downloadCount": 196465,
-      "openIssuesCount": 43,
+      "pushedAt": "2026-12-20T15:22:08Z",
+      "downloadCount": 203438,
+      "openIssuesCount": 42,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1272,9 +1307,9 @@
         "publishedAt": "2026-11-29T14:10:13Z"
       },
       "latestReleaseDate": "2026-11-29T14:10:13Z",
-      "releaseRecency": 20,
-      "releaseRecencyText": "Released 20 days ago",
-      "trendingScore": 296.57,
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 296.45,
       "iconUrl": "https://raw.githubusercontent.com/pass-with-high-score/blockads-android/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "dns-hosts",
@@ -1296,15 +1331,15 @@
       "description": "Proxy client",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/ExclaveNetwork/Exclave",
-      "stargazersCount": 3044,
-      "forksCount": 192,
+      "stargazersCount": 3046,
+      "forksCount": 193,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/ExclaveNetwork/Exclave/releases{/id}",
-      "updatedAt": "2026-12-20T02:18:50Z",
+      "updatedAt": "2026-12-21T08:34:53Z",
       "createdAt": "2021-06-15T17:04:29Z",
-      "pushedAt": "2026-12-19T07:31:15Z",
-      "downloadCount": 703835,
+      "pushedAt": "2026-12-20T12:44:45Z",
+      "downloadCount": 704469,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1322,9 +1357,9 @@
         "publishedAt": "2026-12-15T07:30:28Z"
       },
       "latestReleaseDate": "2026-12-15T07:30:28Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 46.24,
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 46.25,
       "iconUrl": null,
       "categories": [
         "vpn",
@@ -1359,7 +1394,7 @@
       "updatedAt": "2026-12-20T05:26:01Z",
       "createdAt": "2019-07-31T21:22:01Z",
       "pushedAt": "2026-12-18T17:45:12Z",
-      "downloadCount": 414456,
+      "downloadCount": 414951,
       "openIssuesCount": 38,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1377,9 +1412,9 @@
         "publishedAt": "2026-12-12T19:55:53Z"
       },
       "latestReleaseDate": "2026-12-12T19:55:53Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
-      "trendingScore": 81.79,
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 81.78,
       "iconUrl": "https://raw.githubusercontent.com/Gedsh/InviZible/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "security",
@@ -1398,16 +1433,16 @@
       "description": "Lightweight, no vpn firewall solution for Android 11+",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/AhmetCanArslan/ShizuWall",
-      "stargazersCount": 2681,
+      "stargazersCount": 2686,
       "forksCount": 77,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/AhmetCanArslan/ShizuWall/releases{/id}",
-      "updatedAt": "2026-12-19T20:27:32Z",
+      "updatedAt": "2026-12-21T08:14:22Z",
       "createdAt": "2025-10-27T21:49:44Z",
       "pushedAt": "2026-12-19T09:24:58Z",
-      "downloadCount": 139394,
-      "openIssuesCount": 2,
+      "downloadCount": 139805,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1424,9 +1459,9 @@
         "publishedAt": "2026-11-21T19:05:21Z"
       },
       "latestReleaseDate": "2026-11-21T19:05:21Z",
-      "releaseRecency": 28,
-      "releaseRecencyText": "Released 28 days ago",
-      "trendingScore": 148.28,
+      "releaseRecency": 29,
+      "releaseRecencyText": "Released 29 days ago",
+      "trendingScore": 148.21,
       "iconUrl": "https://raw.githubusercontent.com/AhmetCanArslan/ShizuWall/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "firewall",
@@ -1445,7 +1480,7 @@
       "description": "An open-source VPN, from the engine to the apps and the server, written in C# on .NET. It resists deep packet inspection: it looks like ordinary browsing, for more privacy.",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/vpnhood/VpnHood",
-      "stargazersCount": 2597,
+      "stargazersCount": 2600,
       "forksCount": 285,
       "language": "C#",
       "topics": [
@@ -1471,10 +1506,10 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/vpnhood/VpnHood/releases{/id}",
-      "updatedAt": "2026-12-20T06:12:55Z",
+      "updatedAt": "2026-12-21T01:12:34Z",
       "createdAt": "2020-10-15T21:33:54Z",
-      "pushedAt": "2026-12-20T05:23:45Z",
-      "downloadCount": 7036946,
+      "pushedAt": "2026-12-21T01:10:06Z",
+      "downloadCount": 7039660,
       "openIssuesCount": 16,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1492,9 +1527,9 @@
         "publishedAt": "2026-12-17T14:50:45Z"
       },
       "latestReleaseDate": "2026-12-17T14:50:45Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 68.02,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 68.04,
       "iconUrl": "https://raw.githubusercontent.com/vpnhood/VpnHood/develop/VpnHood.png",
       "categories": [
         "security",
@@ -1513,15 +1548,15 @@
       "description": "Global Proxy for Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/madeye/proxydroid",
-      "stargazersCount": 2571,
+      "stargazersCount": 2574,
       "forksCount": 750,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/madeye/proxydroid/releases{/id}",
-      "updatedAt": "2026-12-16T23:58:21Z",
+      "updatedAt": "2026-12-21T01:14:09Z",
       "createdAt": "2012-01-27T07:20:07Z",
       "pushedAt": "2026-05-12T06:40:47Z",
-      "downloadCount": 16718,
+      "downloadCount": 16769,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1539,9 +1574,9 @@
         "publishedAt": "2026-02-06T02:02:26Z"
       },
       "latestReleaseDate": "2026-02-06T02:02:26Z",
-      "releaseRecency": 317,
-      "releaseRecencyText": "Released 317 days ago",
-      "trendingScore": 29.45,
+      "releaseRecency": 318,
+      "releaseRecencyText": "Released 318 days ago",
+      "trendingScore": 29.46,
       "iconUrl": null,
       "categories": [
         "vpn",
@@ -1559,7 +1594,7 @@
       "description": "A V2Ray client for Android, builtin lots of available servers, 安卓小火箭官方库，内置大量免费节点，欢迎下载体验。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Pawdroid/shadowrocket_for_android",
-      "stargazersCount": 2232,
+      "stargazersCount": 2234,
       "forksCount": 124,
       "language": null,
       "topics": [
@@ -1573,29 +1608,29 @@
         "v2ray"
       ],
       "releasesUrl": "https://api.github.com/repos/Pawdroid/shadowrocket_for_android/releases{/id}",
-      "updatedAt": "2026-12-20T06:56:17Z",
+      "updatedAt": "2026-12-21T06:39:12Z",
       "createdAt": "2021-12-31T01:42:40Z",
-      "pushedAt": "2026-12-16T10:12:11Z",
-      "downloadCount": 1761885,
+      "pushedAt": "2026-12-20T12:37:25Z",
+      "downloadCount": 1762456,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "10.10.77",
-          "publishedAt": "2026-12-14T04:48:48Z"
+          "tag": "10.10.79",
+          "publishedAt": "2026-12-20T12:37:26Z"
         }
       },
       "androidApk": {
-        "tag": "10.10.77",
-        "fileName": "Shadowrocket_10.10.77_shadowrocketStandard_arm64-v8a.apk",
-        "apkUrl": "https://github.com/Pawdroid/shadowrocket_for_android/releases/download/10.10.77/Shadowrocket_10.10.77_shadowrocketStandard_arm64-v8a.apk",
-        "size": 42199683,
-        "publishedAt": "2026-12-14T04:48:48Z"
+        "tag": "10.10.79",
+        "fileName": "Shadowrocket_10.10.79_shadowrocketStandard_arm64-v8a.apk",
+        "apkUrl": "https://github.com/Pawdroid/shadowrocket_for_android/releases/download/10.10.79/Shadowrocket_10.10.79_shadowrocketStandard_arm64-v8a.apk",
+        "size": 42288619,
+        "publishedAt": "2026-12-20T12:37:26Z"
       },
-      "latestReleaseDate": "2026-12-14T04:48:48Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
+      "latestReleaseDate": "2026-12-20T12:37:26Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "trendingScore": 54.6,
       "iconUrl": null,
       "categories": [
@@ -1614,7 +1649,7 @@
       "description": "Husi is a non-professional proxy-set-based multiplatform proxy tool set and dashboard.",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/xchacha20-poly1305/husi",
-      "stargazersCount": 1984,
+      "stargazersCount": 1985,
       "forksCount": 130,
       "language": "Kotlin",
       "topics": [
@@ -1632,30 +1667,30 @@
         "wasm"
       ],
       "releasesUrl": "https://api.github.com/repos/xchacha20-poly1305/husi/releases{/id}",
-      "updatedAt": "2026-12-19T21:14:38Z",
+      "updatedAt": "2026-12-20T16:30:58Z",
       "createdAt": "2023-12-24T06:19:29Z",
-      "pushedAt": "2026-12-20T07:39:53Z",
-      "downloadCount": 326383,
-      "openIssuesCount": 4,
+      "pushedAt": "2026-12-21T08:19:23Z",
+      "downloadCount": 328009,
+      "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.4.10",
-          "publishedAt": "2026-12-18T11:39:09Z"
+          "tag": "v2.4.12",
+          "publishedAt": "2026-12-20T08:35:51Z"
         }
       },
       "androidApk": {
-        "tag": "v2.4.10",
-        "fileName": "husi-2.4.10-arm64-v8a.apk",
-        "apkUrl": "https://github.com/xchacha20-poly1305/husi/releases/download/v2.4.10/husi-2.4.10-arm64-v8a.apk",
-        "size": 38860056,
-        "publishedAt": "2026-12-18T11:39:09Z"
+        "tag": "v2.4.12",
+        "fileName": "husi-2.4.12-arm64-v8a.apk",
+        "apkUrl": "https://github.com/xchacha20-poly1305/husi/releases/download/v2.4.12/husi-2.4.12-arm64-v8a.apk",
+        "size": 38894549,
+        "publishedAt": "2026-12-20T08:35:51Z"
       },
-      "latestReleaseDate": "2026-12-18T11:39:09Z",
+      "latestReleaseDate": "2026-12-20T08:35:51Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "trendingScore": 82.34,
+      "trendingScore": 82.32,
       "iconUrl": "https://raw.githubusercontent.com/xchacha20-poly1305/husi/dev/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "tools",
@@ -1674,8 +1709,8 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GeorgeXie2333/usque-app",
-      "stargazersCount": 1913,
-      "forksCount": 311,
+      "stargazersCount": 1955,
+      "forksCount": 315,
       "language": "Rust",
       "topics": [
         "android-application",
@@ -1700,11 +1735,11 @@
         "zero-trust"
       ],
       "releasesUrl": "https://api.github.com/repos/GeorgeXie2333/usque-app/releases{/id}",
-      "updatedAt": "2026-12-20T07:44:47Z",
+      "updatedAt": "2026-12-21T08:31:56Z",
       "createdAt": "2026-07-30T02:47:06Z",
-      "pushedAt": "2026-12-19T22:52:17Z",
-      "downloadCount": 295934,
-      "openIssuesCount": 14,
+      "pushedAt": "2026-12-21T03:57:16Z",
+      "downloadCount": 313153,
+      "openIssuesCount": 17,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1721,9 +1756,9 @@
         "publishedAt": "2026-12-10T16:46:43Z"
       },
       "latestReleaseDate": "2026-12-10T16:46:43Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 270.55,
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 274.53,
       "iconUrl": "https://raw.githubusercontent.com/GeorgeXie2333/usque-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "navigation",
@@ -1744,15 +1779,15 @@
       "description": "A V2Ray client for Android, support Xray core and v2fly core",
       "defaultBranch": "my-releases",
       "htmlUrl": "https://github.com/patterniha/PattNG",
-      "stargazersCount": 1766,
-      "forksCount": 120,
+      "stargazersCount": 1768,
+      "forksCount": 122,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/patterniha/PattNG/releases{/id}",
-      "updatedAt": "2026-12-20T05:20:25Z",
+      "updatedAt": "2026-12-20T17:46:27Z",
       "createdAt": "2026-07-09T23:19:24Z",
-      "pushedAt": "2026-12-19T10:29:45Z",
-      "downloadCount": 364059,
+      "pushedAt": "2026-12-20T16:02:31Z",
+      "downloadCount": 366868,
       "openIssuesCount": 24,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1770,9 +1805,9 @@
         "publishedAt": "2026-12-14T19:34:34Z"
       },
       "latestReleaseDate": "2026-12-14T19:34:34Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 236.69,
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 235.61,
       "iconUrl": "https://raw.githubusercontent.com/patterniha/PattNG/my-releases/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "vpn",
@@ -1790,8 +1825,8 @@
       "description": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/21stware/bowel",
-      "stargazersCount": 1573,
-      "forksCount": 90,
+      "stargazersCount": 1584,
+      "forksCount": 91,
       "language": "Go",
       "topics": [
         "android",
@@ -1816,31 +1851,48 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/21stware/bowel/releases{/id}",
-      "updatedAt": "2026-12-20T07:02:37Z",
+      "updatedAt": "2026-12-21T08:17:17Z",
       "createdAt": "2026-11-07T17:45:52Z",
-      "pushedAt": "2026-12-19T10:28:40Z",
-      "downloadCount": 129518,
-      "openIssuesCount": 6,
+      "pushedAt": "2026-12-21T07:41:19Z",
+      "downloadCount": 135869,
+      "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.5.9",
-          "publishedAt": "2026-12-19T08:16:03Z"
+          "tag": "v0.5.10",
+          "publishedAt": "2026-12-20T11:04:52Z"
         }
       },
       "androidApk": {
-        "tag": "v0.5.9",
-        "fileName": "bowel-0.5.9-android-arm64.apk",
-        "apkUrl": "https://github.com/21stware/bowel/releases/download/v0.5.9/bowel-0.5.9-android-arm64.apk",
-        "size": 41257178,
-        "publishedAt": "2026-12-19T08:16:03Z"
+        "tag": "v0.5.10",
+        "fileName": "bowel-0.5.10-android-arm64.apk",
+        "apkUrl": "https://github.com/21stware/bowel/releases/download/v0.5.10/bowel-0.5.10-android-arm64.apk",
+        "size": 41308214,
+        "publishedAt": "2026-12-20T11:04:52Z"
       },
-      "latestReleaseDate": "2026-12-19T08:16:03Z",
+      "latestReleaseDate": "2026-12-20T11:04:52Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 763.05,
+      "trendingScore": 750.74,
       "iconUrl": null,
+      "apkSecurity": {
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "dd1c95c56ee846c7ef0725269e52234f33cdf2e011d8b5379fffa7840d1e1e62",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T08:52:00Z"
+      },
       "categories": [
         "browser",
         "vpn",
@@ -1858,7 +1910,7 @@
       "description": "Video & Audio downloader for Android with web browser and player. M3U8 and MPD supported, live stream supported, using youtube-dlp and custom mp4/mp3/m3u8/mpd downloader, cookies supported, HTTP & SOCKS proxy chains supported, encrypted DNS, Adblocker with lists managenment",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/alexch33/super-video-downloader",
-      "stargazersCount": 1060,
+      "stargazersCount": 1062,
       "forksCount": 140,
       "language": "Kotlin",
       "topics": [
@@ -1883,10 +1935,10 @@
         "youtube-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/alexch33/super-video-downloader/releases{/id}",
-      "updatedAt": "2026-12-19T14:15:16Z",
+      "updatedAt": "2026-12-20T12:52:06Z",
       "createdAt": "2024-08-16T13:33:09Z",
       "pushedAt": "2026-12-16T10:41:10Z",
-      "downloadCount": 128135,
+      "downloadCount": 128688,
       "openIssuesCount": 13,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1904,9 +1956,9 @@
         "publishedAt": "2026-12-06T07:59:18Z"
       },
       "latestReleaseDate": "2026-12-06T07:59:18Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago",
-      "trendingScore": 64.8,
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
+      "trendingScore": 64.81,
       "iconUrl": "https://raw.githubusercontent.com/alexch33/super-video-downloader/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "browser",
@@ -1948,7 +2000,7 @@
       "updatedAt": "2026-12-18T17:16:41Z",
       "createdAt": "2020-10-25T07:40:11Z",
       "pushedAt": "2026-12-04T03:54:58Z",
-      "downloadCount": 15206,
+      "downloadCount": 15229,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1966,8 +2018,8 @@
         "publishedAt": "2026-12-03T08:43:17Z"
       },
       "latestReleaseDate": "2026-12-03T08:43:17Z",
-      "releaseRecency": 16,
-      "releaseRecencyText": "Released 16 days ago",
+      "releaseRecency": 18,
+      "releaseRecencyText": "Released 18 days ago",
       "trendingScore": 26.22,
       "iconUrl": null,
       "categories": [
@@ -1986,8 +2038,8 @@
       "description": "Open-source Xray-core client for iOS, macOS, Android, Windows, and Linux. Smart routing, subscription management, and custom JSON configs. Available on the App Store, Google Play, and Microsoft Store.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/YuanDevTeam/OneXray",
-      "stargazersCount": 937,
-      "forksCount": 126,
+      "stargazersCount": 942,
+      "forksCount": 127,
       "language": "Dart",
       "topics": [
         "android",
@@ -2007,11 +2059,11 @@
         "xray-core"
       ],
       "releasesUrl": "https://api.github.com/repos/YuanDevTeam/OneXray/releases{/id}",
-      "updatedAt": "2026-12-19T13:27:52Z",
+      "updatedAt": "2026-12-21T05:14:47Z",
       "createdAt": "2025-05-22T06:47:05Z",
-      "pushedAt": "2026-12-19T04:34:03Z",
-      "downloadCount": 89127,
-      "openIssuesCount": 10,
+      "pushedAt": "2026-12-21T04:15:19Z",
+      "downloadCount": 89880,
+      "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -2028,9 +2080,9 @@
         "publishedAt": "2026-12-18T12:01:31Z"
       },
       "latestReleaseDate": "2026-12-18T12:01:31Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 63.48,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 63.6,
       "iconUrl": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/main/assets/logo.png",
       "categories": [
         "app-store-updater",
@@ -2051,8 +2103,8 @@
       "description": "Peer-to-peer mesh VPN over iroh. Connect computers, phones, and servers without an account or control server.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/rayfish/rayfish",
-      "stargazersCount": 928,
-      "forksCount": 51,
+      "stargazersCount": 932,
+      "forksCount": 52,
       "language": "Rust",
       "topics": [
         "cross-platform",
@@ -2066,10 +2118,10 @@
         "vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/rayfish/rayfish/releases{/id}",
-      "updatedAt": "2026-12-18T16:19:42Z",
+      "updatedAt": "2026-12-21T06:43:40Z",
       "createdAt": "2026-06-22T15:28:45Z",
-      "pushedAt": "2026-12-19T10:45:41Z",
-      "downloadCount": 24007,
+      "pushedAt": "2026-12-20T18:20:50Z",
+      "downloadCount": 23951,
       "openIssuesCount": 87,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2087,9 +2139,9 @@
         "publishedAt": "2026-12-18T16:54:43Z"
       },
       "latestReleaseDate": "2026-12-18T16:54:43Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 113.11,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 112.98,
       "iconUrl": "https://raw.githubusercontent.com/rayfish/rayfish/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "vpn",
@@ -2107,7 +2159,7 @@
       "description": "LAN-only remote desktop based on RustDesk",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/zibo-chen/SubnetDesk",
-      "stargazersCount": 884,
+      "stargazersCount": 887,
       "forksCount": 100,
       "language": "Rust",
       "topics": [
@@ -2123,10 +2175,10 @@
         "vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/zibo-chen/SubnetDesk/releases{/id}",
-      "updatedAt": "2026-12-20T00:48:41Z",
+      "updatedAt": "2026-12-21T01:44:31Z",
       "createdAt": "2026-07-16T15:50:15Z",
       "pushedAt": "2026-12-09T15:53:34Z",
-      "downloadCount": 54789,
+      "downloadCount": 55282,
       "openIssuesCount": 22,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2144,9 +2196,9 @@
         "publishedAt": "2026-11-19T05:57:37Z"
       },
       "latestReleaseDate": "2026-11-19T05:57:37Z",
-      "releaseRecency": 31,
-      "releaseRecencyText": "Released 31 days ago",
-      "trendingScore": 113.33,
+      "releaseRecency": 32,
+      "releaseRecencyText": "Released 32 days ago",
+      "trendingScore": 112.99,
       "iconUrl": "https://raw.githubusercontent.com/zibo-chen/SubnetDesk/master/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "remote-controller",
@@ -2166,7 +2218,7 @@
       "description": "L×Box — Android VPN client for VLESS, REALITY, XHTTP, Cloudflare WARP, Tailscale and AmneziaWG, powered by a sing-box fork",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Leadaxe/LxBox",
-      "stargazersCount": 870,
+      "stargazersCount": 872,
       "forksCount": 54,
       "language": "Dart",
       "topics": [
@@ -2192,11 +2244,11 @@
         "xhttp"
       ],
       "releasesUrl": "https://api.github.com/repos/Leadaxe/LxBox/releases{/id}",
-      "updatedAt": "2026-12-19T13:12:00Z",
+      "updatedAt": "2026-12-21T00:29:37Z",
       "createdAt": "2026-04-11T19:58:53Z",
-      "pushedAt": "2026-12-20T07:41:04Z",
-      "downloadCount": 87151,
-      "openIssuesCount": 15,
+      "pushedAt": "2026-12-21T04:35:03Z",
+      "downloadCount": 87312,
+      "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -2213,9 +2265,9 @@
         "publishedAt": "2026-12-12T02:39:49Z"
       },
       "latestReleaseDate": "2026-12-12T02:39:49Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 90.05,
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 89.93,
       "iconUrl": "https://raw.githubusercontent.com/Leadaxe/LxBox/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "vpn",
@@ -2233,7 +2285,7 @@
       "description": "Athena is a Material You (Material 3) firewall and ad blocker that works seamlessly on both rooted and non-rooted devices.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Kin69/Athena",
-      "stargazersCount": 764,
+      "stargazersCount": 765,
       "forksCount": 45,
       "language": "Kotlin",
       "topics": [
@@ -2257,10 +2309,10 @@
         "vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/Kin69/Athena/releases{/id}",
-      "updatedAt": "2026-12-19T08:03:14Z",
+      "updatedAt": "2026-12-20T22:22:00Z",
       "createdAt": "2025-03-14T08:56:31Z",
       "pushedAt": "2026-12-17T22:31:17Z",
-      "downloadCount": 49545,
+      "downloadCount": 49698,
       "openIssuesCount": 45,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2278,9 +2330,9 @@
         "publishedAt": "2026-01-18T13:36:44Z"
       },
       "latestReleaseDate": "2026-01-18T13:36:44Z",
-      "releaseRecency": 335,
-      "releaseRecencyText": "Released 335 days ago",
-      "trendingScore": 110.69,
+      "releaseRecency": 336,
+      "releaseRecencyText": "Released 336 days ago",
+      "trendingScore": 110.68,
       "iconUrl": "https://raw.githubusercontent.com/Kin69/Athena/main/metadata/en-US/images/icon.png",
       "categories": [
         "dns-hosts",
@@ -2302,7 +2354,7 @@
       "description": "Begzar, is a vpn software made for internet freedom.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Begzar/BegzarApp",
-      "stargazersCount": 728,
+      "stargazersCount": 731,
       "forksCount": 60,
       "language": "Dart",
       "topics": [
@@ -2315,10 +2367,10 @@
         "xtls"
       ],
       "releasesUrl": "https://api.github.com/repos/Begzar/BegzarApp/releases{/id}",
-      "updatedAt": "2026-12-19T17:33:08Z",
+      "updatedAt": "2026-12-21T00:37:13Z",
       "createdAt": "2024-10-17T17:44:40Z",
       "pushedAt": "2026-12-16T15:07:47Z",
-      "downloadCount": 562939,
+      "downloadCount": 567271,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2336,9 +2388,9 @@
         "publishedAt": "2026-12-16T15:07:47Z"
       },
       "latestReleaseDate": "2026-12-16T15:07:47Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 35.36,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 35.41,
       "iconUrl": null,
       "categories": [
         "internet",
@@ -2385,8 +2437,8 @@
       "releasesUrl": "https://api.github.com/repos/nymtech/nym-vpn-client/releases{/id}",
       "updatedAt": "2026-12-19T22:24:24Z",
       "createdAt": "2023-11-29T15:59:47Z",
-      "pushedAt": "2026-12-18T19:33:12Z",
-      "downloadCount": 467564,
+      "pushedAt": "2026-12-21T08:27:05Z",
+      "downloadCount": 468302,
       "openIssuesCount": 229,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2404,9 +2456,9 @@
         "publishedAt": "2026-12-16T16:06:01Z"
       },
       "latestReleaseDate": "2026-12-16T16:06:01Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 33.47,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 33.46,
       "iconUrl": null,
       "categories": [
         "vpn",
@@ -2438,7 +2490,7 @@
       "updatedAt": "2026-12-16T22:01:15Z",
       "createdAt": "2024-05-30T17:17:34Z",
       "pushedAt": "2026-12-18T12:16:47Z",
-      "downloadCount": 14278,
+      "downloadCount": 14381,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2456,9 +2508,9 @@
         "publishedAt": "2026-12-18T12:16:47Z"
       },
       "latestReleaseDate": "2026-12-18T12:16:47Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 41.7,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 41.68,
       "iconUrl": null,
       "categories": [
         "tools",
@@ -2492,7 +2544,7 @@
       "updatedAt": "2026-12-13T06:32:51Z",
       "createdAt": "2023-06-24T13:51:59Z",
       "pushedAt": "2025-12-31T06:01:46Z",
-      "downloadCount": 3670,
+      "downloadCount": 3708,
       "openIssuesCount": 34,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2510,9 +2562,9 @@
         "publishedAt": "2025-12-24T05:13:41Z"
       },
       "latestReleaseDate": "2025-12-24T05:13:41Z",
-      "releaseRecency": 361,
-      "releaseRecencyText": "Released 361 days ago",
-      "trendingScore": 37.52,
+      "releaseRecency": 362,
+      "releaseRecencyText": "Released 362 days ago",
+      "trendingScore": 35.64,
       "iconUrl": null,
       "categories": [
         "vpn",
@@ -2530,8 +2582,8 @@
       "description": "OpenCode Mobile — open-source Android client for the OpenCode AI coding agent. Run AI coding sessions from your phone against your self-hosted server over Tailscale. Available on F-Droid.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/dzianisv/opencode-mobile",
-      "stargazersCount": 384,
-      "forksCount": 101,
+      "stargazersCount": 386,
+      "forksCount": 100,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -2553,10 +2605,10 @@
         "tailscale"
       ],
       "releasesUrl": "https://api.github.com/repos/dzianisv/opencode-mobile/releases{/id}",
-      "updatedAt": "2026-12-20T06:11:41Z",
+      "updatedAt": "2026-12-20T15:09:10Z",
       "createdAt": "2026-05-17T19:52:10Z",
       "pushedAt": "2026-12-17T18:31:42Z",
-      "downloadCount": 16742,
+      "downloadCount": 16988,
       "openIssuesCount": 20,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2574,9 +2626,9 @@
         "publishedAt": "2026-12-17T18:09:55Z"
       },
       "latestReleaseDate": "2026-12-17T18:09:55Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 69.56,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 69.58,
       "iconUrl": "https://raw.githubusercontent.com/dzianisv/opencode-mobile/main/fastlane/metadata/android/en-US/images/icon.png",
       "categories": [
         "ai-chat",
@@ -2596,7 +2648,7 @@
       "description": "Android sleep/wake manager for handhelds — reduce standby battery drain by managing Wi-Fi, Bluetooth, Syncthing-Fork, BasicSync, Tailscale, JamesDSP, and more.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Baggio94/SleepManager",
-      "stargazersCount": 252,
+      "stargazersCount": 253,
       "forksCount": 5,
       "language": "Kotlin",
       "topics": [
@@ -2616,30 +2668,30 @@
         "tailscale"
       ],
       "releasesUrl": "https://api.github.com/repos/Baggio94/SleepManager/releases{/id}",
-      "updatedAt": "2026-12-20T04:08:32Z",
+      "updatedAt": "2026-12-21T07:53:34Z",
       "createdAt": "2026-09-17T21:45:59Z",
-      "pushedAt": "2026-12-19T13:15:27Z",
-      "downloadCount": 423387,
-      "openIssuesCount": 6,
+      "pushedAt": "2026-12-20T23:59:32Z",
+      "downloadCount": 432538,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.8.1",
-          "publishedAt": "2026-11-27T10:21:07Z"
+          "tag": "v0.9.0",
+          "publishedAt": "2026-12-20T23:47:53Z"
         }
       },
       "androidApk": {
-        "tag": "v0.8.1",
-        "fileName": "SleepManager-0.8.1.apk",
-        "apkUrl": "https://github.com/Baggio94/SleepManager/releases/download/v0.8.1/SleepManager-0.8.1.apk",
-        "size": 24539142,
-        "publishedAt": "2026-11-27T10:21:07Z"
+        "tag": "v0.9.0",
+        "fileName": "SleepManager-0.9.0.apk",
+        "apkUrl": "https://github.com/Baggio94/SleepManager/releases/download/v0.9.0/SleepManager-0.9.0.apk",
+        "size": 4332950,
+        "publishedAt": "2026-12-20T23:47:53Z"
       },
-      "latestReleaseDate": "2026-11-27T10:21:07Z",
-      "releaseRecency": 22,
-      "releaseRecencyText": "Released 22 days ago",
-      "trendingScore": 148.19,
+      "latestReleaseDate": "2026-12-20T23:47:53Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 147.83,
       "iconUrl": "https://raw.githubusercontent.com/Baggio94/SleepManager/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "battery",
@@ -2678,7 +2730,7 @@
       "updatedAt": "2026-11-27T11:06:58Z",
       "createdAt": "2021-06-04T13:12:58Z",
       "pushedAt": "2026-11-02T10:11:16Z",
-      "downloadCount": 5501,
+      "downloadCount": 5502,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2696,9 +2748,9 @@
         "publishedAt": "2024-03-10T20:29:03Z"
       },
       "latestReleaseDate": "2024-03-10T20:29:03Z",
-      "releaseRecency": 1014,
-      "releaseRecencyText": "Released 1014 days ago",
-      "trendingScore": 56.62,
+      "releaseRecency": 1015,
+      "releaseRecencyText": "Released 1015 days ago",
+      "trendingScore": 56.61,
       "iconUrl": "https://raw.githubusercontent.com/0xdad0/HideDroid/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "security",
@@ -2725,7 +2777,7 @@
       "updatedAt": "2026-12-01T02:06:19Z",
       "createdAt": "2023-07-10T04:33:23Z",
       "pushedAt": "2026-12-14T18:37:22Z",
-      "downloadCount": 35112,
+      "downloadCount": 35518,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2743,8 +2795,8 @@
         "publishedAt": "2026-12-14T18:37:23Z"
       },
       "latestReleaseDate": "2026-12-14T18:37:23Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
       "trendingScore": 27.43,
       "iconUrl": null,
       "categories": [
@@ -2766,7 +2818,7 @@
       "description": "Android client for Rex, the terminal multiplexer: see every host, session and tab, and open any pane as a full-screen terminal (Ghostty emulator). Made for driving AI coding agents - pi, Claude Code, Codex, Gemini - from your phone, over LAN or a built-in Tailscale node.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/leizhiyuan/rexpocket",
-      "stargazersCount": 184,
+      "stargazersCount": 188,
       "forksCount": 24,
       "language": "Kotlin",
       "topics": [
@@ -2790,10 +2842,10 @@
         "terminal-multiplexer"
       ],
       "releasesUrl": "https://api.github.com/repos/leizhiyuan/rexpocket/releases{/id}",
-      "updatedAt": "2026-12-20T05:59:23Z",
+      "updatedAt": "2026-12-21T00:20:15Z",
       "createdAt": "2026-10-29T05:24:24Z",
       "pushedAt": "2026-12-20T01:58:20Z",
-      "downloadCount": 3066,
+      "downloadCount": 3209,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2811,73 +2863,13 @@
         "publishedAt": "2026-12-20T02:10:29Z"
       },
       "latestReleaseDate": "2026-12-20T02:10:29Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 169.77,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 169.94,
       "iconUrl": null,
       "categories": [
         "ai-chat",
         "development",
-        "vpn",
-        "trending"
-      ]
-    },
-    {
-      "id": 1296421160,
-      "name": "moke",
-      "fullName": "briqt/moke",
-      "owner": {
-        "login": "briqt",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/131652747?v=4"
-      },
-      "description": "Native Android SSH / mosh terminal with built-in Tailscale, proxies, multiple sessions, tmux, and SFTP. Android 原生 SSH / mosh 终端，内置 Tailscale，支持代理、多会话、tmux 和 SFTP。",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/briqt/moke",
-      "stargazersCount": 173,
-      "forksCount": 17,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "jetpack-compose",
-        "kotlin",
-        "mosh",
-        "ssh",
-        "ssh-client",
-        "terminal",
-        "terminal-emulator",
-        "tui"
-      ],
-      "releasesUrl": "https://api.github.com/repos/briqt/moke/releases{/id}",
-      "updatedAt": "2026-12-15T08:17:52Z",
-      "createdAt": "2026-07-10T11:20:47Z",
-      "pushedAt": "2026-12-20T07:42:58Z",
-      "downloadCount": 1817,
-      "openIssuesCount": 8,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.2.6",
-          "publishedAt": "2026-12-14T09:53:14Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.2.6",
-        "fileName": "moke-v0.2.6.apk",
-        "apkUrl": "https://github.com/briqt/moke/releases/download/v0.2.6/moke-v0.2.6.apk",
-        "size": 20022490,
-        "publishedAt": "2026-12-14T09:53:14Z"
-      },
-      "latestReleaseDate": "2026-12-14T09:53:14Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 120.36,
-      "iconUrl": null,
-      "categories": [
-        "development",
-        "file-transfer",
-        "remote-controller",
         "vpn",
         "trending"
       ]
@@ -2893,7 +2885,7 @@
       "description": "Take back your Android TV / Google TV: a home screen with no ads, debloat with undo, and a remote on your phone, computer or any browser. No root, no cloud, no account.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/HoangTran0410/tv-remote",
-      "stargazersCount": 172,
+      "stargazersCount": 177,
       "forksCount": 37,
       "language": "Kotlin",
       "topics": [
@@ -2918,10 +2910,10 @@
         "tcl"
       ],
       "releasesUrl": "https://api.github.com/repos/HoangTran0410/tv-remote/releases{/id}",
-      "updatedAt": "2026-12-20T05:42:30Z",
+      "updatedAt": "2026-12-21T05:17:22Z",
       "createdAt": "2026-10-12T17:00:54Z",
-      "pushedAt": "2026-12-18T05:51:52Z",
-      "downloadCount": 1262742,
+      "pushedAt": "2026-12-20T20:00:55Z",
+      "downloadCount": 1284105,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2939,9 +2931,9 @@
         "publishedAt": "2026-12-18T01:56:20Z"
       },
       "latestReleaseDate": "2026-12-18T01:56:20Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 90.59,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 91.3,
       "iconUrl": null,
       "categories": [
         "browser",
@@ -2959,6 +2951,66 @@
       ]
     },
     {
+      "id": 1296421160,
+      "name": "moke",
+      "fullName": "briqt/moke",
+      "owner": {
+        "login": "briqt",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/131652747?v=4"
+      },
+      "description": "Native Android SSH / mosh terminal with built-in Tailscale, proxies, multiple sessions, tmux, and SFTP. Android 原生 SSH / mosh 终端，内置 Tailscale，支持代理、多会话、tmux 和 SFTP。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/briqt/moke",
+      "stargazersCount": 174,
+      "forksCount": 17,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "android-app",
+        "jetpack-compose",
+        "kotlin",
+        "mosh",
+        "ssh",
+        "ssh-client",
+        "terminal",
+        "terminal-emulator",
+        "tui"
+      ],
+      "releasesUrl": "https://api.github.com/repos/briqt/moke/releases{/id}",
+      "updatedAt": "2026-12-21T03:21:13Z",
+      "createdAt": "2026-07-10T11:20:47Z",
+      "pushedAt": "2026-12-21T01:01:38Z",
+      "downloadCount": 1831,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.6",
+          "publishedAt": "2026-12-14T09:53:14Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.6",
+        "fileName": "moke-v0.2.6.apk",
+        "apkUrl": "https://github.com/briqt/moke/releases/download/v0.2.6/moke-v0.2.6.apk",
+        "size": 20022490,
+        "publishedAt": "2026-12-14T09:53:14Z"
+      },
+      "latestReleaseDate": "2026-12-14T09:53:14Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 90.35,
+      "iconUrl": null,
+      "categories": [
+        "development",
+        "file-transfer",
+        "remote-controller",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
       "id": 1048959687,
       "name": "XrayFA",
       "fullName": "Q7DF1/XrayFA",
@@ -2969,8 +3021,8 @@
       "description": "XrayFA is a powerful and user-friendly Android / iOS client for Xray-core.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Q7DF1/XrayFA",
-      "stargazersCount": 151,
-      "forksCount": 27,
+      "stargazersCount": 152,
+      "forksCount": 26,
       "language": "Kotlin",
       "topics": [
         "android-app",
@@ -2984,11 +3036,11 @@
         "xray-core"
       ],
       "releasesUrl": "https://api.github.com/repos/Q7DF1/XrayFA/releases{/id}",
-      "updatedAt": "2026-12-19T16:24:00Z",
+      "updatedAt": "2026-12-20T23:53:33Z",
       "createdAt": "2025-09-02T09:27:03Z",
-      "pushedAt": "2026-12-19T20:02:16Z",
-      "downloadCount": 6135,
-      "openIssuesCount": 2,
+      "pushedAt": "2026-12-20T20:28:34Z",
+      "downloadCount": 6148,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -3005,9 +3057,9 @@
         "publishedAt": "2026-11-05T15:56:40Z"
       },
       "latestReleaseDate": "2026-11-05T15:56:40Z",
-      "releaseRecency": 44,
-      "releaseRecencyText": "Released 44 days ago",
-      "trendingScore": 43.38,
+      "releaseRecency": 45,
+      "releaseRecencyText": "Released 45 days ago",
+      "trendingScore": 43.41,
       "iconUrl": null,
       "categories": [
         "vpn",
@@ -3025,7 +3077,7 @@
       "description": "基于 sing-box 的轻量 Android 代理客户端 · A lightweight Android proxy client powered by sing-box",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Efah-Dev/NextBox-Android",
-      "stargazersCount": 117,
+      "stargazersCount": 123,
       "forksCount": 10,
       "language": "Kotlin",
       "topics": [
@@ -3037,10 +3089,10 @@
         "vpn-client"
       ],
       "releasesUrl": "https://api.github.com/repos/Efah-Dev/NextBox-Android/releases{/id}",
-      "updatedAt": "2026-12-19T22:53:56Z",
+      "updatedAt": "2026-12-21T05:11:27Z",
       "createdAt": "2026-11-06T19:05:23Z",
-      "pushedAt": "2026-12-19T12:39:59Z",
-      "downloadCount": 3992,
+      "pushedAt": "2026-12-20T17:39:38Z",
+      "downloadCount": 4185,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3058,9 +3110,9 @@
         "publishedAt": "2026-12-19T12:40:39Z"
       },
       "latestReleaseDate": "2026-12-19T12:40:39Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 114.42,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 115.91,
       "iconUrl": "https://raw.githubusercontent.com/Efah-Dev/NextBox-Android/main/docs/logo.png",
       "categories": [
         "vpn",
@@ -3078,7 +3130,7 @@
       "description": "MegaV VPN — fast, private VPN on the Xray core: VLESS + Reality, VMess, Trojan, Shadowsocks, Hysteria 2. One tap to connect, servers in dozens of countries checked around the clock. Android, Android TV, iOS, macOS, Windows, Linux. Subscription service.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Romaxa55/MegaV_Public",
-      "stargazersCount": 116,
+      "stargazersCount": 115,
       "forksCount": 14,
       "language": null,
       "topics": [
@@ -3104,10 +3156,10 @@
         "xray"
       ],
       "releasesUrl": "https://api.github.com/repos/Romaxa55/MegaV_Public/releases{/id}",
-      "updatedAt": "2026-12-20T00:04:22Z",
+      "updatedAt": "2026-12-21T08:32:41Z",
       "createdAt": "2025-07-26T04:48:56Z",
-      "pushedAt": "2026-12-20T04:04:34Z",
-      "downloadCount": 17317,
+      "pushedAt": "2026-12-21T08:20:37Z",
+      "downloadCount": 17402,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3125,9 +3177,9 @@
         "publishedAt": "2026-12-05T23:18:53Z"
       },
       "latestReleaseDate": "2026-12-05T23:18:53Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago",
-      "trendingScore": 24.53,
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
+      "trendingScore": 24.48,
       "iconUrl": null,
       "categories": [
         "clock",
@@ -3148,7 +3200,7 @@
       "description": "Nuvio One M: movies, shows, music, Live TV with SMB recordings, sports, OneTube, YouTube Continue Watching and WireGuard VPN on Android phones and tablets. An unofficial fork of NuvioMedia/NuvioMobile.",
       "defaultBranch": "livetv-nownext-sports",
       "htmlUrl": "https://github.com/zoga2o3-ops/Nuvio-One-M",
-      "stargazersCount": 99,
+      "stargazersCount": 100,
       "forksCount": 5,
       "language": "Kotlin",
       "topics": [
@@ -3168,10 +3220,10 @@
         "youtube"
       ],
       "releasesUrl": "https://api.github.com/repos/zoga2o3-ops/Nuvio-One-M/releases{/id}",
-      "updatedAt": "2026-12-19T23:09:30Z",
+      "updatedAt": "2026-12-20T10:57:21Z",
       "createdAt": "2026-11-02T13:00:28Z",
       "pushedAt": "2026-12-19T23:29:40Z",
-      "downloadCount": 19775,
+      "downloadCount": 20199,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3189,9 +3241,9 @@
         "publishedAt": "2026-12-16T16:57:42Z"
       },
       "latestReleaseDate": "2026-12-16T16:57:42Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 85.13,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 84.67,
       "iconUrl": "https://raw.githubusercontent.com/zoga2o3-ops/Nuvio-One-M/livetv-nownext-sports/composeApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher.webp",
       "categories": [
         "connectivity",
@@ -3202,6 +3254,64 @@
         "online-media-player",
         "sports-health",
         "streaming-app",
+        "vpn",
+        "trending"
+      ]
+    },
+    {
+      "id": 1304312541,
+      "name": "ghostlane",
+      "fullName": "ghostlane-project/ghostlane",
+      "owner": {
+        "login": "ghostlane-project",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/331799414?v=4"
+      },
+      "description": "A VPN client that hides the tunnel inside a WebRTC video call. olcRTC, plus Reality, Hysteria2 and XHTTP. Kotlin Multiplatform — Android, iOS, macOS, Windows, Linux.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ghostlane-project/ghostlane",
+      "stargazersCount": 97,
+      "forksCount": 8,
+      "language": "Kotlin",
+      "topics": [
+        "censorship-circumvention",
+        "compose-multiplatform",
+        "kotlin-multiplatform",
+        "olcrtc",
+        "rust",
+        "vpn",
+        "webrtc",
+        "xray",
+        "xray-rust"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ghostlane-project/ghostlane/releases{/id}",
+      "updatedAt": "2026-12-21T04:19:26Z",
+      "createdAt": "2026-07-17T19:06:37Z",
+      "pushedAt": "2026-12-21T08:41:57Z",
+      "downloadCount": 15771,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.538",
+          "publishedAt": "2026-12-20T18:27:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.538",
+        "fileName": "Ghostlane-universal.apk",
+        "apkUrl": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.538/Ghostlane-universal.apk",
+        "size": 56356740,
+        "publishedAt": "2026-12-20T18:27:38Z"
+      },
+      "latestReleaseDate": "2026-12-20T18:27:38Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 55.44,
+      "iconUrl": "https://raw.githubusercontent.com/ghostlane-project/ghostlane/main/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "categories": [
+        "video-players",
+        "voice-video-chat",
         "vpn",
         "trending"
       ]
@@ -3245,7 +3355,7 @@
       "updatedAt": "2026-12-06T21:08:34Z",
       "createdAt": "2026-11-10T20:58:48Z",
       "pushedAt": "2026-11-29T01:30:34Z",
-      "downloadCount": 41,
+      "downloadCount": 42,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3263,70 +3373,13 @@
         "publishedAt": "2026-11-27T09:34:15Z"
       },
       "latestReleaseDate": "2026-11-27T09:34:15Z",
-      "releaseRecency": 22,
-      "releaseRecencyText": "Released 22 days ago",
-      "trendingScore": 55.31,
+      "releaseRecency": 23,
+      "releaseRecencyText": "Released 23 days ago",
+      "trendingScore": 54.38,
       "iconUrl": null,
       "categories": [
         "security",
         "tools",
-        "vpn",
-        "trending"
-      ]
-    },
-    {
-      "id": 1304312541,
-      "name": "ghostlane",
-      "fullName": "ghostlane-project/ghostlane",
-      "owner": {
-        "login": "ghostlane-project",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/331799414?v=4"
-      },
-      "description": "A VPN client that hides the tunnel inside a WebRTC video call. olcRTC, plus Reality, Hysteria2 and XHTTP. Kotlin Multiplatform — Android, iOS, macOS, Windows, Linux.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ghostlane-project/ghostlane",
-      "stargazersCount": 93,
-      "forksCount": 8,
-      "language": "Kotlin",
-      "topics": [
-        "censorship-circumvention",
-        "compose-multiplatform",
-        "kotlin-multiplatform",
-        "olcrtc",
-        "sing-box",
-        "vpn",
-        "webrtc",
-        "xray"
-      ],
-      "releasesUrl": "https://api.github.com/repos/ghostlane-project/ghostlane/releases{/id}",
-      "updatedAt": "2026-12-20T03:41:06Z",
-      "createdAt": "2026-07-17T19:06:37Z",
-      "pushedAt": "2026-12-20T06:57:05Z",
-      "downloadCount": 14735,
-      "openIssuesCount": 12,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.0.535",
-          "publishedAt": "2026-12-18T20:56:50Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.0.535",
-        "fileName": "Ghostlane-universal.apk",
-        "apkUrl": "https://github.com/ghostlane-project/ghostlane/releases/download/v1.0.535/Ghostlane-universal.apk",
-        "size": 56255031,
-        "publishedAt": "2026-12-18T20:56:50Z"
-      },
-      "latestReleaseDate": "2026-12-18T20:56:50Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 55.0,
-      "iconUrl": "https://raw.githubusercontent.com/ghostlane-project/ghostlane/main/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "categories": [
-        "video-players",
-        "voice-video-chat",
         "vpn",
         "trending"
       ]
@@ -3371,7 +3424,7 @@
       "updatedAt": "2026-12-13T23:38:51Z",
       "createdAt": "2026-10-29T08:52:49Z",
       "pushedAt": "2026-12-17T19:18:46Z",
-      "downloadCount": 4811,
+      "downloadCount": 4885,
       "openIssuesCount": 13,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3389,9 +3442,9 @@
         "publishedAt": "2026-12-17T19:18:47Z"
       },
       "latestReleaseDate": "2026-12-17T19:18:47Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 39.12,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 38.46,
       "iconUrl": null,
       "categories": [
         "ai-chat",
@@ -3442,7 +3495,7 @@
       "updatedAt": "2026-12-14T18:28:25Z",
       "createdAt": "2026-03-30T14:17:06Z",
       "pushedAt": "2026-11-20T07:14:19Z",
-      "downloadCount": 897,
+      "downloadCount": 906,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3460,9 +3513,9 @@
         "publishedAt": "2026-08-30T09:04:56Z"
       },
       "latestReleaseDate": "2026-08-30T09:04:56Z",
-      "releaseRecency": 111,
-      "releaseRecencyText": "Released 111 days ago",
-      "trendingScore": 44.14,
+      "releaseRecency": 112,
+      "releaseRecencyText": "Released 112 days ago",
+      "trendingScore": 44.11,
       "iconUrl": null,
       "categories": [
         "app-manager",
@@ -3509,7 +3562,7 @@
       "updatedAt": "2026-12-18T18:48:13Z",
       "createdAt": "2026-09-10T19:44:13Z",
       "pushedAt": "2026-11-30T20:16:30Z",
-      "downloadCount": 11170,
+      "downloadCount": 11185,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3527,9 +3580,9 @@
         "publishedAt": "2026-10-24T13:57:45Z"
       },
       "latestReleaseDate": "2026-10-24T13:57:45Z",
-      "releaseRecency": 56,
-      "releaseRecencyText": "Released 56 days ago",
-      "trendingScore": 55.8,
+      "releaseRecency": 57,
+      "releaseRecencyText": "Released 57 days ago",
+      "trendingScore": 55.64,
       "iconUrl": null,
       "categories": [
         "email",
@@ -3566,10 +3619,10 @@
         "qrcode"
       ],
       "releasesUrl": "https://api.github.com/repos/xiazhi88/dshgo/releases{/id}",
-      "updatedAt": "2026-12-18T11:24:03Z",
+      "updatedAt": "2026-12-20T23:26:16Z",
       "createdAt": "2026-09-15T10:12:29Z",
       "pushedAt": "2026-09-18T16:15:45Z",
-      "downloadCount": 14025,
+      "downloadCount": 14158,
       "openIssuesCount": 22,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3587,9 +3640,9 @@
         "publishedAt": "2026-09-18T15:53:50Z"
       },
       "latestReleaseDate": "2026-09-18T15:53:50Z",
-      "releaseRecency": 92,
-      "releaseRecencyText": "Released 92 days ago",
-      "trendingScore": 38.63,
+      "releaseRecency": 93,
+      "releaseRecencyText": "Released 93 days ago",
+      "trendingScore": 38.46,
       "iconUrl": null,
       "categories": [
         "vpn",
@@ -3607,7 +3660,7 @@
       "description": "One Android app, two modules: a local MTProto proxy for Telegram (Flowseal core, Cloudflare and Worker routes, tg:// link) and ByeByeDPI as a device-wide VPN or a local SOCKS5 proxy. No root. Android 7+, ARM64. Unofficial, not affiliated with Telegram.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Derigava/tg-ws-proxy-android",
-      "stargazersCount": 73,
+      "stargazersCount": 75,
       "forksCount": 1,
       "language": "Kotlin",
       "topics": [
@@ -3627,30 +3680,30 @@
         "websocket"
       ],
       "releasesUrl": "https://api.github.com/repos/Derigava/tg-ws-proxy-android/releases{/id}",
-      "updatedAt": "2026-12-15T11:13:18Z",
+      "updatedAt": "2026-12-21T07:35:42Z",
       "createdAt": "2026-11-02T18:21:49Z",
-      "pushedAt": "2026-12-10T18:53:41Z",
-      "downloadCount": 176380,
+      "pushedAt": "2026-12-20T16:33:57Z",
+      "downloadCount": 182722,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.2.3",
-          "publishedAt": "2026-11-25T10:15:27Z"
+          "tag": "v1.2.4",
+          "publishedAt": "2026-12-20T16:33:57Z"
         }
       },
       "androidApk": {
-        "tag": "v1.2.3",
-        "fileName": "tgwsproxy-1.2.3-arm64.apk",
-        "apkUrl": "https://github.com/Derigava/tg-ws-proxy-android/releases/download/v1.2.3/tgwsproxy-1.2.3-arm64.apk",
-        "size": 25884039,
-        "publishedAt": "2026-11-25T10:15:27Z"
+        "tag": "v1.2.4",
+        "fileName": "tgwsproxy-1.2.4-arm64.apk",
+        "apkUrl": "https://github.com/Derigava/tg-ws-proxy-android/releases/download/v1.2.4/tgwsproxy-1.2.4-arm64.apk",
+        "size": 25912711,
+        "publishedAt": "2026-12-20T16:33:57Z"
       },
-      "latestReleaseDate": "2026-11-25T10:15:27Z",
-      "releaseRecency": 24,
-      "releaseRecencyText": "Released 24 days ago",
-      "trendingScore": 83.06,
+      "latestReleaseDate": "2026-12-20T16:33:57Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 83.25,
       "iconUrl": "https://raw.githubusercontent.com/Derigava/tg-ws-proxy-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "messaging",
@@ -3697,7 +3750,7 @@
       "updatedAt": "2026-12-04T14:58:22Z",
       "createdAt": "2026-08-18T23:57:39Z",
       "pushedAt": "2026-12-10T07:37:22Z",
-      "downloadCount": 5199,
+      "downloadCount": 5257,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3715,9 +3768,9 @@
         "publishedAt": "2026-12-04T14:31:43Z"
       },
       "latestReleaseDate": "2026-12-04T14:31:43Z",
-      "releaseRecency": 15,
-      "releaseRecencyText": "Released 15 days ago",
-      "trendingScore": 67.29,
+      "releaseRecency": 16,
+      "releaseRecencyText": "Released 16 days ago",
+      "trendingScore": 67.27,
       "iconUrl": "https://raw.githubusercontent.com/ZloyRadetski/skipi-box/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "categories": [
         "navigation",

@@ -1,8 +1,11 @@
 """Offline unit and smoke tests for RepoStore Android catalog pipeline."""
 
 import asyncio
+import io
 import json
+import struct
 import sys
+import zipfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
@@ -13,6 +16,7 @@ import requests
 REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "pipelines"))
 
+import apk_check  # noqa: E402
 import categories  # noqa: E402
 import icon_resolver  # noqa: E402
 import sync_catalog  # noqa: E402
@@ -217,6 +221,56 @@ class _FakeHeadResponse:
         return False
 
 
+class _FakeStreamContent:
+    def __init__(self, payload: bytes):
+        self._payload = payload
+
+    async def iter_chunked(self, size: int):
+        for i in range(0, len(self._payload), size):
+            yield self._payload[i : i + size]
+
+
+class _FakeApkResponse:
+    status = 200
+
+    def __init__(self, payload: bytes):
+        self.content_length = len(payload)
+        self.content = _FakeStreamContent(payload)
+
+    async def __aenter__(self):
+        return self
+
+    async def __aexit__(self, *exc):
+        return False
+
+
+def _build_test_apk(
+    signed_v1: bool = True,
+    signed_v2: bool = False,
+    manifest: bool = True,
+    dex_bytes: bytes = b"dex\n035\x00",
+) -> bytes:
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as zf:
+        if manifest:
+            zf.writestr("AndroidManifest.xml", b"<manifest/>")
+        zf.writestr("classes.dex", dex_bytes)
+        if signed_v1:
+            zf.writestr("META-INF/MANIFEST.MF", b"Manifest-Version: 1.0\r\n")
+            zf.writestr("META-INF/CERT.RSA", b"dummy-sig")
+    raw = buf.getvalue()
+    if not signed_v2:
+        return raw
+    # Splice an APK Sig Block 42 right before the Central Directory and update EOCD offset.
+    eocd_idx = raw.rfind(b"PK\x05\x06")
+    cd_offset = struct.unpack_from("<I", raw, eocd_idx + 16)[0]
+    sig_block = b"\x00" * 16 + apk_check.APK_SIG_BLOCK_MAGIC
+    patched = bytearray(raw[:cd_offset] + sig_block + raw[cd_offset:])
+    new_eocd = patched.rfind(b"PK\x05\x06")
+    struct.pack_into("<I", patched, new_eocd + 16, cd_offset + len(sig_block))
+    return bytes(patched)
+
+
 def test_offline_end_to_end_pipeline_and_verify(tmp_path, monkeypatch):
     catalog_dir = tmp_path / "catalog"
     monkeypatch.setattr(sync_catalog, "CATALOG_DIR", str(catalog_dir))
@@ -225,8 +279,11 @@ def test_offline_end_to_end_pipeline_and_verify(tmp_path, monkeypatch):
     monkeypatch.setenv("FORCE_REFRESH", "true")
 
     expected_icon = "https://raw.githubusercontent.com/octo/droid/main/fastlane/metadata/android/en-US/images/icon.png"
+    apk_payload = _build_test_apk(signed_v1=True, dex_bytes=b"Lcom/google/firebase/analytics/Tracker;")
 
-    def fake_session_get(self, url, params=None):
+    def fake_session_get(self, url, params=None, allow_redirects=True):
+        if url.endswith(".apk"):
+            return _FakeApkResponse(apk_payload)
         return _FakeAiohttpResponse(url)
 
     def fake_session_head(self, url, allow_redirects=True):
@@ -256,6 +313,9 @@ def test_offline_end_to_end_pipeline_and_verify(tmp_path, monkeypatch):
     assert "new-releases" in repo["categories"]
     assert (catalog_dir / "categories" / "new-releases.json").exists()
     assert repo["iconUrl"] == expected_icon
+    assert repo["apkSecurity"]["verified"] is True
+    assert repo["apkSecurity"]["signed"] is True
+    assert repo["apkSecurity"]["analyticsModules"] == ["Firebase Analytics"]
     all_cat = json.loads((catalog_dir / "categories" / "all.json").read_text(encoding="utf-8"))
     assert all_cat["totalCount"] == 1
     assert all_cat["stringKey"] == "cat_name_all"
@@ -400,3 +460,83 @@ def test_niche_categories_match_flashlight_habit_podcast_wallpaper():
     assert "calculator" not in categories.classify_repo({"name": "bitscoper_cyberkit", "description": "Cyberkit", "topics": ["calculator", "cybersecurity"]})
     assert "calculator" not in categories.classify_repo({"name": "Calculator-Hide-Files", "description": "Vault", "topics": ["calculator", "file-vault"]})
     assert "calculator" in categories.classify_repo({"name": "OpenCalc", "description": "A simple calculator for Android", "topics": ["android-calculator"]})
+
+
+def test_apk_check_verifies_signatures_and_detects_sdks():
+    v1_apk = _build_test_apk(
+        signed_v1=True,
+        dex_bytes=b"Lcom/google/android/gms/ads/AdView;Lio/sentry/Sentry;Lcom/stripe/android/Payment;",
+    )
+    res_v1 = apk_check.inspect_apk_bytes(v1_apk)
+    assert res_v1["valid"] is True
+    assert res_v1["signed"] is True
+    assert res_v1["signatureSchemes"] == ["v1"]
+    assert res_v1["adModules"] == ["Google AdMob"]
+    assert res_v1["analyticsModules"] == ["Sentry"]
+    assert res_v1["paymentModules"] == ["Stripe"]
+    assert res_v1["trackerCount"] == 2
+
+    v2_apk = _build_test_apk(signed_v1=False, signed_v2=True)
+    res_v2 = apk_check.inspect_apk_bytes(v2_apk)
+    assert res_v2["valid"] is True
+    assert res_v2["signed"] is True
+    assert res_v2["signatureSchemes"] == ["v2+"]
+
+    unsigned = apk_check.inspect_apk_bytes(_build_test_apk(signed_v1=False, signed_v2=False))
+    assert unsigned["valid"] is True
+    assert unsigned["signed"] is False
+    assert unsigned["reason"] == "unsigned_apk"
+
+    no_manifest = apk_check.inspect_apk_bytes(_build_test_apk(manifest=False))
+    assert no_manifest["valid"] is False
+    assert no_manifest["reason"] == "missing_manifest"
+
+    bad_zip = apk_check.inspect_apk_bytes(b"not-a-zip")
+    assert bad_zip["valid"] is False
+    assert bad_zip["reason"] == "invalid_zip"
+
+
+def test_enrich_catalog_security_drops_unsigned_and_reuses_cache(tmp_path):
+    good_url = "https://example.test/good.apk"
+    bad_url = "https://example.test/unsigned.apk"
+    cached_url = "https://example.test/cached.apk"
+
+    trending_file = tmp_path / "trending.json"
+    trending_file.write_text(
+        json.dumps(
+            {
+                "category": "trending",
+                "platform": "android",
+                "totalCount": 3,
+                "repositories": [
+                    {"fullName": "a/good", "androidApk": {"apkUrl": good_url, "size": 100}},
+                    {"fullName": "b/unsigned", "androidApk": {"apkUrl": bad_url, "size": 100}},
+                    {"fullName": "c/cached", "androidApk": {"apkUrl": cached_url, "size": 100}},
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    good_apk = _build_test_apk(signed_v1=True)
+    bad_apk = _build_test_apk(signed_v1=False)
+    downloaded_urls: list[str] = []
+
+    def fake_get(self, url, allow_redirects=True):
+        downloaded_urls.append(url)
+        return _FakeApkResponse(good_apk if url == good_url else bad_apk)
+
+    prior = {cached_url: {"verified": True, "signed": True, "sha256": "abc", "trackerCount": 0}}
+    with mock.patch.object(aiohttp.ClientSession, "get", fake_get):
+        scanned, reused, rejected = asyncio.run(
+            apk_check.enrich_catalog_security(str(tmp_path), prior_cache=prior, scan_limit=10)
+        )
+
+    assert scanned == 2
+    assert reused == 1
+    assert rejected == 1
+    assert cached_url not in downloaded_urls
+
+    out = json.loads(trending_file.read_text(encoding="utf-8"))
+    assert [r["fullName"] for r in out["repositories"]] == ["a/good", "c/cached"]
+    assert out["totalCount"] == 2

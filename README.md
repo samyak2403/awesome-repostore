@@ -60,6 +60,9 @@ You can consume the static JSON feeds directly from GitHub Raw URLs (no backend 
    # Re-resolve app iconUrl via raw.githubusercontent.com HEAD requests
    python pipelines/icon_resolver.py
 
+   # Scan new/unverified APKs (signature, SHA-256, Ad/Analytics/Payment SDKs + optional VT_API_KEY)
+   python pipelines/apk_check.py
+
    # Re-classify existing catalog/*.json into catalog/categories/*.json
    python pipelines/categories.py
 
@@ -120,17 +123,32 @@ Each catalog file uses a standard Android catalog envelope with `iconUrl`, `andr
         "apkUrl": "https://github.com/owner/example-app/releases/download/v2.0.0/app-universal.apk",
         "size": 12451840,
         "publishedAt": "2026-03-06T12:00:00Z"
+      },
+      "apkSecurity": {
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": ["v2+"],
+        "sha256": "...",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-03-08T02:00:00Z"
       }
     }
   ]
 }
 ```
 
-## Android APK Filtering
+## Android APK Filtering & Security
 
 - Only stable releases (no drafts or prereleases) with `.apk` assets count.
 - Alpine Linux `.apk` packages (`linux`, `amd64`, `386` name tokens) and `.aab` Play Store bundles are excluded.
 - If a multi-platform repository has not released an Android `.apk` within 365 days of its newest stable release, it is excluded.
+- [pipelines/apk_check.py](pipelines/apk_check.py) incrementally inspects APKs for valid ZIP/`AndroidManifest.xml`, v1/v2+ signing, SHA-256, embedded Ad/Analytics/Payment SDKs in `classes*.dex`, and optional VirusTotal hash lookup (`VT_API_KEY`); unsigned, corrupt, or VirusTotal-flagged APKs are excluded.
 
 ## Tests
 

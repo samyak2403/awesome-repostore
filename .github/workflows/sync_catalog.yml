@@ -85,6 +85,7 @@ jobs:
           GH_TOKEN_NEW_RELEASES: ${{ secrets.GH_TOKEN_NEW_RELEASES }}
           GH_TOKEN_MOST_POPULAR: ${{ secrets.GH_TOKEN_MOST_POPULAR }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VT_API_KEY: ${{ secrets.VT_API_KEY }}
           FORCE_REFRESH: ${{ inputs.force_refresh || 'false' }}
         run: |
           python pipelines/sync_catalog.py

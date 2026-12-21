@@ -21,6 +21,7 @@ from datetime import datetime, timedelta, timezone
 from typing import Optional
 
 import aiohttp
+from apk_check import enrich_catalog_security, load_security_cache
 from categories import build_categories_catalog
 from icon_resolver import enrich_catalog_icons
 
@@ -888,6 +889,7 @@ async def main():
     start = time.time()
     total_requests = 0
     shared_release_cache: dict[str, ReleaseInfo] = {}
+    prior_security_cache = load_security_cache(CATALOG_DIR)
 
     categories = [
         ("trending", fetch_trending),
@@ -922,6 +924,11 @@ async def main():
 
     found_icons, total_icons = await enrich_catalog_icons(CATALOG_DIR)
     print(f"Resolved app icons for {found_icons}/{total_icons} unique repos")
+
+    scanned_sec, cached_sec, rejected_sec = await enrich_catalog_security(
+        CATALOG_DIR, prior_cache=prior_security_cache,
+    )
+    print(f"APK security check: scanned={scanned_sec}, cached={cached_sec}, excluded={rejected_sec}")
 
     counts = build_categories_catalog(CATALOG_DIR, timestamp=timestamp)
     non_empty = sum(1 for c in counts.values() if c > 0)

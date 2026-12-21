@@ -4,7 +4,7 @@
   "name": "Browser",
   "stringKey": "cat_name_browser",
   "platform": "android",
-  "lastUpdated": "2026-12-21T09:11:02Z",
+  "lastUpdated": "2026-12-21T11:31:04.583770Z",
   "totalCount": 33,
   "repositories": [
     {
@@ -18,7 +18,7 @@
       "description": "A Download Manager that speeds up your downloads",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/amir1376/ab-download-manager",
-      "stargazersCount": 19984,
+      "stargazersCount": 19987,
       "forksCount": 1062,
       "language": "Kotlin",
       "topics": [
@@ -39,10 +39,10 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/amir1376/ab-download-manager/releases{/id}",
-      "updatedAt": "2026-12-21T07:58:33Z",
+      "updatedAt": "2026-12-21T10:39:21Z",
       "createdAt": "2024-07-07T03:56:25Z",
       "pushedAt": "2026-12-14T07:22:45Z",
-      "downloadCount": 4326917,
+      "downloadCount": 4327901,
       "openIssuesCount": 508,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -60,15 +60,10 @@
         "publishedAt": "2026-12-11T10:10:45Z"
       },
       "latestReleaseDate": "2026-12-11T10:10:45Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 467.57,
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 467.64,
       "iconUrl": "https://raw.githubusercontent.com/amir1376/ab-download-manager/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
-      "categories": [
-        "browser",
-        "file-transfer",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -83,7 +78,12 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "file-transfer",
+        "trending"
+      ]
     },
     {
       "id": 684744357,
@@ -96,7 +96,7 @@
       "description": "Uninstall any Android app without root (with power of Shizuku). Debloat your device as you wish, with Android app or even from your browser!",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/samolego/Canta",
-      "stargazersCount": 8707,
+      "stargazersCount": 8715,
       "forksCount": 221,
       "language": "Kotlin",
       "topics": [
@@ -107,11 +107,11 @@
         "shizuku"
       ],
       "releasesUrl": "https://api.github.com/repos/samolego/Canta/releases{/id}",
-      "updatedAt": "2026-12-21T08:30:51Z",
+      "updatedAt": "2026-12-21T11:25:42Z",
       "createdAt": "2023-08-29T19:07:03Z",
       "pushedAt": "2026-12-16T20:00:20Z",
-      "downloadCount": 1130392,
-      "openIssuesCount": 49,
+      "downloadCount": 1130765,
+      "openIssuesCount": 48,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -130,19 +130,16 @@
       "latestReleaseDate": "2026-10-29T20:57:56Z",
       "releaseRecency": 52,
       "releaseRecencyText": "Released 52 days ago",
-      "trendingScore": 204.04,
+      "trendingScore": 204.17,
       "iconUrl": "https://raw.githubusercontent.com/samolego/Canta/master/metadata/en-US/images/icon.png",
-      "categories": [
-        "app-manager",
-        "browser",
-        "trending"
-      ],
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "a115c2e1f069d1bf5cf451fdf05d4eeaeba66bfdf32eed9776ae4e1ff492e7ab",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -150,8 +147,13 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
-      }
+        "checkedAt": "2026-12-21T11:44:56Z"
+      },
+      "categories": [
+        "app-manager",
+        "browser",
+        "trending"
+      ]
     },
     {
       "id": 418086942,
@@ -193,7 +195,7 @@
       "updatedAt": "2026-12-21T07:03:39Z",
       "createdAt": "2021-10-17T10:03:14Z",
       "pushedAt": "2026-12-21T07:51:54Z",
-      "downloadCount": 112222,
+      "downloadCount": 112385,
       "openIssuesCount": 66,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -213,22 +215,8 @@
       "latestReleaseDate": "2026-12-21T02:17:03Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 157.69,
+      "trendingScore": 157.65,
       "iconUrl": "https://raw.githubusercontent.com/plainhub/plain-app/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "browser",
-        "contact",
-        "internet",
-        "local-media-player",
-        "multimedia",
-        "news",
-        "note",
-        "phone-sms",
-        "science-education",
-        "theming",
-        "productivity",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -243,7 +231,21 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "contact",
+        "internet",
+        "local-media-player",
+        "multimedia",
+        "news",
+        "note",
+        "phone-sms",
+        "science-education",
+        "theming",
+        "productivity",
+        "trending"
+      ]
     },
     {
       "id": 285707519,
@@ -256,15 +258,15 @@
       "description": "Iceraven Browser",
       "defaultBranch": "iceraven",
       "htmlUrl": "https://github.com/fork-maintainers/iceraven-browser",
-      "stargazersCount": 6656,
-      "forksCount": 310,
+      "stargazersCount": 6657,
+      "forksCount": 311,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/fork-maintainers/iceraven-browser/releases{/id}",
-      "updatedAt": "2026-12-21T01:31:33Z",
+      "updatedAt": "2026-12-21T09:20:00Z",
       "createdAt": "2020-08-07T01:25:05Z",
       "pushedAt": "2026-12-14T15:04:37Z",
-      "downloadCount": 2001533,
+      "downloadCount": 2001640,
       "openIssuesCount": 144,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -284,12 +286,8 @@
       "latestReleaseDate": "2026-12-14T15:17:40Z",
       "releaseRecency": 6,
       "releaseRecencyText": "Released 6 days ago",
-      "trendingScore": 73.21,
+      "trendingScore": 73.22,
       "iconUrl": "https://raw.githubusercontent.com/fork-maintainers/iceraven-browser/iceraven/app/src/main/ic_launcher-playstore.png",
-      "categories": [
-        "browser",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -304,7 +302,11 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "trending"
+      ]
     },
     {
       "id": 1216054784,
@@ -317,15 +319,15 @@
       "description": "DroidDesk turns your Android phone into a real Linux desktop using Termux, Termux X11, TUR, and Proot. Run VS Code, Firefox, LibreOffice, Blender, and more with X11 or VNC support for monitor setup.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/orailnoor/DroidDesk",
-      "stargazersCount": 5071,
+      "stargazersCount": 5072,
       "forksCount": 458,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/orailnoor/DroidDesk/releases{/id}",
-      "updatedAt": "2026-12-21T07:59:57Z",
+      "updatedAt": "2026-12-21T11:09:53Z",
       "createdAt": "2026-04-20T14:17:25Z",
       "pushedAt": "2026-10-27T10:16:32Z",
-      "downloadCount": 59935,
+      "downloadCount": 59965,
       "openIssuesCount": 100,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -345,15 +347,8 @@
       "latestReleaseDate": "2026-10-14T02:40:53Z",
       "releaseRecency": 68,
       "releaseRecencyText": "Released 68 days ago",
-      "trendingScore": 435.66,
+      "trendingScore": 435.74,
       "iconUrl": null,
-      "categories": [
-        "browser",
-        "development",
-        "graphics",
-        "remote-controller",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -368,7 +363,14 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "development",
+        "graphics",
+        "remote-controller",
+        "trending"
+      ]
     },
     {
       "id": 1382865521,
@@ -381,8 +383,8 @@
       "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/nano-muse/nanoMuse",
-      "stargazersCount": 4764,
-      "forksCount": 606,
+      "stargazersCount": 4768,
+      "forksCount": 607,
       "language": "Kotlin",
       "topics": [
         "agent-skills",
@@ -405,10 +407,10 @@
         "personal-agent"
       ],
       "releasesUrl": "https://api.github.com/repos/nano-muse/nanoMuse/releases{/id}",
-      "updatedAt": "2026-12-21T08:22:34Z",
+      "updatedAt": "2026-12-21T11:29:35Z",
       "createdAt": "2026-09-23T06:13:06Z",
       "pushedAt": "2026-12-21T03:25:01Z",
-      "downloadCount": 62504,
+      "downloadCount": 62596,
       "openIssuesCount": 233,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -428,7 +430,7 @@
       "latestReleaseDate": "2026-12-10T05:31:15Z",
       "releaseRecency": 11,
       "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 1130.56,
+      "trendingScore": 1131.46,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -464,7 +466,7 @@
       "description": "Material 3 Expressive 风格的Android/Android TV IPTV播放器，内建Media3,IJKplayer和 VLC。A Material 3 Expressive style Android/Android TV IPTV player with built-in Media3, IJKplayer and VLC.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mytv-android/mytv-android",
-      "stargazersCount": 3507,
+      "stargazersCount": 3510,
       "forksCount": 329,
       "language": null,
       "topics": [
@@ -488,10 +490,10 @@
         "xtream"
       ],
       "releasesUrl": "https://api.github.com/repos/mytv-android/mytv-android/releases{/id}",
-      "updatedAt": "2026-12-21T06:53:42Z",
+      "updatedAt": "2026-12-21T10:43:55Z",
       "createdAt": "2025-02-20T07:04:45Z",
       "pushedAt": "2026-12-21T01:44:25Z",
-      "downloadCount": 197106,
+      "downloadCount": 197281,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -511,16 +513,8 @@
       "latestReleaseDate": "2026-12-08T02:17:12Z",
       "releaseRecency": 13,
       "releaseRecencyText": "Released 13 days ago",
-      "trendingScore": 146.84,
+      "trendingScore": 146.93,
       "iconUrl": null,
-      "categories": [
-        "browser",
-        "local-media-player",
-        "video-players",
-        "online-media-player",
-        "streaming-app",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -535,7 +529,15 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
     },
     {
       "id": 815899373,
@@ -548,7 +550,7 @@
       "description": "A Weather app for android with multiple sources 🌦🌞☔",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/PranshulGG/WeatherMaster",
-      "stargazersCount": 3218,
+      "stargazersCount": 3219,
       "forksCount": 156,
       "language": "Kotlin",
       "topics": [
@@ -568,11 +570,11 @@
         "webview"
       ],
       "releasesUrl": "https://api.github.com/repos/PranshulGG/WeatherMaster/releases{/id}",
-      "updatedAt": "2026-12-20T10:35:17Z",
+      "updatedAt": "2026-12-21T11:29:31Z",
       "createdAt": "2024-06-16T13:19:44Z",
       "pushedAt": "2026-12-17T13:23:45Z",
-      "downloadCount": 394460,
-      "openIssuesCount": 98,
+      "downloadCount": 394499,
+      "openIssuesCount": 99,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -591,13 +593,8 @@
       "latestReleaseDate": "2026-12-07T13:16:06Z",
       "releaseRecency": 13,
       "releaseRecencyText": "Released 13 days ago",
-      "trendingScore": 134.19,
+      "trendingScore": 134.21,
       "iconUrl": "https://raw.githubusercontent.com/PranshulGG/WeatherMaster/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "browser",
-        "weather",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -612,7 +609,12 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "weather",
+        "trending"
+      ]
     },
     {
       "id": 141427485,
@@ -640,9 +642,9 @@
       "releasesUrl": "https://api.github.com/repos/MetaMask/metamask-mobile/releases{/id}",
       "updatedAt": "2026-12-20T16:05:53Z",
       "createdAt": "2018-07-18T11:47:08Z",
-      "pushedAt": "2026-12-21T07:47:10Z",
-      "downloadCount": 791207,
-      "openIssuesCount": 2082,
+      "pushedAt": "2026-12-21T11:28:05Z",
+      "downloadCount": 791220,
+      "openIssuesCount": 2086,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -663,11 +665,6 @@
       "releaseRecencyText": "Released 12 days ago",
       "trendingScore": 47.19,
       "iconUrl": null,
-      "categories": [
-        "browser",
-        "wallet",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "skipped_oversize",
         "verified": null,
@@ -682,7 +679,12 @@
         "vtPermalink": null,
         "reason": "exceeds_size_cap",
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "wallet",
+        "trending"
+      ]
     },
     {
       "id": 604752123,
@@ -709,8 +711,8 @@
       "updatedAt": "2026-12-20T18:40:09Z",
       "createdAt": "2023-02-21T18:03:06Z",
       "pushedAt": "2026-12-19T19:48:35Z",
-      "downloadCount": 51117,
-      "openIssuesCount": 76,
+      "downloadCount": 51120,
+      "openIssuesCount": 77,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -731,16 +733,14 @@
       "releaseRecencyText": "Released 1239 days ago",
       "trendingScore": 91.69,
       "iconUrl": "https://raw.githubusercontent.com/LinkSheet/LinkSheet/master/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "browser",
-        "trending"
-      ],
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "aa8872f38e03b4b0262935bf370e9aac3e21c110bbe00778acf7d634f2ab339f",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -748,8 +748,12 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
-      }
+        "checkedAt": "2026-12-21T11:44:55Z"
+      },
+      "categories": [
+        "browser",
+        "trending"
+      ]
     },
     {
       "id": 253150295,
@@ -778,7 +782,7 @@
       "updatedAt": "2026-12-20T13:30:41Z",
       "createdAt": "2020-04-05T03:47:50Z",
       "pushedAt": "2026-12-20T08:42:01Z",
-      "downloadCount": 108569,
+      "downloadCount": 108594,
       "openIssuesCount": 22,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -800,16 +804,14 @@
       "releaseRecencyText": "Released 70 days ago",
       "trendingScore": 111.17,
       "iconUrl": "https://raw.githubusercontent.com/plateaukao/einkbro/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "browser",
-        "trending"
-      ],
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "7b01bde3d35eddce00bfa9c8e8442e5a06d74e33d26d167bdcd987fdab783f97",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -817,8 +819,12 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
-      }
+        "checkedAt": "2026-12-21T11:44:52Z"
+      },
+      "categories": [
+        "browser",
+        "trending"
+      ]
     },
     {
       "id": 99437640,
@@ -831,15 +837,15 @@
       "description": "Simple web browser for android optimized to use with TV remote",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/truefedex/tv-bro",
-      "stargazersCount": 2044,
-      "forksCount": 213,
+      "stargazersCount": 2045,
+      "forksCount": 214,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/truefedex/tv-bro/releases{/id}",
-      "updatedAt": "2026-12-21T07:22:11Z",
+      "updatedAt": "2026-12-21T09:53:10Z",
       "createdAt": "2017-08-05T17:26:08Z",
       "pushedAt": "2026-12-12T16:19:27Z",
-      "downloadCount": 862258,
+      "downloadCount": 862498,
       "openIssuesCount": 70,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -859,12 +865,8 @@
       "latestReleaseDate": "2026-12-11T21:15:42Z",
       "releaseRecency": 9,
       "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 31.94,
+      "trendingScore": 31.95,
       "iconUrl": null,
-      "categories": [
-        "browser",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "skipped_oversize",
         "verified": null,
@@ -879,7 +881,11 @@
         "vtPermalink": null,
         "reason": "exceeds_size_cap",
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "trending"
+      ]
     },
     {
       "id": 1449596949,
@@ -892,7 +898,7 @@
       "description": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/21stware/bowel",
-      "stargazersCount": 1584,
+      "stargazersCount": 1587,
       "forksCount": 91,
       "language": "Go",
       "topics": [
@@ -918,10 +924,10 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/21stware/bowel/releases{/id}",
-      "updatedAt": "2026-12-21T08:17:17Z",
+      "updatedAt": "2026-12-21T09:49:49Z",
       "createdAt": "2026-11-07T17:45:52Z",
       "pushedAt": "2026-12-21T07:41:19Z",
-      "downloadCount": 135869,
+      "downloadCount": 136578,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -939,9 +945,9 @@
         "publishedAt": "2026-12-20T11:04:52Z"
       },
       "latestReleaseDate": "2026-12-20T11:04:52Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 750.74,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 752.14,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -978,15 +984,15 @@
       "description": "Use Firefox Translation Models for on-device translation on Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/DavidVentura/offline-translator",
-      "stargazersCount": 1465,
+      "stargazersCount": 1467,
       "forksCount": 67,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/DavidVentura/offline-translator/releases{/id}",
-      "updatedAt": "2026-12-20T12:47:07Z",
+      "updatedAt": "2026-12-21T11:13:03Z",
       "createdAt": "2025-01-08T22:26:55Z",
       "pushedAt": "2026-12-20T18:51:32Z",
-      "downloadCount": 63029,
+      "downloadCount": 63104,
       "openIssuesCount": 48,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1006,13 +1012,8 @@
       "latestReleaseDate": "2026-12-19T19:28:46Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "trendingScore": 66.21,
+      "trendingScore": 66.27,
       "iconUrl": "https://raw.githubusercontent.com/DavidVentura/offline-translator/master/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "browser",
-        "translation-dictionary",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1027,7 +1028,12 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "translation-dictionary",
+        "trending"
+      ]
     },
     {
       "id": 964473113,
@@ -1048,7 +1054,7 @@
       "updatedAt": "2026-12-20T14:53:59Z",
       "createdAt": "2025-04-11T09:12:13Z",
       "pushedAt": "2026-08-25T11:18:07Z",
-      "downloadCount": 42608,
+      "downloadCount": 42634,
       "openIssuesCount": 19,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1068,15 +1074,8 @@
       "latestReleaseDate": "2026-07-03T04:32:35Z",
       "releaseRecency": 171,
       "releaseRecencyText": "Released 171 days ago",
-      "trendingScore": 69.21,
+      "trendingScore": 69.14,
       "iconUrl": "https://raw.githubusercontent.com/horsemail/yourtv/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
-      "categories": [
-        "browser",
-        "video-players",
-        "online-media-player",
-        "streaming-app",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1091,7 +1090,14 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
     },
     {
       "id": 1022457744,
@@ -1104,7 +1110,7 @@
       "description": "SNS browser. Facebook, Instagram, Reddit, Threads, X and more in a single app. No ads.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/nonbili/Nora",
-      "stargazersCount": 1243,
+      "stargazersCount": 1244,
       "forksCount": 49,
       "language": "TypeScript",
       "topics": [
@@ -1121,11 +1127,11 @@
         "x"
       ],
       "releasesUrl": "https://api.github.com/repos/nonbili/Nora/releases{/id}",
-      "updatedAt": "2026-12-20T22:55:02Z",
+      "updatedAt": "2026-12-21T10:11:02Z",
       "createdAt": "2025-07-19T05:44:13Z",
       "pushedAt": "2026-12-17T12:11:18Z",
-      "downloadCount": 146636,
-      "openIssuesCount": 65,
+      "downloadCount": 146666,
+      "openIssuesCount": 64,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1144,12 +1150,8 @@
       "latestReleaseDate": "2026-12-17T02:14:06Z",
       "releaseRecency": 4,
       "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 47.81,
+      "trendingScore": 47.85,
       "iconUrl": null,
-      "categories": [
-        "browser",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1164,7 +1166,11 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "trending"
+      ]
     },
     {
       "id": 843422414,
@@ -1205,7 +1211,7 @@
       "updatedAt": "2026-12-20T12:52:06Z",
       "createdAt": "2024-08-16T13:33:09Z",
       "pushedAt": "2026-12-16T10:41:10Z",
-      "downloadCount": 128688,
+      "downloadCount": 128717,
       "openIssuesCount": 13,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1227,19 +1233,6 @@
       "releaseRecencyText": "Released 15 days ago",
       "trendingScore": 64.81,
       "iconUrl": "https://raw.githubusercontent.com/alexch33/super-video-downloader/master/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "browser",
-        "dns-hosts",
-        "file-transfer",
-        "internet",
-        "local-media-player",
-        "music-audio",
-        "video-players",
-        "online-media-player",
-        "streaming-app",
-        "vpn",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "skipped_oversize",
         "verified": null,
@@ -1254,7 +1247,20 @@
         "vtPermalink": null,
         "reason": "exceeds_size_cap",
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "dns-hosts",
+        "file-transfer",
+        "internet",
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "vpn",
+        "trending"
+      ]
     },
     {
       "id": 1085757536,
@@ -1296,8 +1302,8 @@
       "updatedAt": "2026-12-20T12:45:12Z",
       "createdAt": "2025-10-29T13:26:05Z",
       "pushedAt": "2026-12-21T06:53:12Z",
-      "downloadCount": 49517,
-      "openIssuesCount": 52,
+      "downloadCount": 49557,
+      "openIssuesCount": 53,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1318,11 +1324,6 @@
       "releaseRecencyText": "Released 9 days ago",
       "trendingScore": 68.94,
       "iconUrl": "https://raw.githubusercontent.com/RushB-fr/freekiosk/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "categories": [
-        "browser",
-        "remote-controller",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1337,7 +1338,12 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "remote-controller",
+        "trending"
+      ]
     },
     {
       "id": 45999168,
@@ -1371,7 +1377,7 @@
       "updatedAt": "2026-12-12T08:33:59Z",
       "createdAt": "2015-11-11T17:50:06Z",
       "pushedAt": "2026-12-14T09:48:56Z",
-      "downloadCount": 24164,
+      "downloadCount": 24168,
       "openIssuesCount": 30,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1393,10 +1399,6 @@
       "releaseRecencyText": "Released 11 days ago",
       "trendingScore": 39.13,
       "iconUrl": null,
-      "categories": [
-        "browser",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1411,7 +1413,11 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "trending"
+      ]
     },
     {
       "id": 1094572146,
@@ -1451,7 +1457,7 @@
       "updatedAt": "2026-12-20T18:42:14Z",
       "createdAt": "2025-11-11T22:19:15Z",
       "pushedAt": "2026-12-11T09:12:38Z",
-      "downloadCount": 34705,
+      "downloadCount": 34714,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1469,17 +1475,10 @@
         "publishedAt": "2026-12-11T09:12:38Z"
       },
       "latestReleaseDate": "2026-12-11T09:12:38Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
       "trendingScore": 41.98,
       "iconUrl": null,
-      "categories": [
-        "browser",
-        "location-tracker",
-        "navigation",
-        "time",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1494,7 +1493,14 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "location-tracker",
+        "navigation",
+        "time",
+        "trending"
+      ]
     },
     {
       "id": 1450955622,
@@ -1504,27 +1510,34 @@
         "login": "yqing004-boop",
         "avatarUrl": "https://avatars.githubusercontent.com/u/351089205?v=4"
       },
-      "description": "magpie手机端 非官方 magpie Android 客户端：无需 Root 在手机上运行本地 AI 网关，支持 App 内更新内核、局域网共享与 Material 3 界面",
+      "description": "magpie手机端 / magpie 安卓版 非官方移植 Android 客户端（magpie apk）：无需 Root 在手机上运行 magpie gateway 本地 AI 网关（OpenAI 兼容），支持 App 内更新内核、局域网共享与 Material 3 界面",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/yqing004-boop/magpie-android",
-      "stargazersCount": 191,
+      "stargazersCount": 192,
       "forksCount": 19,
       "language": "Java",
       "topics": [
         "ai",
         "ai-gateway",
-        "amr64",
+        "android",
         "android-app",
+        "android-port",
         "apk",
+        "arm64",
+        "llm-gateway",
         "magpie",
+        "magpie-android",
+        "magpie-apk",
+        "magpie-gateway",
+        "magpie-mobile",
         "openai-compatible",
         "webview"
       ],
       "releasesUrl": "https://api.github.com/repos/yqing004-boop/magpie-android/releases{/id}",
-      "updatedAt": "2026-12-21T02:59:41Z",
+      "updatedAt": "2026-12-21T11:09:30Z",
       "createdAt": "2026-11-09T05:03:03Z",
-      "pushedAt": "2026-12-20T15:56:40Z",
-      "downloadCount": 7959,
+      "pushedAt": "2026-12-21T10:35:51Z",
+      "downloadCount": 7997,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1544,13 +1557,8 @@
       "latestReleaseDate": "2026-12-20T15:58:21Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 132.95,
+      "trendingScore": 155.43,
       "iconUrl": null,
-      "categories": [
-        "ai-chat",
-        "browser",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "skipped_oversize",
         "verified": null,
@@ -1565,7 +1573,12 @@
         "vtPermalink": null,
         "reason": "exceeds_size_cap",
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "ai-chat",
+        "browser",
+        "trending"
+      ]
     },
     {
       "id": 1415893183,
@@ -1578,7 +1591,7 @@
       "description": "Take back your Android TV / Google TV: a home screen with no ads, debloat with undo, and a remote on your phone, computer or any browser. No root, no cloud, no account.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/HoangTran0410/tv-remote",
-      "stargazersCount": 177,
+      "stargazersCount": 178,
       "forksCount": 37,
       "language": "Kotlin",
       "topics": [
@@ -1603,10 +1616,10 @@
         "tcl"
       ],
       "releasesUrl": "https://api.github.com/repos/HoangTran0410/tv-remote/releases{/id}",
-      "updatedAt": "2026-12-21T05:17:22Z",
+      "updatedAt": "2026-12-21T09:40:04Z",
       "createdAt": "2026-10-12T17:00:54Z",
-      "pushedAt": "2026-12-20T20:00:55Z",
-      "downloadCount": 1284105,
+      "pushedAt": "2026-12-21T10:46:02Z",
+      "downloadCount": 1286721,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1626,22 +1639,8 @@
       "latestReleaseDate": "2026-12-18T01:56:20Z",
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 91.3,
+      "trendingScore": 91.59,
       "iconUrl": null,
-      "categories": [
-        "browser",
-        "development",
-        "dns-hosts",
-        "launcher",
-        "video-players",
-        "online-media-player",
-        "remote-controller",
-        "security",
-        "streaming-app",
-        "vpn",
-        "productivity",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1659,7 +1658,21 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": "2026-12-21T09:06:54Z"
-      }
+      },
+      "categories": [
+        "browser",
+        "development",
+        "dns-hosts",
+        "launcher",
+        "video-players",
+        "online-media-player",
+        "remote-controller",
+        "security",
+        "streaming-app",
+        "vpn",
+        "productivity",
+        "trending"
+      ]
     },
     {
       "id": 945556397,
@@ -1701,7 +1714,7 @@
       "updatedAt": "2026-12-20T16:13:47Z",
       "createdAt": "2025-03-09T17:43:49Z",
       "pushedAt": "2026-11-23T19:30:41Z",
-      "downloadCount": 3623,
+      "downloadCount": 3627,
       "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1723,17 +1736,6 @@
       "releaseRecencyText": "Released 31 days ago",
       "trendingScore": 32.07,
       "iconUrl": null,
-      "categories": [
-        "browser",
-        "clock",
-        "development",
-        "note",
-        "system",
-        "task",
-        "theming",
-        "productivity",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1751,7 +1753,18 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": "2026-12-21T09:06:56Z"
-      }
+      },
+      "categories": [
+        "browser",
+        "clock",
+        "development",
+        "note",
+        "system",
+        "task",
+        "theming",
+        "productivity",
+        "trending"
+      ]
     },
     {
       "id": 1416241027,
@@ -1787,7 +1800,7 @@
       "updatedAt": "2026-12-20T08:31:16Z",
       "createdAt": "2026-10-12T23:43:43Z",
       "pushedAt": "2026-12-13T01:05:18Z",
-      "downloadCount": 111442,
+      "downloadCount": 111692,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1805,17 +1818,10 @@
         "publishedAt": "2026-12-11T10:48:52Z"
       },
       "latestReleaseDate": "2026-12-11T10:48:52Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
       "trendingScore": 71.45,
       "iconUrl": null,
-      "categories": [
-        "ai-chat",
-        "browser",
-        "development",
-        "messaging",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1830,7 +1836,14 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "ai-chat",
+        "browser",
+        "development",
+        "messaging",
+        "trending"
+      ]
     },
     {
       "id": 805006485,
@@ -1858,7 +1871,7 @@
       "updatedAt": "2026-12-13T12:59:28Z",
       "createdAt": "2024-05-23T17:43:12Z",
       "pushedAt": "2026-11-06T00:03:49Z",
-      "downloadCount": 2350,
+      "downloadCount": 2352,
       "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1880,11 +1893,6 @@
       "releaseRecencyText": "Released 778 days ago",
       "trendingScore": 43.04,
       "iconUrl": null,
-      "categories": [
-        "browser",
-        "file-transfer",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1902,7 +1910,12 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": "2026-12-21T09:07:34Z"
-      }
+      },
+      "categories": [
+        "browser",
+        "file-transfer",
+        "trending"
+      ]
     },
     {
       "id": 989575926,
@@ -1931,7 +1944,7 @@
       "updatedAt": "2026-12-18T11:21:38Z",
       "createdAt": "2025-05-24T11:35:49Z",
       "pushedAt": "2026-06-10T04:53:29Z",
-      "downloadCount": 5093,
+      "downloadCount": 5105,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1953,19 +1966,15 @@
       "releaseRecencyText": "Released 217 days ago",
       "trendingScore": 47.42,
       "iconUrl": null,
-      "categories": [
-        "browser",
-        "video-players",
-        "online-media-player",
-        "streaming-app",
-        "trending"
-      ],
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "02ad9eb3b2e1e590c08e1c95ec428dccea60174bafe2d9e3f380eeb1c7c86e51",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -1973,8 +1982,15 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
-      }
+        "checkedAt": "2026-12-21T11:44:58Z"
+      },
+      "categories": [
+        "browser",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
     },
     {
       "id": 967354570,
@@ -2016,7 +2032,7 @@
       "updatedAt": "2026-12-18T09:06:34Z",
       "createdAt": "2025-04-16T10:25:36Z",
       "pushedAt": "2026-11-21T08:58:59Z",
-      "downloadCount": 12042,
+      "downloadCount": 12049,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2038,12 +2054,6 @@
       "releaseRecencyText": "Released 327 days ago",
       "trendingScore": 37.13,
       "iconUrl": null,
-      "categories": [
-        "ai-chat",
-        "browser",
-        "productivity",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2058,7 +2068,13 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "ai-chat",
+        "browser",
+        "productivity",
+        "trending"
+      ]
     },
     {
       "id": 1418933032,
@@ -2095,7 +2111,7 @@
       "updatedAt": "2026-12-19T03:52:47Z",
       "createdAt": "2026-10-14T13:02:49Z",
       "pushedAt": "2026-10-14T17:17:42Z",
-      "downloadCount": 5561,
+      "downloadCount": 5568,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2117,16 +2133,6 @@
       "releaseRecencyText": "Released 67 days ago",
       "trendingScore": 65.16,
       "iconUrl": "https://raw.githubusercontent.com/vitvu/vitRemote/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
-      "categories": [
-        "browser",
-        "development",
-        "keyboard-ime",
-        "online-media-player",
-        "remote-controller",
-        "streaming-app",
-        "time",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -2143,7 +2149,17 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": "2026-12-21T09:07:03Z"
-      }
+      },
+      "categories": [
+        "browser",
+        "development",
+        "keyboard-ime",
+        "online-media-player",
+        "remote-controller",
+        "streaming-app",
+        "time",
+        "trending"
+      ]
     },
     {
       "id": 1406263184,
@@ -2185,7 +2201,7 @@
       "updatedAt": "2026-12-16T17:15:15Z",
       "createdAt": "2026-10-05T19:05:23Z",
       "pushedAt": "2026-12-21T00:00:38Z",
-      "downloadCount": 2175,
+      "downloadCount": 2176,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2207,16 +2223,6 @@
       "releaseRecencyText": "Released 5 days ago",
       "trendingScore": 70.42,
       "iconUrl": null,
-      "categories": [
-        "ai-chat",
-        "browser",
-        "development",
-        "remote-controller",
-        "security",
-        "system",
-        "tools",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2231,7 +2237,17 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "ai-chat",
+        "browser",
+        "development",
+        "remote-controller",
+        "security",
+        "system",
+        "tools",
+        "trending"
+      ]
     },
     {
       "id": 981425954,
@@ -2289,12 +2305,6 @@
       "releaseRecencyText": "Released 234 days ago",
       "trendingScore": 29.25,
       "iconUrl": null,
-      "categories": [
-        "browser",
-        "internet",
-        "security",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "skipped_oversize",
         "verified": null,
@@ -2309,7 +2319,13 @@
         "vtPermalink": null,
         "reason": "exceeds_size_cap",
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "internet",
+        "security",
+        "trending"
+      ]
     },
     {
       "id": 1458676296,
@@ -2351,7 +2367,7 @@
       "updatedAt": "2026-12-20T22:11:03Z",
       "createdAt": "2026-11-15T10:19:48Z",
       "pushedAt": "2026-12-13T19:54:38Z",
-      "downloadCount": 6682,
+      "downloadCount": 6719,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2371,18 +2387,8 @@
       "latestReleaseDate": "2026-12-11T17:18:11Z",
       "releaseRecency": 9,
       "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 93.86,
+      "trendingScore": 93.11,
       "iconUrl": "https://raw.githubusercontent.com/aman-nitb-cse/Aurex-Browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
-      "categories": [
-        "browser",
-        "dns-hosts",
-        "file-transfer",
-        "internet",
-        "multimedia",
-        "video-players",
-        "security",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2397,7 +2403,17 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "dns-hosts",
+        "file-transfer",
+        "internet",
+        "multimedia",
+        "video-players",
+        "security",
+        "trending"
+      ]
     },
     {
       "id": 1411308752,
@@ -2454,11 +2470,6 @@
       "releaseRecencyText": "Released 12 days ago",
       "trendingScore": 72.49,
       "iconUrl": "https://raw.githubusercontent.com/yufanx79-gif/rikkaST/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "categories": [
-        "ai-chat",
-        "browser",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2473,7 +2484,12 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "ai-chat",
+        "browser",
+        "trending"
+      ]
     },
     {
       "id": 1103753067,
@@ -2518,16 +2534,15 @@
       "releaseRecencyText": "Released 324 days ago",
       "trendingScore": 33.18,
       "iconUrl": null,
-      "categories": [
-        "browser",
-        "trending"
-      ],
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "d10e125b0506de91f153996c2b4e7284fd107e017638add8ead0c4f314f293e7",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -2535,8 +2550,12 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
-      }
+        "checkedAt": "2026-12-21T11:44:52Z"
+      },
+      "categories": [
+        "browser",
+        "trending"
+      ]
     }
   ]
 }

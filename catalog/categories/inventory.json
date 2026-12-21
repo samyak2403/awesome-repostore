@@ -4,8 +4,8 @@
   "name": "Inventory",
   "stringKey": "cat_name_inventory",
   "platform": "android",
-  "lastUpdated": "2026-12-21T09:11:02Z",
-  "totalCount": 11,
+  "lastUpdated": "2026-12-21T11:31:04.583770Z",
+  "totalCount": 10,
   "repositories": [
     {
       "id": 253602846,
@@ -57,11 +57,6 @@
       "releaseRecencyText": "Released 352 days ago",
       "trendingScore": 69.96,
       "iconUrl": "https://raw.githubusercontent.com/patzly/grocy-android/master/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "inventory",
-        "shopping-list",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -76,7 +71,12 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "inventory",
+        "shopping-list",
+        "trending"
+      ]
     },
     {
       "id": 1312705906,
@@ -97,7 +97,7 @@
       "updatedAt": "2026-12-20T22:20:53Z",
       "createdAt": "2026-07-26T10:33:34Z",
       "pushedAt": "2026-08-19T15:06:11Z",
-      "downloadCount": 111535,
+      "downloadCount": 111558,
       "openIssuesCount": 15,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -117,12 +117,8 @@
       "latestReleaseDate": "2026-08-19T15:06:11Z",
       "releaseRecency": 123,
       "releaseRecencyText": "Released 123 days ago",
-      "trendingScore": 29.12,
+      "trendingScore": 28.92,
       "iconUrl": null,
-      "categories": [
-        "inventory",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -137,7 +133,11 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "inventory",
+        "trending"
+      ]
     },
     {
       "id": 95107644,
@@ -162,7 +162,7 @@
       "updatedAt": "2026-12-17T23:33:50Z",
       "createdAt": "2017-06-22T11:16:58Z",
       "pushedAt": "2026-12-18T08:23:54Z",
-      "downloadCount": 6000,
+      "downloadCount": 6008,
       "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -180,14 +180,10 @@
         "publishedAt": "2026-12-18T09:05:17Z"
       },
       "latestReleaseDate": "2026-12-18T09:05:17Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
       "trendingScore": 40.51,
       "iconUrl": null,
-      "categories": [
-        "inventory",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -202,7 +198,11 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "inventory",
+        "trending"
+      ]
     },
     {
       "id": 254320297,
@@ -249,11 +249,6 @@
       "releaseRecencyText": "Released 845 days ago",
       "trendingScore": 40.17,
       "iconUrl": null,
-      "categories": [
-        "inventory",
-        "tools",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -268,7 +263,12 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "inventory",
+        "tools",
+        "trending"
+      ]
     },
     {
       "id": 16749187,
@@ -293,7 +293,7 @@
       "updatedAt": "2026-11-06T02:29:12Z",
       "createdAt": "2014-02-11T23:16:45Z",
       "pushedAt": "2026-12-11T12:47:45Z",
-      "downloadCount": 98,
+      "downloadCount": 99,
       "openIssuesCount": 173,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -315,10 +315,6 @@
       "releaseRecencyText": "Released 1208 days ago",
       "trendingScore": 35.06,
       "iconUrl": null,
-      "categories": [
-        "inventory",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -336,71 +332,11 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": "2026-12-21T09:07:37Z"
-      }
-    },
-    {
-      "id": 94747469,
-      "name": "android-inventory-library",
-      "fullName": "glpi-project/android-inventory-library",
-      "owner": {
-        "login": "glpi-project",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/13361707?v=4"
       },
-      "description": "Inventory client library written in Java for developing applications on Android",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/glpi-project/android-inventory-library",
-      "stargazersCount": 19,
-      "forksCount": 23,
-      "language": "Java",
-      "topics": [
-        "android-inventory",
-        "library"
-      ],
-      "releasesUrl": "https://api.github.com/repos/glpi-project/android-inventory-library/releases{/id}",
-      "updatedAt": "2026-11-30T13:44:32Z",
-      "createdAt": "2017-06-19T07:14:12Z",
-      "pushedAt": "2026-04-01T14:39:38Z",
-      "downloadCount": 403,
-      "openIssuesCount": 4,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "1.6.1",
-          "publishedAt": "2024-12-17T13:35:17Z"
-        }
-      },
-      "androidApk": {
-        "tag": "1.6.1",
-        "fileName": "example_java-v1.6.1.apk",
-        "apkUrl": "https://github.com/glpi-project/android-inventory-library/releases/download/1.6.1/example_java-v1.6.1.apk",
-        "size": 1573815,
-        "publishedAt": "2024-12-17T13:35:17Z"
-      },
-      "latestReleaseDate": "2024-12-17T13:35:17Z",
-      "releaseRecency": 733,
-      "releaseRecencyText": "Released 733 days ago",
-      "trendingScore": 25.08,
-      "iconUrl": null,
       "categories": [
         "inventory",
         "trending"
-      ],
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      }
+      ]
     },
     {
       "id": 1145715921,
@@ -442,7 +378,7 @@
       "updatedAt": "2026-12-03T17:06:14Z",
       "createdAt": "2026-01-30T05:54:29Z",
       "pushedAt": "2026-12-18T18:15:01Z",
-      "downloadCount": 4660,
+      "downloadCount": 4661,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -460,15 +396,10 @@
         "publishedAt": "2026-12-17T09:45:57Z"
       },
       "latestReleaseDate": "2026-12-17T09:45:57Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
       "trendingScore": 20.51,
       "iconUrl": null,
-      "categories": [
-        "inventory",
-        "tools",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -483,7 +414,12 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "inventory",
+        "tools",
+        "trending"
+      ]
     },
     {
       "id": 1168911239,
@@ -530,11 +466,6 @@
       "releaseRecencyText": "Released today",
       "trendingScore": 25.68,
       "iconUrl": null,
-      "categories": [
-        "inventory",
-        "tools",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -549,7 +480,12 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "inventory",
+        "tools",
+        "trending"
+      ]
     },
     {
       "id": 1427215588,
@@ -585,7 +521,7 @@
       "updatedAt": "2026-12-20T02:13:25Z",
       "createdAt": "2026-10-20T15:30:31Z",
       "pushedAt": "2026-12-20T18:07:14Z",
-      "downloadCount": 35,
+      "downloadCount": 36,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -607,13 +543,6 @@
       "releaseRecencyText": "Released yesterday",
       "trendingScore": 23.28,
       "iconUrl": null,
-      "categories": [
-        "calendar-agenda",
-        "finance-manager",
-        "inventory",
-        "tools",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -631,7 +560,14 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": "2026-12-21T09:07:01Z"
-      }
+      },
+      "categories": [
+        "calendar-agenda",
+        "finance-manager",
+        "inventory",
+        "tools",
+        "trending"
+      ]
     },
     {
       "id": 931739314,
@@ -693,12 +629,6 @@
       "releaseRecencyText": "Released 35 days ago",
       "trendingScore": 20.2,
       "iconUrl": null,
-      "categories": [
-        "inventory",
-        "shopping-list",
-        "tools",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -713,7 +643,13 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "inventory",
+        "shopping-list",
+        "tools",
+        "trending"
+      ]
     },
     {
       "id": 1409639268,
@@ -764,10 +700,6 @@
       "releaseRecencyText": "Released 62 days ago",
       "trendingScore": 62.14,
       "iconUrl": "https://raw.githubusercontent.com/exquisiteskink/Stillroom/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "categories": [
-        "inventory",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -782,7 +714,11 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "inventory",
+        "trending"
+      ]
     }
   ]
 }

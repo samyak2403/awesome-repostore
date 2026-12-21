@@ -4,7 +4,7 @@
   "name": "News",
   "stringKey": "cat_name_news",
   "platform": "android",
-  "lastUpdated": "2026-12-21T09:11:02Z",
+  "lastUpdated": "2026-12-21T11:31:04.583770Z",
   "totalCount": 21,
   "repositories": [
     {
@@ -33,10 +33,10 @@
         "rss-reader"
       ],
       "releasesUrl": "https://api.github.com/repos/ReadYouApp/ReadYou/releases{/id}",
-      "updatedAt": "2026-12-21T07:14:52Z",
+      "updatedAt": "2026-12-21T11:19:18Z",
       "createdAt": "2022-03-01T16:58:16Z",
       "pushedAt": "2026-08-11T17:26:59Z",
-      "downloadCount": 202626,
+      "downloadCount": 202639,
       "openIssuesCount": 502,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -58,13 +58,6 @@
       "releaseRecencyText": "Released 200 days ago",
       "trendingScore": 136.92,
       "iconUrl": "https://raw.githubusercontent.com/ReadYouApp/ReadYou/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "internet",
-        "news",
-        "reading",
-        "theming",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -79,7 +72,14 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "internet",
+        "news",
+        "reading",
+        "theming",
+        "trending"
+      ]
     },
     {
       "id": 101248,
@@ -110,8 +110,8 @@
       "releasesUrl": "https://api.github.com/repos/samuelclay/NewsBlur/releases{/id}",
       "updatedAt": "2026-12-20T13:47:46Z",
       "createdAt": "2009-01-05T14:00:43Z",
-      "pushedAt": "2026-12-21T08:32:16Z",
-      "downloadCount": 4408,
+      "pushedAt": "2026-12-21T09:05:27Z",
+      "downloadCount": 4409,
       "openIssuesCount": 283,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -133,27 +133,31 @@
       "releaseRecencyText": "Released 291 days ago",
       "trendingScore": 45.56,
       "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "2080cf786719ca8e68643615f1cb8273a1830240c16d3412f4c2f1557fa15384",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [
+          "Google Play Billing"
+        ],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T11:44:50Z"
+      },
       "categories": [
         "internet",
         "news",
         "reading",
         "trending"
-      ],
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      }
+      ]
     },
     {
       "id": 418086942,
@@ -195,7 +199,7 @@
       "updatedAt": "2026-12-21T07:03:39Z",
       "createdAt": "2021-10-17T10:03:14Z",
       "pushedAt": "2026-12-21T07:51:54Z",
-      "downloadCount": 112222,
+      "downloadCount": 112385,
       "openIssuesCount": 66,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -215,22 +219,8 @@
       "latestReleaseDate": "2026-12-21T02:17:03Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 157.69,
+      "trendingScore": 157.65,
       "iconUrl": "https://raw.githubusercontent.com/plainhub/plain-app/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "browser",
-        "contact",
-        "internet",
-        "local-media-player",
-        "multimedia",
-        "news",
-        "note",
-        "phone-sms",
-        "science-education",
-        "theming",
-        "productivity",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -245,7 +235,21 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "browser",
+        "contact",
+        "internet",
+        "local-media-player",
+        "multimedia",
+        "news",
+        "note",
+        "phone-sms",
+        "science-education",
+        "theming",
+        "productivity",
+        "trending"
+      ]
     },
     {
       "id": 23427654,
@@ -274,7 +278,7 @@
       "updatedAt": "2026-12-19T19:39:25Z",
       "createdAt": "2014-08-28T12:50:32Z",
       "pushedAt": "2026-12-21T08:21:35Z",
-      "downloadCount": 218309,
+      "downloadCount": 218320,
       "openIssuesCount": 255,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -296,13 +300,6 @@
       "releaseRecencyText": "Released 28 days ago",
       "trendingScore": 113.21,
       "iconUrl": "https://raw.githubusercontent.com/spacecowboy/Feeder/master/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "internet",
-        "news",
-        "reading",
-        "social-network",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -317,7 +314,14 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "internet",
+        "news",
+        "reading",
+        "social-network",
+        "trending"
+      ]
     },
     {
       "id": 632826313,
@@ -341,9 +345,9 @@
       "releasesUrl": "https://api.github.com/repos/msasikanth/twine/releases{/id}",
       "updatedAt": "2026-12-21T07:10:30Z",
       "createdAt": "2023-04-26T08:01:11Z",
-      "pushedAt": "2026-12-21T08:29:50Z",
-      "downloadCount": 17569,
-      "openIssuesCount": 17,
+      "pushedAt": "2026-12-21T09:21:50Z",
+      "downloadCount": 17571,
+      "openIssuesCount": 18,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -364,12 +368,6 @@
       "releaseRecencyText": "Released 7 days ago",
       "trendingScore": 67.18,
       "iconUrl": "https://raw.githubusercontent.com/msasikanth/twine/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "internet",
-        "news",
-        "reading",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -384,7 +382,13 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "internet",
+        "news",
+        "reading",
+        "trending"
+      ]
     },
     {
       "id": 330334224,
@@ -411,7 +415,7 @@
       "updatedAt": "2026-12-21T02:24:50Z",
       "createdAt": "2021-01-17T07:04:38Z",
       "pushedAt": "2026-11-03T00:34:49Z",
-      "downloadCount": 52148,
+      "downloadCount": 52149,
       "openIssuesCount": 90,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -433,12 +437,6 @@
       "releaseRecencyText": "Released 48 days ago",
       "trendingScore": 35.52,
       "iconUrl": null,
-      "categories": [
-        "internet",
-        "news",
-        "reading",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -453,7 +451,13 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "internet",
+        "news",
+        "reading",
+        "trending"
+      ]
     },
     {
       "id": 441600120,
@@ -466,7 +470,7 @@
       "description": "A highly customizable, open-source Hacker News client.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Livinglist/Hacki",
-      "stargazersCount": 1655,
+      "stargazersCount": 1656,
       "forksCount": 136,
       "language": "Dart",
       "topics": [
@@ -483,11 +487,11 @@
         "mobile-app"
       ],
       "releasesUrl": "https://api.github.com/repos/Livinglist/Hacki/releases{/id}",
-      "updatedAt": "2026-12-20T23:42:29Z",
+      "updatedAt": "2026-12-21T09:46:36Z",
       "createdAt": "2021-12-25T03:59:50Z",
-      "pushedAt": "2026-12-20T14:32:24Z",
-      "downloadCount": 28032,
-      "openIssuesCount": 37,
+      "pushedAt": "2026-12-21T11:26:41Z",
+      "downloadCount": 28033,
+      "openIssuesCount": 38,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -506,13 +510,8 @@
       "latestReleaseDate": "2026-10-11T00:19:28Z",
       "releaseRecency": 71,
       "releaseRecencyText": "Released 71 days ago",
-      "trendingScore": 55.17,
+      "trendingScore": 55.18,
       "iconUrl": "https://raw.githubusercontent.com/Livinglist/Hacki/master/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "forum",
-        "news",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -527,7 +526,12 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "forum",
+        "news",
+        "trending"
+      ]
     },
     {
       "id": 1125348758,
@@ -541,7 +545,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/jean-voila/FeurStagram",
       "stargazersCount": 1592,
-      "forksCount": 115,
+      "forksCount": 116,
       "language": "Java",
       "topics": [
         "android",
@@ -567,7 +571,7 @@
       "updatedAt": "2026-12-21T05:34:22Z",
       "createdAt": "2025-12-30T15:11:35Z",
       "pushedAt": "2026-12-11T20:20:07Z",
-      "downloadCount": 345220,
+      "downloadCount": 345368,
       "openIssuesCount": 61,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -589,10 +593,6 @@
       "releaseRecencyText": "Released 9 days ago",
       "trendingScore": 149.69,
       "iconUrl": null,
-      "categories": [
-        "news",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "skipped_oversize",
         "verified": null,
@@ -607,7 +607,11 @@
         "vtPermalink": null,
         "reason": "exceeds_size_cap",
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "news",
+        "trending"
+      ]
     },
     {
       "id": 610083236,
@@ -644,7 +648,7 @@
       "updatedAt": "2026-12-20T09:51:18Z",
       "createdAt": "2023-03-06T03:41:04Z",
       "pushedAt": "2026-12-21T03:36:18Z",
-      "downloadCount": 141916,
+      "downloadCount": 141960,
       "openIssuesCount": 21,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -666,12 +670,6 @@
       "releaseRecencyText": "Released 2 days ago",
       "trendingScore": 121.01,
       "iconUrl": "https://raw.githubusercontent.com/jocmp/capyreader/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "internet",
-        "news",
-        "reading",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -686,7 +684,13 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "internet",
+        "news",
+        "reading",
+        "trending"
+      ]
     },
     {
       "id": 317484009,
@@ -715,7 +719,7 @@
       "updatedAt": "2026-12-16T04:23:24Z",
       "createdAt": "2020-12-01T09:05:53Z",
       "pushedAt": "2026-08-28T02:29:35Z",
-      "downloadCount": 40438,
+      "downloadCount": 40444,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -735,13 +739,8 @@
       "latestReleaseDate": "2026-04-02T03:43:57Z",
       "releaseRecency": 263,
       "releaseRecencyText": "Released 263 days ago",
-      "trendingScore": 29.39,
+      "trendingScore": 29.38,
       "iconUrl": null,
-      "categories": [
-        "internet",
-        "news",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -756,7 +755,12 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "internet",
+        "news",
+        "trending"
+      ]
     },
     {
       "id": 754217830,
@@ -798,7 +802,7 @@
       "updatedAt": "2026-12-18T18:11:05Z",
       "createdAt": "2024-02-07T16:20:43Z",
       "pushedAt": "2026-12-20T17:14:20Z",
-      "downloadCount": 13464,
+      "downloadCount": 13466,
       "openIssuesCount": 19,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -820,15 +824,6 @@
       "releaseRecencyText": "Released 35 days ago",
       "trendingScore": 93.57,
       "iconUrl": "https://raw.githubusercontent.com/SkyD666/PodAura/master/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "internet",
-        "local-media-player",
-        "multimedia",
-        "video-players",
-        "news",
-        "podcast",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -843,7 +838,16 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "internet",
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "news",
+        "podcast",
+        "trending"
+      ]
     },
     {
       "id": 644499668,
@@ -863,9 +867,9 @@
       "releasesUrl": "https://api.github.com/repos/SimonHalvdansson/Harmonic-HN/releases{/id}",
       "updatedAt": "2026-12-21T06:48:54Z",
       "createdAt": "2023-05-23T16:36:56Z",
-      "pushedAt": "2026-12-18T20:07:19Z",
-      "downloadCount": 15082,
-      "openIssuesCount": 3,
+      "pushedAt": "2026-12-21T11:10:16Z",
+      "downloadCount": 15095,
+      "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -886,11 +890,6 @@
       "releaseRecencyText": "Released 9 days ago",
       "trendingScore": 41.16,
       "iconUrl": null,
-      "categories": [
-        "forum",
-        "news",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -905,7 +904,12 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "forum",
+        "news",
+        "trending"
+      ]
     },
     {
       "id": 1124960339,
@@ -918,8 +922,8 @@
       "description": "📺 Highly customizable, privacy-focused YouTube client for power users. Also follows Twitch, SoundCloud, PeerTube, podcasts, RSS, and anything yt-dlp can play.",
       "defaultBranch": "development",
       "htmlUrl": "https://github.com/OpenTubeX/OpenTubeX",
-      "stargazersCount": 888,
-      "forksCount": 56,
+      "stargazersCount": 890,
+      "forksCount": 57,
       "language": "JavaScript",
       "topics": [
         "ad-free",
@@ -944,11 +948,11 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/OpenTubeX/OpenTubeX/releases{/id}",
-      "updatedAt": "2026-12-21T05:54:38Z",
+      "updatedAt": "2026-12-21T11:31:20Z",
       "createdAt": "2025-12-29T23:15:50Z",
-      "pushedAt": "2026-12-21T08:26:08Z",
-      "downloadCount": 151233,
-      "openIssuesCount": 75,
+      "pushedAt": "2026-12-21T11:13:15Z",
+      "downloadCount": 151692,
+      "openIssuesCount": 79,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -967,20 +971,8 @@
       "latestReleaseDate": "2026-12-17T23:31:48Z",
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 64.89,
+      "trendingScore": 65.0,
       "iconUrl": "https://raw.githubusercontent.com/OpenTubeX/OpenTubeX/development/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "connectivity",
-        "internet",
-        "music-audio",
-        "video-players",
-        "news",
-        "online-media-player",
-        "podcast",
-        "security",
-        "streaming-app",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -995,7 +987,19 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "connectivity",
+        "internet",
+        "music-audio",
+        "video-players",
+        "news",
+        "online-media-player",
+        "podcast",
+        "security",
+        "streaming-app",
+        "trending"
+      ]
     },
     {
       "id": 1168915456,
@@ -1030,7 +1034,7 @@
       "updatedAt": "2026-12-18T18:12:29Z",
       "createdAt": "2026-02-28T00:04:37Z",
       "pushedAt": "2026-09-23T13:56:05Z",
-      "downloadCount": 8558,
+      "downloadCount": 8562,
       "openIssuesCount": 57,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1052,13 +1056,6 @@
       "releaseRecencyText": "Released 88 days ago",
       "trendingScore": 75.59,
       "iconUrl": "https://raw.githubusercontent.com/aimok04/podium/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "internet",
-        "news",
-        "podcast",
-        "theming",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1073,7 +1070,14 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "internet",
+        "news",
+        "podcast",
+        "theming",
+        "trending"
+      ]
     },
     {
       "id": 1138058683,
@@ -1114,7 +1118,7 @@
       "updatedAt": "2026-12-20T14:23:23Z",
       "createdAt": "2026-01-20T07:32:39Z",
       "pushedAt": "2026-12-20T10:11:22Z",
-      "downloadCount": 5722,
+      "downloadCount": 5732,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1136,12 +1140,6 @@
       "releaseRecencyText": "Released 7 days ago",
       "trendingScore": 74.84,
       "iconUrl": null,
-      "categories": [
-        "internet",
-        "news",
-        "podcast",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1156,7 +1154,13 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "internet",
+        "news",
+        "podcast",
+        "trending"
+      ]
     },
     {
       "id": 659820175,
@@ -1183,7 +1187,7 @@
       "updatedAt": "2026-12-05T00:48:38Z",
       "createdAt": "2023-06-28T16:18:36Z",
       "pushedAt": "2026-07-26T17:55:39Z",
-      "downloadCount": 16580,
+      "downloadCount": 16581,
       "openIssuesCount": 21,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1205,10 +1209,6 @@
       "releaseRecencyText": "Released 242 days ago",
       "trendingScore": 51.42,
       "iconUrl": "https://raw.githubusercontent.com/Kalbra/NoReel/master/app/src/main/ic_launcher-playstore.png",
-      "categories": [
-        "news",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1223,7 +1223,11 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "news",
+        "trending"
+      ]
     },
     {
       "id": 1442193641,
@@ -1250,7 +1254,7 @@
       "updatedAt": "2026-12-21T07:24:57Z",
       "createdAt": "2026-11-01T20:10:48Z",
       "pushedAt": "2026-11-01T20:32:38Z",
-      "downloadCount": 385,
+      "downloadCount": 386,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1272,13 +1276,6 @@
       "releaseRecencyText": "Released 49 days ago",
       "trendingScore": 88.55,
       "iconUrl": "https://raw.githubusercontent.com/ephraimduncan/hackertube.tv/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "categories": [
-        "forum",
-        "video-players",
-        "news",
-        "online-media-player",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1295,7 +1292,14 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": "2026-12-21T09:07:06Z"
-      }
+      },
+      "categories": [
+        "forum",
+        "video-players",
+        "news",
+        "online-media-player",
+        "trending"
+      ]
     },
     {
       "id": 1097484232,
@@ -1346,15 +1350,8 @@
       "latestReleaseDate": "2026-12-11T15:07:24Z",
       "releaseRecency": 9,
       "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 20.16,
+      "trendingScore": 20.15,
       "iconUrl": null,
-      "categories": [
-        "internet",
-        "messaging",
-        "news",
-        "social-network",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1369,7 +1366,14 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "internet",
+        "messaging",
+        "news",
+        "social-network",
+        "trending"
+      ]
     },
     {
       "id": 1317706164,
@@ -1433,19 +1437,15 @@
       "releaseRecencyText": "Released 36 days ago",
       "trendingScore": 33.79,
       "iconUrl": null,
-      "categories": [
-        "ai-chat",
-        "internet",
-        "news",
-        "time",
-        "trending"
-      ],
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "455843d463da7d8b580d9b35645db0ea89ef02cd81cf84c55b7863f01e052031",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -1453,8 +1453,15 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
-      }
+        "checkedAt": "2026-12-21T11:44:51Z"
+      },
+      "categories": [
+        "ai-chat",
+        "internet",
+        "news",
+        "time",
+        "trending"
+      ]
     },
     {
       "id": 1334877458,
@@ -1493,7 +1500,7 @@
       "updatedAt": "2026-12-17T07:09:55Z",
       "createdAt": "2026-08-15T07:16:11Z",
       "pushedAt": "2026-12-16T04:12:50Z",
-      "downloadCount": 3561,
+      "downloadCount": 3563,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1515,16 +1522,6 @@
       "releaseRecencyText": "Released 5 days ago",
       "trendingScore": 58.47,
       "iconUrl": "https://raw.githubusercontent.com/RizkLee/MetroVerse/main/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "internet",
-        "local-media-player",
-        "music-audio",
-        "video-players",
-        "news",
-        "online-media-player",
-        "podcast",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1539,7 +1536,17 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "internet",
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "news",
+        "online-media-player",
+        "podcast",
+        "trending"
+      ]
     },
     {
       "id": 1287036472,
@@ -1571,7 +1578,7 @@
       "updatedAt": "2026-12-17T04:15:36Z",
       "createdAt": "2026-07-02T10:15:40Z",
       "pushedAt": "2026-12-19T12:27:06Z",
-      "downloadCount": 1152,
+      "downloadCount": 1153,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1591,14 +1598,8 @@
       "latestReleaseDate": "2026-12-19T12:17:20Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "trendingScore": 68.09,
+      "trendingScore": 68.07,
       "iconUrl": "https://raw.githubusercontent.com/Acamol/Captain-qBit/develop/fastlane/metadata/android/en-US/images/icon.png",
-      "categories": [
-        "file-transfer",
-        "internet",
-        "news",
-        "trending"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1613,7 +1614,13 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "file-transfer",
+        "internet",
+        "news",
+        "trending"
+      ]
     }
   ]
 }

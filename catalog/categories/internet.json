@@ -4,7 +4,7 @@
   "name": "Internet",
   "stringKey": "cat_name_internet",
   "platform": "android",
-  "lastUpdated": "2026-12-21T08:40:13.750768Z",
+  "lastUpdated": "2026-12-21T09:10:24Z",
   "totalCount": 48,
   "repositories": [
     {
@@ -63,7 +63,22 @@
         "music-audio",
         "video-players",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 531380835,
@@ -131,7 +146,22 @@
         "development",
         "internet",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      }
     },
     {
       "id": 497133950,
@@ -195,7 +225,22 @@
         "video-players",
         "online-media-player",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      }
     },
     {
       "id": 125118418,
@@ -255,7 +300,22 @@
         "network-analyzer",
         "vpn",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 464981831,
@@ -314,7 +374,22 @@
         "reading",
         "theming",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 101248,
@@ -373,7 +448,22 @@
         "news",
         "reading",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 418086942,
@@ -450,7 +540,22 @@
         "theming",
         "productivity",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 22486533,
@@ -504,7 +609,22 @@
         "games",
         "internet",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 44877925,
@@ -551,7 +671,27 @@
         "firewall",
         "internet",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "150a0362f04408c2d3cc7fb38d7e126445019d523489c8d82df6fb456c4e6ad2",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [
+          "Google Play Billing"
+        ],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T09:08:01Z"
+      }
     },
     {
       "id": 4063516,
@@ -605,7 +745,22 @@
         "internet",
         "keyboard-ime",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 23427654,
@@ -662,7 +817,22 @@
         "reading",
         "social-network",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1240022612,
@@ -722,7 +892,22 @@
         "internet",
         "security",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      }
     },
     {
       "id": 1323999388,
@@ -787,7 +972,22 @@
         "sports-health",
         "workout",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 632826313,
@@ -839,7 +1039,22 @@
         "news",
         "reading",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1191699186,
@@ -908,7 +1123,22 @@
         "video-players",
         "online-media-player",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 330334224,
@@ -962,7 +1192,22 @@
         "news",
         "reading",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1127587226,
@@ -1025,7 +1270,22 @@
         "online-media-player",
         "theming",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      }
     },
     {
       "id": 610083236,
@@ -1089,7 +1349,22 @@
         "news",
         "reading",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 317484009,
@@ -1144,7 +1419,22 @@
         "internet",
         "news",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 754217830,
@@ -1216,7 +1506,22 @@
         "news",
         "podcast",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 843422414,
@@ -1291,7 +1596,22 @@
         "streaming-app",
         "vpn",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      }
     },
     {
       "id": 1124960339,
@@ -1366,7 +1686,22 @@
         "security",
         "streaming-app",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1185921647,
@@ -1435,7 +1770,22 @@
         "internet",
         "reading",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1122601977,
@@ -1493,7 +1843,22 @@
         "security",
         "tools",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 874367603,
@@ -1548,7 +1913,22 @@
         "internet",
         "vpn",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1412791111,
@@ -1620,7 +2000,22 @@
         "security",
         "voice-video-chat",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1168915456,
@@ -1683,7 +2078,22 @@
         "podcast",
         "theming",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1032247222,
@@ -1745,7 +2155,22 @@
         "connectivity",
         "internet",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1388185153,
@@ -1817,7 +2242,22 @@
         "online-media-player",
         "security",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1138058683,
@@ -1885,7 +2325,22 @@
         "news",
         "podcast",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1221635425,
@@ -1954,7 +2409,22 @@
         "multimedia",
         "video-players",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1240823990,
@@ -2010,7 +2480,22 @@
         "internet",
         "time",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 775277201,
@@ -2080,7 +2565,22 @@
         "tools",
         "translation-dictionary",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1411715994,
@@ -2151,7 +2651,24 @@
         "video-players",
         "online-media-player",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "14dfa90c4fccb52839fc65f9b888483c2ee8d39f0e7f59e8a597783580909481",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T09:07:43Z"
+      }
     },
     {
       "id": 1381162334,
@@ -2212,7 +2729,24 @@
         "security",
         "theming",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "d0be5b08d8a77ab9713a315d9e438988172b278fc12e394d4a30313e25e10f3d",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T09:07:02Z"
+      }
     },
     {
       "id": 1097484232,
@@ -2271,7 +2805,22 @@
         "news",
         "social-network",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1472380680,
@@ -2333,7 +2882,24 @@
         "development",
         "internet",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "e3dcac2e85afac9b8112fe187a2629cd9c1ee73bce4794b0f63df6ed8194ddc1",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T09:07:43Z"
+      }
     },
     {
       "id": 1317706164,
@@ -2403,7 +2969,22 @@
         "news",
         "time",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1334877458,
@@ -2473,7 +3054,22 @@
         "online-media-player",
         "podcast",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1163695448,
@@ -2543,7 +3139,22 @@
         "security",
         "weather",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1163722813,
@@ -2607,7 +3218,22 @@
         "theming",
         "wallpaper",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1283752568,
@@ -2669,7 +3295,22 @@
         "internet",
         "launcher",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 981425954,
@@ -2732,7 +3373,22 @@
         "internet",
         "security",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      }
     },
     {
       "id": 1458676296,
@@ -2805,7 +3461,22 @@
         "video-players",
         "security",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1287036472,
@@ -2864,7 +3535,22 @@
         "internet",
         "news",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1234895843,
@@ -2933,7 +3619,22 @@
         "radio",
         "streaming-app",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1137055614,
@@ -2997,7 +3698,22 @@
         "radio",
         "streaming-app",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 1472734444,
@@ -3055,7 +3771,24 @@
         "sports-health",
         "time",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "940b2c4d94cc7a3e8e8370086611faaf54dc9a280fe277ea824c7f4055f830cb",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T09:06:54Z"
+      }
     }
   ]
 }

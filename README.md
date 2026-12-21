@@ -125,6 +125,7 @@ Each catalog file uses a standard Android catalog envelope with `iconUrl`, `andr
         "publishedAt": "2026-03-06T12:00:00Z"
       },
       "apkSecurity": {
+        "status": "verified",
         "verified": true,
         "signed": true,
         "signatureSchemes": ["v2+"],

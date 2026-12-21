@@ -4,7 +4,7 @@
   "name": "Wallet",
   "stringKey": "cat_name_wallet",
   "platform": "android",
-  "lastUpdated": "2026-12-21T08:40:13.750768Z",
+  "lastUpdated": "2026-12-21T09:10:24Z",
   "totalCount": 4,
   "repositories": [
     {
@@ -59,7 +59,22 @@
         "money",
         "wallet",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      }
     },
     {
       "id": 141427485,
@@ -114,7 +129,22 @@
         "browser",
         "wallet",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      }
     },
     {
       "id": 430749584,
@@ -181,7 +211,22 @@
         "money",
         "wallet",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      }
     },
     {
       "id": 171051201,
@@ -248,7 +293,22 @@
         "social-network",
         "wallet",
         "trending"
-      ]
+      ],
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      }
     }
   ]
 }

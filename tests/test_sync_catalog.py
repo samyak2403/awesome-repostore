@@ -500,6 +500,8 @@ def test_enrich_catalog_security_drops_unsigned_and_reuses_cache(tmp_path):
     good_url = "https://example.test/good.apk"
     bad_url = "https://example.test/unsigned.apk"
     cached_url = "https://example.test/cached.apk"
+    pending_url = "https://example.test/later.apk"
+    oversize_url = "https://example.test/huge.apk"
 
     trending_file = tmp_path / "trending.json"
     trending_file.write_text(
@@ -507,11 +509,17 @@ def test_enrich_catalog_security_drops_unsigned_and_reuses_cache(tmp_path):
             {
                 "category": "trending",
                 "platform": "android",
-                "totalCount": 3,
+                "totalCount": 5,
                 "repositories": [
                     {"fullName": "a/good", "androidApk": {"apkUrl": good_url, "size": 100}},
-                    {"fullName": "b/unsigned", "androidApk": {"apkUrl": bad_url, "size": 100}},
-                    {"fullName": "c/cached", "androidApk": {"apkUrl": cached_url, "size": 100}},
+                    {"fullName": "b/unsigned", "androidApk": {"apkUrl": bad_url, "size": 200}},
+                    {"fullName": "c/cached", "androidApk": {"apkUrl": cached_url, "size": 300}},
+                    {
+                        "fullName": "d/later",
+                        "androidApk": {"apkUrl": pending_url, "size": 500},
+                        "apkSecurity": {"status": "pending", "verified": None},
+                    },
+                    {"fullName": "e/huge", "androidApk": {"apkUrl": oversize_url, "size": apk_check.MAX_APK_SCAN_BYTES + 1}},
                 ],
             }
         ),
@@ -526,17 +534,21 @@ def test_enrich_catalog_security_drops_unsigned_and_reuses_cache(tmp_path):
         downloaded_urls.append(url)
         return _FakeApkResponse(good_apk if url == good_url else bad_apk)
 
-    prior = {cached_url: {"verified": True, "signed": True, "sha256": "abc", "trackerCount": 0}}
+    prior = {cached_url: {"status": "verified", "verified": True, "signed": True, "sha256": "abc", "trackerCount": 0}}
     with mock.patch.object(aiohttp.ClientSession, "get", fake_get):
         scanned, reused, rejected = asyncio.run(
-            apk_check.enrich_catalog_security(str(tmp_path), prior_cache=prior, scan_limit=10)
+            apk_check.enrich_catalog_security(str(tmp_path), prior_cache=prior, scan_limit=2)
         )
 
     assert scanned == 2
     assert reused == 1
     assert rejected == 1
+    assert downloaded_urls == [good_url, bad_url]
     assert cached_url not in downloaded_urls
 
     out = json.loads(trending_file.read_text(encoding="utf-8"))
-    assert [r["fullName"] for r in out["repositories"]] == ["a/good", "c/cached"]
-    assert out["totalCount"] == 2
+    assert [r["fullName"] for r in out["repositories"]] == ["a/good", "c/cached", "d/later", "e/huge"]
+    assert out["repositories"][0]["apkSecurity"]["status"] == "verified"
+    assert out["repositories"][2]["apkSecurity"]["status"] == "pending"
+    assert out["repositories"][3]["apkSecurity"]["status"] == "skipped_oversize"
+    assert out["totalCount"] == 4

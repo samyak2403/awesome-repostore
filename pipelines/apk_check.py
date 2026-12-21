@@ -207,6 +207,7 @@ async def scan_apk_url(
         reason = f"virustotal_detected:{vt_detected}"
 
     return {
+        "status": "verified" if verified else "rejected",
         "verified": verified,
         "signed": report["signed"],
         "signatureSchemes": report["signatureSchemes"],
@@ -219,6 +220,25 @@ async def scan_apk_url(
         "vtPermalink": vt_link,
         "reason": reason,
         "checkedAt": _utcnow_iso(),
+    }
+
+
+def _pending_security(size: int = 0) -> dict:
+    oversize = bool(size and size > MAX_APK_SCAN_BYTES)
+    return {
+        "status": "skipped_oversize" if oversize else "pending",
+        "verified": None,
+        "signed": None,
+        "signatureSchemes": [],
+        "sha256": None,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": None,
+        "vtPermalink": None,
+        "reason": "exceeds_size_cap" if oversize else None,
+        "checkedAt": None,
     }
 
 
@@ -242,7 +262,7 @@ def load_security_cache(catalog_dir: str) -> dict[str, dict]:
         for repo in repos:
             apk_url = (repo.get("androidApk") or {}).get("apkUrl")
             sec = repo.get("apkSecurity")
-            if apk_url and isinstance(sec, dict) and "verified" in sec:
+            if apk_url and isinstance(sec, dict) and sec.get("verified") is not None:
                 cache.setdefault(apk_url, sec)
     return cache
 
@@ -257,14 +277,11 @@ async def enrich_catalog_security(
 
     Returns `(scanned_now, cached_reused, rejected_count)`.
     """
-    if scan_limit == 0:
-        return 0, 0, 0
-
     cache = dict(prior_cache or {})
     cache.update(load_security_cache(catalog_dir))
 
     loaded: dict[str, dict] = {}
-    pending_urls: list[str] = []
+    pending_items: list[tuple[int, str]] = []
     seen_urls: set[str] = set()
 
     for filename in ("trending.json", "new-releases.json", "most-popular.json"):
@@ -283,9 +300,11 @@ async def enrich_catalog_security(
             if size and size > MAX_APK_SCAN_BYTES:
                 continue
             seen_urls.add(apk_url)
-            pending_urls.append(apk_url)
+            pending_items.append((size if size > 0 else MAX_APK_SCAN_BYTES, apk_url))
 
-    to_scan = pending_urls if scan_limit < 0 else pending_urls[:scan_limit]
+    pending_items.sort(key=lambda item: item[0])
+    pending_urls = [url for _, url in pending_items]
+    to_scan = [] if scan_limit == 0 else (pending_urls if scan_limit < 0 else pending_urls[:scan_limit])
     scanned_now = 0
     vt_api_key = os.environ.get("VT_API_KEY", "").strip()
 
@@ -309,15 +328,18 @@ async def enrich_catalog_security(
     for path, data in loaded.items():
         kept: list[dict] = []
         for repo in data.get("repositories", []):
-            apk_url = (repo.get("androidApk") or {}).get("apkUrl")
+            apk = repo.get("androidApk") or {}
+            apk_url = apk.get("apkUrl")
             sec = cache.get(apk_url) if apk_url else None
             if sec is not None:
-                if not sec.get("verified", True):
+                if sec.get("verified") is False:
                     rejected_repos.add(repo.get("fullName", apk_url or ""))
                     continue
                 repo["apkSecurity"] = sec
                 if apk_url not in newly_scanned_urls:
                     reused_urls.add(apk_url)
+            else:
+                repo["apkSecurity"] = _pending_security(apk.get("size") or 0)
             kept.append(repo)
         data["repositories"] = kept
         data["totalCount"] = len(kept)

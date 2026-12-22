@@ -4,8 +4,8 @@
   "name": "Icon Pack",
   "stringKey": "cat_name_icon_pack",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 6,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 8,
   "repositories": [
     {
       "id": 529537665,
@@ -236,7 +236,7 @@
       "description": "Minimalist, fast Niagara-inspired Android launcher built with Kotlin and Jetpack Compose",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/bonfiglioalessio/openLauncher",
-      "stargazersCount": 224,
+      "stargazersCount": 231,
       "forksCount": 16,
       "language": "Kotlin",
       "topics": [
@@ -262,11 +262,11 @@
         "privacy"
       ],
       "releasesUrl": "https://api.github.com/repos/bonfiglioalessio/openLauncher/releases{/id}",
-      "updatedAt": "2026-12-21T11:22:39Z",
+      "updatedAt": "2026-12-22T07:56:47Z",
       "createdAt": "2026-12-02T16:16:08Z",
-      "pushedAt": "2026-12-21T11:23:02Z",
-      "downloadCount": 3630,
-      "openIssuesCount": 7,
+      "pushedAt": "2026-12-21T15:42:11Z",
+      "downloadCount": 3939,
+      "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -283,9 +283,8 @@
         "publishedAt": "2026-12-19T13:04:44Z"
       },
       "latestReleaseDate": "2026-12-19T13:04:44Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 351.89,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
       "iconUrl": "https://raw.githubusercontent.com/bonfiglioalessio/openLauncher/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -309,7 +308,8 @@
         "launcher",
         "security",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -390,6 +390,79 @@
       ]
     },
     {
+      "id": 1460991958,
+      "name": "OriginOS-Studio",
+      "fullName": "Holy3holy-dev/OriginOS-Studio",
+      "owner": {
+        "login": "Holy3holy-dev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/267288022?v=4"
+      },
+      "description": "OriginOS Studio 4.0 — единый центр кастомизации vivo / iQOO без root (CN OriginOS & Global Funtouch OS): иконки, APK-паки, темы, шрифты, виджеты, Островок и Сообщество",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio",
+      "stargazersCount": 48,
+      "forksCount": 1,
+      "language": "Python",
+      "topics": [
+        "android",
+        "customization",
+        "funtouchos",
+        "icon-pack",
+        "iqoo",
+        "material-you",
+        "originos",
+        "originos-studio",
+        "themes",
+        "vivo",
+        "widgets"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Holy3holy-dev/OriginOS-Studio/releases{/id}",
+      "updatedAt": "2026-12-21T09:15:32Z",
+      "createdAt": "2026-11-17T06:11:11Z",
+      "pushedAt": "2026-12-22T06:47:20Z",
+      "downloadCount": 60772,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.0.33",
+          "publishedAt": "2026-12-22T06:47:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.0.33",
+        "fileName": "OriginOS-Studio-4.0.33.apk",
+        "apkUrl": "https://github.com/Holy3holy-dev/OriginOS-Studio/releases/download/v4.0.33/OriginOS-Studio-4.0.33.apk",
+        "size": 8121766,
+        "publishedAt": "2026-12-22T06:47:18Z"
+      },
+      "latestReleaseDate": "2026-12-22T06:47:18Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "icon-pack",
+        "theming",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1196862670,
       "name": "iOSIconPack",
       "fullName": "SysAdminDoc/iOSIconPack",
@@ -440,7 +513,7 @@
       "releaseRecency": 104,
       "releaseRecencyText": "Released 104 days ago",
       "trendingScore": 30.94,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/SysAdminDoc/iOSIconPack/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -461,6 +534,90 @@
         "theming",
         "wallpaper",
         "trending"
+      ]
+    },
+    {
+      "id": 1448499535,
+      "name": "zpic-launcher",
+      "fullName": "SAKTHIVEL280/zpic-launcher",
+      "owner": {
+        "login": "SAKTHIVEL280",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/148361514?v=4"
+      },
+      "description": "Free, open-source minimal Android launcher with Material You, a text-only app list, themed icons, smart groups and no ads.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SAKTHIVEL280/zpic-launcher",
+      "stargazersCount": 15,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-launcher",
+        "android-launcher-app",
+        "home-screen",
+        "icon-pack",
+        "jetpack-compose",
+        "kotlin",
+        "launcher",
+        "launcher-android",
+        "material-design-3",
+        "material-you",
+        "minimal-launcher",
+        "minimalist-launcher",
+        "niagara-launcher-alternative",
+        "nova-launcher-alternative",
+        "open-source",
+        "text-launcher",
+        "themed-icons",
+        "widgets"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SAKTHIVEL280/zpic-launcher/releases{/id}",
+      "updatedAt": "2026-12-20T20:32:32Z",
+      "createdAt": "2026-11-06T16:37:36Z",
+      "pushedAt": "2026-12-21T13:30:58Z",
+      "downloadCount": 1811,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.2",
+          "publishedAt": "2026-12-11T11:57:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.2",
+        "fileName": "zpic-launcher-2.0.2.apk",
+        "apkUrl": "https://github.com/SAKTHIVEL280/zpic-launcher/releases/download/v2.0.2/zpic-launcher-2.0.2.apk",
+        "size": 5098726,
+        "publishedAt": "2026-12-11T11:57:50Z"
+      },
+      "latestReleaseDate": "2026-12-11T11:57:50Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/SAKTHIVEL280/zpic-launcher/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "icon-pack",
+        "launcher",
+        "theming",
+        "productivity",
+        "new-releases"
       ]
     }
   ]

@@ -4,8 +4,8 @@
   "name": "News",
   "stringKey": "cat_name_news",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 21,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 32,
   "repositories": [
     {
       "id": 464981831,
@@ -132,7 +132,7 @@
       "releaseRecency": 291,
       "releaseRecencyText": "Released 291 days ago",
       "trendingScore": 45.56,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/samuelclay/NewsBlur/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -170,8 +170,8 @@
       "description": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/plainhub/plain-app",
-      "stargazersCount": 7436,
-      "forksCount": 470,
+      "stargazersCount": 7441,
+      "forksCount": 471,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -196,30 +196,29 @@
         "web"
       ],
       "releasesUrl": "https://api.github.com/repos/plainhub/plain-app/releases{/id}",
-      "updatedAt": "2026-12-21T07:03:39Z",
+      "updatedAt": "2026-12-22T05:36:12Z",
       "createdAt": "2021-10-17T10:03:14Z",
-      "pushedAt": "2026-12-21T07:51:54Z",
-      "downloadCount": 112385,
+      "pushedAt": "2026-12-22T02:46:36Z",
+      "downloadCount": 113489,
       "openIssuesCount": 66,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v4.0.13",
-          "publishedAt": "2026-12-21T02:17:03Z"
+          "tag": "v4.0.14",
+          "publishedAt": "2026-12-22T01:11:20Z"
         }
       },
       "androidApk": {
-        "tag": "v4.0.13",
-        "fileName": "PlainApp-4.0.13-64bit-Recommended.apk",
-        "apkUrl": "https://github.com/plainhub/plain-app/releases/download/v4.0.13/PlainApp-4.0.13-64bit-Recommended.apk",
-        "size": 79957683,
-        "publishedAt": "2026-12-21T02:17:03Z"
+        "tag": "v4.0.14",
+        "fileName": "PlainApp-4.0.14-64bit-Recommended.apk",
+        "apkUrl": "https://github.com/plainhub/plain-app/releases/download/v4.0.14/PlainApp-4.0.14-64bit-Recommended.apk",
+        "size": 79958195,
+        "publishedAt": "2026-12-22T01:11:20Z"
       },
-      "latestReleaseDate": "2026-12-21T02:17:03Z",
+      "latestReleaseDate": "2026-12-22T01:11:20Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 157.65,
       "iconUrl": "https://raw.githubusercontent.com/plainhub/plain-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -248,7 +247,8 @@
         "science-education",
         "theming",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -334,7 +334,7 @@
       "description": "Twine: A multiplatform RSS reader built using Kotlin and Compose",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/msasikanth/twine",
-      "stargazersCount": 2482,
+      "stargazersCount": 2483,
       "forksCount": 144,
       "language": "Kotlin",
       "topics": [
@@ -343,30 +343,29 @@
         "rss-reader"
       ],
       "releasesUrl": "https://api.github.com/repos/msasikanth/twine/releases{/id}",
-      "updatedAt": "2026-12-21T07:10:30Z",
+      "updatedAt": "2026-12-22T02:48:23Z",
       "createdAt": "2023-04-26T08:01:11Z",
-      "pushedAt": "2026-12-21T09:21:50Z",
-      "downloadCount": 17571,
-      "openIssuesCount": 18,
+      "pushedAt": "2026-12-22T08:37:08Z",
+      "downloadCount": 17791,
+      "openIssuesCount": 20,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v3.14.0",
-          "publishedAt": "2026-12-13T23:53:53Z"
+          "tag": "v3.15.0",
+          "publishedAt": "2026-12-21T23:45:52Z"
         }
       },
       "androidApk": {
-        "tag": "v3.14.0",
-        "fileName": "androidApp-foss-release.apk",
-        "apkUrl": "https://github.com/msasikanth/twine/releases/download/v3.14.0/androidApp-foss-release.apk",
-        "size": 19353607,
-        "publishedAt": "2026-12-13T23:53:53Z"
+        "tag": "v3.15.0",
+        "fileName": "androidApp-foss-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/msasikanth/twine/releases/download/v3.15.0/androidApp-foss-arm64-v8a-release.apk",
+        "size": 24024483,
+        "publishedAt": "2026-12-21T23:45:52Z"
       },
-      "latestReleaseDate": "2026-12-13T23:53:53Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
-      "trendingScore": 67.18,
+      "latestReleaseDate": "2026-12-21T23:45:52Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "iconUrl": "https://raw.githubusercontent.com/msasikanth/twine/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -387,7 +386,8 @@
         "internet",
         "news",
         "reading",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -436,7 +436,7 @@
       "releaseRecency": 48,
       "releaseRecencyText": "Released 48 days ago",
       "trendingScore": 35.52,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/yang991178/fluent-reader-lite/master/android/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -689,7 +689,95 @@
         "internet",
         "news",
         "reading",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1441873455,
+      "name": "Maglev",
+      "fullName": "Kaos599/Maglev",
+      "owner": {
+        "login": "Kaos599",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/115716485?v=4"
+      },
+      "description": "Download anything on Android: a free, open-source torrent client, download manager and video downloader in one app. Save YouTube, Instagram Reels and X videos, pause and resume links, auto-fetch subtitles for movies and series, search 50+ sources, auto-download RSS. Ad-free browser, no account. Alternative to 1DM, Seal, BitTorrent, Flud",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Kaos599/Maglev",
+      "stargazersCount": 1441,
+      "forksCount": 72,
+      "language": "TypeScript",
+      "topics": [
+        "1dm-alternative",
+        "adblock",
+        "android",
+        "bittorrent",
+        "bittorrent-client",
+        "download-manager",
+        "idm-alternative",
+        "instagram-reels-downloader",
+        "magnet",
+        "obtainium",
+        "seal-alternative",
+        "subtitle-downloader",
+        "subtitles",
+        "torrent",
+        "torrent-client",
+        "torrent-downloader",
+        "torrent-search",
+        "twitter-video-downloader",
+        "video-downloader",
+        "youtube-downloader"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Kaos599/Maglev/releases{/id}",
+      "updatedAt": "2026-12-22T08:39:17Z",
+      "createdAt": "2026-11-01T13:56:24Z",
+      "pushedAt": "2026-12-22T06:39:34Z",
+      "downloadCount": 547966,
+      "openIssuesCount": 94,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7",
+          "publishedAt": "2026-12-20T15:57:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7",
+        "fileName": "Maglev-v1.7-universal.apk",
+        "apkUrl": "https://github.com/Kaos599/Maglev/releases/download/v1.7/Maglev-v1.7-universal.apk",
+        "size": 115448347,
+        "publishedAt": "2026-12-20T15:57:54Z"
+      },
+      "latestReleaseDate": "2026-12-20T15:57:54Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "dns-hosts",
+        "file-transfer",
+        "internet",
+        "video-players",
+        "news",
+        "online-media-player",
+        "new-releases"
       ]
     },
     {
@@ -740,7 +828,7 @@
       "releaseRecency": 263,
       "releaseRecencyText": "Released 263 days ago",
       "trendingScore": 29.38,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/LeetaoGoooo/RSSAid/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -889,7 +977,7 @@
       "releaseRecency": 9,
       "releaseRecencyText": "Released 9 days ago",
       "trendingScore": 41.16,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/SimonHalvdansson/Harmonic-HN/main/metadata/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -922,7 +1010,7 @@
       "description": "📺 Highly customizable, privacy-focused YouTube client for power users. Also follows Twitch, SoundCloud, PeerTube, podcasts, RSS, and anything yt-dlp can play.",
       "defaultBranch": "development",
       "htmlUrl": "https://github.com/OpenTubeX/OpenTubeX",
-      "stargazersCount": 890,
+      "stargazersCount": 908,
       "forksCount": 57,
       "language": "JavaScript",
       "topics": [
@@ -948,11 +1036,11 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/OpenTubeX/OpenTubeX/releases{/id}",
-      "updatedAt": "2026-12-21T11:31:20Z",
+      "updatedAt": "2026-12-22T08:20:26Z",
       "createdAt": "2025-12-29T23:15:50Z",
-      "pushedAt": "2026-12-21T11:13:15Z",
-      "downloadCount": 151692,
-      "openIssuesCount": 79,
+      "pushedAt": "2026-12-22T08:28:25Z",
+      "downloadCount": 155365,
+      "openIssuesCount": 76,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -969,9 +1057,8 @@
         "publishedAt": "2026-12-17T23:31:48Z"
       },
       "latestReleaseDate": "2026-12-17T23:31:48Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 65.0,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
       "iconUrl": "https://raw.githubusercontent.com/OpenTubeX/OpenTubeX/development/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -998,7 +1085,8 @@
         "podcast",
         "security",
         "streaming-app",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1077,6 +1165,93 @@
         "podcast",
         "theming",
         "trending"
+      ]
+    },
+    {
+      "id": 893814078,
+      "name": "pt-tools",
+      "fullName": "sunerpy/pt-tools",
+      "owner": {
+        "login": "sunerpy",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/30691040?v=4"
+      },
+      "description": "PT 站点自动化管理（PTTools）：RSS 下载、刷流、IYUU 辅种、媒体库订阅与整理、签到与保号提醒、数据统计，统一管理 qBittorrent 和 Transmission；手机 App 远程查看和操作，也可以在 QQ、Telegram 里控制。 Self-hosted private tracker automation: seed boosting, IYUU cross-seeding, following shows into your media library, RSS downloads, and qBittorrent/Transmission management.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sunerpy/pt-tools",
+      "stargazersCount": 248,
+      "forksCount": 35,
+      "language": "Go",
+      "topics": [
+        "auto-checkin",
+        "chatops",
+        "cross-seed",
+        "docker",
+        "flutter",
+        "golang",
+        "iyuu",
+        "mcp",
+        "media-library",
+        "nas",
+        "onebot",
+        "private-tracker",
+        "pt",
+        "qbittorrent",
+        "rss",
+        "seedbox",
+        "self-hosted",
+        "telegram-bot",
+        "torrent",
+        "transmission"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sunerpy/pt-tools/releases{/id}",
+      "updatedAt": "2026-12-22T08:21:05Z",
+      "createdAt": "2024-11-25T09:01:22Z",
+      "pushedAt": "2026-12-21T23:00:09Z",
+      "downloadCount": 7765,
+      "openIssuesCount": 16,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.0",
+          "publishedAt": "2026-12-19T12:43:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.0",
+        "fileName": "pt-tools-app-arm64-v8a.apk",
+        "apkUrl": "https://github.com/sunerpy/pt-tools/releases/download/v1.5.0/pt-tools-app-arm64-v8a.apk",
+        "size": 29305852,
+        "publishedAt": "2026-12-19T12:43:42Z"
+      },
+      "latestReleaseDate": "2026-12-19T12:43:42Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-transfer",
+        "internet",
+        "messaging",
+        "multimedia",
+        "news",
+        "system",
+        "tools",
+        "new-releases"
       ]
     },
     {
@@ -1351,7 +1526,7 @@
       "releaseRecency": 9,
       "releaseRecencyText": "Released 9 days ago",
       "trendingScore": 20.15,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/dracarys18/cartero/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1436,7 +1611,7 @@
       "releaseRecency": 36,
       "releaseRecencyText": "Released 36 days ago",
       "trendingScore": 33.79,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/dznass-cmd/RadarRSS/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1619,7 +1794,703 @@
         "file-transfer",
         "internet",
         "news",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1434573760,
+      "name": "ripplefocus.github.io",
+      "fullName": "ripplefocus/ripplefocus.github.io",
+      "owner": {
+        "login": "ripplefocus",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/348383526?v=4"
+      },
+      "description": "涟漪 (Ripple) · Free Android & iOS (Screen Time API) app blocker with 15m monotonic cooldown, Shorts/Reels/WeChat Channels feed blocker, parent unlock code & anti-uninstall · 免费无广告的安卓与iOS戒短视频及防卸载管手机工具",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ripplefocus/ripplefocus.github.io",
+      "stargazersCount": 33,
+      "forksCount": 1,
+      "language": "HTML",
+      "topics": [
+        "adhd",
+        "android",
+        "android-app",
+        "app-blocker",
+        "digital-detox",
+        "digital-wellbeing",
+        "flutter",
+        "focus",
+        "ios",
+        "obtainium",
+        "parental-control",
+        "parental-controls",
+        "productivity",
+        "screen-time",
+        "self-control",
+        "shizuku",
+        "short-video-blocker",
+        "swift",
+        "tiktok-blocker",
+        "youtube-shorts"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ripplefocus/ripplefocus.github.io/releases{/id}",
+      "updatedAt": "2026-12-21T09:15:16Z",
+      "createdAt": "2026-10-26T15:30:54Z",
+      "pushedAt": "2026-12-20T15:35:48Z",
+      "downloadCount": 697,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.43",
+          "publishedAt": "2026-12-20T15:32:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.43",
+        "fileName": "ripple-v0.1.43.apk",
+        "apkUrl": "https://github.com/ripplefocus/ripplefocus.github.io/releases/download/v0.1.43/ripple-v0.1.43.apk",
+        "size": 12306549,
+        "publishedAt": "2026-12-20T15:32:24Z"
+      },
+      "latestReleaseDate": "2026-12-20T15:32:24Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "app-manager",
+        "news",
+        "time",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1383460015,
+      "name": "EmuCoreH",
+      "fullName": "sashkinbro/EmuCoreH",
+      "owner": {
+        "login": "sashkinbro",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/95984785?v=4"
+      },
+      "description": "EmuCoreH - Sega Dreamcast, Naomi, Naomi 2 and Atomiswave emulator",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/sashkinbro/EmuCoreH",
+      "stargazersCount": 19,
+      "forksCount": 3,
+      "language": "C++",
+      "topics": [
+        "emucore",
+        "emulator",
+        "jetpack-compose",
+        "jni",
+        "kotlin",
+        "kotlin-android",
+        "news",
+        "sega",
+        "sega-dreamcast"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sashkinbro/EmuCoreH/releases{/id}",
+      "updatedAt": "2026-12-19T20:44:32Z",
+      "createdAt": "2026-09-23T13:02:45Z",
+      "pushedAt": "2026-12-18T20:38:48Z",
+      "downloadCount": 2075,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.8",
+          "publishedAt": "2026-12-18T20:38:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.8",
+        "fileName": "EmuCoreH-0.1.8-parallel018.apk",
+        "apkUrl": "https://github.com/sashkinbro/EmuCoreH/releases/download/v0.1.8/EmuCoreH-0.1.8-parallel018.apk",
+        "size": 40355160,
+        "publishedAt": "2026-12-18T20:38:49Z"
+      },
+      "latestReleaseDate": "2026-12-18T20:38:49Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreH/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "news",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1335937795,
+      "name": "moyue",
+      "fullName": "ouyangyanhuo/moyue",
+      "owner": {
+        "login": "ouyangyanhuo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/48152281?v=4"
+      },
+      "description": "一款面向手机阅读场景原生的 Markdown、HTML、TXT、EPUB 和 RSS 原生高性能解析阅读器。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ouyangyanhuo/moyue",
+      "stargazersCount": 14,
+      "forksCount": 2,
+      "language": "Dart",
+      "topics": [
+        "atom-reader",
+        "flutter",
+        "html-reader",
+        "liquid-glass",
+        "markdown-editor",
+        "markdown-reader",
+        "rss-reader",
+        "txt-reader"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ouyangyanhuo/moyue/releases{/id}",
+      "updatedAt": "2026-12-17T06:02:02Z",
+      "createdAt": "2026-08-16T13:01:10Z",
+      "pushedAt": "2026-12-22T07:30:32Z",
+      "downloadCount": 195,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.5",
+          "publishedAt": "2026-12-17T12:34:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.5",
+        "fileName": "moyue-application-1.1.5-universal.apk",
+        "apkUrl": "https://github.com/ouyangyanhuo/moyue/releases/download/v1.1.5/moyue-application-1.1.5-universal.apk",
+        "size": 94971094,
+        "publishedAt": "2026-12-17T12:34:36Z"
+      },
+      "latestReleaseDate": "2026-12-17T12:34:36Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/ouyangyanhuo/moyue/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ebook-reader",
+        "internet",
+        "news",
+        "text-editor",
+        "writing",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1471197788,
+      "name": "atom",
+      "fullName": "namanwtf/atom",
+      "owner": {
+        "login": "namanwtf",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/28206266?v=4"
+      },
+      "description": "ATOM: an open-source AI agent for Android. It operates your apps, runs a real Linux terminal, and works with any model: cloud, your own subscription, or fully offline. No account, no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/namanwtf/atom",
+      "stargazersCount": 6,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "agentic-ai",
+        "ai",
+        "ai-assistant-offline",
+        "ai-assistants",
+        "android",
+        "android-app",
+        "android-application",
+        "android-automation",
+        "app",
+        "automation",
+        "kotlin",
+        "linux",
+        "llama-cpp",
+        "llm-agents",
+        "local-llm",
+        "mcp",
+        "offline-ai",
+        "offline-ai-assistant",
+        "privacy-first"
+      ],
+      "releasesUrl": "https://api.github.com/repos/namanwtf/atom/releases{/id}",
+      "updatedAt": "2026-12-21T19:01:02Z",
+      "createdAt": "2026-11-25T04:00:10Z",
+      "pushedAt": "2026-12-22T08:39:55Z",
+      "downloadCount": 1020,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.0.34",
+          "publishedAt": "2026-12-21T23:41:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.0.34",
+        "fileName": "atom-4.0.34.apk",
+        "apkUrl": "https://github.com/namanwtf/atom/releases/download/v4.0.34/atom-4.0.34.apk",
+        "size": 8405258,
+        "publishedAt": "2026-12-21T23:41:38Z"
+      },
+      "latestReleaseDate": "2026-12-21T23:41:38Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "development",
+        "news",
+        "system",
+        "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1502715796,
+      "name": "smartisan-reader-rss",
+      "fullName": "BBBBQAQ/smartisan-reader-rss",
+      "owner": {
+        "login": "BBBBQAQ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/256494786?v=4"
+      },
+      "description": "锤子阅读 · RSS 版 —— 优雅阅读永不过时。基于原版锤子阅读深度改造的纯 RSS 阅读器，无登录、无推送、无广告。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/BBBBQAQ/smartisan-reader-rss",
+      "stargazersCount": 5,
+      "forksCount": 1,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "feed-reader",
+        "rss",
+        "rss-reader",
+        "smartisan-reader"
+      ],
+      "releasesUrl": "https://api.github.com/repos/BBBBQAQ/smartisan-reader-rss/releases{/id}",
+      "updatedAt": "2026-12-20T04:46:10Z",
+      "createdAt": "2026-12-19T00:50:01Z",
+      "pushedAt": "2026-12-22T02:41:59Z",
+      "downloadCount": 136,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.6.48",
+          "publishedAt": "2026-12-22T02:40:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.6.48",
+        "fileName": "smartisan-reader-rss-5.6.48.apk",
+        "apkUrl": "https://github.com/BBBBQAQ/smartisan-reader-rss/releases/download/v5.6.48/smartisan-reader-rss-5.6.48.apk",
+        "size": 19926076,
+        "publishedAt": "2026-12-22T02:40:43Z"
+      },
+      "latestReleaseDate": "2026-12-22T02:40:43Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/BBBBQAQ/smartisan-reader-rss/main/assets/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "news",
+        "reading",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1332070993,
+      "name": "Kanarek",
+      "fullName": "travnie/Kanarek",
+      "owner": {
+        "login": "travnie",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/322703530?v=4"
+      },
+      "description": "🐤 Kanarek aplikacja na Android z workerem Cloudflare",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/travnie/Kanarek",
+      "stargazersCount": 3,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "apk",
+        "atom-feed",
+        "compose",
+        "fdroid",
+        "iptv",
+        "kotlin",
+        "pl",
+        "player",
+        "playlist",
+        "radio",
+        "reader",
+        "rss",
+        "rss-feed",
+        "streams",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/travnie/Kanarek/releases{/id}",
+      "updatedAt": "2026-11-12T03:27:33Z",
+      "createdAt": "2026-08-12T13:39:36Z",
+      "pushedAt": "2026-12-22T07:31:22Z",
+      "downloadCount": 18,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "kanarek-latest",
+          "publishedAt": "2026-12-22T07:31:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "kanarek-latest",
+        "fileName": "kanarek-foss.apk",
+        "apkUrl": "https://github.com/travnie/Kanarek/releases/download/kanarek-latest/kanarek-foss.apk",
+        "size": 11714851,
+        "publishedAt": "2026-12-22T07:31:22Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:31:22Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "video-players",
+        "news",
+        "online-media-player",
+        "radio",
+        "reading",
+        "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1499309936,
+      "name": "Stillwave",
+      "fullName": "WorkWithAfridi/Stillwave",
+      "owner": {
+        "login": "WorkWithAfridi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/62285418?v=4"
+      },
+      "description": "A calm, artwork-led open-source music streaming platform, built with Flutter. Streams almost any song with no account, learns your taste on-device, and has a Explore feed, synced lyrics, a 10-band EQ, offline downloads and home-screen widgets.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/WorkWithAfridi/Stillwave",
+      "stargazersCount": 3,
+      "forksCount": 0,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-app",
+        "bloc",
+        "clean-architecture",
+        "cubit",
+        "dart",
+        "equalizer",
+        "exoplayer",
+        "flutter",
+        "gpl-3",
+        "lyrics",
+        "material3",
+        "media3",
+        "music-player",
+        "music-streaming",
+        "mvvm",
+        "offline-music",
+        "open-source",
+        "recommendation-system",
+        "youtube-music"
+      ],
+      "releasesUrl": "https://api.github.com/repos/WorkWithAfridi/Stillwave/releases{/id}",
+      "updatedAt": "2026-12-22T07:10:07Z",
+      "createdAt": "2026-12-16T13:54:17Z",
+      "pushedAt": "2026-12-22T06:55:16Z",
+      "downloadCount": 56,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.0",
+          "publishedAt": "2026-12-22T06:55:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.0",
+        "fileName": "stillwave-v1.4.0-universal.apk",
+        "apkUrl": "https://github.com/WorkWithAfridi/Stillwave/releases/download/v1.4.0/stillwave-v1.4.0-universal.apk",
+        "size": 136130192,
+        "publishedAt": "2026-12-22T06:55:28Z"
+      },
+      "latestReleaseDate": "2026-12-22T06:55:28Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/WorkWithAfridi/Stillwave/main/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "launcher",
+        "local-media-player",
+        "music-audio",
+        "news",
+        "online-media-player",
+        "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1506576205,
+      "name": "tubeprime",
+      "fullName": "shihabx01/tubeprime",
+      "owner": {
+        "login": "shihabx01",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/371297691?v=4"
+      },
+      "description": "TubePrime — Liquid Glass YouTube & YouTube Music Android client blending MeeTube + Flow (PrimeFlow on-device feed engine, Theme Studio, Google Sign-In, 4K downloads). GPL-3.0.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/shihabx01/tubeprime",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Java",
+      "topics": [
+        "android",
+        "flow",
+        "gplv3",
+        "liquid-glass",
+        "media3",
+        "meetube",
+        "open-source",
+        "youtube-client",
+        "youtube-music"
+      ],
+      "releasesUrl": "https://api.github.com/repos/shihabx01/tubeprime/releases{/id}",
+      "updatedAt": "2026-12-22T07:04:51Z",
+      "createdAt": "2026-12-22T04:36:23Z",
+      "pushedAt": "2026-12-22T07:35:01Z",
+      "downloadCount": 18,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.10",
+          "publishedAt": "2026-12-22T07:35:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.10",
+        "fileName": "TubePrime_1.0.10_universal.apk",
+        "apkUrl": "https://github.com/shihabx01/tubeprime/releases/download/v1.0.10/TubePrime_1.0.10_universal.apk",
+        "size": 51094408,
+        "publishedAt": "2026-12-22T07:35:01Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:35:01Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "music-audio",
+        "video-players",
+        "news",
+        "online-media-player",
+        "theming",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1486042411,
+      "name": "MikeTube",
+      "fullName": "Radinux/MikeTube",
+      "owner": {
+        "login": "Radinux",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/228412190?v=4"
+      },
+      "description": "📺 MikeTube — free YouTube client for Android ✨ No ads · SponsorBlock · 👎 Dislikes · For you feed · ⬇️ yt-dlp downloads · PiP · 🫧 Liquid glass — Kotlin + Jetpack Compose · GPL-3.0",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Radinux/MikeTube",
+      "stargazersCount": 1,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "jetpack-compose",
+        "kotlin",
+        "liquid-glass",
+        "newpipe",
+        "sponsorblock",
+        "youtube"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Radinux/MikeTube/releases{/id}",
+      "updatedAt": "2026-12-09T17:42:13Z",
+      "createdAt": "2026-12-06T17:35:07Z",
+      "pushedAt": "2026-12-22T08:18:32Z",
+      "downloadCount": 150,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.2.9",
+          "publishedAt": "2026-12-19T10:45:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.2.9",
+        "fileName": "MikeTube-4.2.9-armeabi-v7a.apk",
+        "apkUrl": "https://github.com/Radinux/MikeTube/releases/download/v4.2.9/MikeTube-4.2.9-armeabi-v7a.apk",
+        "size": 53282067,
+        "publishedAt": "2026-12-19T10:45:41Z"
+      },
+      "latestReleaseDate": "2026-12-19T10:45:41Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "video-players",
+        "news",
+        "online-media-player",
+        "new-releases"
       ]
     }
   ]

@@ -4,8 +4,8 @@
   "name": "VPN & Proxy",
   "stringKey": "cat_name_vpn",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 62,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 114,
   "repositories": [
     {
       "id": 678716433,
@@ -18,8 +18,8 @@
       "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/concord-net/FlClash",
-      "stargazersCount": 71932,
-      "forksCount": 4806,
+      "stargazersCount": 72177,
+      "forksCount": 4826,
       "language": "Dart",
       "topics": [
         "clash",
@@ -33,11 +33,11 @@
         "vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/concord-net/FlClash/releases{/id}",
-      "updatedAt": "2026-12-21T11:32:05Z",
+      "updatedAt": "2026-12-22T08:36:14Z",
       "createdAt": "2023-08-15T07:47:22Z",
       "pushedAt": "2026-12-20T18:52:49Z",
-      "downloadCount": 22055540,
-      "openIssuesCount": 225,
+      "downloadCount": 22177757,
+      "openIssuesCount": 229,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -54,9 +54,8 @@
         "publishedAt": "2026-12-20T19:27:15Z"
       },
       "latestReleaseDate": "2026-12-20T19:27:15Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 1190.36,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
       "iconUrl": "https://raw.githubusercontent.com/concord-net/FlClash/main/android/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "verified",
@@ -229,6 +228,66 @@
       ]
     },
     {
+      "id": 509091576,
+      "name": "sing-box",
+      "fullName": "SagerNet/sing-box",
+      "owner": {
+        "login": "SagerNet",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/83217677?v=4"
+      },
+      "description": "The universal proxy platform",
+      "defaultBranch": "testing",
+      "htmlUrl": "https://github.com/SagerNet/sing-box",
+      "stargazersCount": 41184,
+      "forksCount": 5142,
+      "language": "Go",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/SagerNet/sing-box/releases{/id}",
+      "updatedAt": "2026-12-22T08:39:44Z",
+      "createdAt": "2022-06-30T13:27:22Z",
+      "pushedAt": "2026-12-22T08:17:57Z",
+      "downloadCount": 28272875,
+      "openIssuesCount": 408,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.14.10",
+          "publishedAt": "2026-12-18T08:28:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.14.10",
+        "fileName": "SFA-1.14.10-legacy-android-5-universal.apk",
+        "apkUrl": "https://github.com/SagerNet/sing-box/releases/download/v1.14.10/SFA-1.14.10-legacy-android-5-universal.apk",
+        "size": 107951152,
+        "publishedAt": "2026-12-18T08:28:58Z"
+      },
+      "latestReleaseDate": "2026-12-18T08:28:58Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
       "id": 7190986,
       "name": "shadowsocks-android",
       "fullName": "shadowsocks/shadowsocks-android",
@@ -303,8 +362,8 @@
       "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ersinkoc/phonebox",
-      "stargazersCount": 18809,
-      "forksCount": 1848,
+      "stargazersCount": 19051,
+      "forksCount": 1822,
       "language": "JavaScript",
       "topics": [
         "ai-coding",
@@ -329,40 +388,36 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/ersinkoc/phonebox/releases{/id}",
-      "updatedAt": "2026-12-21T11:40:18Z",
+      "updatedAt": "2026-12-22T08:38:08Z",
       "createdAt": "2026-11-07T16:45:16Z",
-      "pushedAt": "2026-12-21T11:04:20Z",
-      "downloadCount": 2303292,
-      "openIssuesCount": 12,
+      "pushedAt": "2026-12-22T08:20:31Z",
+      "downloadCount": 2402387,
+      "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.11.8",
-          "publishedAt": "2026-12-19T14:50:28Z"
+          "tag": "v0.12.0",
+          "publishedAt": "2026-12-21T12:49:51Z"
         }
       },
       "androidApk": {
-        "tag": "v0.11.8",
-        "fileName": "PhoneBox-0.11.8.apk",
-        "apkUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.8/PhoneBox-0.11.8.apk",
-        "size": 5114463,
-        "publishedAt": "2026-12-19T14:50:28Z"
+        "tag": "v0.12.0",
+        "fileName": "PhoneBox-0.12.0.apk",
+        "apkUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.12.0/PhoneBox-0.12.0.apk",
+        "size": 4251718,
+        "publishedAt": "2026-12-21T12:49:51Z"
       },
-      "latestReleaseDate": "2026-12-19T14:50:28Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "popularityScore": 22505,
+      "latestReleaseDate": "2026-12-21T12:49:51Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v1",
-          "v2+"
-        ],
-        "sha256": "4a21c6046e7f049f7b0ff8a4b1595aa73a8459dbbda143c7ebb5bc3e966785e0",
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -370,7 +425,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": "2026-12-21T08:51:51Z"
+        "checkedAt": null
       },
       "categories": [
         "ai-chat",
@@ -381,7 +436,8 @@
         "system",
         "tools",
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -831,73 +887,6 @@
       ]
     },
     {
-      "id": 1088809592,
-      "name": "Bettbox",
-      "fullName": "appshubcc/Bettbox",
-      "owner": {
-        "login": "appshubcc",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/197630331?v=4"
-      },
-      "description": "Another Better Network Toolbox",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/appshubcc/Bettbox",
-      "stargazersCount": 6047,
-      "forksCount": 328,
-      "language": "Dart",
-      "topics": [
-        "bettbox",
-        "clash",
-        "clash-meta",
-        "mihomo",
-        "mihomo-client"
-      ],
-      "releasesUrl": "https://api.github.com/repos/appshubcc/Bettbox/releases{/id}",
-      "updatedAt": "2026-12-20T07:57:28Z",
-      "createdAt": "2025-11-03T13:42:14Z",
-      "pushedAt": "2026-12-20T07:33:47Z",
-      "downloadCount": 941480,
-      "openIssuesCount": 55,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.20.5",
-          "publishedAt": "2026-12-18T06:48:57Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.20.5",
-        "fileName": "Bettbox-1.20.5-android-standard-universal.apk",
-        "apkUrl": "https://github.com/appshubcc/Bettbox/releases/download/v1.20.5/Bettbox-1.20.5-android-standard-universal.apk",
-        "size": 138705067,
-        "publishedAt": "2026-12-18T06:48:57Z"
-      },
-      "latestReleaseDate": "2026-12-18T06:48:57Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "iconUrl": null,
-      "categories": [
-        "network-analyzer",
-        "vpn",
-        "new-releases"
-      ],
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      }
-    },
-    {
       "id": 227615179,
       "name": "android-app",
       "fullName": "ProtonVPN/android-app",
@@ -1156,7 +1145,7 @@
       "releaseRecency": 16,
       "releaseRecencyText": "Released 16 days ago",
       "trendingScore": 36.76,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/guardianproject/orbot-android/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1269,8 +1258,8 @@
       "description": "An advanced, open-source client for WireGuard and AmneziaWG on Android.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/wgtunnel/android",
-      "stargazersCount": 3494,
-      "forksCount": 225,
+      "stargazersCount": 3499,
+      "forksCount": 226,
       "language": "Kotlin",
       "topics": [
         "amnezia-vpn",
@@ -1289,11 +1278,11 @@
         "wireguard-vpn"
       ],
       "releasesUrl": "https://api.github.com/repos/wgtunnel/android/releases{/id}",
-      "updatedAt": "2026-12-21T10:45:54Z",
+      "updatedAt": "2026-12-22T06:32:44Z",
       "createdAt": "2023-05-24T05:14:12Z",
-      "pushedAt": "2026-12-21T05:45:45Z",
-      "downloadCount": 421967,
-      "openIssuesCount": 108,
+      "pushedAt": "2026-12-22T07:02:57Z",
+      "downloadCount": 422702,
+      "openIssuesCount": 94,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1310,9 +1299,8 @@
         "publishedAt": "2026-12-16T08:18:59Z"
       },
       "latestReleaseDate": "2026-12-16T08:18:59Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 156.47,
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
       "iconUrl": "https://raw.githubusercontent.com/wgtunnel/android/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1331,7 +1319,8 @@
       },
       "categories": [
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1662,7 +1651,7 @@
       "releaseRecency": 6,
       "releaseRecencyText": "Released 6 days ago",
       "trendingScore": 46.25,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/ExclaveNetwork/Exclave/dev/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1939,7 +1928,7 @@
       "releaseRecency": 318,
       "releaseRecencyText": "Released 318 days ago",
       "trendingScore": 29.46,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/madeye/proxydroid/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2116,8 +2105,8 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GeorgeXie2333/usque-app",
-      "stargazersCount": 1959,
-      "forksCount": 317,
+      "stargazersCount": 1980,
+      "forksCount": 319,
       "language": "Rust",
       "topics": [
         "android-application",
@@ -2142,11 +2131,11 @@
         "zero-trust"
       ],
       "releasesUrl": "https://api.github.com/repos/GeorgeXie2333/usque-app/releases{/id}",
-      "updatedAt": "2026-12-21T11:00:52Z",
+      "updatedAt": "2026-12-22T08:14:05Z",
       "createdAt": "2026-07-30T02:47:06Z",
-      "pushedAt": "2026-12-21T03:57:16Z",
-      "downloadCount": 315305,
-      "openIssuesCount": 17,
+      "pushedAt": "2026-12-22T01:14:31Z",
+      "downloadCount": 329085,
+      "openIssuesCount": 20,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -2163,9 +2152,8 @@
         "publishedAt": "2026-12-10T16:46:43Z"
       },
       "latestReleaseDate": "2026-12-10T16:46:43Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago",
-      "trendingScore": 275.08,
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
       "iconUrl": "https://raw.githubusercontent.com/GeorgeXie2333/usque-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -2187,7 +2175,8 @@
         "security",
         "system",
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -2262,7 +2251,7 @@
       "description": "Native mihomo (Clash Meta) client for macOS, Windows, Linux & Android: GPU-rendered Go UI, no Electron or WebView. Rules, TUN, gateway mode, CLI/TUI and a built-in MCP server.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/21stware/bowel",
-      "stargazersCount": 1587,
+      "stargazersCount": 1593,
       "forksCount": 91,
       "language": "Go",
       "topics": [
@@ -2288,11 +2277,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/21stware/bowel/releases{/id}",
-      "updatedAt": "2026-12-21T09:49:49Z",
+      "updatedAt": "2026-12-22T07:37:59Z",
       "createdAt": "2026-11-07T17:45:52Z",
-      "pushedAt": "2026-12-21T07:41:19Z",
-      "downloadCount": 136578,
-      "openIssuesCount": 5,
+      "pushedAt": "2026-12-22T08:28:14Z",
+      "downloadCount": 140926,
+      "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -2311,7 +2300,6 @@
       "latestReleaseDate": "2026-12-20T11:04:52Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "trendingScore": 752.14,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -2334,7 +2322,159 @@
       "categories": [
         "browser",
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1300094690,
+      "name": "ThroneForAndroid",
+      "fullName": "throneproj/ThroneForAndroid",
+      "owner": {
+        "login": "throneproj",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/220557208?v=4"
+      },
+      "description": "Android GUI proxy utility (Empowered by sing-box)",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/throneproj/ThroneForAndroid",
+      "stargazersCount": 1448,
+      "forksCount": 117,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anytls",
+        "mieru",
+        "nekobox",
+        "nekobox-for-android",
+        "proxy",
+        "reality",
+        "sing-box",
+        "vless",
+        "vpn",
+        "xhttp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/throneproj/ThroneForAndroid/releases{/id}",
+      "updatedAt": "2026-12-22T08:01:41Z",
+      "createdAt": "2026-07-14T06:23:38Z",
+      "pushedAt": "2026-12-22T07:45:19Z",
+      "downloadCount": 154292,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.2",
+          "publishedAt": "2026-12-17T04:03:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.2",
+        "fileName": "Throne-2.1.2-arm64-v8a.apk",
+        "apkUrl": "https://github.com/throneproj/ThroneForAndroid/releases/download/v2.1.2/Throne-2.1.2-arm64-v8a.apk",
+        "size": 43504768,
+        "publishedAt": "2026-12-17T04:03:40Z"
+      },
+      "latestReleaseDate": "2026-12-17T04:03:40Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/throneproj/ThroneForAndroid/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "tools",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1334817483,
+      "name": "dsh-mobile",
+      "fullName": "saya-ch/dsh-mobile",
+      "owner": {
+        "login": "saya-ch",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/225364157?v=4"
+      },
+      "description": "DeepSeek Harness 的安全远程访问插件与 Android App，支持局域网和多种远程通道、iPhone/iPad 主屏幕 Web App 与网页推送，并提供移动界面适配、设备管理和自定义扩展。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/saya-ch/dsh-mobile",
+      "stargazersCount": 1138,
+      "forksCount": 87,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "android",
+        "cloudflared",
+        "coding-agent",
+        "cpolar",
+        "deepseek",
+        "deepseek-harness",
+        "dsh-plugin",
+        "frp",
+        "iroh",
+        "mobile",
+        "pwa",
+        "remote-access",
+        "self-hosted",
+        "tailscale",
+        "webview"
+      ],
+      "releasesUrl": "https://api.github.com/repos/saya-ch/dsh-mobile/releases{/id}",
+      "updatedAt": "2026-12-22T07:46:02Z",
+      "createdAt": "2026-08-15T05:28:38Z",
+      "pushedAt": "2026-12-22T06:10:01Z",
+      "downloadCount": 125292,
+      "openIssuesCount": 17,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android-v0.8.13",
+          "publishedAt": "2026-12-21T07:19:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android-v0.8.13",
+        "fileName": "dsh-mobile-android-v0.8.13-iroh.apk",
+        "apkUrl": "https://github.com/saya-ch/dsh-mobile/releases/download/android-v0.8.13/dsh-mobile-android-v0.8.13-iroh.apk",
+        "size": 31360323,
+        "publishedAt": "2026-12-21T07:19:49Z"
+      },
+      "latestReleaseDate": "2026-12-21T07:19:49Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "vpn",
+        "new-releases"
       ]
     },
     {
@@ -2474,7 +2614,7 @@
       "releaseRecency": 18,
       "releaseRecencyText": "Released 18 days ago",
       "trendingScore": 26.22,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/mapleafgo/singcast/singcast/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2506,7 +2646,7 @@
       "description": "Open-source Xray-core client for iOS, macOS, Android, Windows, and Linux. Smart routing, subscription management, and custom JSON configs. Available on the App Store, Google Play, and Microsoft Store.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/YuanDevTeam/OneXray",
-      "stargazersCount": 943,
+      "stargazersCount": 947,
       "forksCount": 127,
       "language": "Dart",
       "topics": [
@@ -2527,10 +2667,10 @@
         "xray-core"
       ],
       "releasesUrl": "https://api.github.com/repos/YuanDevTeam/OneXray/releases{/id}",
-      "updatedAt": "2026-12-21T10:55:00Z",
+      "updatedAt": "2026-12-22T05:42:03Z",
       "createdAt": "2025-05-22T06:47:05Z",
       "pushedAt": "2026-12-21T04:15:19Z",
-      "downloadCount": 89966,
+      "downloadCount": 90585,
       "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2548,9 +2688,8 @@
         "publishedAt": "2026-12-18T12:01:31Z"
       },
       "latestReleaseDate": "2026-12-18T12:01:31Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 63.63,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
       "iconUrl": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/main/assets/logo.png",
       "apkSecurity": {
         "status": "pending",
@@ -2572,7 +2711,8 @@
         "development",
         "navigation",
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -2731,7 +2871,7 @@
       "description": "L×Box — Android VPN client for VLESS, REALITY, XHTTP, Cloudflare WARP, Tailscale and AmneziaWG, powered by a sing-box fork",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Leadaxe/LxBox",
-      "stargazersCount": 872,
+      "stargazersCount": 878,
       "forksCount": 54,
       "language": "Dart",
       "topics": [
@@ -2757,30 +2897,29 @@
         "xhttp"
       ],
       "releasesUrl": "https://api.github.com/repos/Leadaxe/LxBox/releases{/id}",
-      "updatedAt": "2026-12-21T00:29:37Z",
+      "updatedAt": "2026-12-22T06:17:42Z",
       "createdAt": "2026-04-11T19:58:53Z",
-      "pushedAt": "2026-12-21T11:28:15Z",
-      "downloadCount": 87323,
-      "openIssuesCount": 12,
+      "pushedAt": "2026-12-22T08:40:10Z",
+      "downloadCount": 87825,
+      "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.26.5",
-          "publishedAt": "2026-12-12T02:39:49Z"
+          "tag": "v2.26.6",
+          "publishedAt": "2026-12-21T20:07:47Z"
         }
       },
       "androidApk": {
-        "tag": "v2.26.5",
-        "fileName": "LxBox-v2.26.5-universal.apk",
-        "apkUrl": "https://github.com/Leadaxe/LxBox/releases/download/v2.26.5/LxBox-v2.26.5-universal.apk",
-        "size": 135387488,
-        "publishedAt": "2026-12-12T02:39:49Z"
+        "tag": "v2.26.6",
+        "fileName": "LxBox-v2.26.6-universal.apk",
+        "apkUrl": "https://github.com/Leadaxe/LxBox/releases/download/v2.26.6/LxBox-v2.26.6-universal.apk",
+        "size": 135770276,
+        "publishedAt": "2026-12-21T20:07:47Z"
       },
-      "latestReleaseDate": "2026-12-12T02:39:49Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 89.93,
+      "latestReleaseDate": "2026-12-21T20:07:47Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "iconUrl": "https://raw.githubusercontent.com/Leadaxe/LxBox/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -2799,7 +2938,85 @@
       },
       "categories": [
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1490733056,
+      "name": "droidpod",
+      "fullName": "HyunSeob/droidpod",
+      "owner": {
+        "login": "HyunSeob",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6940487?v=4"
+      },
+      "description": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/HyunSeob/droidpod",
+      "stargazersCount": 836,
+      "forksCount": 125,
+      "language": "Java",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "ai-agents",
+        "android",
+        "android-automation",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "oauth2",
+        "remote-mcp",
+        "self-hosted",
+        "streamable-http",
+        "tailscale",
+        "tsnet"
+      ],
+      "releasesUrl": "https://api.github.com/repos/HyunSeob/droidpod/releases{/id}",
+      "updatedAt": "2026-12-22T08:31:51Z",
+      "createdAt": "2026-12-10T03:10:12Z",
+      "pushedAt": "2026-12-22T06:50:42Z",
+      "downloadCount": 19035,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.12.0",
+          "publishedAt": "2026-12-21T06:01:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.12.0",
+        "fileName": "droidpod-v0.12.0-armeabi-v7a.apk",
+        "apkUrl": "https://github.com/HyunSeob/droidpod/releases/download/v0.12.0/droidpod-v0.12.0-armeabi-v7a.apk",
+        "size": 35035576,
+        "publishedAt": "2026-12-21T06:01:07Z"
+      },
+      "latestReleaseDate": "2026-12-21T06:01:07Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "system",
+        "vpn",
+        "new-releases"
       ]
     },
     {
@@ -2934,7 +3151,7 @@
       "releaseRecency": 4,
       "releaseRecencyText": "Released 4 days ago",
       "trendingScore": 35.41,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Begzar/BegzarApp/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -3002,7 +3219,7 @@
       "releaseRecency": 2,
       "releaseRecencyText": "Released 2 days ago",
       "trendingScore": 41.68,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/ys1231/appproxy/iyue/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -3085,7 +3302,7 @@
       "releaseRecency": 4,
       "releaseRecencyText": "Released 4 days ago",
       "trendingScore": 33.44,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/nymtech/nym-vpn-client/develop/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "skipped_oversize",
         "verified": null,
@@ -3103,7 +3320,8 @@
       },
       "categories": [
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -3252,7 +3470,225 @@
         "ai-chat",
         "development",
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1345675209,
+      "name": "OwnBoxForAndroid",
+      "fullName": "Own716/OwnBoxForAndroid",
+      "owner": {
+        "login": "Own716",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/277465562?v=4"
+      },
+      "description": "OwnBox for Android v26.12.12 / Android proxy client and network diagnostics toolkit powered by sing-box v1.15.0-beta.1, with AmneziaWG and ShadowsocksR support / Official website: https://ownbox.pages.dev",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Own716/OwnBoxForAndroid",
+      "stargazersCount": 385,
+      "forksCount": 18,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Own716/OwnBoxForAndroid/releases{/id}",
+      "updatedAt": "2026-12-22T08:33:58Z",
+      "createdAt": "2026-08-25T04:27:47Z",
+      "pushedAt": "2026-12-22T05:26:22Z",
+      "downloadCount": 10320,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v26.12.12",
+          "publishedAt": "2026-12-12T18:33:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v26.12.12",
+        "fileName": "OwnBox-26.12.12-arm64-v8a.apk",
+        "apkUrl": "https://github.com/Own716/OwnBoxForAndroid/releases/download/v26.12.12/OwnBox-26.12.12-arm64-v8a.apk",
+        "size": 26108520,
+        "publishedAt": "2026-12-12T18:33:36Z"
+      },
+      "latestReleaseDate": "2026-12-12T18:33:36Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Own716/OwnBoxForAndroid/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "network-analyzer",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1414237866,
+      "name": "RawlineMobile",
+      "fullName": "ttrroyy/RawlineMobile",
+      "owner": {
+        "login": "ttrroyy",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/268503256?v=4"
+      },
+      "description": "RawlineMobile: клиент sing-box/Xray для Android с поддержкой MRTT, qWDTT, WDTT Plus, CSQTT, FreeTurn, olcRTC, OpenFlux, DNS-туннелей и S3 Bypass",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/ttrroyy/RawlineMobile",
+      "stargazersCount": 297,
+      "forksCount": 20,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "censorship-circumvention",
+        "dnstt",
+        "hysteria2",
+        "kotlin",
+        "proxy",
+        "rawline",
+        "sing-box",
+        "trojan",
+        "turn",
+        "vless",
+        "vmess",
+        "vpn",
+        "vpn-client",
+        "wireguard",
+        "xray"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ttrroyy/RawlineMobile/releases{/id}",
+      "updatedAt": "2026-12-21T12:00:00Z",
+      "createdAt": "2026-10-11T11:00:08Z",
+      "pushedAt": "2026-12-22T08:36:26Z",
+      "downloadCount": 3544,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "rawline-1.2.6",
+          "publishedAt": "2026-12-16T16:07:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "rawline-1.2.6",
+        "fileName": "RawlineMobile-1.2.6-universal.apk",
+        "apkUrl": "https://github.com/ttrroyy/RawlineMobile/releases/download/rawline-1.2.6/RawlineMobile-1.2.6-universal.apk",
+        "size": 472748737,
+        "publishedAt": "2026-12-16T16:07:19Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:07:19Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/ttrroyy/RawlineMobile/dev/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "dns-hosts",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 974891469,
+      "name": "VX",
+      "fullName": "5VNetwork/VX",
+      "owner": {
+        "login": "5VNetwork",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/192887839?v=4"
+      },
+      "description": "VX代理客户端 完全开源全平台代理客户端，支持 Windows、macOS、Linux、Android、iOS 。代理 | VPN | 科学上网 | 翻墙 | 梯子",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/5VNetwork/VX",
+      "stargazersCount": 270,
+      "forksCount": 28,
+      "language": "Dart",
+      "topics": [
+        "anticensorship",
+        "clash",
+        "flutter",
+        "gfw",
+        "proxy",
+        "proxy-client",
+        "shadowsocks",
+        "trojan",
+        "tun",
+        "v2ray",
+        "vless",
+        "vmess",
+        "vpn",
+        "vpn-client",
+        "vproxy",
+        "vx"
+      ],
+      "releasesUrl": "https://api.github.com/repos/5VNetwork/VX/releases{/id}",
+      "updatedAt": "2026-12-20T07:32:41Z",
+      "createdAt": "2025-04-29T13:12:09Z",
+      "pushedAt": "2026-12-21T17:12:38Z",
+      "downloadCount": 15948,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.13.1",
+          "publishedAt": "2026-12-19T08:10:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.13.1",
+        "fileName": "vx-arm64-v8a.apk",
+        "apkUrl": "https://github.com/5VNetwork/VX/releases/download/v3.13.1/vx-arm64-v8a.apk",
+        "size": 81931804,
+        "publishedAt": "2026-12-19T08:10:04Z"
+      },
+      "latestReleaseDate": "2026-12-19T08:10:04Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
       ]
     },
     {
@@ -3334,7 +3770,173 @@
         "connectivity",
         "sports-health",
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1260283823,
+      "name": "keqdroid",
+      "fullName": "Lemonochka/keqdroid",
+      "owner": {
+        "login": "Lemonochka",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/219522771?v=4"
+      },
+      "description": "Cross-platform vpn/proxy client based on flutter, xray and mihomo core ",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Lemonochka/keqdroid",
+      "stargazersCount": 236,
+      "forksCount": 18,
+      "language": "Dart",
+      "topics": [
+        "amneziawg",
+        "android",
+        "cross-platform",
+        "dart",
+        "flutter",
+        "hysteria2",
+        "linux",
+        "mihomo",
+        "proxy",
+        "remnawave",
+        "shadowsocks",
+        "trojan",
+        "vless",
+        "vmess",
+        "vpn",
+        "vpn-client",
+        "windows",
+        "wireguard",
+        "xray"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Lemonochka/keqdroid/releases{/id}",
+      "updatedAt": "2026-12-21T19:59:35Z",
+      "createdAt": "2026-06-05T10:31:34Z",
+      "pushedAt": "2026-12-21T16:32:27Z",
+      "downloadCount": 67011,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.44.2",
+          "publishedAt": "2026-12-21T16:31:27Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.44.2",
+        "fileName": "keqdroid-0.44.2-android.apk",
+        "apkUrl": "https://github.com/Lemonochka/keqdroid/releases/download/v0.44.2/keqdroid-0.44.2-android.apk",
+        "size": 54378272,
+        "publishedAt": "2026-12-21T16:31:27Z"
+      },
+      "latestReleaseDate": "2026-12-21T16:31:27Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/Lemonochka/keqdroid/master/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1410132316,
+      "name": "pasteferry",
+      "fullName": "baiyuze/pasteferry",
+      "owner": {
+        "login": "baiyuze",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/27543832?v=4"
+      },
+      "description": "Direct P2P clipboard and file transfer between your devices: copy on one, paste on another, with no cloud drive or shared account. On a LAN they connect with no server, at full network speed; across networks, NAT hole punching connects them directly. End-to-end encrypted, relay only as a fallback. Mac, Windows, Linux; Android on LAN.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/baiyuze/pasteferry",
+      "stargazersCount": 227,
+      "forksCount": 23,
+      "language": "Dart",
+      "topics": [
+        "airdrop-alternative",
+        "clipboard",
+        "clipboard-sharing",
+        "clipboard-sync",
+        "copy-paste",
+        "cross-platform",
+        "end-to-end-encryption",
+        "file-sync",
+        "file-transfer",
+        "flutter",
+        "golang",
+        "linux",
+        "macos",
+        "nat-traversal",
+        "p2p",
+        "self-hosted",
+        "tailscale",
+        "universal-clipboard",
+        "webrtc",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/baiyuze/pasteferry/releases{/id}",
+      "updatedAt": "2026-12-21T08:52:41Z",
+      "createdAt": "2026-10-08T10:19:21Z",
+      "pushedAt": "2026-12-22T02:27:38Z",
+      "downloadCount": 4512,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.17.1",
+          "publishedAt": "2026-12-21T10:43:27Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.17.1",
+        "fileName": "PasteFerry-android-arm64.apk",
+        "apkUrl": "https://github.com/baiyuze/pasteferry/releases/download/v2.17.1/PasteFerry-android-arm64.apk",
+        "size": 49454201,
+        "publishedAt": "2026-12-21T10:43:27Z"
+      },
+      "latestReleaseDate": "2026-12-21T10:43:27Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "file-transfer",
+        "network-analyzer",
+        "tools",
+        "vpn",
+        "new-releases"
       ]
     },
     {
@@ -3483,7 +4085,7 @@
       "description": "Android client for Rex, the terminal multiplexer: see every host, session and tab, and open any pane as a full-screen terminal (Ghostty emulator). Made for driving AI coding agents - pi, Claude Code, Codex, Gemini - from your phone, over LAN or a built-in Tailscale node.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/leizhiyuan/rexpocket",
-      "stargazersCount": 188,
+      "stargazersCount": 189,
       "forksCount": 24,
       "language": "Kotlin",
       "topics": [
@@ -3507,10 +4109,10 @@
         "terminal-multiplexer"
       ],
       "releasesUrl": "https://api.github.com/repos/leizhiyuan/rexpocket/releases{/id}",
-      "updatedAt": "2026-12-21T00:20:15Z",
+      "updatedAt": "2026-12-22T08:02:45Z",
       "createdAt": "2026-10-29T05:24:24Z",
       "pushedAt": "2026-12-20T01:58:20Z",
-      "downloadCount": 3220,
+      "downloadCount": 3317,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3528,9 +4130,8 @@
         "publishedAt": "2026-12-20T02:10:29Z"
       },
       "latestReleaseDate": "2026-12-20T02:10:29Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 169.94,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -3551,7 +4152,8 @@
         "ai-chat",
         "development",
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -3565,7 +4167,7 @@
       "description": "Take back your Android TV / Google TV: a home screen with no ads, debloat with undo, and a remote on your phone, computer or any browser. No root, no cloud, no account.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/HoangTran0410/tv-remote",
-      "stargazersCount": 178,
+      "stargazersCount": 180,
       "forksCount": 37,
       "language": "Kotlin",
       "topics": [
@@ -3590,10 +4192,10 @@
         "tcl"
       ],
       "releasesUrl": "https://api.github.com/repos/HoangTran0410/tv-remote/releases{/id}",
-      "updatedAt": "2026-12-21T09:40:04Z",
+      "updatedAt": "2026-12-21T23:37:47Z",
       "createdAt": "2026-10-12T17:00:54Z",
-      "pushedAt": "2026-12-21T10:46:02Z",
-      "downloadCount": 1286721,
+      "pushedAt": "2026-12-22T04:56:30Z",
+      "downloadCount": 1304337,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3611,9 +4213,8 @@
         "publishedAt": "2026-12-18T01:56:20Z"
       },
       "latestReleaseDate": "2026-12-18T01:56:20Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 91.59,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -3645,7 +4246,8 @@
         "streaming-app",
         "vpn",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -3720,7 +4322,170 @@
         "file-transfer",
         "remote-controller",
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1406650847,
+      "name": "Clash-of-Rust",
+      "fullName": "Fu021/Clash-of-Rust",
+      "owner": {
+        "login": "Fu021",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/101629649?v=4"
+      },
+      "description": "Rust + Slint + mihomo · 跨平台原生代理客户端，支持应用分流与网络诊断 | Native cross-platform proxy client with per-app routing and network diagnostics",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Fu021/Clash-of-Rust",
+      "stargazersCount": 171,
+      "forksCount": 12,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "apple-silicon",
+        "arm64",
+        "clash",
+        "command-line",
+        "cross-platform",
+        "dns",
+        "linux",
+        "macos",
+        "mihomo",
+        "network-diagnostics",
+        "proxy-client",
+        "rust",
+        "slint",
+        "split-tunneling",
+        "tun",
+        "vpn",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Fu021/Clash-of-Rust/releases{/id}",
+      "updatedAt": "2026-12-21T16:19:22Z",
+      "createdAt": "2026-10-06T03:40:27Z",
+      "pushedAt": "2026-12-22T07:20:46Z",
+      "downloadCount": 7696,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.7.6",
+          "publishedAt": "2026-12-21T11:32:15Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.7.6",
+        "fileName": "Clash-of-Rust-0.7.6-android-arm64.apk",
+        "apkUrl": "https://github.com/Fu021/Clash-of-Rust/releases/download/v0.7.6/Clash-of-Rust-0.7.6-android-arm64.apk",
+        "size": 71256787,
+        "publishedAt": "2026-12-21T11:32:15Z"
+      },
+      "latestReleaseDate": "2026-12-21T11:32:15Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "dns-hosts",
+        "navigation",
+        "network-analyzer",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1303663690,
+      "name": "whip",
+      "fullName": "kosumic/whip",
+      "owner": {
+        "login": "kosumic",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/74843779?v=4"
+      },
+      "description": "Whip is an open-source SSH client for Android, iPhone, and iPad, with native Herdr workflows for Claude Code, Codex, OpenCode, and Pi.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kosumic/whip",
+      "stargazersCount": 169,
+      "forksCount": 20,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "ai-coding",
+        "android",
+        "developer-tools",
+        "expo",
+        "herdr",
+        "mobile-development",
+        "react-native",
+        "russh",
+        "rust",
+        "ssh",
+        "tailscale",
+        "terminal",
+        "termius",
+        "uniffi-rs",
+        "xterm-js"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kosumic/whip/releases{/id}",
+      "updatedAt": "2026-12-21T21:48:18Z",
+      "createdAt": "2026-07-17T06:47:52Z",
+      "pushedAt": "2026-12-21T19:02:59Z",
+      "downloadCount": 3076,
+      "openIssuesCount": 37,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.9.1",
+          "publishedAt": "2026-12-15T10:51:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.9.1",
+        "fileName": "whip-arm64.apk",
+        "apkUrl": "https://github.com/kosumic/whip/releases/download/v2.9.1/whip-arm64.apk",
+        "size": 122288761,
+        "publishedAt": "2026-12-15T10:51:26Z"
+      },
+      "latestReleaseDate": "2026-12-15T10:51:26Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/kosumic/whip/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "development",
+        "remote-controller",
+        "vpn",
+        "new-releases"
       ]
     },
     {
@@ -3773,7 +4538,7 @@
       "releaseRecency": 45,
       "releaseRecencyText": "Released 45 days ago",
       "trendingScore": 43.4,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Q7DF1/XrayFA/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -3805,9 +4570,9 @@
       "description": "基于 sing-box 的轻量 Android 代理客户端 · A lightweight Android proxy client powered by sing-box",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Efah-Dev/NextBox-Android",
-      "stargazersCount": 125,
+      "stargazersCount": 147,
       "forksCount": 10,
-      "language": "Kotlin",
+      "language": "Go",
       "topics": [
         "android",
         "android-app",
@@ -3817,30 +4582,29 @@
         "vpn-client"
       ],
       "releasesUrl": "https://api.github.com/repos/Efah-Dev/NextBox-Android/releases{/id}",
-      "updatedAt": "2026-12-21T09:39:03Z",
+      "updatedAt": "2026-12-22T08:22:21Z",
       "createdAt": "2026-11-06T19:05:23Z",
-      "pushedAt": "2026-12-21T11:10:30Z",
-      "downloadCount": 4212,
+      "pushedAt": "2026-12-21T15:34:09Z",
+      "downloadCount": 4645,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.5.2",
-          "publishedAt": "2026-12-19T12:40:39Z"
+          "tag": "v3.0.2",
+          "publishedAt": "2026-12-21T15:34:50Z"
         }
       },
       "androidApk": {
-        "tag": "v2.5.2",
-        "fileName": "NextBox-2.5.2-arm64-v8a.apk",
-        "apkUrl": "https://github.com/Efah-Dev/NextBox-Android/releases/download/v2.5.2/NextBox-2.5.2-arm64-v8a.apk",
-        "size": 29934305,
-        "publishedAt": "2026-12-19T12:40:39Z"
+        "tag": "v3.0.2",
+        "fileName": "NextBox-3.0.2-arm64-v8a.apk",
+        "apkUrl": "https://github.com/Efah-Dev/NextBox-Android/releases/download/v3.0.2/NextBox-3.0.2-arm64-v8a.apk",
+        "size": 27197357,
+        "publishedAt": "2026-12-21T15:34:50Z"
       },
-      "latestReleaseDate": "2026-12-19T12:40:39Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 116.82,
+      "latestReleaseDate": "2026-12-21T15:34:50Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "iconUrl": "https://raw.githubusercontent.com/Efah-Dev/NextBox-Android/main/docs/logo.png",
       "apkSecurity": {
         "status": "pending",
@@ -3859,7 +4623,87 @@
       },
       "categories": [
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1483665686,
+      "name": "cove",
+      "fullName": "murongg/cove",
+      "owner": {
+        "login": "murongg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/38655613?v=4"
+      },
+      "description": "Lightweight pure-Go native desktop workspace for running multiple AI coding agents in parallel across isolated Git worktrees, with native iOS & Android sync.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/murongg/cove",
+      "stargazersCount": 116,
+      "forksCount": 20,
+      "language": "Go",
+      "topics": [
+        "ai-coding-agent",
+        "android",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "desktop-app",
+        "developer-tools",
+        "git-worktree",
+        "golang",
+        "ios",
+        "multi-agent",
+        "mygo",
+        "native-desktop",
+        "opencode",
+        "tailscale"
+      ],
+      "releasesUrl": "https://api.github.com/repos/murongg/cove/releases{/id}",
+      "updatedAt": "2026-12-22T07:54:25Z",
+      "createdAt": "2026-12-04T15:19:27Z",
+      "pushedAt": "2026-12-22T08:33:06Z",
+      "downloadCount": 2817,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "mobile-v0.8.0",
+          "publishedAt": "2026-12-19T05:46:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "mobile-v0.8.0",
+        "fileName": "Cove-mobile-v0.8.0-android.apk",
+        "apkUrl": "https://github.com/murongg/cove/releases/download/mobile-v0.8.0/Cove-mobile-v0.8.0-android.apk",
+        "size": 14776704,
+        "publishedAt": "2026-12-19T05:46:02Z"
+      },
+      "latestReleaseDate": "2026-12-19T05:46:02Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "development",
+        "vpn",
+        "workout",
+        "new-releases"
       ]
     },
     {
@@ -4028,7 +4872,8 @@
         "sports-health",
         "streaming-app",
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -4042,7 +4887,7 @@
       "description": "A VPN client that hides the tunnel inside a WebRTC video call. olcRTC, plus Reality, Hysteria2 and XHTTP. Kotlin Multiplatform — Android, iOS, macOS, Windows, Linux.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ghostlane-project/ghostlane",
-      "stargazersCount": 98,
+      "stargazersCount": 99,
       "forksCount": 8,
       "language": "Kotlin",
       "topics": [
@@ -4057,11 +4902,11 @@
         "xray-rust"
       ],
       "releasesUrl": "https://api.github.com/repos/ghostlane-project/ghostlane/releases{/id}",
-      "updatedAt": "2026-12-21T08:57:58Z",
+      "updatedAt": "2026-12-22T07:12:54Z",
       "createdAt": "2026-07-17T19:06:37Z",
-      "pushedAt": "2026-12-21T08:50:47Z",
-      "downloadCount": 15843,
-      "openIssuesCount": 10,
+      "pushedAt": "2026-12-22T07:52:57Z",
+      "downloadCount": 16431,
+      "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -4078,9 +4923,8 @@
         "publishedAt": "2026-12-20T18:27:38Z"
       },
       "latestReleaseDate": "2026-12-20T18:27:38Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 55.56,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
       "iconUrl": "https://raw.githubusercontent.com/ghostlane-project/ghostlane/main/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -4101,7 +4945,8 @@
         "video-players",
         "voice-video-chat",
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -4190,6 +5035,80 @@
       ]
     },
     {
+      "id": 1427605451,
+      "name": "unbraid",
+      "fullName": "Quiet-Crafts/unbraid",
+      "owner": {
+        "login": "Quiet-Crafts",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/345533190?v=4"
+      },
+      "description": "Split tunneling VPN client for Android: different apps, different exits, at the same time. Tailscale and your VPNs together. Bring your own VPN.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Quiet-Crafts/unbraid",
+      "stargazersCount": 92,
+      "forksCount": 11,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "headscale",
+        "openvpn",
+        "per-app-vpn",
+        "privacy",
+        "shadowsocks",
+        "sing-box",
+        "split-tunneling",
+        "tailscale",
+        "vpn",
+        "wireguard"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Quiet-Crafts/unbraid/releases{/id}",
+      "updatedAt": "2026-12-21T07:28:33Z",
+      "createdAt": "2026-10-20T21:58:22Z",
+      "pushedAt": "2026-12-22T03:12:34Z",
+      "downloadCount": 3928,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.7.4",
+          "publishedAt": "2026-12-22T03:12:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.7.4",
+        "fileName": "unbraid-3.7.4.apk",
+        "apkUrl": "https://github.com/Quiet-Crafts/unbraid/releases/download/v3.7.4/unbraid-3.7.4.apk",
+        "size": 25831644,
+        "publishedAt": "2026-12-22T03:12:42Z"
+      },
+      "latestReleaseDate": "2026-12-22T03:12:42Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "security",
+        "time",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1438167264,
       "name": "VodMax",
       "fullName": "silirim/VodMax",
@@ -4200,7 +5119,7 @@
       "description": "Self-hosted media center for live TV, a Jellyfin and Plex alternative: M3U and Xtream Codes (IPTV) playlists you are entitled to use, EPG guide, timeshift, DVR, movies and series. Apps for Android, Android TV, Fire TV and LG webOS.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/silirim/VodMax",
-      "stargazersCount": 87,
+      "stargazersCount": 89,
       "forksCount": 12,
       "language": "Go",
       "topics": [
@@ -4226,10 +5145,10 @@
         "xtream-codes"
       ],
       "releasesUrl": "https://api.github.com/repos/silirim/VodMax/releases{/id}",
-      "updatedAt": "2026-12-13T23:38:51Z",
+      "updatedAt": "2026-12-21T21:23:38Z",
       "createdAt": "2026-10-29T08:52:49Z",
-      "pushedAt": "2026-12-17T19:18:46Z",
-      "downloadCount": 4901,
+      "pushedAt": "2026-12-22T08:30:33Z",
+      "downloadCount": 4964,
       "openIssuesCount": 13,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -4247,9 +5166,8 @@
         "publishedAt": "2026-12-17T19:18:47Z"
       },
       "latestReleaseDate": "2026-12-17T19:18:47Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 37.83,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -4273,7 +5191,8 @@
         "online-media-player",
         "streaming-app",
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -4527,7 +5446,7 @@
       "description": "One Android app, two modules: a local MTProto proxy for Telegram (Flowseal core, Cloudflare and Worker routes, tg:// link) and ByeByeDPI as a device-wide VPN or a local SOCKS5 proxy. No root. Android 7+, ARM64. Unofficial, not affiliated with Telegram.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Derigava/tg-ws-proxy-android",
-      "stargazersCount": 75,
+      "stargazersCount": 76,
       "forksCount": 1,
       "language": "Kotlin",
       "topics": [
@@ -4547,10 +5466,10 @@
         "websocket"
       ],
       "releasesUrl": "https://api.github.com/repos/Derigava/tg-ws-proxy-android/releases{/id}",
-      "updatedAt": "2026-12-21T07:35:42Z",
+      "updatedAt": "2026-12-21T15:03:30Z",
       "createdAt": "2026-11-02T18:21:49Z",
       "pushedAt": "2026-12-20T16:33:57Z",
-      "downloadCount": 183482,
+      "downloadCount": 188827,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -4568,9 +5487,8 @@
         "publishedAt": "2026-12-20T16:33:57Z"
       },
       "latestReleaseDate": "2026-12-20T16:33:57Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 83.25,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
       "iconUrl": "https://raw.githubusercontent.com/Derigava/tg-ws-proxy-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -4590,7 +5508,589 @@
       "categories": [
         "messaging",
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1096163118,
+      "name": "clash_sing_app",
+      "fullName": "clash-sing/clash_sing_app",
+      "owner": {
+        "login": "clash-sing",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/228049919?v=4"
+      },
+      "description": "A Flutter-based, sing-box powered proxy client with Clash config support. | 基于 Flutter 与 sing-box 的跨平台代理客户端，支持 Clash 配置",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/clash-sing/clash_sing_app",
+      "stargazersCount": 76,
+      "forksCount": 4,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-tv",
+        "clash",
+        "flutter",
+        "proxy",
+        "sing-box",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/clash-sing/clash_sing_app/releases{/id}",
+      "updatedAt": "2026-12-22T07:25:38Z",
+      "createdAt": "2025-11-14T02:55:24Z",
+      "pushedAt": "2026-12-22T04:52:12Z",
+      "downloadCount": 401,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.0",
+          "publishedAt": "2026-12-19T08:56:15Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.0",
+        "fileName": "ClashSing-Android-v2.4.0-universal.apk",
+        "apkUrl": "https://github.com/clash-sing/clash_sing_app/releases/download/v2.4.0/ClashSing-Android-v2.4.0-universal.apk",
+        "size": 87886699,
+        "publishedAt": "2026-12-19T08:56:15Z"
+      },
+      "latestReleaseDate": "2026-12-19T08:56:15Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1497306300,
+      "name": "localgpt",
+      "fullName": "yazinsai/localgpt",
+      "owner": {
+        "login": "yazinsai",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1846034?v=4"
+      },
+      "description": "Chat with your own LLM on iOS and Android. Run Ollama, llama.cpp, LM Studio or vLLM on your computer and connect by QR code or server URL.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yazinsai/localgpt",
+      "stargazersCount": 64,
+      "forksCount": 4,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "chatgpt",
+        "expo",
+        "ios",
+        "llama-cpp",
+        "lm-studio",
+        "local-llm",
+        "ollama",
+        "openai-compatible",
+        "privacy",
+        "react-native",
+        "self-hosted",
+        "tailscale",
+        "vllm"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yazinsai/localgpt/releases{/id}",
+      "updatedAt": "2026-12-22T08:06:48Z",
+      "createdAt": "2026-12-15T05:25:36Z",
+      "pushedAt": "2026-12-19T04:43:25Z",
+      "downloadCount": 336,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.1",
+          "publishedAt": "2026-12-19T04:43:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.1",
+        "fileName": "localGPT.apk",
+        "apkUrl": "https://github.com/yazinsai/localgpt/releases/download/v1.0.1/localGPT.apk",
+        "size": 92457861,
+        "publishedAt": "2026-12-19T04:43:25Z"
+      },
+      "latestReleaseDate": "2026-12-19T04:43:25Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "messaging",
+        "security",
+        "tools",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1068967798,
+      "name": "Derafsh",
+      "fullName": "Mehinator/Derafsh",
+      "owner": {
+        "login": "Mehinator",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/85841029?v=4"
+      },
+      "description": "درفش · فیلترشکن رایگان — Free Xray / V2Ray VPN client for Windows and Android, fresh configs from Telegram every 4 hours",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Mehinator/Derafsh",
+      "stargazersCount": 61,
+      "forksCount": 2,
+      "language": "C#",
+      "topics": [
+        "android",
+        "anti-censorship",
+        "censorship-circumvention",
+        "derafsh",
+        "dotnet-maui",
+        "free-vpn",
+        "hysteria2",
+        "internet-freedom",
+        "iran",
+        "proxy",
+        "v2ray",
+        "v2ray-client",
+        "vless",
+        "vpn",
+        "vpn-client",
+        "windows",
+        "xray",
+        "xray-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Mehinator/Derafsh/releases{/id}",
+      "updatedAt": "2026-12-22T06:21:01Z",
+      "createdAt": "2025-10-03T07:37:34Z",
+      "pushedAt": "2026-12-22T06:44:20Z",
+      "downloadCount": 6244,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.17.0",
+          "publishedAt": "2026-12-20T18:49:31Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.17.0",
+        "fileName": "Derafsh-v1.17.0-Android-universal.apk",
+        "apkUrl": "https://github.com/Mehinator/Derafsh/releases/download/v1.17.0/Derafsh-v1.17.0-Android-universal.apk",
+        "size": 59433164,
+        "publishedAt": "2026-12-20T18:49:31Z"
+      },
+      "latestReleaseDate": "2026-12-20T18:49:31Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/Mehinator/Derafsh/main/docs/logo.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "messaging",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1488068097,
+      "name": "Puar",
+      "fullName": "ctop007/Puar",
+      "owner": {
+        "login": "ctop007",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/211093778?v=4"
+      },
+      "description": "Puar · macOS 原生全能工具箱（截图贴图、划词翻译、访达右键助手、快捷剪贴板、待办笔记、录屏、窗口管理、显示器亮度、Mihomo 代理与跨端局域网双向快传 + 移动 H5 网页版）",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ctop007/Puar",
+      "stargazersCount": 49,
+      "forksCount": 4,
+      "language": "Swift",
+      "topics": [
+        "android",
+        "flutter",
+        "h5",
+        "lan-transfer",
+        "macos",
+        "mihomo",
+        "swift",
+        "swiftui",
+        "toolbox"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ctop007/Puar/releases{/id}",
+      "updatedAt": "2026-12-22T08:02:32Z",
+      "createdAt": "2026-12-08T06:44:54Z",
+      "pushedAt": "2026-12-22T02:27:24Z",
+      "downloadCount": 424,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.8.7",
+          "publishedAt": "2026-12-17T08:07:33Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.8.7",
+        "fileName": "PuarDrop-Android-v1.8.7.apk",
+        "apkUrl": "https://github.com/ctop007/Puar/releases/download/v1.8.7/PuarDrop-Android-v1.8.7.apk",
+        "size": 70065172,
+        "publishedAt": "2026-12-17T08:07:33Z"
+      },
+      "latestReleaseDate": "2026-12-17T08:07:33Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1496666681,
+      "name": "gingersnap",
+      "fullName": "frankheat/gingersnap",
+      "owner": {
+        "login": "frankheat",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/46446664?v=4"
+      },
+      "description": "Android HTTP(S) intercepting proxy, fully on-device",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/frankheat/gingersnap",
+      "stargazersCount": 48,
+      "forksCount": 5,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "android-security",
+        "bug-bounty",
+        "burp-alternative",
+        "developer-tools",
+        "http",
+        "http-debugging",
+        "http-proxy",
+        "https",
+        "intercepting-proxy",
+        "mobile-security",
+        "network-analysis",
+        "penetration-testing",
+        "pentest-tools",
+        "pentesting",
+        "web-security",
+        "webview"
+      ],
+      "releasesUrl": "https://api.github.com/repos/frankheat/gingersnap/releases{/id}",
+      "updatedAt": "2026-12-22T04:17:49Z",
+      "createdAt": "2026-12-14T17:18:50Z",
+      "pushedAt": "2026-12-21T06:41:01Z",
+      "downloadCount": 119,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-12-14T17:19:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "Gingersnap.apk",
+        "apkUrl": "https://github.com/frankheat/gingersnap/releases/download/v1.0.0/Gingersnap.apk",
+        "size": 12507929,
+        "publishedAt": "2026-12-14T17:19:58Z"
+      },
+      "latestReleaseDate": "2026-12-14T17:19:58Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "development",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1339090689,
+      "name": "Wmimo",
+      "fullName": "Wmimo/Wmimo",
+      "owner": {
+        "login": "Wmimo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/319104640?v=4"
+      },
+      "description": "A free and open-source cross-platform proxy client powered by Mihomo, built with Flutter.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Wmimo/Wmimo",
+      "stargazersCount": 45,
+      "forksCount": 7,
+      "language": "Dart",
+      "topics": [
+        "clash",
+        "clash-meta",
+        "cross-platform",
+        "flutter",
+        "gui",
+        "hysteria2",
+        "mihomo",
+        "proxy",
+        "proxy-client",
+        "shadowsocks",
+        "tunnel",
+        "vless",
+        "wmimo"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Wmimo/Wmimo/releases{/id}",
+      "updatedAt": "2026-12-22T06:08:49Z",
+      "createdAt": "2026-08-19T04:30:37Z",
+      "pushedAt": "2026-12-22T07:38:18Z",
+      "downloadCount": 5229,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.12.1538",
+          "publishedAt": "2026-12-22T07:54:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.12.1538",
+        "fileName": "Wmimo-Android-universal-v1.4.12.1538.apk",
+        "apkUrl": "https://github.com/Wmimo/Wmimo/releases/download/v1.4.12.1538/Wmimo-Android-universal-v1.4.12.1538.apk",
+        "size": 118525170,
+        "publishedAt": "2026-12-22T07:54:46Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:54:46Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/Wmimo/Wmimo/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1441380428,
+      "name": "flrone",
+      "fullName": "yuedaochangmendian/flrone",
+      "owner": {
+        "login": "yuedaochangmendian",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/117814566?v=4"
+      },
+      "description": "Flrone — an Android GUI for sing-box: Throne's engine with a Flutter/prism interface (Kotlin bridge, Flutter module).",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yuedaochangmendian/flrone",
+      "stargazersCount": 42,
+      "forksCount": 3,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-tv",
+        "flclash",
+        "flutter",
+        "proxy",
+        "sing-box",
+        "throne",
+        "vpn"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yuedaochangmendian/flrone/releases{/id}",
+      "updatedAt": "2026-12-21T05:18:26Z",
+      "createdAt": "2026-11-01T01:04:21Z",
+      "pushedAt": "2026-12-22T05:39:01Z",
+      "downloadCount": 2173,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.19.0",
+          "publishedAt": "2026-12-07T10:19:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.19.0",
+        "fileName": "Flrone-4.19.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/yuedaochangmendian/flrone/releases/download/v4.19.0/Flrone-4.19.0-arm64-v8a.apk",
+        "size": 40629420,
+        "publishedAt": "2026-12-07T10:19:37Z"
+      },
+      "latestReleaseDate": "2026-12-07T10:19:37Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/yuedaochangmendian/flrone/main/app/src/main/res/mipmap-hdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1500608041,
+      "name": "muse-deck",
+      "fullName": "moccalatte/muse-deck",
+      "owner": {
+        "login": "moccalatte",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/41598515?v=4"
+      },
+      "description": "Many Muse accounts in one lightweight window, with a one-click built-in WireGuard VPN. Rust + Tauri.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/moccalatte/muse-deck",
+      "stargazersCount": 38,
+      "forksCount": 17,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/moccalatte/muse-deck/releases{/id}",
+      "updatedAt": "2026-12-22T08:11:01Z",
+      "createdAt": "2026-12-17T12:01:34Z",
+      "pushedAt": "2026-12-22T08:11:39Z",
+      "downloadCount": 1856,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.4.0",
+          "publishedAt": "2026-12-21T04:22:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.4.0",
+        "fileName": "MuseDeck-0.4.0-android.apk",
+        "apkUrl": "https://github.com/moccalatte/muse-deck/releases/download/v0.4.0/MuseDeck-0.4.0-android.apk",
+        "size": 17170649,
+        "publishedAt": "2026-12-21T04:22:22Z"
+      },
+      "latestReleaseDate": "2026-12-21T04:22:22Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
       ]
     },
     {
@@ -4673,6 +6173,2445 @@
         "navigation",
         "vpn",
         "trending"
+      ]
+    },
+    {
+      "id": 1404727830,
+      "name": "dsh-mobile",
+      "fullName": "pavel-logachev/dsh-mobile",
+      "owner": {
+        "login": "pavel-logachev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/284014487?v=4"
+      },
+      "description": "Unofficial Android app for DeepSeek Harness (0.2.0-0.3.0): control your desktop agent over Wi-Fi or Tailscale with bundled offline voice dictation (tinyasr), syntax-highlighted replies, photos/files, steer, agent questions and demo mode. GPL-3.0.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/pavel-logachev/dsh-mobile",
+      "stargazersCount": 27,
+      "forksCount": 10,
+      "language": "Kotlin",
+      "topics": [
+        "agent-harness",
+        "agentic-ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-coding-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "jetpack-compose",
+        "kotlin",
+        "local-first",
+        "mobile-app",
+        "open-source",
+        "remote-control",
+        "self-hosted",
+        "tailscale"
+      ],
+      "releasesUrl": "https://api.github.com/repos/pavel-logachev/dsh-mobile/releases{/id}",
+      "updatedAt": "2026-12-18T07:31:56Z",
+      "createdAt": "2026-10-04T18:35:25Z",
+      "pushedAt": "2026-12-21T22:46:21Z",
+      "downloadCount": 1534,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-12-12T18:56:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "dsh-mobile-1.0.0.apk",
+        "apkUrl": "https://github.com/pavel-logachev/dsh-mobile/releases/download/v1.0.0/dsh-mobile-1.0.0.apk",
+        "size": 41093290,
+        "publishedAt": "2026-12-12T18:56:02Z"
+      },
+      "latestReleaseDate": "2026-12-12T18:56:02Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "connectivity",
+        "gallery",
+        "remote-controller",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1385693314,
+      "name": "proxy-workbench",
+      "fullName": "DavidVoitenko/proxy-workbench",
+      "owner": {
+        "login": "DavidVoitenko",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/203544926?v=4"
+      },
+      "description": "Find free proxies that actually work on your site: collect from 106 public lists or your own, test each with a real request, use them via one rotating local HTTP/SOCKS5 address, Clash/sing-box, API, MCP, n8n. Desktop, CLI, Docker, Android VPN.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/DavidVoitenko/proxy-workbench",
+      "stargazersCount": 22,
+      "forksCount": 8,
+      "language": "Python",
+      "topics": [
+        "android",
+        "desktop-app",
+        "docker",
+        "free-proxy",
+        "http-proxy",
+        "macos",
+        "mcp-server",
+        "n8n",
+        "proxy",
+        "proxy-checker",
+        "proxy-gateway",
+        "proxy-list",
+        "proxy-pool",
+        "python",
+        "rotating-proxy",
+        "self-hosted",
+        "socks5",
+        "vpn",
+        "web-scraping",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/DavidVoitenko/proxy-workbench/releases{/id}",
+      "updatedAt": "2026-12-22T08:23:32Z",
+      "createdAt": "2026-09-24T14:31:09Z",
+      "pushedAt": "2026-12-22T08:24:20Z",
+      "downloadCount": 1212,
+      "openIssuesCount": 39,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.3.3",
+          "publishedAt": "2026-12-20T16:00:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.3.3",
+        "fileName": "workbench-vpn-3.3.3-android-arm64.apk",
+        "apkUrl": "https://github.com/DavidVoitenko/proxy-workbench/releases/download/v3.3.3/workbench-vpn-3.3.3-android-arm64.apk",
+        "size": 14725455,
+        "publishedAt": "2026-12-20T16:00:59Z"
+      },
+      "latestReleaseDate": "2026-12-20T16:00:59Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1127386362,
+      "name": "ArcadiaPlus",
+      "fullName": "blueokanna/ArcadiaPlus",
+      "owner": {
+        "login": "blueokanna",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/56761243?v=4"
+      },
+      "description": "ArcadiaPlus is a cross-platform proxy client built with Flutter UI and a high-performance Rust core. It supports protocols like Shadowsocks、 Vless、VMess etc, and manages system traffic via Proxy Services on Android and Wintun/tun-rs on desktops.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/blueokanna/ArcadiaPlus",
+      "stargazersCount": 21,
+      "forksCount": 2,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "flutter",
+        "https",
+        "hysteria",
+        "hysteria2",
+        "linux",
+        "macos",
+        "network",
+        "proxy",
+        "rust",
+        "service",
+        "snell",
+        "vless",
+        "vless-reality",
+        "vmess"
+      ],
+      "releasesUrl": "https://api.github.com/repos/blueokanna/ArcadiaPlus/releases{/id}",
+      "updatedAt": "2026-12-19T06:40:57Z",
+      "createdAt": "2026-01-03T19:22:38Z",
+      "pushedAt": "2026-12-21T14:53:58Z",
+      "downloadCount": 861,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.3+2",
+          "publishedAt": "2026-12-21T14:53:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.3+2",
+        "fileName": "ArcadiaPlus-v1.1.3+2-android-release.apk",
+        "apkUrl": "https://github.com/blueokanna/ArcadiaPlus/releases/download/v1.1.3%2B2/ArcadiaPlus-v1.1.3%2B2-android-release.apk",
+        "size": 137753866,
+        "publishedAt": "2026-12-21T14:53:58Z"
+      },
+      "latestReleaseDate": "2026-12-21T14:53:58Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/blueokanna/ArcadiaPlus/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "network-analyzer",
+        "system",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1457571843,
+      "name": "portal",
+      "fullName": "saved-j/portal",
+      "owner": {
+        "login": "saved-j",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/40279929?v=4"
+      },
+      "description": "Portal Duo is an open-source, cross-platform VPN client based on FlClashX, powered by Prizrak (Mihomo) and Xray. It combines rule-based routing for individual services with a connection through one selected server.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/saved-j/portal",
+      "stargazersCount": 13,
+      "forksCount": 1,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "flutter",
+        "macos",
+        "mihomo",
+        "split-tunneling",
+        "vpn",
+        "windows",
+        "xray"
+      ],
+      "releasesUrl": "https://api.github.com/repos/saved-j/portal/releases{/id}",
+      "updatedAt": "2026-12-11T15:51:23Z",
+      "createdAt": "2026-11-14T09:04:14Z",
+      "pushedAt": "2026-12-22T08:33:55Z",
+      "downloadCount": 4068,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.7.86",
+          "publishedAt": "2026-12-21T17:31:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.7.86",
+        "fileName": "Portal_universal.apk",
+        "apkUrl": "https://github.com/saved-j/portal/releases/download/v0.7.86/Portal_universal.apk",
+        "size": 191156060,
+        "publishedAt": "2026-12-21T17:31:13Z"
+      },
+      "latestReleaseDate": "2026-12-21T17:31:13Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/saved-j/portal/main/android/app/src/main/ic_launcher-playstore.png",
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "navigation",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1426964514,
+      "name": "ducker",
+      "fullName": "duckerapp/ducker",
+      "owner": {
+        "login": "duckerapp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/345296579?v=4"
+      },
+      "description": "An open-source VPN client for Android and Android TV, built on the mihomo core",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/duckerapp/ducker",
+      "stargazersCount": 13,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-tv",
+        "clash-meta",
+        "kotlin",
+        "kotlin-android",
+        "mihomo",
+        "mihomo-client",
+        "pasarguard",
+        "proxy",
+        "proxy-client",
+        "reality",
+        "remnawave",
+        "vless",
+        "vpn",
+        "xray"
+      ],
+      "releasesUrl": "https://api.github.com/repos/duckerapp/ducker/releases{/id}",
+      "updatedAt": "2026-12-19T09:37:56Z",
+      "createdAt": "2026-10-20T12:01:46Z",
+      "pushedAt": "2026-12-16T20:00:50Z",
+      "downloadCount": 443,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.2",
+          "publishedAt": "2026-12-16T19:47:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.2",
+        "fileName": "ducker-1.2.2-arm64-v8a.apk",
+        "apkUrl": "https://github.com/duckerapp/ducker/releases/download/v1.2.2/ducker-1.2.2-arm64-v8a.apk",
+        "size": 80037731,
+        "publishedAt": "2026-12-16T19:47:30Z"
+      },
+      "latestReleaseDate": "2026-12-16T19:47:30Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1315042479,
+      "name": "aegis-net",
+      "fullName": "vannt-dev/aegis-net",
+      "owner": {
+        "login": "vannt-dev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/39945210?v=4"
+      },
+      "description": "DNS privacy guard and ad blocker for Android (iOS in progress): encrypted DNS over DoH, DoT and DoQ, category blocklists and per-app statistics, Flutter UI on a Rust engine.",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/vannt-dev/aegis-net",
+      "stargazersCount": 11,
+      "forksCount": 0,
+      "language": "Dart",
+      "topics": [
+        "adblock",
+        "adblocker",
+        "android",
+        "dart",
+        "dns",
+        "dns-over-https",
+        "ffi",
+        "flutter",
+        "ios",
+        "network-extension",
+        "privacy",
+        "rust",
+        "vpn"
+      ],
+      "releasesUrl": "https://api.github.com/repos/vannt-dev/aegis-net/releases{/id}",
+      "updatedAt": "2026-12-13T20:45:06Z",
+      "createdAt": "2026-07-28T13:57:37Z",
+      "pushedAt": "2026-12-21T15:36:15Z",
+      "downloadCount": 901,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.16.1",
+          "publishedAt": "2026-12-21T15:36:15Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.16.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/vannt-dev/aegis-net/releases/download/v1.16.1/app-release.apk",
+        "size": 63390181,
+        "publishedAt": "2026-12-21T15:36:15Z"
+      },
+      "latestReleaseDate": "2026-12-21T15:36:15Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "dns-hosts",
+        "security",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1425565622,
+      "name": "u30pro-vpn-controller",
+      "fullName": "zj-yzj/u30pro-vpn-controller",
+      "owner": {
+        "login": "zj-yzj",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/133796368?v=4"
+      },
+      "description": "中兴 U30 Pro B23 圆屏与 UFI 网页 VPN 管理。外接 Wi-Fi 经 USB 共享、5G 热点、规则分流与全局代理、手动测速。Rooted U30 Pro · Wi-Fi uplink, USB tethering and on-device VPN controls.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/zj-yzj/u30pro-vpn-controller",
+      "stargazersCount": 10,
+      "forksCount": 2,
+      "language": "Go",
+      "topics": [
+        "android",
+        "go",
+        "java",
+        "mihomo",
+        "round-screen",
+        "u30-pro",
+        "vpn",
+        "zte"
+      ],
+      "releasesUrl": "https://api.github.com/repos/zj-yzj/u30pro-vpn-controller/releases{/id}",
+      "updatedAt": "2026-12-22T06:41:57Z",
+      "createdAt": "2026-10-19T12:13:50Z",
+      "pushedAt": "2026-12-22T07:52:12Z",
+      "downloadCount": 234,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.0",
+          "publishedAt": "2026-12-22T07:52:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.0",
+        "fileName": "U30ProVPN-2.2.0-Installer.apk",
+        "apkUrl": "https://github.com/zj-yzj/u30pro-vpn-controller/releases/download/v2.2.0/U30ProVPN-2.2.0-Installer.apk",
+        "size": 8032729,
+        "publishedAt": "2026-12-22T07:52:13Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:52:13Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "connectivity",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1449294821,
+      "name": "clash-Trackers",
+      "fullName": "Killersparrow1/clash-Trackers",
+      "owner": {
+        "login": "Killersparrow1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/139992627?v=4"
+      },
+      "description": "Android app and home-screen widget for Clash of Clans that tracks your Home Village and Builder Base upgrade timers, potions, and events, with multiple account support.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Killersparrow1/clash-Trackers",
+      "stargazersCount": 10,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "clash-of-clans",
+        "clashking",
+        "clashofclan",
+        "clashofclans",
+        "clsashofclansjs",
+        "coc",
+        "shizuku",
+        "shizuku-android",
+        "shizuku-api",
+        "widget",
+        "widgets"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Killersparrow1/clash-Trackers/releases{/id}",
+      "updatedAt": "2026-12-16T12:28:49Z",
+      "createdAt": "2026-11-07T11:30:46Z",
+      "pushedAt": "2026-12-21T16:53:35Z",
+      "downloadCount": 906,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "CT4.4.0",
+          "publishedAt": "2026-12-20T11:13:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "CT4.4.0",
+        "fileName": "ClashTrackers-CT4.4.0-PlayProtectSafe.apk",
+        "apkUrl": "https://github.com/Killersparrow1/clash-Trackers/releases/download/CT4.4.0/ClashTrackers-CT4.4.0-PlayProtectSafe.apk",
+        "size": 22712933,
+        "publishedAt": "2026-12-20T11:13:13Z"
+      },
+      "latestReleaseDate": "2026-12-20T11:13:13Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "app-manager",
+        "calendar-agenda",
+        "launcher",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1431925462,
+      "name": "fortivavpn",
+      "fullName": "SynAdam/fortivavpn",
+      "owner": {
+        "login": "SynAdam",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/341213510?v=4"
+      },
+      "description": "Fortiva VPN: a free VPN for Android and Android TV. No sign-up, no email, no ads, one tap to connect. The source of every release.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SynAdam/fortivavpn",
+      "stargazersCount": 8,
+      "forksCount": 1,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-tv",
+        "dart",
+        "flutter",
+        "free-vpn",
+        "gplv3",
+        "open-source",
+        "privacy",
+        "tun2socks",
+        "v2ray",
+        "vpn",
+        "vpn-client",
+        "xray",
+        "xray-core"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SynAdam/fortivavpn/releases{/id}",
+      "updatedAt": "2026-12-06T15:35:58Z",
+      "createdAt": "2026-10-24T07:21:53Z",
+      "pushedAt": "2026-12-22T08:16:00Z",
+      "downloadCount": 5676,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.6.0",
+          "publishedAt": "2026-12-14T00:10:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.6.0",
+        "fileName": "FortivaVPN-2.6.0-lite.apk",
+        "apkUrl": "https://github.com/SynAdam/fortivavpn/releases/download/v2.6.0/FortivaVPN-2.6.0-lite.apk",
+        "size": 39053785,
+        "publishedAt": "2026-12-14T00:10:22Z"
+      },
+      "latestReleaseDate": "2026-12-14T00:10:22Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/SynAdam/fortivavpn/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "email",
+        "security",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1470994129,
+      "name": "velo-android",
+      "fullName": "yhzion/velo-android",
+      "owner": {
+        "login": "yhzion",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/15242292?v=4"
+      },
+      "description": "Velo: an unofficial Android client for Rex. Sessions, tabs and panes on a phone or foldable, tablet, agent status, port forwarding from localhost links, and opening remote files. MIT.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yhzion/velo-android",
+      "stargazersCount": 7,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "coding-agents",
+        "foldable",
+        "ghostty",
+        "kotlin",
+        "rex",
+        "tailscale",
+        "terminal",
+        "terminal-multiplexer",
+        "zig"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yhzion/velo-android/releases{/id}",
+      "updatedAt": "2026-12-19T07:09:08Z",
+      "createdAt": "2026-11-24T23:45:38Z",
+      "pushedAt": "2026-12-22T07:22:58Z",
+      "downloadCount": 1541,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.56.0",
+          "publishedAt": "2026-12-22T07:20:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.56.0",
+        "fileName": "velo-v2.56.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/yhzion/velo-android/releases/download/v2.56.0/velo-v2.56.0-arm64-v8a.apk",
+        "size": 34535894,
+        "publishedAt": "2026-12-22T07:20:56Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:20:56Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "development",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1432996318,
+      "name": "EasyClash",
+      "fullName": "icangotoanywhere/EasyClash",
+      "owner": {
+        "login": "icangotoanywhere",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/57324607?v=4"
+      },
+      "description": "小白和高手都喜欢的 Clash：每个按钮都说人话，一键锁定代理国家，Google Play 下载 App 不再卡在「等待中」 | The Clash client your parents can actually use (Android · Windows · macOS, mihomo core)",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/icangotoanywhere/EasyClash",
+      "stargazersCount": 7,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "clash",
+        "clash-for-android",
+        "clash-meta",
+        "kotlin",
+        "mihomo",
+        "proxy",
+        "proxy-client",
+        "vpn"
+      ],
+      "releasesUrl": "https://api.github.com/repos/icangotoanywhere/EasyClash/releases{/id}",
+      "updatedAt": "2026-12-07T17:01:25Z",
+      "createdAt": "2026-10-25T08:48:25Z",
+      "pushedAt": "2026-12-18T03:18:06Z",
+      "downloadCount": 390,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.50",
+          "publishedAt": "2026-12-17T17:16:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.50",
+        "fileName": "EasyClash-v1.0.50.apk",
+        "apkUrl": "https://github.com/icangotoanywhere/EasyClash/releases/download/v1.0.50/EasyClash-v1.0.50.apk",
+        "size": 46701713,
+        "publishedAt": "2026-12-17T17:16:54Z"
+      },
+      "latestReleaseDate": "2026-12-17T17:16:54Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1441954544,
+      "name": "AETHONE",
+      "fullName": "CHAKCAAD/AETHONE",
+      "owner": {
+        "login": "CHAKCAAD",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/284552341?v=4"
+      },
+      "description": "A Modern Multi-Protocol Tunnel & Proxy Client for Android",
+      "defaultBranch": "ci-bootstrap/v4.4",
+      "htmlUrl": "https://github.com/CHAKCAAD/AETHONE",
+      "stargazersCount": 6,
+      "forksCount": 2,
+      "language": "Go",
+      "topics": [
+        "aether",
+        "android-app",
+        "android-vpn",
+        "android-vpn-app",
+        "app",
+        "client",
+        "clodflare",
+        "lantern",
+        "masque",
+        "psiphon",
+        "psiphon-windows",
+        "tor",
+        "vpn",
+        "vpn-client",
+        "windows-vpn",
+        "windows-vpn-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CHAKCAAD/AETHONE/releases{/id}",
+      "updatedAt": "2026-12-19T20:15:49Z",
+      "createdAt": "2026-11-01T15:25:30Z",
+      "pushedAt": "2026-12-22T08:35:54Z",
+      "downloadCount": 386,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.6",
+          "publishedAt": "2026-12-15T11:22:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.6",
+        "fileName": "aethone-1.0.6-arm64-v8a.apk",
+        "apkUrl": "https://github.com/CHAKCAAD/AETHONE/releases/download/v1.0.6/aethone-1.0.6-arm64-v8a.apk",
+        "size": 71121499,
+        "publishedAt": "2026-12-15T11:22:56Z"
+      },
+      "latestReleaseDate": "2026-12-15T11:22:56Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1445508591,
+      "name": "Switchyard",
+      "fullName": "ohaiibuzzle/Switchyard",
+      "owner": {
+        "login": "ohaiibuzzle",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/23693150?v=4"
+      },
+      "description": "VPN/DNS/Proxy app with adblocking, light anti-censorship, and Tailscale support",
+      "defaultBranch": "senpai",
+      "htmlUrl": "https://github.com/ohaiibuzzle/Switchyard",
+      "stargazersCount": 5,
+      "forksCount": 0,
+      "language": "Go",
+      "topics": [
+        "adblocking",
+        "adblocking-dns",
+        "android",
+        "android-application",
+        "dns",
+        "exit-node",
+        "go",
+        "golang",
+        "proxy",
+        "tailnet",
+        "tailscale",
+        "userspace-networking",
+        "vpn",
+        "wireguard"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ohaiibuzzle/Switchyard/releases{/id}",
+      "updatedAt": "2026-12-21T11:45:47Z",
+      "createdAt": "2026-11-04T10:39:29Z",
+      "pushedAt": "2026-12-22T07:35:26Z",
+      "downloadCount": 263,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.5.1",
+          "publishedAt": "2026-12-22T07:38:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.5.1",
+        "fileName": "switchyard-v0.5.1-universal.apk",
+        "apkUrl": "https://github.com/ohaiibuzzle/Switchyard/releases/download/v0.5.1/switchyard-v0.5.1-universal.apk",
+        "size": 20792378,
+        "publishedAt": "2026-12-22T07:38:45Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:38:45Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "dns-hosts",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1413474191,
+      "name": "upr-proxy",
+      "fullName": "storm2801/upr-proxy",
+      "owner": {
+        "login": "storm2801",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/136759638?v=4"
+      },
+      "description": "Navega por Internet en la WiFi de la UPR desde Android. VPN local, login automático del portal cautivo y actualizaciones firmadas.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/storm2801/upr-proxy",
+      "stargazersCount": 5,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "app",
+        "captive-portal",
+        "cuba",
+        "java",
+        "pfsense",
+        "proxy",
+        "proxy-server",
+        "university",
+        "upr",
+        "vpn",
+        "vpn-service"
+      ],
+      "releasesUrl": "https://api.github.com/repos/storm2801/upr-proxy/releases{/id}",
+      "updatedAt": "2026-12-22T00:52:36Z",
+      "createdAt": "2026-10-10T17:27:38Z",
+      "pushedAt": "2026-12-21T22:08:59Z",
+      "downloadCount": 211,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.2",
+          "publishedAt": "2026-12-21T22:13:33Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.2",
+        "fileName": "UPRProxy-2.0.2.apk",
+        "apkUrl": "https://github.com/storm2801/upr-proxy/releases/download/v2.0.2/UPRProxy-2.0.2.apk",
+        "size": 4553046,
+        "publishedAt": "2026-12-21T22:13:33Z"
+      },
+      "latestReleaseDate": "2026-12-21T22:13:33Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/storm2801/upr-proxy/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "connectivity",
+        "internet",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1421085206,
+      "name": "omnilocal-ai",
+      "fullName": "todda98/omnilocal-ai",
+      "owner": {
+        "login": "todda98",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/101755068?v=4"
+      },
+      "description": "Local, self-hosted AI for Windows, web and Android: local or API model chat, voice, images, PC agents, App Factory, and an OpenAI-compatible gateway. LAN/Tailscale ready.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/todda98/omnilocal-ai",
+      "stargazersCount": 5,
+      "forksCount": 1,
+      "language": "Python",
+      "topics": [
+        "android",
+        "capacitor",
+        "diffusers",
+        "fastapi",
+        "llama-cpp",
+        "local-ai",
+        "local-llm",
+        "offline-ai",
+        "openai-compatible",
+        "pc-agent",
+        "personal-ai",
+        "personal-os",
+        "privacy",
+        "qwen",
+        "react",
+        "self-hosted",
+        "tailscale",
+        "text-to-image",
+        "voice-assistant",
+        "whisper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/todda98/omnilocal-ai/releases{/id}",
+      "updatedAt": "2026-12-21T18:05:35Z",
+      "createdAt": "2026-10-15T17:16:10Z",
+      "pushedAt": "2026-12-22T08:32:52Z",
+      "downloadCount": 10,
+      "openIssuesCount": 22,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.8.6",
+          "publishedAt": "2026-12-21T11:28:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.8.6",
+        "fileName": "omnilocal-ai.apk",
+        "apkUrl": "https://github.com/todda98/omnilocal-ai/releases/download/v2.8.6/omnilocal-ai.apk",
+        "size": 11330749,
+        "publishedAt": "2026-12-21T11:28:08Z"
+      },
+      "latestReleaseDate": "2026-12-21T11:28:08Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "messaging",
+        "security",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1479408527,
+      "name": "sonarium",
+      "fullName": "sonariumapp/sonarium",
+      "owner": {
+        "login": "sonariumapp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/363741084?v=4"
+      },
+      "description": "sonarium is a private, android and desktop first music player with native Media3 playback, lossless FLAC streaming up to 24-bit/96 kHz (Monochrome, plus YouTube/SoundCloud/archive.org), local files, downloads, playlists, lyrics and plugins. No telemetry, accounts or Google Play; VPN/proxy-friendly; Android 8.1–17 on arm64 and armv7.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/sonariumapp/sonarium",
+      "stargazersCount": 4,
+      "forksCount": 0,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "android-app",
+        "android-music-player",
+        "audio",
+        "desktop",
+        "flac",
+        "foss",
+        "kotlin",
+        "linux",
+        "lossless",
+        "lyrics",
+        "media3",
+        "music-player",
+        "nuclear",
+        "offline",
+        "offline-music",
+        "privacy",
+        "rust",
+        "tauri"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sonariumapp/sonarium/releases{/id}",
+      "updatedAt": "2026-12-21T12:15:23Z",
+      "createdAt": "2026-12-01T14:14:16Z",
+      "pushedAt": "2026-12-22T06:28:53Z",
+      "downloadCount": 258,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.6",
+          "publishedAt": "2026-12-21T12:08:21Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.6",
+        "fileName": "sonarium-1.0.6.apk",
+        "apkUrl": "https://github.com/sonariumapp/sonarium/releases/download/v1.0.6/sonarium-1.0.6.apk",
+        "size": 95814066,
+        "publishedAt": "2026-12-21T12:08:21Z"
+      },
+      "latestReleaseDate": "2026-12-21T12:08:21Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "security",
+        "streaming-app",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1460064126,
+      "name": "Rift",
+      "fullName": "riftglow/Rift",
+      "owner": {
+        "login": "riftglow",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/68065116?v=4"
+      },
+      "description": "基于 sing-box 的 Android 代理客户端",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/riftglow/Rift",
+      "stargazersCount": 4,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "anytls",
+        "hysteria2",
+        "masque",
+        "nekobox",
+        "proxy",
+        "proxy-client",
+        "reality",
+        "shadowsocks",
+        "sing-box",
+        "trojan",
+        "tuic",
+        "vless",
+        "vpn",
+        "xhttp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/riftglow/Rift/releases{/id}",
+      "updatedAt": "2026-12-21T14:40:42Z",
+      "createdAt": "2026-11-16T13:33:10Z",
+      "pushedAt": "2026-12-22T08:38:10Z",
+      "downloadCount": 56,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.40",
+          "publishedAt": "2026-12-21T12:05:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.40",
+        "fileName": "Rift-0.2.40-arm64-v8a.apk",
+        "apkUrl": "https://github.com/riftglow/Rift/releases/download/v0.2.40/Rift-0.2.40-arm64-v8a.apk",
+        "size": 21285573,
+        "publishedAt": "2026-12-21T12:05:57Z"
+      },
+      "latestReleaseDate": "2026-12-21T12:05:57Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/riftglow/Rift/main/docs/logo.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1501579995,
+      "name": "secondphone",
+      "fullName": "sweetheart-dev/secondphone",
+      "owner": {
+        "login": "sweetheart-dev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/126309682?v=4"
+      },
+      "description": "Give your AI a second phone. Turn a spare Android phone into an MCP server any AI assistant can use — end-to-end encrypted, no Tailscale.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sweetheart-dev/secondphone",
+      "stargazersCount": 3,
+      "forksCount": 1,
+      "language": "Java",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "android",
+        "automation",
+        "claude",
+        "mcp",
+        "model-context-protocol"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sweetheart-dev/secondphone/releases{/id}",
+      "updatedAt": "2026-12-22T06:20:44Z",
+      "createdAt": "2026-12-18T05:15:14Z",
+      "pushedAt": "2026-12-22T08:38:48Z",
+      "downloadCount": 259,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.4.8",
+          "publishedAt": "2026-12-22T07:47:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.4.8",
+        "fileName": "secondphone-v0.4.8.apk",
+        "apkUrl": "https://github.com/sweetheart-dev/secondphone/releases/download/v0.4.8/secondphone-v0.4.8.apk",
+        "size": 21757630,
+        "publishedAt": "2026-12-22T07:47:39Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:47:39Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "system",
+        "tools",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1505071355,
+      "name": "NekoProForAndroid",
+      "fullName": "MoonlitNeko/NekoProForAndroid",
+      "owner": {
+        "login": "MoonlitNeko",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/268105651?v=4"
+      },
+      "description": "NekoPro for Android — 功能全面、性能优秀的 Android 代理客户端，基于 OwnBox 打造，搭载 sing-box-lx 内核，支持 XHTTP（stream-one）、AmneziaWG、订阅导入、策略组调度与分流规则，轻量流畅、开箱即用。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MoonlitNeko/NekoProForAndroid",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "amneziawg",
+        "android",
+        "android-app",
+        "proxy",
+        "sing-box",
+        "vless",
+        "vpn",
+        "xhttp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MoonlitNeko/NekoProForAndroid/releases{/id}",
+      "updatedAt": "2026-12-22T06:20:51Z",
+      "createdAt": "2026-12-21T03:02:02Z",
+      "pushedAt": "2026-12-22T07:14:16Z",
+      "downloadCount": 188,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.0.6",
+          "publishedAt": "2026-12-22T07:14:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.0.6",
+        "fileName": "NekoPro-1.1.0.6-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/MoonlitNeko/NekoProForAndroid/releases/download/v1.1.0.6/NekoPro-1.1.0.6-arm64-v8a-release.apk",
+        "size": 29811449,
+        "publishedAt": "2026-12-22T07:14:17Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:14:17Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/MoonlitNeko/NekoProForAndroid/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "streaming-app",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1484454699,
+      "name": "swarm-pro",
+      "fullName": "CustomGPTer/swarm-pro",
+      "owner": {
+        "login": "CustomGPTer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/215191807?v=4"
+      },
+      "description": "Swarm Pro: an open-source (GPL-3.0) torrent client for Android with a VPN safety net, app lock and casting. VPN kill switch, lock to VPN, an encrypted vault, a player for every video type, SOCKS5 proxy and stats. Every release checked against this code. No adverts. Free APK: torusapps.com/swarm-pro",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CustomGPTer/swarm-pro",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "apk",
+        "free",
+        "gpl-3",
+        "no-ads",
+        "open-source",
+        "privacy",
+        "torrent",
+        "torrent-client",
+        "torus-apps"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CustomGPTer/swarm-pro/releases{/id}",
+      "updatedAt": "2026-12-21T17:40:31Z",
+      "createdAt": "2026-12-05T08:16:16Z",
+      "pushedAt": "2026-12-22T06:17:15Z",
+      "downloadCount": 79,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.8.0",
+          "publishedAt": "2026-12-22T06:17:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.8.0",
+        "fileName": "SwarmPro.apk",
+        "apkUrl": "https://github.com/CustomGPTer/swarm-pro/releases/download/v1.8.0/SwarmPro.apk",
+        "size": 96345719,
+        "publishedAt": "2026-12-22T06:17:16Z"
+      },
+      "latestReleaseDate": "2026-12-22T06:17:16Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-encryption",
+        "file-transfer",
+        "video-players",
+        "security",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1494053552,
+      "name": "FptnClient-Android",
+      "fullName": "Lucian406/FptnClient-Android",
+      "owner": {
+        "login": "Lucian406",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/279692115?v=4"
+      },
+      "description": "FPTN VPN - Android client",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/Lucian406/FptnClient-Android",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Java",
+      "topics": [
+        "android",
+        "fptn",
+        "java",
+        "vpn"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Lucian406/FptnClient-Android/releases{/id}",
+      "updatedAt": "2026-12-14T06:47:01Z",
+      "createdAt": "2026-12-12T15:28:30Z",
+      "pushedAt": "2026-12-22T07:36:26Z",
+      "downloadCount": 451,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.3.31.0",
+          "publishedAt": "2026-12-19T14:55:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.3.31.0",
+        "fileName": "fptn-android-1.3.31.0-all-platforms-universal.apk",
+        "apkUrl": "https://github.com/Lucian406/FptnClient-Android/releases/download/1.3.31.0/fptn-android-1.3.31.0-all-platforms-universal.apk",
+        "size": 96907916,
+        "publishedAt": "2026-12-19T14:55:49Z"
+      },
+      "latestReleaseDate": "2026-12-19T14:55:49Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Lucian406/FptnClient-Android/develop/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1494903023,
+      "name": "grab-pro",
+      "fullName": "CustomGPTer/grab-pro",
+      "owner": {
+        "login": "CustomGPTer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/215191807?v=4"
+      },
+      "description": "Grab Pro: the private video and file downloader for Android. Argon2id app lock tied to your phone's security chip, encrypted vault, cookie and fingerprint blocking, VPN guard, encrypted backups. No ads, no trackers. Privacy score 92. Free APK: torusapps.com/grab-pro",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CustomGPTer/grab-pro",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Python",
+      "topics": [
+        "android",
+        "android-app",
+        "apk",
+        "app-lock",
+        "downloader",
+        "encryption",
+        "file-downloader",
+        "free",
+        "no-ads",
+        "privacy",
+        "security",
+        "torus-apps",
+        "vault",
+        "video-downloader"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CustomGPTer/grab-pro/releases{/id}",
+      "updatedAt": "2026-12-21T14:38:54Z",
+      "createdAt": "2026-12-13T10:39:27Z",
+      "pushedAt": "2026-12-21T12:03:36Z",
+      "downloadCount": 34,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.5",
+          "publishedAt": "2026-12-18T19:42:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.5",
+        "fileName": "GrabPro.apk",
+        "apkUrl": "https://github.com/CustomGPTer/grab-pro/releases/download/v1.0.5/GrabPro.apk",
+        "size": 122651542,
+        "publishedAt": "2026-12-18T19:42:36Z"
+      },
+      "latestReleaseDate": "2026-12-18T19:42:36Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-encryption",
+        "file-transfer",
+        "video-players",
+        "security",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1474624232,
+      "name": "wrenway-app",
+      "fullName": "XtSilan/wrenway-app",
+      "owner": {
+        "login": "XtSilan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/71214266?v=4"
+      },
+      "description": "一份将任意设备作为代理服务器的解决方案",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/XtSilan/wrenway-app",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "clash-meta",
+        "frp",
+        "hysteria-2",
+        "kotlin",
+        "kotlin-android",
+        "proxy",
+        "vless"
+      ],
+      "releasesUrl": "https://api.github.com/repos/XtSilan/wrenway-app/releases{/id}",
+      "updatedAt": "2026-12-10T13:52:38Z",
+      "createdAt": "2026-11-27T15:51:24Z",
+      "pushedAt": "2026-12-12T11:45:44Z",
+      "downloadCount": 238,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.1",
+          "publishedAt": "2026-12-12T11:50:52Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.1",
+        "fileName": "Wrenway_v2.1.1_20101-arm64-v8a.apk",
+        "apkUrl": "https://github.com/XtSilan/wrenway-app/releases/download/v2.1.1/Wrenway_v2.1.1_20101-arm64-v8a.apk",
+        "size": 25153004,
+        "publishedAt": "2026-12-12T11:50:52Z"
+      },
+      "latestReleaseDate": "2026-12-12T11:50:52Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1424374405,
+      "name": "agenthub",
+      "fullName": "xiaoran7/agenthub",
+      "owner": {
+        "login": "xiaoran7",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/112409769?v=4"
+      },
+      "description": "Self-hosted remote control plane for Claude Code, OpenAI Codex, Antigravity & ACP v1 plugins (Gemini CLI, Grok, ZCode). ~13.5 MB Rust runner, 0 inbound ports, Tailnet failover, Web PWA & native Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/xiaoran7/agenthub",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Rust",
+      "topics": [
+        "acp",
+        "ai-agent",
+        "android",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "developer-tools",
+        "gemini-cli",
+        "mcp",
+        "openai-codex",
+        "pwa",
+        "remote-control",
+        "rust",
+        "self-hosted",
+        "session-manager",
+        "tailscale",
+        "typescript",
+        "vibe-coding",
+        "web-ui"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xiaoran7/agenthub/releases{/id}",
+      "updatedAt": "2026-12-10T11:43:49Z",
+      "createdAt": "2026-10-18T12:56:37Z",
+      "pushedAt": "2026-12-22T08:23:48Z",
+      "downloadCount": 92,
+      "openIssuesCount": 13,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.8.66",
+          "publishedAt": "2026-12-08T09:51:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.8.66",
+        "fileName": "AgentHub-v2.8.66-android-release.apk",
+        "apkUrl": "https://github.com/xiaoran7/agenthub/releases/download/v2.8.66/AgentHub-v2.8.66-android-release.apk",
+        "size": 2573220,
+        "publishedAt": "2026-12-08T09:51:18Z"
+      },
+      "latestReleaseDate": "2026-12-08T09:51:18Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "development",
+        "remote-controller",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1501844066,
+      "name": "levi-dpi",
+      "fullName": "omeraydin00/levi-dpi",
+      "owner": {
+        "login": "omeraydin00",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/104165117?v=4"
+      },
+      "description": "Türkiye'de engelli Discord, Roblox ve Wattpad gibi siteleri tek düğmeyle açar. Mac, Windows ve Android için ücretsiz, VPN değil. DPI bypass tool for Turkey, a GoodbyeDPI alternative for macOS, Windows and Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/omeraydin00/levi-dpi",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Go",
+      "topics": [
+        "android",
+        "anti-censorship",
+        "censorship-circumvention",
+        "deep-packet-inspection",
+        "discord",
+        "discord-bypass",
+        "discord-turkey",
+        "dpi",
+        "dpi-bypass",
+        "golang",
+        "goodbyedpi",
+        "goodbyedpi-turkey",
+        "macos",
+        "roblox",
+        "spoofdpi",
+        "swift",
+        "turkey",
+        "turkiye",
+        "windows",
+        "zapret"
+      ],
+      "releasesUrl": "https://api.github.com/repos/omeraydin00/levi-dpi/releases{/id}",
+      "updatedAt": "2026-12-22T07:35:48Z",
+      "createdAt": "2026-12-18T09:52:37Z",
+      "pushedAt": "2026-12-22T07:43:40Z",
+      "downloadCount": 220,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.8",
+          "publishedAt": "2026-12-22T07:33:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.8",
+        "fileName": "levi-dpi.apk",
+        "apkUrl": "https://github.com/omeraydin00/levi-dpi/releases/download/v0.2.8/levi-dpi.apk",
+        "size": 31119176,
+        "publishedAt": "2026-12-22T07:33:30Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:33:30Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "messaging",
+        "tools",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1505015266,
+      "name": "Pazec",
+      "fullName": "J4K-iTeach/Pazec",
+      "owner": {
+        "login": "J4K-iTeach",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/271389724?v=4"
+      },
+      "description": "Android browser with built-in network and API capture. No certificate needed, works with any VPN, universal APK for all devices.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/J4K-iTeach/Pazec",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Java",
+      "topics": [
+        "android",
+        "api-capture",
+        "browser",
+        "devtools",
+        "geckoview",
+        "network-capture",
+        "user-agent",
+        "vpn"
+      ],
+      "releasesUrl": "https://api.github.com/repos/J4K-iTeach/Pazec/releases{/id}",
+      "updatedAt": "2026-12-21T12:56:13Z",
+      "createdAt": "2026-12-21T01:44:32Z",
+      "pushedAt": "2026-12-22T07:23:22Z",
+      "downloadCount": 3,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "pazec-latest",
+          "publishedAt": "2026-12-22T07:23:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "pazec-latest",
+        "fileName": "Pazec-arm64.apk",
+        "apkUrl": "https://github.com/J4K-iTeach/Pazec/releases/download/pazec-latest/Pazec-arm64.apk",
+        "size": 103355303,
+        "publishedAt": "2026-12-22T07:23:22Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:23:22Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "development",
+        "network-analyzer",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1420019549,
+      "name": "funclash",
+      "fullName": "farfarfun/funclash",
+      "owner": {
+        "login": "farfarfun",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/49085400?v=4"
+      },
+      "description": "A multi-platform proxy client powered by FunRoute (Rust) and Flutter — macOS, Android, Linux, and Web, with local proxy/VPN and multi-device remote management.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/farfarfun/funclash",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Python",
+      "topics": [
+        "android",
+        "clash",
+        "cross-platform",
+        "farfarfun",
+        "flutter",
+        "funclash",
+        "funroute",
+        "hysteria2",
+        "linux",
+        "macos",
+        "proxy",
+        "proxy-client",
+        "rust",
+        "shadowsocks",
+        "trojan",
+        "tun",
+        "vless",
+        "vmess",
+        "vpn",
+        "web"
+      ],
+      "releasesUrl": "https://api.github.com/repos/farfarfun/funclash/releases{/id}",
+      "updatedAt": "2026-12-20T10:08:50Z",
+      "createdAt": "2026-10-15T01:13:27Z",
+      "pushedAt": "2026-12-22T08:40:48Z",
+      "downloadCount": 72,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.0.16",
+          "publishedAt": "2026-12-22T03:57:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.0.16",
+        "fileName": "FunClash-3.0.16-android-native-arm64.apk",
+        "apkUrl": "https://github.com/farfarfun/funclash/releases/download/v3.0.16/FunClash-3.0.16-android-native-arm64.apk",
+        "size": 59612168,
+        "publishedAt": "2026-12-22T03:57:13Z"
+      },
+      "latestReleaseDate": "2026-12-22T03:57:13Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/farfarfun/funclash/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1446093513,
+      "name": "VPN-App",
+      "fullName": "GeniusDevam/VPN-App",
+      "owner": {
+        "login": "GeniusDevam",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/179203158?v=4"
+      },
+      "description": "Free Android VPN that speed-tests VPN Gate's volunteer servers and connects you to the fastest one: Quick Connect, Best Connect and worldwide search.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/GeniusDevam/VPN-App",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-vpn",
+        "anonymity",
+        "censorship-circumvention",
+        "free-vpn",
+        "ics-openvpn",
+        "internet-freedom",
+        "kotlin",
+        "networking",
+        "open-source",
+        "openvpn",
+        "privacy",
+        "security",
+        "speed-test",
+        "speedtest",
+        "vpn",
+        "vpn-client",
+        "vpn-gate",
+        "vpngate"
+      ],
+      "releasesUrl": "https://api.github.com/repos/GeniusDevam/VPN-App/releases{/id}",
+      "updatedAt": "2026-12-12T17:34:41Z",
+      "createdAt": "2026-11-04T19:15:51Z",
+      "pushedAt": "2026-12-21T07:45:11Z",
+      "downloadCount": 344,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.3",
+          "publishedAt": "2026-12-21T07:05:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.3",
+        "fileName": "VPN-App-arm64-v8a.apk",
+        "apkUrl": "https://github.com/GeniusDevam/VPN-App/releases/download/v1.0.3/VPN-App-arm64-v8a.apk",
+        "size": 17233145,
+        "publishedAt": "2026-12-21T07:05:53Z"
+      },
+      "latestReleaseDate": "2026-12-21T07:05:53Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "network-analyzer",
+        "security",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1387045910,
+      "name": "ytn",
+      "fullName": "1immortal/ytn",
+      "owner": {
+        "login": "1immortal",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5845985?v=4"
+      },
+      "description": "YTN — Your TrueNAS companion. A free, ad-free Android app for managing TrueNAS SCALE.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/1immortal/ytn",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "homelab",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "nas",
+        "self-hosted",
+        "truenas",
+        "truenas-scale",
+        "wireguard",
+        "zfs"
+      ],
+      "releasesUrl": "https://api.github.com/repos/1immortal/ytn/releases{/id}",
+      "updatedAt": "2026-11-12T17:15:26Z",
+      "createdAt": "2026-09-25T07:51:32Z",
+      "pushedAt": "2026-12-21T14:12:25Z",
+      "downloadCount": 539,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.13.3",
+          "publishedAt": "2026-12-21T06:48:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.13.3",
+        "fileName": "truenas-companion-fdroid.apk",
+        "apkUrl": "https://github.com/1immortal/ytn/releases/download/v1.13.3/truenas-companion-fdroid.apk",
+        "size": 10088587,
+        "publishedAt": "2026-12-21T06:48:00Z"
+      },
+      "latestReleaseDate": "2026-12-21T06:48:00Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1499193600,
+      "name": "liuli-clash-pro",
+      "fullName": "csc751/liuli-clash-pro",
+      "owner": {
+        "login": "csc751",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/198027760?v=4"
+      },
+      "description": "基于 Clash Meta for Android 的开源二次创作",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/csc751/liuli-clash-pro",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "clash-meta-for-android",
+        "kotlin-android",
+        "liquid-glass-ui",
+        "mihomo",
+        "miuix"
+      ],
+      "releasesUrl": "https://api.github.com/repos/csc751/liuli-clash-pro/releases{/id}",
+      "updatedAt": "2026-12-18T10:28:23Z",
+      "createdAt": "2026-12-16T12:16:49Z",
+      "pushedAt": "2026-12-18T09:20:44Z",
+      "downloadCount": 12,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.11.39",
+          "publishedAt": "2026-12-18T09:20:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.11.39",
+        "fileName": "liuli-clash-pro-v2.11.39.apk",
+        "apkUrl": "https://github.com/csc751/liuli-clash-pro/releases/download/v2.11.39/liuli-clash-pro-v2.11.39.apk",
+        "size": 106028634,
+        "publishedAt": "2026-12-18T09:20:44Z"
+      },
+      "latestReleaseDate": "2026-12-18T09:20:44Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/csc751/liuli-clash-pro/main/docs/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1494487228,
+      "name": "Nocta",
+      "fullName": "Frasick/Nocta",
+      "owner": {
+        "login": "Frasick",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/220992463?v=4"
+      },
+      "description": "🌙 Nocta — бесплатная модификация Telegram. Локальная расшифровка голосовых, режим призрака, обход ограничений РФ, Nocta Studio, баннеры в профиле. RU/EN",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Frasick/Nocta",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Java",
+      "topics": [
+        "android",
+        "custom-client",
+        "exteragram",
+        "kotlin",
+        "mtproxy",
+        "nocta",
+        "offline",
+        "proxy",
+        "russia",
+        "telegram",
+        "telegram-android",
+        "telegram-mod",
+        "transcription",
+        "vosk"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Frasick/Nocta/releases{/id}",
+      "updatedAt": "2026-12-16T22:38:56Z",
+      "createdAt": "2026-12-13T00:23:05Z",
+      "pushedAt": "2026-12-22T08:17:46Z",
+      "downloadCount": 245,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "nocta-103",
+          "publishedAt": "2026-12-17T08:01:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "nocta-103",
+        "fileName": "Nocta-103-arm64.apk",
+        "apkUrl": "https://github.com/Frasick/Nocta/releases/download/nocta-103/Nocta-103-arm64.apk",
+        "size": 89568387,
+        "publishedAt": "2026-12-17T08:01:35Z"
+      },
+      "latestReleaseDate": "2026-12-17T08:01:35Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "messaging",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1458295134,
+      "name": "NetGate",
+      "fullName": "RanaGzzz/NetGate",
+      "owner": {
+        "login": "RanaGzzz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/19654821?v=4"
+      },
+      "description": "Root-free Android firewall: per-app Wi-Fi & mobile-data rules, system-wide ad/tracker blocking, DNS filtering with SafeSearch, no-root DPI bypass, hotspot filtering and live network monitoring — all on-device, no remote VPN server.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/RanaGzzz/NetGate",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "adblock",
+        "android",
+        "android-app",
+        "dns",
+        "dpi-bypass",
+        "firewall",
+        "hotspot",
+        "jetpack-compose",
+        "kotlin",
+        "network-monitor",
+        "no-root",
+        "privacy",
+        "vpnservice",
+        "wireguard"
+      ],
+      "releasesUrl": "https://api.github.com/repos/RanaGzzz/NetGate/releases{/id}",
+      "updatedAt": "2026-12-15T21:28:01Z",
+      "createdAt": "2026-11-15T00:01:29Z",
+      "pushedAt": "2026-12-22T08:11:21Z",
+      "downloadCount": 440,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.11.0",
+          "publishedAt": "2026-12-13T19:52:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.11.0",
+        "fileName": "netgate-release-3.11.0-universal.apk",
+        "apkUrl": "https://github.com/RanaGzzz/NetGate/releases/download/v3.11.0/netgate-release-3.11.0-universal.apk",
+        "size": 55076112,
+        "publishedAt": "2026-12-13T19:52:00Z"
+      },
+      "latestReleaseDate": "2026-12-13T19:52:00Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/RanaGzzz/NetGate/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "connectivity",
+        "dns-hosts",
+        "firewall",
+        "network-analyzer",
+        "security",
+        "system",
+        "vpn",
+        "new-releases"
       ]
     }
   ]

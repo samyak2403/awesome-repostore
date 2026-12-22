@@ -4,8 +4,8 @@
   "name": "Inventory",
   "stringKey": "cat_name_inventory",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 10,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 11,
   "repositories": [
     {
       "id": 253602846,
@@ -118,7 +118,7 @@
       "releaseRecency": 123,
       "releaseRecencyText": "Released 123 days ago",
       "trendingScore": 28.92,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/samyost1/tmc-android/dual-screen-native/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -183,7 +183,7 @@
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
       "trendingScore": 40.51,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/glpi-project/android-inventory-agent/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -248,7 +248,7 @@
       "releaseRecency": 845,
       "releaseRecencyText": "Released 845 days ago",
       "trendingScore": 40.17,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Forceu/barcodebuddy-android/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -418,7 +418,8 @@
       "categories": [
         "inventory",
         "tools",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -465,7 +466,7 @@
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
       "trendingScore": 25.68,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/sabourinj/basil-android/main/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -566,7 +567,8 @@
         "finance-manager",
         "inventory",
         "tools",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -718,6 +720,76 @@
       "categories": [
         "inventory",
         "trending"
+      ]
+    },
+    {
+      "id": 1449443881,
+      "name": "AppHarbor",
+      "fullName": "AzeoLXC/AppHarbor",
+      "owner": {
+        "login": "AzeoLXC",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/279575591?v=4"
+      },
+      "description": "An Android app inventory and package utility.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AzeoLXC/AppHarbor",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "app",
+        "app-inventory",
+        "application"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AzeoLXC/AppHarbor/releases{/id}",
+      "updatedAt": "2026-11-27T05:26:46Z",
+      "createdAt": "2026-11-07T14:42:18Z",
+      "pushedAt": "2026-12-21T02:19:15Z",
+      "downloadCount": 30,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v20261221-29e0aa",
+          "publishedAt": "2026-12-21T02:19:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v20261221-29e0aa",
+        "fileName": "AppHarbor-v20261221-29e0aa.apk",
+        "apkUrl": "https://github.com/AzeoLXC/AppHarbor/releases/download/v20261221-29e0aa/AppHarbor-v20261221-29e0aa.apk",
+        "size": 1582369,
+        "publishedAt": "2026-12-21T02:19:16Z"
+      },
+      "latestReleaseDate": "2026-12-21T02:19:16Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "e8893b2a4332a36e7ea2d96049e47de333e5217c3f0330d56fa20b7b9ee528f1",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:37Z"
+      },
+      "categories": [
+        "inventory",
+        "tools",
+        "new-releases"
       ]
     }
   ]

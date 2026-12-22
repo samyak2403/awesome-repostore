@@ -4,8 +4,8 @@
   "name": "Text Editor",
   "stringKey": "cat_name_text_editor",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 11,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 22,
   "repositories": [
     {
       "id": 101451042,
@@ -391,7 +391,7 @@
       "releaseRecency": 585,
       "releaseRecencyText": "Released 585 days ago",
       "trendingScore": 49.33,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/massivemadness/Squircle-CE/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -488,6 +488,76 @@
       ]
     },
     {
+      "id": 1298110150,
+      "name": "AiCode",
+      "fullName": "jieapi/AiCode",
+      "owner": {
+        "login": "jieapi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/52080223?v=4"
+      },
+      "description": "在 Android 上运行的 AI 编程 Agent，内置 Linux 终端与代码编辑器，支持 MCP 协议扩展。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jieapi/AiCode",
+      "stargazersCount": 549,
+      "forksCount": 109,
+      "language": "Kotlin",
+      "topics": [
+        "ai-agent",
+        "aicode",
+        "alpine-linux",
+        "android",
+        "code-editor",
+        "mcp",
+        "termux"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jieapi/AiCode/releases{/id}",
+      "updatedAt": "2026-12-22T07:11:02Z",
+      "createdAt": "2026-07-12T08:27:49Z",
+      "pushedAt": "2026-12-22T07:36:32Z",
+      "downloadCount": 25828,
+      "openIssuesCount": 21,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.14.1",
+          "publishedAt": "2026-12-21T07:25:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.14.1",
+        "fileName": "aicode-universal-v1.14.1.apk",
+        "apkUrl": "https://github.com/jieapi/AiCode/releases/download/v1.14.1/aicode-universal-v1.14.1.apk",
+        "size": 20287422,
+        "publishedAt": "2026-12-21T07:25:36Z"
+      },
+      "latestReleaseDate": "2026-12-21T07:25:36Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/jieapi/AiCode/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "development",
+        "text-editor",
+        "new-releases"
+      ]
+    },
+    {
       "id": 356971892,
       "name": "neutrinote",
       "fullName": "appml/neutrinote",
@@ -544,7 +614,7 @@
       "releaseRecency": 13,
       "releaseRecencyText": "Released 13 days ago",
       "trendingScore": 33.45,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/appml/neutrinote/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -813,6 +883,321 @@
       ]
     },
     {
+      "id": 1224100935,
+      "name": "markleaf-android",
+      "fullName": "jeiel85/markleaf-android",
+      "owner": {
+        "login": "jeiel85",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5762382?v=4"
+      },
+      "description": "A lightweight, local-first Markdown note app for Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jeiel85/markleaf-android",
+      "stargazersCount": 170,
+      "forksCount": 19,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "fdroid",
+        "jetpack-compose",
+        "kotlin",
+        "local-first",
+        "markdown",
+        "markdown-editor",
+        "material3",
+        "note-taking",
+        "notes",
+        "offline-first",
+        "privacy-first",
+        "room",
+        "sqlite"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jeiel85/markleaf-android/releases{/id}",
+      "updatedAt": "2026-12-17T06:44:05Z",
+      "createdAt": "2026-04-29T00:51:29Z",
+      "pushedAt": "2026-12-22T04:56:37Z",
+      "downloadCount": 12046,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.78.0",
+          "publishedAt": "2026-12-17T01:51:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.78.0",
+        "fileName": "markleaf-v2.78.0-sideload.apk",
+        "apkUrl": "https://github.com/jeiel85/markleaf-android/releases/download/v2.78.0/markleaf-v2.78.0-sideload.apk",
+        "size": 4011701,
+        "publishedAt": "2026-12-17T01:51:02Z"
+      },
+      "latestReleaseDate": "2026-12-17T01:51:02Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "note",
+        "text-editor",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1305289725,
+      "name": "KillerNotes",
+      "fullName": "SteveTheKiller/KillerNotes",
+      "owner": {
+        "login": "SteveTheKiller",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/268099285?v=4"
+      },
+      "description": "Searchable rich-text and Markdown notes for techs on Windows, Linux and Android. One encrypted notepad instead of 80 Notepad tabs: SQLite FTS5 search, SQLCipher protection, wikilinks and a link graph, images and tables, tear-off .knote sharing.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SteveTheKiller/KillerNotes",
+      "stargazersCount": 45,
+      "forksCount": 6,
+      "language": "C#",
+      "topics": [
+        "android",
+        "avalonia",
+        "csharp",
+        "dotnet",
+        "encrypted-notes",
+        "encryption",
+        "full-text-search",
+        "linux",
+        "markdown",
+        "note-taking",
+        "notepad",
+        "notes",
+        "portable",
+        "rich-text-editor",
+        "sqlcipher",
+        "sqlite",
+        "sysadmin",
+        "wikilinks",
+        "windows",
+        "wpf"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SteveTheKiller/KillerNotes/releases{/id}",
+      "updatedAt": "2026-12-20T18:16:44Z",
+      "createdAt": "2026-07-18T23:32:07Z",
+      "pushedAt": "2026-12-22T06:19:02Z",
+      "downloadCount": 9973,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.1",
+          "publishedAt": "2026-12-22T06:19:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.1",
+        "fileName": "KillerNotes.apk",
+        "apkUrl": "https://github.com/SteveTheKiller/KillerNotes/releases/download/v2.0.1/KillerNotes.apk",
+        "size": 43759501,
+        "publishedAt": "2026-12-22T06:19:57Z"
+      },
+      "latestReleaseDate": "2026-12-22T06:19:57Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-encryption",
+        "note",
+        "system",
+        "text-editor",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1156031788,
+      "name": "notepad",
+      "fullName": "deepanjanxyz/notepad",
+      "owner": {
+        "login": "deepanjanxyz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/257700593?v=4"
+      },
+      "description": "Private by design. Elite Memo Pro is a local-first Android notes app that unites text notes, checklists and freehand drawing — organised with labels, colours, pins, search and reminders. Everything stays on your device: no account, no ads, no tracking. Built with Kotlin and Jetpack Compose.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/deepanjanxyz/notepad",
+      "stargazersCount": 33,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "clean-architecture",
+        "drawing",
+        "jetpack-compose",
+        "kotlin",
+        "local-first",
+        "material3",
+        "note-taking",
+        "notepad",
+        "notes-app",
+        "offline-first",
+        "privacy",
+        "productivity",
+        "room-database"
+      ],
+      "releasesUrl": "https://api.github.com/repos/deepanjanxyz/notepad/releases{/id}",
+      "updatedAt": "2026-12-15T20:31:40Z",
+      "createdAt": "2026-02-12T07:16:13Z",
+      "pushedAt": "2026-12-21T20:57:06Z",
+      "downloadCount": 1754,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.0",
+          "publishedAt": "2026-12-11T16:27:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.0",
+        "fileName": "EliteMemoPro-v1.2.0-36-universal.apk",
+        "apkUrl": "https://github.com/deepanjanxyz/notepad/releases/download/v1.2.0/EliteMemoPro-v1.2.0-36-universal.apk",
+        "size": 3750743,
+        "publishedAt": "2026-12-11T16:27:50Z"
+      },
+      "latestReleaseDate": "2026-12-11T16:27:50Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/deepanjanxyz/notepad/main/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "draw",
+        "note",
+        "security",
+        "text-editor",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1307182074,
+      "name": "QuickWrite",
+      "fullName": "yic77455/QuickWrite",
+      "owner": {
+        "login": "yic77455",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/202371754?v=4"
+      },
+      "description": "一款专注于小说创作的本地写作工具，为小说创作者量身打造的文字编辑器。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yic77455/QuickWrite",
+      "stargazersCount": 28,
+      "forksCount": 1,
+      "language": "Dart",
+      "topics": [
+        "creative-writing",
+        "flutter",
+        "novel-writing",
+        "outline-editor",
+        "productivity",
+        "quickwrite",
+        "text-editor",
+        "writing-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yic77455/QuickWrite/releases{/id}",
+      "updatedAt": "2026-12-20T15:39:17Z",
+      "createdAt": "2026-07-21T02:21:27Z",
+      "pushedAt": "2026-12-20T15:25:24Z",
+      "downloadCount": 1696,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.9",
+          "publishedAt": "2026-12-17T11:28:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6.9",
+        "fileName": "quick-write-1.6.9-android.apk",
+        "apkUrl": "https://github.com/yic77455/QuickWrite/releases/download/v1.6.9/quick-write-1.6.9-android.apk",
+        "size": 31342676,
+        "publishedAt": "2026-12-17T11:28:51Z"
+      },
+      "latestReleaseDate": "2026-12-17T11:28:51Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/yic77455/QuickWrite/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "text-editor",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1136532828,
       "name": "soulcalc",
       "fullName": "tigrino/soulcalc",
@@ -860,7 +1245,7 @@
       "releaseRecency": 146,
       "releaseRecencyText": "Released 146 days ago",
       "trendingScore": 41.11,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/tigrino/soulcalc/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -882,6 +1267,455 @@
         "calculator",
         "text-editor",
         "trending"
+      ]
+    },
+    {
+      "id": 1456744051,
+      "name": "VantaCode",
+      "fullName": "Hye-steam/VantaCode",
+      "owner": {
+        "login": "Hye-steam",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/278339751?v=4"
+      },
+      "description": "在 Android 上运行的 AI 编程 Agent，内置 Linux 终端与代码编辑器，支持插件、技能市场与多代理团队。基于 AiCode 二次开发。",
+      "defaultBranch": "vantacode-android",
+      "htmlUrl": "https://github.com/Hye-steam/VantaCode",
+      "stargazersCount": 21,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "ai-agent",
+        "ai-coding",
+        "alpine-linux",
+        "android",
+        "code-editor",
+        "kotlin",
+        "mcp",
+        "termux"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Hye-steam/VantaCode/releases{/id}",
+      "updatedAt": "2026-12-16T12:50:09Z",
+      "createdAt": "2026-11-13T15:08:05Z",
+      "pushedAt": "2026-12-22T05:46:43Z",
+      "downloadCount": 1588,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "vantagate-v2.21",
+          "publishedAt": "2026-12-21T10:56:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "vantagate-v2.21",
+        "fileName": "VantaGate-2.21.apk",
+        "apkUrl": "https://github.com/Hye-steam/VantaCode/releases/download/vantagate-v2.21/VantaGate-2.21.apk",
+        "size": 24155340,
+        "publishedAt": "2026-12-21T10:56:44Z"
+      },
+      "latestReleaseDate": "2026-12-21T10:56:44Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/Hye-steam/VantaCode/vantacode-android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "development",
+        "text-editor",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1335937795,
+      "name": "moyue",
+      "fullName": "ouyangyanhuo/moyue",
+      "owner": {
+        "login": "ouyangyanhuo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/48152281?v=4"
+      },
+      "description": "一款面向手机阅读场景原生的 Markdown、HTML、TXT、EPUB 和 RSS 原生高性能解析阅读器。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ouyangyanhuo/moyue",
+      "stargazersCount": 14,
+      "forksCount": 2,
+      "language": "Dart",
+      "topics": [
+        "atom-reader",
+        "flutter",
+        "html-reader",
+        "liquid-glass",
+        "markdown-editor",
+        "markdown-reader",
+        "rss-reader",
+        "txt-reader"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ouyangyanhuo/moyue/releases{/id}",
+      "updatedAt": "2026-12-17T06:02:02Z",
+      "createdAt": "2026-08-16T13:01:10Z",
+      "pushedAt": "2026-12-22T07:30:32Z",
+      "downloadCount": 195,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.5",
+          "publishedAt": "2026-12-17T12:34:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.5",
+        "fileName": "moyue-application-1.1.5-universal.apk",
+        "apkUrl": "https://github.com/ouyangyanhuo/moyue/releases/download/v1.1.5/moyue-application-1.1.5-universal.apk",
+        "size": 94971094,
+        "publishedAt": "2026-12-17T12:34:36Z"
+      },
+      "latestReleaseDate": "2026-12-17T12:34:36Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/ouyangyanhuo/moyue/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ebook-reader",
+        "internet",
+        "news",
+        "text-editor",
+        "writing",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 164278545,
+      "name": "MkDocsEditor-Android",
+      "fullName": "MkDocsEditor/MkDocsEditor-Android",
+      "owner": {
+        "login": "MkDocsEditor",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/46599974?v=4"
+      },
+      "description": "A realtime collaborative editor for MkDocs projects.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/MkDocsEditor/MkDocsEditor-Android",
+      "stargazersCount": 7,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "android-studio",
+        "collaborative",
+        "collaborative-editing",
+        "differential-synchronization",
+        "gradle",
+        "hacktoberfest",
+        "markdown",
+        "markdown-editor",
+        "mkdocs",
+        "realtime-collaboration",
+        "realtime-editing",
+        "websocket-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MkDocsEditor/MkDocsEditor-Android/releases{/id}",
+      "updatedAt": "2026-12-14T09:24:36Z",
+      "createdAt": "2019-01-06T05:32:57Z",
+      "pushedAt": "2026-12-22T08:08:36Z",
+      "downloadCount": 21,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "release-960",
+          "publishedAt": "2026-12-22T08:01:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "release-960",
+        "fileName": "MkDocsEditor-release_v0.1.0_960.apk",
+        "apkUrl": "https://github.com/MkDocsEditor/MkDocsEditor-Android/releases/download/release-960/MkDocsEditor-release_v0.1.0_960.apk",
+        "size": 21944941,
+        "publishedAt": "2026-12-22T08:01:32Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:01:32Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/MkDocsEditor/MkDocsEditor-Android/master/app/src/main/ic_launcher-web.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "text-editor",
+        "writing",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1257208471,
+      "name": "DocBox",
+      "fullName": "yuzlyn/DocBox",
+      "owner": {
+        "login": "yuzlyn",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/118119767?v=4"
+      },
+      "description": "Markdown notebook and ebook reader for Android: local-first, vertical (top-to-bottom) text, Material 3 Expressive. Plain .md files, no account, no INTERNET permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yuzlyn/DocBox",
+      "stargazersCount": 7,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "apk",
+        "ebook-reader",
+        "epub",
+        "jetpack-compose",
+        "kotlin",
+        "local-first",
+        "markdown",
+        "markdown-editor",
+        "material-design",
+        "material3",
+        "note-taking",
+        "notes",
+        "offline",
+        "privacy",
+        "room",
+        "vertical-text"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yuzlyn/DocBox/releases{/id}",
+      "updatedAt": "2026-12-22T04:23:09Z",
+      "createdAt": "2026-06-02T13:15:28Z",
+      "pushedAt": "2026-12-22T02:13:10Z",
+      "downloadCount": 254,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.10",
+          "publishedAt": "2026-12-22T02:19:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.10",
+        "fileName": "DocBox-2.4.10.apk",
+        "apkUrl": "https://github.com/yuzlyn/DocBox/releases/download/v2.4.10/DocBox-2.4.10.apk",
+        "size": 61448370,
+        "publishedAt": "2026-12-22T02:19:50Z"
+      },
+      "latestReleaseDate": "2026-12-22T02:19:50Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ebook-reader",
+        "internet",
+        "note",
+        "reading",
+        "security",
+        "text-editor",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1253019032,
+      "name": "Crest-IDE",
+      "fullName": "Crest-IDE/Crest-IDE",
+      "owner": {
+        "login": "Crest-IDE",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/350299275?v=4"
+      },
+      "description": "Crest-IDE A powerful Android code editor and IDE with Mythic Editor, an integrated Linux terminal, and developer tools. Built for coding directly on Android. ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Crest-IDE/Crest-IDE",
+      "stargazersCount": 6,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-ide",
+        "code-editor",
+        "code-editor-mobile",
+        "crest-ide",
+        "ide",
+        "lsp",
+        "terminal-based",
+        "text-editor",
+        "tree-sitter",
+        "treesitter-android"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Crest-IDE/Crest-IDE/releases{/id}",
+      "updatedAt": "2026-12-13T02:20:16Z",
+      "createdAt": "2026-05-29T04:50:33Z",
+      "pushedAt": "2026-12-22T06:20:16Z",
+      "downloadCount": 39,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "Crest-IDE-v0.2.2",
+          "publishedAt": "2026-12-13T02:00:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "Crest-IDE-v0.2.2",
+        "fileName": "Crest-IDE-Crest-IDE-v0.2.2.apk",
+        "apkUrl": "https://github.com/Crest-IDE/Crest-IDE/releases/download/Crest-IDE-v0.2.2/Crest-IDE-Crest-IDE-v0.2.2.apk",
+        "size": 3259570,
+        "publishedAt": "2026-12-13T02:00:01Z"
+      },
+      "latestReleaseDate": "2026-12-13T02:00:01Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Crest-IDE/Crest-IDE/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "development",
+        "text-editor",
+        "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1492769568,
+      "name": "BloomCode",
+      "fullName": "guyincrown/BloomCode",
+      "owner": {
+        "login": "guyincrown",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/328635462?v=4"
+      },
+      "description": "BloomCode is a modern Android IDE for coding on the go. It combines a fast code editor with syntax highlighting and autocomplete, Termux-powered Node.js and Discord.js workflows, built-in Git and GitHub tools, and Discord Rich Presence, all in a smooth, polished interface built with Kotlin and Jetpack Compose.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/guyincrown/BloomCode",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "code-editor",
+        "ide"
+      ],
+      "releasesUrl": "https://api.github.com/repos/guyincrown/BloomCode/releases{/id}",
+      "updatedAt": "2026-12-21T18:16:01Z",
+      "createdAt": "2026-12-11T14:25:20Z",
+      "pushedAt": "2026-12-22T07:27:19Z",
+      "downloadCount": 17,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-12-16T11:02:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "BloomCode-1.0.0.apk",
+        "apkUrl": "https://github.com/guyincrown/BloomCode/releases/download/v1.0.0/BloomCode-1.0.0.apk",
+        "size": 43491371,
+        "publishedAt": "2026-12-16T11:02:50Z"
+      },
+      "latestReleaseDate": "2026-12-16T11:02:50Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/guyincrown/BloomCode/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "development",
+        "messaging",
+        "text-editor",
+        "tools",
+        "new-releases"
       ]
     }
   ]

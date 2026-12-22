@@ -4,8 +4,8 @@
   "name": "Cloud Storage & File Sync",
   "stringKey": "cat_name_cloud_storage",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 38,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 71,
   "repositories": [
     {
       "id": 871781831,
@@ -263,8 +263,8 @@
       "description": "📱 Nextcloud Android app",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/nextcloud/android",
-      "stargazersCount": 5804,
-      "forksCount": 2109,
+      "stargazersCount": 5809,
+      "forksCount": 2110,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -278,11 +278,11 @@
         "opensource"
       ],
       "releasesUrl": "https://api.github.com/repos/nextcloud/android/releases{/id}",
-      "updatedAt": "2026-12-21T07:18:44Z",
+      "updatedAt": "2026-12-22T06:25:01Z",
       "createdAt": "2016-06-06T21:23:36Z",
-      "pushedAt": "2026-12-21T11:08:22Z",
-      "downloadCount": 344924,
-      "openIssuesCount": 1613,
+      "pushedAt": "2026-12-22T08:19:59Z",
+      "downloadCount": 345447,
+      "openIssuesCount": 1616,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -299,9 +299,8 @@
         "publishedAt": "2026-12-16T13:51:33Z"
       },
       "latestReleaseDate": "2026-12-16T13:51:33Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 118.16,
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
       "iconUrl": "https://raw.githubusercontent.com/nextcloud/android/master/app/src/main/ic_launcher-web.png",
       "apkSecurity": {
         "status": "pending",
@@ -320,7 +319,8 @@
       },
       "categories": [
         "cloud-storage",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -334,8 +334,8 @@
       "description": "A native Android audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. / ✨ 一个把多源在线播放、本地管理、歌词体验和自建同步做进原生 Android 的音频播放器 🎵",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/cwuom/NeriPlayer",
-      "stargazersCount": 5076,
-      "forksCount": 203,
+      "stargazersCount": 5112,
+      "forksCount": 204,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -357,11 +357,11 @@
         "websocket"
       ],
       "releasesUrl": "https://api.github.com/repos/cwuom/NeriPlayer/releases{/id}",
-      "updatedAt": "2026-12-21T09:44:44Z",
+      "updatedAt": "2026-12-22T08:39:48Z",
       "createdAt": "2025-08-08T15:57:42Z",
-      "pushedAt": "2026-12-21T01:16:26Z",
-      "downloadCount": 131175,
-      "openIssuesCount": 171,
+      "pushedAt": "2026-12-22T07:54:44Z",
+      "downloadCount": 136566,
+      "openIssuesCount": 173,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -378,9 +378,8 @@
         "publishedAt": "2026-12-20T20:36:55Z"
       },
       "latestReleaseDate": "2026-12-20T20:36:55Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 290.45,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
       "iconUrl": "https://raw.githubusercontent.com/cwuom/NeriPlayer/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
       "apkSecurity": {
         "status": "pending",
@@ -402,7 +401,8 @@
         "music-audio",
         "online-media-player",
         "streaming-app",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -689,6 +689,87 @@
       ]
     },
     {
+      "id": 1051440251,
+      "name": "BeeCount",
+      "fullName": "TNT-Likely/BeeCount",
+      "owner": {
+        "login": "TNT-Likely",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9278923?v=4"
+      },
+      "description": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TNT-Likely/BeeCount",
+      "stargazersCount": 3108,
+      "forksCount": 435,
+      "language": "Dart",
+      "topics": [
+        "accounting",
+        "ai",
+        "android",
+        "bookkeeping",
+        "chinese",
+        "expense-tracker",
+        "finance-app",
+        "flutter",
+        "ios",
+        "local-first",
+        "mcp",
+        "offline-first",
+        "personal-finance",
+        "privacy-first",
+        "self-hosted",
+        "supabase",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TNT-Likely/BeeCount/releases{/id}",
+      "updatedAt": "2026-12-22T08:29:22Z",
+      "createdAt": "2025-09-06T02:15:06Z",
+      "pushedAt": "2026-12-22T08:30:25Z",
+      "downloadCount": 67235,
+      "openIssuesCount": 157,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "4.2.0",
+          "publishedAt": "2026-12-20T11:03:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "4.2.0",
+        "fileName": "beecount-4.2.0-universal.apk",
+        "apkUrl": "https://github.com/TNT-Likely/BeeCount/releases/download/4.2.0/beecount-4.2.0-universal.apk",
+        "size": 55966259,
+        "publishedAt": "2026-12-20T11:03:37Z"
+      },
+      "latestReleaseDate": "2026-12-20T11:03:37Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/TNT-Likely/BeeCount/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "cloud-storage",
+        "finance-manager",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1166837809,
       "name": "ReadAny",
       "fullName": "codedogQBY/ReadAny",
@@ -778,87 +859,6 @@
       ]
     },
     {
-      "id": 1051440251,
-      "name": "BeeCount",
-      "fullName": "TNT-Likely/BeeCount",
-      "owner": {
-        "login": "TNT-Likely",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/9278923?v=4"
-      },
-      "description": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/TNT-Likely/BeeCount",
-      "stargazersCount": 3101,
-      "forksCount": 437,
-      "language": "Dart",
-      "topics": [
-        "accounting",
-        "ai",
-        "android",
-        "bookkeeping",
-        "chinese",
-        "expense-tracker",
-        "finance-app",
-        "flutter",
-        "ios",
-        "local-first",
-        "mcp",
-        "offline-first",
-        "personal-finance",
-        "privacy-first",
-        "self-hosted",
-        "supabase",
-        "webdav"
-      ],
-      "releasesUrl": "https://api.github.com/repos/TNT-Likely/BeeCount/releases{/id}",
-      "updatedAt": "2026-12-21T09:13:58Z",
-      "createdAt": "2025-09-06T02:15:06Z",
-      "pushedAt": "2026-12-21T10:52:57Z",
-      "downloadCount": 66899,
-      "openIssuesCount": 172,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "4.2.0",
-          "publishedAt": "2026-12-20T11:03:37Z"
-        }
-      },
-      "androidApk": {
-        "tag": "4.2.0",
-        "fileName": "beecount-4.2.0-universal.apk",
-        "apkUrl": "https://github.com/TNT-Likely/BeeCount/releases/download/4.2.0/beecount-4.2.0-universal.apk",
-        "size": 55966259,
-        "publishedAt": "2026-12-20T11:03:37Z"
-      },
-      "latestReleaseDate": "2026-12-20T11:03:37Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 176.68,
-      "iconUrl": "https://raw.githubusercontent.com/TNT-Likely/BeeCount/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ai-chat",
-        "cloud-storage",
-        "finance-manager",
-        "trending"
-      ]
-    },
-    {
       "id": 1255817820,
       "name": "Venera-Next",
       "fullName": "CyrilPeng/Venera-Next",
@@ -869,7 +869,7 @@
       "description": "VeneraNext 是一个跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源、第三方网络漫画源，支持 Android、iOS、Windows、鸿蒙、Linux、macOS 平台。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/CyrilPeng/Venera-Next",
-      "stargazersCount": 2980,
+      "stargazersCount": 2997,
       "forksCount": 97,
       "language": "Dart",
       "topics": [
@@ -882,11 +882,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/CyrilPeng/Venera-Next/releases{/id}",
-      "updatedAt": "2026-12-21T10:41:34Z",
+      "updatedAt": "2026-12-22T08:29:09Z",
       "createdAt": "2026-06-01T07:42:59Z",
-      "pushedAt": "2026-12-21T09:32:31Z",
-      "downloadCount": 131132,
-      "openIssuesCount": 20,
+      "pushedAt": "2026-12-22T08:35:06Z",
+      "downloadCount": 132241,
+      "openIssuesCount": 21,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -903,9 +903,8 @@
         "publishedAt": "2026-12-18T04:50:27Z"
       },
       "latestReleaseDate": "2026-12-18T04:50:27Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 303.6,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
       "iconUrl": "https://raw.githubusercontent.com/CyrilPeng/Venera-Next/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -925,7 +924,8 @@
       "categories": [
         "cloud-storage",
         "ebook-reader",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1086,8 +1086,8 @@
       "description": "Open-source Flutter habit tracker with smart scoring, WebDAV sync, local-first storage, privacy-focused design, and support for Android, iOS, Windows, macOS, and Linux.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FriesI23/mhabit",
-      "stargazersCount": 1767,
-      "forksCount": 104,
+      "stargazersCount": 1769,
+      "forksCount": 105,
       "language": "Dart",
       "topics": [
         "android",
@@ -1112,11 +1112,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/FriesI23/mhabit/releases{/id}",
-      "updatedAt": "2026-12-21T06:05:06Z",
+      "updatedAt": "2026-12-22T07:38:15Z",
       "createdAt": "2023-04-26T00:03:15Z",
-      "pushedAt": "2026-12-20T14:07:27Z",
-      "downloadCount": 56769,
-      "openIssuesCount": 100,
+      "pushedAt": "2026-12-21T12:33:21Z",
+      "downloadCount": 56883,
+      "openIssuesCount": 101,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1133,9 +1133,8 @@
         "publishedAt": "2026-12-14T01:22:28Z"
       },
       "latestReleaseDate": "2026-12-14T01:22:28Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
-      "trendingScore": 57.47,
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
       "iconUrl": "https://raw.githubusercontent.com/FriesI23/mhabit/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1157,7 +1156,8 @@
         "habit-tracker",
         "security",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1210,7 +1210,7 @@
       "releaseRecency": 79,
       "releaseRecencyText": "Released 79 days ago",
       "trendingScore": 34.56,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/xpavle00/Habo/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1324,7 +1324,7 @@
       "description": "基于 Venera 增强的跨平台漫画阅读器，支持 AI 翻译、鸿蒙系统及更多功能。 | An enhanced, cross-platform comic reader based on Venera, featuring AI translation, HarmonyOS support, and more.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Kyosee/VeneraX",
-      "stargazersCount": 1431,
+      "stargazersCount": 1447,
       "forksCount": 54,
       "language": "Dart",
       "topics": [
@@ -1340,10 +1340,10 @@
         "webdav"
       ],
       "releasesUrl": "https://api.github.com/repos/Kyosee/VeneraX/releases{/id}",
-      "updatedAt": "2026-12-21T10:41:30Z",
+      "updatedAt": "2026-12-22T06:07:45Z",
       "createdAt": "2026-05-11T02:07:56Z",
-      "pushedAt": "2026-12-21T11:00:43Z",
-      "downloadCount": 303800,
+      "pushedAt": "2026-12-21T13:49:51Z",
+      "downloadCount": 309773,
       "openIssuesCount": 21,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1361,9 +1361,8 @@
         "publishedAt": "2026-12-18T07:11:32Z"
       },
       "latestReleaseDate": "2026-12-18T07:11:32Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 144.77,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
       "iconUrl": "https://raw.githubusercontent.com/Kyosee/VeneraX/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -1385,7 +1384,8 @@
         "cloud-storage",
         "ebook-reader",
         "reading",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1447,7 +1447,7 @@
       "releaseRecency": 63,
       "releaseRecencyText": "Released 63 days ago",
       "trendingScore": 24.05,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/fregie/pho/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1469,6 +1469,78 @@
         "gallery",
         "security",
         "trending"
+      ]
+    },
+    {
+      "id": 43505757,
+      "name": "notes-android",
+      "fullName": "nextcloud/notes-android",
+      "owner": {
+        "login": "nextcloud",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/19211038?v=4"
+      },
+      "description": "✎ Android client for Nextcloud Notes app.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nextcloud/notes-android",
+      "stargazersCount": 1119,
+      "forksCount": 181,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-client",
+        "java",
+        "nextcloud",
+        "nextcloud-notes",
+        "notebook",
+        "notes",
+        "screenshot",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nextcloud/notes-android/releases{/id}",
+      "updatedAt": "2026-12-21T06:54:06Z",
+      "createdAt": "2015-10-01T15:53:21Z",
+      "pushedAt": "2026-12-22T03:24:40Z",
+      "downloadCount": 60470,
+      "openIssuesCount": 277,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "35.1.0",
+          "publishedAt": "2026-12-16T15:16:31Z"
+        }
+      },
+      "androidApk": {
+        "tag": "35.1.0",
+        "fileName": "nextcloud-notes-generic-350010090.apk",
+        "apkUrl": "https://github.com/nextcloud/notes-android/releases/download/35.1.0/nextcloud-notes-generic-350010090.apk",
+        "size": 57980770,
+        "publishedAt": "2026-12-16T15:16:31Z"
+      },
+      "latestReleaseDate": "2026-12-16T15:16:31Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/nextcloud/notes-android/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "note",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -1527,7 +1599,7 @@
       "releaseRecency": 620,
       "releaseRecencyText": "Released 620 days ago",
       "trendingScore": 30.21,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Kuingsmile/PicHoro/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1549,6 +1621,80 @@
         "file-transfer",
         "remote-controller",
         "trending"
+      ]
+    },
+    {
+      "id": 1357833506,
+      "name": "modureader",
+      "fullName": "sobranie2406/modureader",
+      "owner": {
+        "login": "sobranie2406",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/162990443?v=4"
+      },
+      "description": "An open-source, cross-platform ebook and PDF reader.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sobranie2406/modureader",
+      "stargazersCount": 761,
+      "forksCount": 70,
+      "language": "Dart",
+      "topics": [
+        "ai",
+        "dart",
+        "ebook-reader",
+        "flutter",
+        "ocr-recognition",
+        "oss",
+        "pdf",
+        "text-to-speech",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sobranie2406/modureader/releases{/id}",
+      "updatedAt": "2026-12-22T08:15:00Z",
+      "createdAt": "2026-09-05T04:46:01Z",
+      "pushedAt": "2026-12-22T04:34:10Z",
+      "downloadCount": 19651,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.16",
+          "publishedAt": "2026-12-16T04:47:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.16",
+        "fileName": "Modu-1.3.16-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/sobranie2406/modureader/releases/download/v1.3.16/Modu-1.3.16-android-arm64-v8a.apk",
+        "size": 46306536,
+        "publishedAt": "2026-12-16T04:47:23Z"
+      },
+      "latestReleaseDate": "2026-12-16T04:47:23Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/sobranie2406/modureader/main/android/app/src/main/ic_launcher-playstore.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "cloud-storage",
+        "ebook-reader",
+        "reading",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1600,7 +1746,7 @@
       "releaseRecency": 4,
       "releaseRecencyText": "Released 4 days ago",
       "trendingScore": 44.48,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/nextcloud/talk-android/master/app/src/main/ic_launcher-web.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1621,81 +1767,8 @@
         "music-audio",
         "video-players",
         "voice-video-chat",
-        "trending"
-      ]
-    },
-    {
-      "id": 1357833506,
-      "name": "modureader",
-      "fullName": "sobranie2406/modureader",
-      "owner": {
-        "login": "sobranie2406",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/162990443?v=4"
-      },
-      "description": "An open-source, cross-platform ebook and PDF reader.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/sobranie2406/modureader",
-      "stargazersCount": 757,
-      "forksCount": 70,
-      "language": "Dart",
-      "topics": [
-        "ai",
-        "dart",
-        "ebook-reader",
-        "flutter",
-        "ocr-recognition",
-        "oss",
-        "pdf",
-        "text-to-speech",
-        "webdav"
-      ],
-      "releasesUrl": "https://api.github.com/repos/sobranie2406/modureader/releases{/id}",
-      "updatedAt": "2026-12-21T07:57:51Z",
-      "createdAt": "2026-09-05T04:46:01Z",
-      "pushedAt": "2026-12-21T04:26:59Z",
-      "downloadCount": 19449,
-      "openIssuesCount": 7,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.3.16",
-          "publishedAt": "2026-12-16T04:47:23Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.3.16",
-        "fileName": "Modu-1.3.16-android-arm64-v8a.apk",
-        "apkUrl": "https://github.com/sobranie2406/modureader/releases/download/v1.3.16/Modu-1.3.16-android-arm64-v8a.apk",
-        "size": 46306536,
-        "publishedAt": "2026-12-16T04:47:23Z"
-      },
-      "latestReleaseDate": "2026-12-16T04:47:23Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 158.5,
-      "iconUrl": "https://raw.githubusercontent.com/sobranie2406/modureader/main/android/app/src/main/ic_launcher-playstore.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ai-chat",
-        "cloud-storage",
-        "ebook-reader",
-        "reading",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1750,7 +1823,7 @@
       "releaseRecency": 33,
       "releaseRecencyText": "Released 33 days ago",
       "trendingScore": 48.23,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/varunsalian/debrify/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1899,7 +1972,7 @@
       "releaseRecency": 415,
       "releaseRecencyText": "Released 415 days ago",
       "trendingScore": 31.26,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/nini22P/iris/main/android/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1990,7 +2063,8 @@
         "cloud-storage",
         "gallery",
         "multimedia",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -2004,8 +2078,8 @@
       "description": "视界 MPV · 全平台杜比视界播放器：Windows、macOS（Apple 芯片 / Intel）、Apple TV、iPhone / iPad、Android、Android TV、Linux，Xbox 版上架审核中。双层 FEL 本机合成与单层直通、HDR 与全景声、海报墙片库、蓝光原盘、网盘 / NAS / Emby / Jellyfin、电视直播、手机遥控",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/sunweike/VisionMPV",
-      "stargazersCount": 359,
-      "forksCount": 16,
+      "stargazersCount": 370,
+      "forksCount": 17,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -2030,10 +2104,10 @@
         "xbox"
       ],
       "releasesUrl": "https://api.github.com/repos/sunweike/VisionMPV/releases{/id}",
-      "updatedAt": "2026-12-21T10:55:01Z",
+      "updatedAt": "2026-12-22T08:18:42Z",
       "createdAt": "2026-11-19T17:26:22Z",
       "pushedAt": "2026-12-20T19:31:52Z",
-      "downloadCount": 47683,
+      "downloadCount": 48870,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2051,9 +2125,8 @@
         "publishedAt": "2026-12-20T15:23:53Z"
       },
       "latestReleaseDate": "2026-12-20T15:23:53Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 271.61,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -2077,7 +2150,242 @@
         "video-players",
         "online-media-player",
         "streaming-app",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1414237866,
+      "name": "RawlineMobile",
+      "fullName": "ttrroyy/RawlineMobile",
+      "owner": {
+        "login": "ttrroyy",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/268503256?v=4"
+      },
+      "description": "RawlineMobile: клиент sing-box/Xray для Android с поддержкой MRTT, qWDTT, WDTT Plus, CSQTT, FreeTurn, olcRTC, OpenFlux, DNS-туннелей и S3 Bypass",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/ttrroyy/RawlineMobile",
+      "stargazersCount": 297,
+      "forksCount": 20,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "censorship-circumvention",
+        "dnstt",
+        "hysteria2",
+        "kotlin",
+        "proxy",
+        "rawline",
+        "sing-box",
+        "trojan",
+        "turn",
+        "vless",
+        "vmess",
+        "vpn",
+        "vpn-client",
+        "wireguard",
+        "xray"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ttrroyy/RawlineMobile/releases{/id}",
+      "updatedAt": "2026-12-21T12:00:00Z",
+      "createdAt": "2026-10-11T11:00:08Z",
+      "pushedAt": "2026-12-22T08:36:26Z",
+      "downloadCount": 3544,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "rawline-1.2.6",
+          "publishedAt": "2026-12-16T16:07:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "rawline-1.2.6",
+        "fileName": "RawlineMobile-1.2.6-universal.apk",
+        "apkUrl": "https://github.com/ttrroyy/RawlineMobile/releases/download/rawline-1.2.6/RawlineMobile-1.2.6-universal.apk",
+        "size": 472748737,
+        "publishedAt": "2026-12-16T16:07:19Z"
+      },
+      "latestReleaseDate": "2026-12-16T16:07:19Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/ttrroyy/RawlineMobile/dev/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "dns-hosts",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1175834514,
+      "name": "jotsy",
+      "fullName": "CikeSeven/jotsy",
+      "owner": {
+        "login": "CikeSeven",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/78466962?v=4"
+      },
+      "description": "An open-source, offline-first journaling app built with Flutter. Focus on your thoughts with rich metadata, mood tracking, and absolute privacy.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CikeSeven/jotsy",
+      "stargazersCount": 276,
+      "forksCount": 19,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "backup",
+        "dart",
+        "diary",
+        "diary-app",
+        "flutter",
+        "journal",
+        "journaling",
+        "journaling-app",
+        "local-first",
+        "lunar-calendar",
+        "material-design",
+        "material-you",
+        "material3",
+        "mood-tracker",
+        "note-taking",
+        "offline-first",
+        "privacy",
+        "rich-text-editor",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CikeSeven/jotsy/releases{/id}",
+      "updatedAt": "2026-12-21T23:20:03Z",
+      "createdAt": "2026-03-08T08:32:51Z",
+      "pushedAt": "2026-12-21T05:07:27Z",
+      "downloadCount": 79099,
+      "openIssuesCount": 63,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.8.0",
+          "publishedAt": "2026-12-14T04:32:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.8.0",
+        "fileName": "jotsy-v1.8.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/CikeSeven/jotsy/releases/download/v1.8.0/jotsy-v1.8.0-arm64-v8a.apk",
+        "size": 49950592,
+        "publishedAt": "2026-12-14T04:32:40Z"
+      },
+      "latestReleaseDate": "2026-12-14T04:32:40Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "habit-tracker",
+        "note",
+        "security",
+        "theming",
+        "writing",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1054510885,
+      "name": "restoid",
+      "fullName": "hddq/restoid",
+      "owner": {
+        "login": "hddq",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/125512521?v=4"
+      },
+      "description": "All-in-one encrypted, deduplicated Android data backup powered by restic",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/hddq/restoid",
+      "stargazersCount": 275,
+      "forksCount": 19,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-application",
+        "backup",
+        "backup-tool",
+        "magisk",
+        "restic"
+      ],
+      "releasesUrl": "https://api.github.com/repos/hddq/restoid/releases{/id}",
+      "updatedAt": "2026-12-21T18:37:27Z",
+      "createdAt": "2025-09-11T00:29:03Z",
+      "pushedAt": "2026-12-22T07:24:12Z",
+      "downloadCount": 11456,
+      "openIssuesCount": 11,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.0",
+          "publishedAt": "2026-12-19T05:42:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.0",
+        "fileName": "app-standalone-universal-release.apk",
+        "apkUrl": "https://github.com/hddq/restoid/releases/download/v1.3.0/app-standalone-universal-release.apk",
+        "size": 105291104,
+        "publishedAt": "2026-12-19T05:42:58Z"
+      },
+      "latestReleaseDate": "2026-12-19T05:42:58Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "app-manager",
+        "cloud-storage",
+        "system",
+        "new-releases"
       ]
     },
     {
@@ -2091,8 +2399,8 @@
       "description": "📝 Minimalist offline note-taking app with automatic Wi-Fi synchronisation via WebDAV without many permissions 🛡️",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/inventory69/simple-notes-sync",
-      "stargazersCount": 255,
-      "forksCount": 31,
+      "stargazersCount": 258,
+      "forksCount": 32,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -2108,10 +2416,10 @@
         "webdav"
       ],
       "releasesUrl": "https://api.github.com/repos/inventory69/simple-notes-sync/releases{/id}",
-      "updatedAt": "2026-12-20T14:10:53Z",
+      "updatedAt": "2026-12-22T03:14:32Z",
       "createdAt": "2025-12-19T22:47:41Z",
       "pushedAt": "2026-12-21T09:16:04Z",
-      "downloadCount": 11875,
+      "downloadCount": 11943,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2129,9 +2437,8 @@
         "publishedAt": "2026-12-17T21:51:16Z"
       },
       "latestReleaseDate": "2026-12-17T21:51:16Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 100.93,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
       "iconUrl": "https://raw.githubusercontent.com/inventory69/simple-notes-sync/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -2155,7 +2462,77 @@
         "security",
         "writing",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1210563010,
+      "name": "syncup",
+      "fullName": "siddarthkay/syncup",
+      "owner": {
+        "login": "siddarthkay",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/64726664?v=4"
+      },
+      "description": "SyncUp: an open-source Syncthing client for iOS and Android, powered by react-native",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/siddarthkay/syncup",
+      "stargazersCount": 257,
+      "forksCount": 10,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "expo",
+        "file-sync",
+        "golang",
+        "gomobile",
+        "ios",
+        "react-native",
+        "syncthing"
+      ],
+      "releasesUrl": "https://api.github.com/repos/siddarthkay/syncup/releases{/id}",
+      "updatedAt": "2026-12-21T09:54:49Z",
+      "createdAt": "2026-04-14T14:36:09Z",
+      "pushedAt": "2026-12-22T04:50:14Z",
+      "downloadCount": 3207,
+      "openIssuesCount": 17,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.20",
+          "publishedAt": "2026-12-22T05:05:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.20",
+        "fileName": "syncup-1.1.20-arm64-v8a.apk",
+        "apkUrl": "https://github.com/siddarthkay/syncup/releases/download/v1.1.20/syncup-1.1.20-arm64-v8a.apk",
+        "size": 65928558,
+        "publishedAt": "2026-12-22T05:05:02Z"
+      },
+      "latestReleaseDate": "2026-12-22T05:05:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "new-releases"
       ]
     },
     {
@@ -2237,7 +2614,93 @@
         "connectivity",
         "sports-health",
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1410132316,
+      "name": "pasteferry",
+      "fullName": "baiyuze/pasteferry",
+      "owner": {
+        "login": "baiyuze",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/27543832?v=4"
+      },
+      "description": "Direct P2P clipboard and file transfer between your devices: copy on one, paste on another, with no cloud drive or shared account. On a LAN they connect with no server, at full network speed; across networks, NAT hole punching connects them directly. End-to-end encrypted, relay only as a fallback. Mac, Windows, Linux; Android on LAN.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/baiyuze/pasteferry",
+      "stargazersCount": 227,
+      "forksCount": 23,
+      "language": "Dart",
+      "topics": [
+        "airdrop-alternative",
+        "clipboard",
+        "clipboard-sharing",
+        "clipboard-sync",
+        "copy-paste",
+        "cross-platform",
+        "end-to-end-encryption",
+        "file-sync",
+        "file-transfer",
+        "flutter",
+        "golang",
+        "linux",
+        "macos",
+        "nat-traversal",
+        "p2p",
+        "self-hosted",
+        "tailscale",
+        "universal-clipboard",
+        "webrtc",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/baiyuze/pasteferry/releases{/id}",
+      "updatedAt": "2026-12-21T08:52:41Z",
+      "createdAt": "2026-10-08T10:19:21Z",
+      "pushedAt": "2026-12-22T02:27:38Z",
+      "downloadCount": 4512,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.17.1",
+          "publishedAt": "2026-12-21T10:43:27Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.17.1",
+        "fileName": "PasteFerry-android-arm64.apk",
+        "apkUrl": "https://github.com/baiyuze/pasteferry/releases/download/v2.17.1/PasteFerry-android-arm64.apk",
+        "size": 49454201,
+        "publishedAt": "2026-12-21T10:43:27Z"
+      },
+      "latestReleaseDate": "2026-12-21T10:43:27Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "file-transfer",
+        "network-analyzer",
+        "tools",
+        "vpn",
+        "new-releases"
       ]
     },
     {
@@ -2284,7 +2747,7 @@
       "releaseRecency": 23,
       "releaseRecencyText": "Released 23 days ago",
       "trendingScore": 42.53,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/cvzi/WallpaperExport/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -2550,7 +3013,7 @@
       "description": "克制、专注的 Android 小说阅读器：本地 txt/EPUB/MOBI 阅读 + 自定义/Legado 书源在线追更 + WebDAV 同步，Jetpack Compose 全自绘。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/radiumCN/inkwell",
-      "stargazersCount": 102,
+      "stargazersCount": 103,
       "forksCount": 7,
       "language": "Kotlin",
       "topics": [
@@ -2569,10 +3032,10 @@
         "webdav"
       ],
       "releasesUrl": "https://api.github.com/repos/radiumCN/inkwell/releases{/id}",
-      "updatedAt": "2026-12-21T06:19:42Z",
+      "updatedAt": "2026-12-21T12:53:49Z",
       "createdAt": "2026-07-13T01:28:34Z",
       "pushedAt": "2026-12-21T02:28:28Z",
-      "downloadCount": 6257,
+      "downloadCount": 6337,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2590,9 +3053,8 @@
         "publishedAt": "2026-12-19T06:45:34Z"
       },
       "latestReleaseDate": "2026-12-19T06:45:34Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 111.67,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -2612,7 +3074,91 @@
       "categories": [
         "cloud-storage",
         "ebook-reader",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1327444594,
+      "name": "DreamPlayer",
+      "fullName": "mangeshghodke/DreamPlayer",
+      "owner": {
+        "login": "mangeshghodke",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/38424619?v=4"
+      },
+      "description": "Cross-platform video player (Flutter) for Android, iOS/iPad & Android TV - true Dolby Vision/HDR, all audio codecs, SMB/WebDAV/Jellyfin/Plex. Community Discord: https://discord.gg/sAnXAAA8R",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mangeshghodke/DreamPlayer",
+      "stargazersCount": 98,
+      "forksCount": 13,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-tv",
+        "discord",
+        "dolby-vision",
+        "exoplayer",
+        "flutter",
+        "hdr",
+        "ios",
+        "jellyfin",
+        "media3",
+        "mpv",
+        "mpv-player",
+        "smb",
+        "subtitle",
+        "video-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mangeshghodke/DreamPlayer/releases{/id}",
+      "updatedAt": "2026-12-21T08:39:17Z",
+      "createdAt": "2026-08-08T05:29:34Z",
+      "pushedAt": "2026-12-20T16:20:02Z",
+      "downloadCount": 5642,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.6.0",
+          "publishedAt": "2026-12-15T10:54:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.6.0",
+        "fileName": "DreamPlayer-0.6.0-universal.apk",
+        "apkUrl": "https://github.com/mangeshghodke/DreamPlayer/releases/download/v0.6.0/DreamPlayer-0.6.0-universal.apk",
+        "size": 180241883,
+        "publishedAt": "2026-12-15T10:54:09Z"
+      },
+      "latestReleaseDate": "2026-12-15T10:54:09Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "file-transfer",
+        "local-media-player",
+        "messaging",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "new-releases"
       ]
     },
     {
@@ -2626,35 +3172,34 @@
       "description": "支持手机、平板、Android TV 与 Android 车机的直播聚合（虎牙、斗鱼、Bilibili、抖音、YY、快手、Twitch、IPTV）、 红果与 WebDAV 媒体客户端",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/leonwu85/HDBYvv",
-      "stargazersCount": 93,
+      "stargazersCount": 95,
       "forksCount": 6,
       "language": null,
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/leonwu85/HDBYvv/releases{/id}",
-      "updatedAt": "2026-12-21T09:44:21Z",
+      "updatedAt": "2026-12-22T04:41:09Z",
       "createdAt": "2026-09-07T09:39:21Z",
-      "pushedAt": "2026-12-18T04:00:21Z",
-      "downloadCount": 375,
+      "pushedAt": "2026-12-22T06:49:01Z",
+      "downloadCount": 13,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
           "tag": "hdbyvv",
-          "publishedAt": "2026-12-18T01:46:51Z"
+          "publishedAt": "2026-12-22T06:52:46Z"
         }
       },
       "androidApk": {
         "tag": "hdbyvv",
-        "fileName": "HDBYvv-1.0.4-release-261218.apk",
-        "apkUrl": "https://github.com/leonwu85/HDBYvv/releases/download/hdbyvv/HDBYvv-1.0.4-release-261218.apk",
-        "size": 30278240,
-        "publishedAt": "2026-12-18T01:46:51Z"
+        "fileName": "HDBYvv-1.0.5-release-261222.apk",
+        "apkUrl": "https://github.com/leonwu85/HDBYvv/releases/download/hdbyvv/HDBYvv-1.0.5-release-261222.apk",
+        "size": 31127397,
+        "publishedAt": "2026-12-22T06:52:46Z"
       },
-      "latestReleaseDate": "2026-12-18T01:46:51Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 22.71,
+      "latestReleaseDate": "2026-12-22T06:52:46Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -2676,7 +3221,8 @@
         "video-players",
         "online-media-player",
         "streaming-app",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -2747,6 +3293,82 @@
         "file-encryption",
         "password-2fa",
         "trending"
+      ]
+    },
+    {
+      "id": 1469542750,
+      "name": "MacroHardTodo",
+      "fullName": "lei-ctyh/MacroHardTodo",
+      "owner": {
+        "login": "lei-ctyh",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/63233792?v=4"
+      },
+      "description": "An open-source, local-first alternative to Microsoft To Do — one-click migration, desktop & mobile WebDAV sync, and AI agent (MCP/CLI) integration.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/lei-ctyh/MacroHardTodo",
+      "stargazersCount": 78,
+      "forksCount": 7,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "appimage",
+        "cross-platform",
+        "expo",
+        "local-first",
+        "mcp",
+        "microsoft-todo",
+        "react-native",
+        "task-manager",
+        "tauri",
+        "todo",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/lei-ctyh/MacroHardTodo/releases{/id}",
+      "updatedAt": "2026-12-22T07:52:46Z",
+      "createdAt": "2026-11-24T02:11:48Z",
+      "pushedAt": "2026-12-21T13:18:28Z",
+      "downloadCount": 1255,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.4.2",
+          "publishedAt": "2026-12-21T10:04:31Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.4.2",
+        "fileName": "MacroHard-Todo_0.4.2_android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/lei-ctyh/MacroHardTodo/releases/download/v0.4.2/MacroHard-Todo_0.4.2_android-arm64-v8a.apk",
+        "size": 15895163,
+        "publishedAt": "2026-12-21T10:04:31Z"
+      },
+      "latestReleaseDate": "2026-12-21T10:04:31Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "cloud-storage",
+        "task",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -2837,6 +3459,402 @@
       ]
     },
     {
+      "id": 1354773174,
+      "name": "droidputer",
+      "fullName": "fcavalcantirj/droidputer",
+      "owner": {
+        "login": "fcavalcantirj",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7119341?v=4"
+      },
+      "description": "Run open-source Cardputer apps on Android: plug an ESP32-S3 over USB-OTG and the phone is the screen, keyboard, GPS and flasher. Apps are rebuilt on demand from GitHub against a display/keyboard shim.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/fcavalcantirj/droidputer",
+      "stargazersCount": 70,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "cardputer",
+        "cardputer-adv",
+        "cardputeradv",
+        "cardputter",
+        "esp32",
+        "esp32-s3",
+        "espressif",
+        "m5stack",
+        "platformio",
+        "usb-otg"
+      ],
+      "releasesUrl": "https://api.github.com/repos/fcavalcantirj/droidputer/releases{/id}",
+      "updatedAt": "2026-12-20T03:37:11Z",
+      "createdAt": "2026-09-02T13:03:03Z",
+      "pushedAt": "2026-12-22T03:43:28Z",
+      "downloadCount": 495,
+      "openIssuesCount": 19,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.0.9",
+          "publishedAt": "2026-12-11T21:05:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.0.9",
+        "fileName": "droidputer-v0.0.9.apk",
+        "apkUrl": "https://github.com/fcavalcantirj/droidputer/releases/download/v0.0.9/droidputer-v0.0.9.apk",
+        "size": 1801585,
+        "publishedAt": "2026-12-11T21:05:08Z"
+      },
+      "latestReleaseDate": "2026-12-11T21:05:08Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "connectivity",
+        "keyboard-ime",
+        "location-tracker",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1236846838,
+      "name": "AvoCook",
+      "fullName": "Logarex/AvoCook",
+      "owner": {
+        "login": "Logarex",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/95475400?v=4"
+      },
+      "description": "A privacy-first, offline mobile recipe notebook with Nextcloud Cookbook sync, cooking timers, and AI recipe import.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Logarex/AvoCook",
+      "stargazersCount": 46,
+      "forksCount": 4,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "cooking",
+        "expo",
+        "ios",
+        "nextcloud-cookbook",
+        "offline-first",
+        "react-native",
+        "recipe-manager",
+        "typescript"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Logarex/AvoCook/releases{/id}",
+      "updatedAt": "2026-12-12T16:24:51Z",
+      "createdAt": "2026-05-12T16:19:48Z",
+      "pushedAt": "2026-12-22T04:33:04Z",
+      "downloadCount": 2242,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.1.0",
+          "publishedAt": "2026-12-20T11:56:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.1.0",
+        "fileName": "AvoCook.apk",
+        "apkUrl": "https://github.com/Logarex/AvoCook/releases/download/v6.1.0/AvoCook.apk",
+        "size": 178553963,
+        "publishedAt": "2026-12-20T11:56:04Z"
+      },
+      "latestReleaseDate": "2026-12-20T11:56:04Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/Logarex/AvoCook/main/assets/icon.png",
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "cloud-storage",
+        "note",
+        "recipe-manager",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1269280307,
+      "name": "syncwe",
+      "fullName": "SyncweApp/syncwe",
+      "owner": {
+        "login": "SyncweApp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/254227421?v=4"
+      },
+      "description": "Syncwe（一起看）— 跨平台异地同步观影 | 三内核播放器 · 弹幕互动 · Emby 集成 · 夸克网盘 · WebDAV | iOS · Android · Windows · macOS",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SyncweApp/syncwe",
+      "stargazersCount": 45,
+      "forksCount": 0,
+      "language": null,
+      "topics": [
+        "co-watching",
+        "cross-platform",
+        "danmaku",
+        "dart",
+        "emby",
+        "flutter",
+        "media-sync",
+        "mpv",
+        "quark-drive",
+        "synchronized-viewing",
+        "syncwe",
+        "video-player",
+        "watch-together",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SyncweApp/syncwe/releases{/id}",
+      "updatedAt": "2026-12-22T03:51:10Z",
+      "createdAt": "2026-06-14T14:18:17Z",
+      "pushedAt": "2026-12-21T07:21:58Z",
+      "downloadCount": 26723,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.5.2+2055",
+          "publishedAt": "2026-12-18T20:12:31Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.5.2+2055",
+        "fileName": "syncwe_arm64-v8a_4.5.2+2055.apk",
+        "apkUrl": "https://github.com/SyncweApp/syncwe/releases/download/v4.5.2%2B2055/syncwe_arm64-v8a_4.5.2%2B2055.apk",
+        "size": 101709646,
+        "publishedAt": "2026-12-18T20:12:31Z"
+      },
+      "latestReleaseDate": "2026-12-18T20:12:31Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "local-media-player",
+        "video-players",
+        "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1491171681,
+      "name": "AIxPlayer",
+      "fullName": "youppos/AIxPlayer",
+      "owner": {
+        "login": "youppos",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/47168589?v=4"
+      },
+      "description": "Open-source offline-first TikTok-style vertical video player for local storage & LAN SMB NAS (Flutter / Android / iOS / Desktop) | 开源离线本地与局域网 NAS (SMB) 短视频刷片播放器",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/youppos/AIxPlayer",
+      "stargazersCount": 43,
+      "forksCount": 5,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-video-player",
+        "dart",
+        "flutter",
+        "ios",
+        "libmpv",
+        "local-video-player",
+        "media-kit",
+        "media-player",
+        "nas",
+        "offline-first",
+        "offline-player",
+        "privacy",
+        "short-video",
+        "smb",
+        "tiktok-style",
+        "vertical-video",
+        "video-player",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/youppos/AIxPlayer/releases{/id}",
+      "updatedAt": "2026-12-22T04:59:42Z",
+      "createdAt": "2026-12-10T10:52:26Z",
+      "pushedAt": "2026-12-21T22:45:40Z",
+      "downloadCount": 151,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.5",
+          "publishedAt": "2026-12-20T17:00:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.5",
+        "fileName": "AIxPlayer-v0.2.5-arm64-v8a.apk",
+        "apkUrl": "https://github.com/youppos/AIxPlayer/releases/download/v0.2.5/AIxPlayer-v0.2.5-arm64-v8a.apk",
+        "size": 43675701,
+        "publishedAt": "2026-12-20T17:00:35Z"
+      },
+      "latestReleaseDate": "2026-12-20T17:00:35Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "file-transfer",
+        "local-media-player",
+        "video-players",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1233863881,
+      "name": "jotdrop",
+      "fullName": "Diexar-Labs/jotdrop",
+      "owner": {
+        "login": "Diexar-Labs",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/277457818?v=4"
+      },
+      "description": "Free, open-source Google Keep alternative for Android, Obsidian, the web and Chrome. Keep-style note cards, plain Markdown files you own and optional end-to-end encrypted sync. Free forever, no cloud required: sync with Syncthing or any folder sync.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Diexar-Labs/jotdrop",
+      "stargazersCount": 37,
+      "forksCount": 4,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "android-app",
+        "chrome-extension",
+        "end-to-end-encryption",
+        "google-keep",
+        "google-keep-alternative",
+        "markdown",
+        "markdown-notes",
+        "note-taking",
+        "notes",
+        "notes-app",
+        "obsidian",
+        "obsidian-plugin",
+        "offline-first",
+        "open-source",
+        "privacy",
+        "quick-capture",
+        "syncthing",
+        "voice-memos",
+        "web-clipper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Diexar-Labs/jotdrop/releases{/id}",
+      "updatedAt": "2026-12-19T18:47:36Z",
+      "createdAt": "2026-05-09T13:02:28Z",
+      "pushedAt": "2026-12-22T08:40:07Z",
+      "downloadCount": 15220,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.28.100",
+          "publishedAt": "2026-12-19T17:48:33Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.28.100",
+        "fileName": "jotdrop.apk",
+        "apkUrl": "https://github.com/Diexar-Labs/jotdrop/releases/download/v0.28.100/jotdrop.apk",
+        "size": 99863693,
+        "publishedAt": "2026-12-19T17:48:33Z"
+      },
+      "latestReleaseDate": "2026-12-19T17:48:33Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Diexar-Labs/jotdrop/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "note",
+        "security",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1470189497,
       "name": "Bubble-Android",
       "fullName": "AprionoN-Officials/Bubble-Android",
@@ -2918,7 +3936,1547 @@
         "development",
         "security",
         "tools",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1357781409,
+      "name": "DaoBanAssistantPro",
+      "fullName": "Alec-WangLi/DaoBanAssistantPro",
+      "owner": {
+        "login": "Alec-WangLi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/57782636?v=4"
+      },
+      "description": "倒班助手Pro · Flutter 写的本地离线倒班助手：20 种倒班模板 + 按月排班、附加排班与临时班次、班次联动闹钟（每班最多 10 条、固定/上班/下班锚点、渐响、锁屏后台自动弹响铃）、按天改班与请假加班、统计页（月/年、工时与夜班、导出 CSV）、数据备份（换机导入即恢复）、桌面小组件、重复待办、字号四档、液态玻璃、圣诞外观。无账号 · 无广告 · 纯本地，MIT 开源。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Alec-WangLi/DaoBanAssistantPro",
+      "stargazersCount": 33,
+      "forksCount": 6,
+      "language": "Dart",
+      "topics": [
+        "alarm",
+        "android",
+        "appwidget",
+        "backup",
+        "calendar-app",
+        "dart",
+        "flutter",
+        "offline-first",
+        "reminders",
+        "riverpod",
+        "shift-schedule",
+        "shift-work",
+        "statistics"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Alec-WangLi/DaoBanAssistantPro/releases{/id}",
+      "updatedAt": "2026-12-20T02:26:28Z",
+      "createdAt": "2026-09-05T03:08:45Z",
+      "pushedAt": "2026-12-22T04:24:17Z",
+      "downloadCount": 2457,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.15.0",
+          "publishedAt": "2026-12-19T17:13:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.15.0",
+        "fileName": "DaoBanAssistantPro-v0.15.0.apk",
+        "apkUrl": "https://github.com/Alec-WangLi/DaoBanAssistantPro/releases/download/v0.15.0/DaoBanAssistantPro-v0.15.0.apk",
+        "size": 25140027,
+        "publishedAt": "2026-12-19T17:13:16Z"
+      },
+      "latestReleaseDate": "2026-12-19T17:13:16Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1284246555,
+      "name": "tallybook",
+      "fullName": "herrerad85/tallybook",
+      "owner": {
+        "login": "herrerad85",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/35614502?v=4"
+      },
+      "description": "Maintained community fork of MoneyWallet: a private, offline-first Android expense and budget tracker. No account, no trackers, backups to your own WebDAV server. On F-Droid.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/herrerad85/tallybook",
+      "stargazersCount": 33,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "backup",
+        "budget",
+        "expense-manager",
+        "expense-tracker",
+        "fdroid",
+        "foss",
+        "gpl",
+        "moneywallet",
+        "offline-first",
+        "personal-finance",
+        "tallybook",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/herrerad85/tallybook/releases{/id}",
+      "updatedAt": "2026-12-21T23:11:58Z",
+      "createdAt": "2026-06-29T17:05:19Z",
+      "pushedAt": "2026-12-22T04:42:55Z",
+      "downloadCount": 1309,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.22.0",
+          "publishedAt": "2026-12-17T02:24:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.22.0",
+        "fileName": "Tallybook-1.22.0-floss-osm.apk",
+        "apkUrl": "https://github.com/herrerad85/tallybook/releases/download/v1.22.0/Tallybook-1.22.0-floss-osm.apk",
+        "size": 18121168,
+        "publishedAt": "2026-12-17T02:24:06Z"
+      },
+      "latestReleaseDate": "2026-12-17T02:24:06Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "finance-manager",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1264909992,
+      "name": "keestone",
+      "fullName": "lyj404/keestone",
+      "owner": {
+        "login": "lyj404",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/74247293?v=4"
+      },
+      "description": "Free and open-source KeePass-compatible password manager for Windows, Linux, and Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/lyj404/keestone",
+      "stargazersCount": 28,
+      "forksCount": 4,
+      "language": "Dart",
+      "topics": [
+        "cross-platform",
+        "flutter",
+        "kdbx",
+        "kdbx4",
+        "keepass",
+        "password-manager",
+        "totp",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/lyj404/keestone/releases{/id}",
+      "updatedAt": "2026-12-21T05:08:47Z",
+      "createdAt": "2026-06-10T09:36:09Z",
+      "pushedAt": "2026-12-21T07:01:19Z",
+      "downloadCount": 3053,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.1",
+          "publishedAt": "2026-12-21T07:19:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.1",
+        "fileName": "KeeStone-v1.1.1-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/lyj404/keestone/releases/download/v1.1.1/KeeStone-v1.1.1-android-arm64-v8a.apk",
+        "size": 16299627,
+        "publishedAt": "2026-12-21T07:19:43Z"
+      },
+      "latestReleaseDate": "2026-12-21T07:19:43Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "password-2fa",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1457711139,
+      "name": "ordo",
+      "fullName": "BEKO2210/ordo",
+      "owner": {
+        "login": "BEKO2210",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/129214713?v=4"
+      },
+      "description": "Free, open-source file manager for Android with on-device AI, music and video player, storage analysis, encrypted vault and backup. No ads, no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/BEKO2210/ordo",
+      "stargazersCount": 16,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "file-explorer",
+        "file-manager",
+        "foss",
+        "kotlin",
+        "llama-cpp",
+        "material-design",
+        "music-player",
+        "offline-first",
+        "on-device-ai",
+        "open-source",
+        "privacy",
+        "video-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/BEKO2210/ordo/releases{/id}",
+      "updatedAt": "2026-12-21T19:04:03Z",
+      "createdAt": "2026-11-14T12:03:40Z",
+      "pushedAt": "2026-12-22T07:10:11Z",
+      "downloadCount": 926,
+      "openIssuesCount": 14,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.0",
+          "publishedAt": "2026-12-22T01:01:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.0",
+        "fileName": "ordo-1.2.0.apk",
+        "apkUrl": "https://github.com/BEKO2210/ordo/releases/download/v1.2.0/ordo-1.2.0.apk",
+        "size": 87766681,
+        "publishedAt": "2026-12-22T01:01:23Z"
+      },
+      "latestReleaseDate": "2026-12-22T01:01:23Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/BEKO2210/ordo/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "cloud-storage",
+        "file-encryption",
+        "file-transfer",
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "security",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1435271672,
+      "name": "SylphyMusic",
+      "fullName": "ymltsh/SylphyMusic",
+      "owner": {
+        "login": "ymltsh",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/100953046?v=4"
+      },
+      "description": "一款支持RP推荐的音乐播放器，让喜欢的角色，与你交换关于音乐的信，已支持webdav，emby，主流网盘等音乐源，请点个star吧!",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ymltsh/SylphyMusic",
+      "stargazersCount": 16,
+      "forksCount": 1,
+      "language": "Dart",
+      "topics": [
+        "ai-roleplay",
+        "ai-rpg-engine",
+        "android",
+        "emby",
+        "flutter",
+        "jellyfin",
+        "music-library",
+        "music-player",
+        "music-streaming",
+        "nas",
+        "navidrome",
+        "openlist",
+        "opensubsonic",
+        "plex",
+        "subsonic",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ymltsh/SylphyMusic/releases{/id}",
+      "updatedAt": "2026-12-13T21:04:50Z",
+      "createdAt": "2026-10-27T05:05:07Z",
+      "pushedAt": "2026-12-21T04:26:43Z",
+      "downloadCount": 415,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.29+144",
+          "publishedAt": "2026-12-16T15:09:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.29+144",
+        "fileName": "sylphy-music-arm64-v8a.apk",
+        "apkUrl": "https://github.com/ymltsh/SylphyMusic/releases/download/v1.1.29%2B144/sylphy-music-arm64-v8a.apk",
+        "size": 64881063,
+        "publishedAt": "2026-12-16T15:09:01Z"
+      },
+      "latestReleaseDate": "2026-12-16T15:09:01Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "online-media-player",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1446350028,
+      "name": "AxTV",
+      "fullName": "polite0803/AxTV",
+      "owner": {
+        "login": "polite0803",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/22996228?v=4"
+      },
+      "description": "遥控器优先并兼容触屏的 Android TV / 电视盒子客户端（Compose for TV，Android 8+）：抖音 / 哔哩 / 影视（含 SMB、WebDAV、AList、阿里云盘、百度网盘）/ IPTV / 虎牙斗鱼快手小红书直播；支持扫码/推送登录、画质与弹幕、直播互动、手机面板、桌面小组件。仅发布 APK 与更新日志，源码不公开。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/polite0803/AxTV",
+      "stargazersCount": 15,
+      "forksCount": 0,
+      "language": null,
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/polite0803/AxTV/releases{/id}",
+      "updatedAt": "2026-12-18T14:09:35Z",
+      "createdAt": "2026-11-05T00:26:55Z",
+      "pushedAt": "2026-12-22T08:24:19Z",
+      "downloadCount": 1448,
+      "openIssuesCount": 25,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.47",
+          "publishedAt": "2026-12-22T08:24:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.47",
+        "fileName": "AxTV-0.3.47-universal.apk",
+        "apkUrl": "https://github.com/polite0803/AxTV/releases/download/v0.3.47/AxTV-0.3.47-universal.apk",
+        "size": 9462208,
+        "publishedAt": "2026-12-22T08:24:20Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:24:20Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "file-transfer",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1268045342,
+      "name": "cosmog",
+      "fullName": "cosmog-app/cosmog",
+      "owner": {
+        "login": "cosmog-app",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/359515381?v=4"
+      },
+      "description": "A fast, native app for managing files across any S3-compatible provider on desktop and android.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/cosmog-app/cosmog",
+      "stargazersCount": 9,
+      "forksCount": 1,
+      "language": "TypeScript",
+      "topics": [
+        "amazon-s3",
+        "android-app",
+        "backblaze-b2",
+        "client-side-encryption",
+        "cloudflare-r2",
+        "desktop-app",
+        "file-manager",
+        "rust",
+        "s3-client",
+        "s3-storage",
+        "solidjs",
+        "tauri"
+      ],
+      "releasesUrl": "https://api.github.com/repos/cosmog-app/cosmog/releases{/id}",
+      "updatedAt": "2026-11-21T12:10:20Z",
+      "createdAt": "2026-06-13T04:55:45Z",
+      "pushedAt": "2026-12-18T20:40:42Z",
+      "downloadCount": 1126,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.1",
+          "publishedAt": "2026-12-18T20:51:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.1",
+        "fileName": "Cosmog-v1.2.1-android-arm64.apk",
+        "apkUrl": "https://github.com/cosmog-app/cosmog/releases/download/v1.2.1/Cosmog-v1.2.1-android-arm64.apk",
+        "size": 26082740,
+        "publishedAt": "2026-12-18T20:51:25Z"
+      },
+      "latestReleaseDate": "2026-12-18T20:51:25Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "file-transfer",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1485921506,
+      "name": "TgPhotoLy",
+      "fullName": "ill520/TgPhotoLy",
+      "owner": {
+        "login": "ill520",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/342923656?v=4"
+      },
+      "description": "将 Telegram 变成你的免费安全隐私永不丢失的实时云相册",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ill520/TgPhotoLy",
+      "stargazersCount": 8,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "backup",
+        "cloud-album",
+        "telegram",
+        "telegram-bot"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ill520/TgPhotoLy/releases{/id}",
+      "updatedAt": "2026-12-19T01:34:02Z",
+      "createdAt": "2026-12-06T15:33:04Z",
+      "pushedAt": "2026-12-22T08:28:38Z",
+      "downloadCount": 69,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "26.12.22",
+          "publishedAt": "2026-12-22T08:30:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "26.12.22",
+        "fileName": "TgPhotoLy-26.12.22.apk",
+        "apkUrl": "https://github.com/ill520/TgPhotoLy/releases/download/26.12.22/TgPhotoLy-26.12.22.apk",
+        "size": 36915396,
+        "publishedAt": "2026-12-22T08:30:26Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:30:26Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "messaging",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1476897592,
+      "name": "RootFiles",
+      "fullName": "revdfdev/RootFiles",
+      "owner": {
+        "login": "revdfdev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/30536986?v=4"
+      },
+      "description": "Tabbed Android file manager for storage, Shizuku, root, SFTP/FTP/FTPS/WebDAV/SMB, Trash, encrypted 7z, and split APKs",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/revdfdev/RootFiles",
+      "stargazersCount": 7,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "7z",
+        "android",
+        "fdroid",
+        "file-manager",
+        "foss",
+        "ftps",
+        "kotlin",
+        "kotlin-android",
+        "obtainium",
+        "obtainium-apps",
+        "open-source",
+        "root",
+        "sftp",
+        "shizuku",
+        "shizuku-android",
+        "smb",
+        "webdav",
+        "zapstore"
+      ],
+      "releasesUrl": "https://api.github.com/repos/revdfdev/RootFiles/releases{/id}",
+      "updatedAt": "2026-12-21T17:22:23Z",
+      "createdAt": "2026-11-29T17:45:55Z",
+      "pushedAt": "2026-12-21T17:35:11Z",
+      "downloadCount": 1951,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.0",
+          "publishedAt": "2026-12-21T16:35:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.0",
+        "fileName": "root-files-1.3.0-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/revdfdev/RootFiles/releases/download/v1.3.0/root-files-1.3.0-arm64-v8a-release.apk",
+        "size": 27179701,
+        "publishedAt": "2026-12-21T16:35:54Z"
+      },
+      "latestReleaseDate": "2026-12-21T16:35:54Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "app-manager",
+        "cloud-storage",
+        "file-transfer",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1495127179,
+      "name": "orbit",
+      "fullName": "SachinD6/orbit",
+      "owner": {
+        "login": "SachinD6",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/66558571?v=4"
+      },
+      "description": "Private, local-first encrypted file vault for Android. Files encrypted on-device with XChaCha20-Poly1305 before storage, optional backup to your own Telegram channel. No account, no server we run.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SachinD6/orbit",
+      "stargazersCount": 3,
+      "forksCount": 0,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "dart",
+        "encryption",
+        "end-to-end-encryption",
+        "file-vault",
+        "flutter",
+        "libsodium",
+        "local-first",
+        "offline-first",
+        "privacy",
+        "sqlcipher",
+        "tdlib",
+        "telegram",
+        "zero-knowledge"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SachinD6/orbit/releases{/id}",
+      "updatedAt": "2026-12-22T08:37:00Z",
+      "createdAt": "2026-12-13T14:35:13Z",
+      "pushedAt": "2026-12-22T08:29:10Z",
+      "downloadCount": 129,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.29.1",
+          "publishedAt": "2026-12-22T06:24:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.29.1",
+        "fileName": "Orbit.apk",
+        "apkUrl": "https://github.com/SachinD6/orbit/releases/download/v0.29.1/Orbit.apk",
+        "size": 55702431,
+        "publishedAt": "2026-12-22T06:24:54Z"
+      },
+      "latestReleaseDate": "2026-12-22T06:24:54Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "file-encryption",
+        "messaging",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1441281222,
+      "name": "Pin",
+      "fullName": "Sonnik73/Pin",
+      "owner": {
+        "login": "Sonnik73",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/32054894?v=4"
+      },
+      "description": "Personal productivity app for Android and Windows: tasks, habits, focus timer and plans. Offline-first, stored as Markdown files you own, with optional sync through Google Drive or a shared folder. Kotlin, Jetpack Compose, Compose Desktop.",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/Sonnik73/Pin",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "compose-desktop",
+        "cross-platform",
+        "google-drive",
+        "habit-tracker",
+        "jetpack-compose",
+        "kotlin",
+        "markdown",
+        "offline-first",
+        "personal-organizer",
+        "planner",
+        "pomodoro",
+        "productivity",
+        "task-manager",
+        "task-tracker",
+        "todo",
+        "todo-app",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Sonnik73/Pin/releases{/id}",
+      "updatedAt": "2026-12-21T20:09:26Z",
+      "createdAt": "2026-10-31T21:49:07Z",
+      "pushedAt": "2026-12-22T08:21:57Z",
+      "downloadCount": 829,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.28.1",
+          "publishedAt": "2026-12-22T08:15:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.28.1",
+        "fileName": "Pin-1.28.1.apk",
+        "apkUrl": "https://github.com/Sonnik73/Pin/releases/download/v1.28.1/Pin-1.28.1.apk",
+        "size": 2878072,
+        "publishedAt": "2026-12-22T08:15:30Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:15:30Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/Sonnik73/Pin/dev/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "clock",
+        "cloud-storage",
+        "habit-tracker",
+        "task",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1502853364,
+      "name": "manga-reader",
+      "fullName": "aaa0820/manga-reader",
+      "owner": {
+        "login": "aaa0820",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/145411296?v=4"
+      },
+      "description": "轻量好看的开源安卓漫画+小说阅读器：漫画兼容Venera JS源、小说兼容Legado/阅读书源，本地CBZ/EPUB/PDF导入、追更下载、AI翻译，Tauri 2+Rust构建，不内置任何内容与源。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/aaa0820/manga-reader",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Vue",
+      "topics": [
+        "ai-translation",
+        "android",
+        "android-app",
+        "book-source",
+        "comic",
+        "comic-reader",
+        "ebook-reader",
+        "epub-reader",
+        "legado",
+        "manga",
+        "manga-downloader",
+        "manga-reader",
+        "novel",
+        "novel-reader",
+        "open-source",
+        "rust",
+        "tauri",
+        "venera",
+        "vue3",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/aaa0820/manga-reader/releases{/id}",
+      "updatedAt": "2026-12-21T06:28:45Z",
+      "createdAt": "2026-12-19T04:35:55Z",
+      "pushedAt": "2026-12-22T02:28:47Z",
+      "downloadCount": 47,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "latest",
+          "publishedAt": "2026-12-22T02:28:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "latest",
+        "fileName": "manga-reader-arm64.apk",
+        "apkUrl": "https://github.com/aaa0820/manga-reader/releases/download/latest/manga-reader-arm64.apk",
+        "size": 12229319,
+        "publishedAt": "2026-12-22T02:28:48Z"
+      },
+      "latestReleaseDate": "2026-12-22T02:28:48Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "cloud-storage",
+        "ebook-reader",
+        "reading",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1104552144,
+      "name": "eStundnzettl",
+      "fullName": "D3rPaPaH0d3n/eStundnzettl",
+      "owner": {
+        "login": "D3rPaPaH0d3n",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/132295518?v=4"
+      },
+      "description": "Kostenlose Zeiterfassung für Android aus der Steiermark. Stunden, Pausen und Fahrten offline erfassen, Stundenzettel mit Belegen als PDF teilen. Ohne Werbung, Abo oder App-Konto. · Kotlin & Jetpack Compose",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/D3rPaPaH0d3n/eStundnzettl",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "arbeitszeit",
+        "austria",
+        "google-drive",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "material3",
+        "nextcloud",
+        "offline-first",
+        "pdf",
+        "pdf-export",
+        "productivity",
+        "room-database",
+        "stundenzettel",
+        "time-tracking",
+        "timesheet",
+        "work-hours",
+        "zeiterfassung"
+      ],
+      "releasesUrl": "https://api.github.com/repos/D3rPaPaH0d3n/eStundnzettl/releases{/id}",
+      "updatedAt": "2026-12-12T19:18:00Z",
+      "createdAt": "2025-11-26T11:15:17Z",
+      "pushedAt": "2026-12-18T10:10:24Z",
+      "downloadCount": 92,
+      "openIssuesCount": 11,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.4.1",
+          "publishedAt": "2026-12-16T22:05:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.4.1",
+        "fileName": "eStundnzettl-v5.4.1-universal.apk",
+        "apkUrl": "https://github.com/D3rPaPaH0d3n/eStundnzettl/releases/download/v5.4.1/eStundnzettl-v5.4.1-universal.apk",
+        "size": 4290699,
+        "publishedAt": "2026-12-16T22:05:23Z"
+      },
+      "latestReleaseDate": "2026-12-16T22:05:23Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/D3rPaPaH0d3n/eStundnzettl/main/docs/logo.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "time",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1494889951,
+      "name": "Markivo",
+      "fullName": "Iampattanayak/Markivo",
+      "owner": {
+        "login": "Iampattanayak",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/176704414?v=4"
+      },
+      "description": "Offline-first Android class register & internal marks manager for professors. Built with Kotlin, Jetpack Compose, Material 3, and Room featuring bulk roster import, dual-mode grading, JSON backup, and one-tap A4 PDF/CSV reports.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Iampattanayak/Markivo",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "android-studio",
+        "kotlin",
+        "kotlin-android",
+        "kotlin-native",
+        "material-design-3",
+        "offline-first",
+        "offline-first-app",
+        "professors",
+        "university"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Iampattanayak/Markivo/releases{/id}",
+      "updatedAt": "2026-12-14T12:07:12Z",
+      "createdAt": "2026-12-13T10:23:35Z",
+      "pushedAt": "2026-12-13T11:03:39Z",
+      "downloadCount": 3,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-12-13T11:03:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "Markivo-v1.0.0.apk",
+        "apkUrl": "https://github.com/Iampattanayak/Markivo/releases/download/v1.0.0/Markivo-v1.0.0.apk",
+        "size": 22624246,
+        "publishedAt": "2026-12-13T11:03:40Z"
+      },
+      "latestReleaseDate": "2026-12-13T11:03:40Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "development",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1504296034,
+      "name": "multiwa",
+      "fullName": "dskmadargachi/multiwa",
+      "owner": {
+        "login": "dskmadargachi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/214327918?v=4"
+      },
+      "description": "Multiple WhatsApp accounts on one Android phone — Baileys runs inside the APK, no computer or server needed. Hide last-seen, keep view-once & deleted messages, encrypted backup. By rajeshshop.in",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dskmadargachi/multiwa",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "baileys",
+        "jetpack-compose",
+        "kotlin",
+        "multi-account",
+        "nodejs",
+        "privacy",
+        "view-once",
+        "whatsapp",
+        "whatsapp-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dskmadargachi/multiwa/releases{/id}",
+      "updatedAt": "2026-12-22T08:32:22Z",
+      "createdAt": "2026-12-20T11:39:47Z",
+      "pushedAt": "2026-12-22T08:27:41Z",
+      "downloadCount": 34,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.29",
+          "publishedAt": "2026-12-22T08:27:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.29",
+        "fileName": "multiwa.apk",
+        "apkUrl": "https://github.com/dskmadargachi/multiwa/releases/download/v1.29/multiwa.apk",
+        "size": 33827608,
+        "publishedAt": "2026-12-22T08:27:42Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:27:42Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "messaging",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1495171401,
+      "name": "pagewave",
+      "fullName": "jetrocket1/pagewave",
+      "owner": {
+        "login": "jetrocket1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/193353412?v=4"
+      },
+      "description": "Official Pagewave downloads, release notes and guides. Listen to audiobooks and read along on Windows, Android, Fire TV and iPhone with Pi Companion.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jetrocket1/pagewave",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": null,
+      "topics": [
+        "android",
+        "audiobook-player",
+        "audiobooks",
+        "audiobookshelf",
+        "csharp",
+        "epub",
+        "epub-reader",
+        "fire-os",
+        "fire-tv",
+        "google-drive",
+        "java",
+        "jellyfin",
+        "media-player",
+        "offline-first",
+        "read-along",
+        "webview2",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jetrocket1/pagewave/releases{/id}",
+      "updatedAt": "2026-12-19T12:13:14Z",
+      "createdAt": "2026-12-13T15:18:20Z",
+      "pushedAt": "2026-12-22T08:12:50Z",
+      "downloadCount": 1384,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v18.1.0",
+          "publishedAt": "2026-12-22T08:13:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v18.1.0",
+        "fileName": "Pagewave-18.1.0-Android.apk",
+        "apkUrl": "https://github.com/jetrocket1/pagewave/releases/download/v18.1.0/Pagewave-18.1.0-Android.apk",
+        "size": 386681,
+        "publishedAt": "2026-12-22T08:13:40Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:13:40Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "b3ecd327ff3217c9abda648f392065d54eae1ef8a4d80fab5d78e1eb7009ea04",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:35Z"
+      },
+      "categories": [
+        "cloud-storage",
+        "ebook-reader",
+        "multimedia",
+        "music-audio",
+        "note",
+        "online-media-player",
+        "reading",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1476019015,
+      "name": "dumulbungkus",
+      "fullName": "dumul17/dumulbungkus",
+      "owner": {
+        "login": "dumul17",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/192806679?v=4"
+      },
+      "description": "Unduh semua file dari link share TeraBox dan Google Drive sekaligus ke satu zip atau folder. Android, GPL-3.0.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dumul17/dumulbungkus",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "downloader",
+        "google-drive",
+        "jetpack-compose",
+        "kotlin",
+        "terabox"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dumul17/dumulbungkus/releases{/id}",
+      "updatedAt": "2026-12-12T13:50:25Z",
+      "createdAt": "2026-11-28T21:31:50Z",
+      "pushedAt": "2026-12-22T08:34:23Z",
+      "downloadCount": 33,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.36.502",
+          "publishedAt": "2026-12-22T08:07:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.36.502",
+        "fileName": "Bungkus-v0.36.502.apk",
+        "apkUrl": "https://github.com/dumul17/dumulbungkus/releases/download/v0.36.502/Bungkus-v0.36.502.apk",
+        "size": 4789001,
+        "publishedAt": "2026-12-22T08:07:50Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:07:50Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/dumul17/dumulbungkus/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "file-transfer",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1420570617,
+      "name": "brulion",
+      "fullName": "janusz-bit/brulion",
+      "owner": {
+        "login": "janusz-bit",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/125198635?v=4"
+      },
+      "description": "Notatki w Markdownie offline-first: dziennik i outliner jak w Logseq, zwykłe pliki jak w Obsidianie, kalendarz, przypomnienia z alarmami, obliczenia i tabele. NixOS, Android, przeglądarka. C++/Qt 6. Synchronizacja Syncthing/Nextcloud.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/janusz-bit/brulion",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "cpp",
+        "logseq-alternative",
+        "markdown",
+        "nextcloud",
+        "nixos",
+        "note-taking",
+        "notes",
+        "obsidian-alternative",
+        "offline-first",
+        "outliner",
+        "qml",
+        "qt6",
+        "syncthing",
+        "webassembly"
+      ],
+      "releasesUrl": "https://api.github.com/repos/janusz-bit/brulion/releases{/id}",
+      "updatedAt": "2026-12-07T21:18:34Z",
+      "createdAt": "2026-10-15T10:58:53Z",
+      "pushedAt": "2026-12-22T08:11:20Z",
+      "downloadCount": 1752,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.53.0",
+          "publishedAt": "2026-12-20T20:37:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.53.0",
+        "fileName": "brulion-0.53.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/janusz-bit/brulion/releases/download/v0.53.0/brulion-0.53.0-arm64-v8a.apk",
+        "size": 22932609,
+        "publishedAt": "2026-12-20T20:37:19Z"
+      },
+      "latestReleaseDate": "2026-12-20T20:37:19Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "note",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1482107285,
+      "name": "Sonar",
+      "fullName": "11ucas/Sonar",
+      "owner": {
+        "login": "11ucas",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/190349683?v=4"
+      },
+      "description": "A cross-platform file manager: search, preview and copy files across local disks, remote hosts, object storage and phones. macOS / Windows / Linux / Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/11ucas/Sonar",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Go",
+      "topics": [
+        "android",
+        "cross-platform",
+        "file-manager",
+        "golang",
+        "linux",
+        "macos",
+        "s3",
+        "sftp",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/11ucas/Sonar/releases{/id}",
+      "updatedAt": "2026-12-20T03:39:07Z",
+      "createdAt": "2026-12-03T12:26:55Z",
+      "pushedAt": "2026-12-22T08:02:32Z",
+      "downloadCount": 783,
+      "openIssuesCount": 20,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.4.8",
+          "publishedAt": "2026-12-19T15:38:14Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.4.8",
+        "fileName": "Sonar-0.4.8-android.apk",
+        "apkUrl": "https://github.com/11ucas/Sonar/releases/download/v0.4.8/Sonar-0.4.8-android.apk",
+        "size": 73481562,
+        "publishedAt": "2026-12-19T15:38:14Z"
+      },
+      "latestReleaseDate": "2026-12-19T15:38:14Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "dns-hosts",
+        "file-transfer",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1481645152,
+      "name": "QEFTO",
+      "fullName": "nostafobic-dev/QEFTO",
+      "owner": {
+        "login": "nostafobic-dev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/291373577?v=4"
+      },
+      "description": "An open-source Android utility tool for downloading, transferring, and managing files, with integrated cloud-storage tools and a clean, unified experience.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nostafobic-dev/QEFTO",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "aandroid",
+        "android-app",
+        "broadcast",
+        "cloud-storage",
+        "downloader-for-youtube",
+        "file-download-manager",
+        "file-sharing",
+        "file-transfer",
+        "java",
+        "kotlin",
+        "kotlin-android",
+        "local-network",
+        "local-sharing",
+        "media-tool",
+        "open-source",
+        "p2p-file-transfer",
+        "peer-to-peer",
+        "telegram",
+        "telegram-api-integration",
+        "wifi-direct"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nostafobic-dev/QEFTO/releases{/id}",
+      "updatedAt": "2026-12-20T18:31:55Z",
+      "createdAt": "2026-12-03T04:32:53Z",
+      "pushedAt": "2026-12-22T08:34:46Z",
+      "downloadCount": 7,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.0",
+          "publishedAt": "2026-12-16T05:26:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.0",
+        "fileName": "PRISM-2.0.0-universal.apk",
+        "apkUrl": "https://github.com/nostafobic-dev/QEFTO/releases/download/v2.0.0/PRISM-2.0.0-universal.apk",
+        "size": 232004575,
+        "publishedAt": "2026-12-16T05:26:24Z"
+      },
+      "latestReleaseDate": "2026-12-16T05:26:24Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "file-transfer",
+        "messaging",
+        "tools",
+        "new-releases"
       ]
     }
   ]

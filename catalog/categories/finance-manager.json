@@ -4,8 +4,8 @@
   "name": "Finance Manager",
   "stringKey": "cat_name_finance_manager",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 15,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 37,
   "repositories": [
     {
       "id": 406570392,
@@ -163,8 +163,8 @@
       "description": "Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/TNT-Likely/BeeCount",
-      "stargazersCount": 3101,
-      "forksCount": 437,
+      "stargazersCount": 3108,
+      "forksCount": 435,
       "language": "Dart",
       "topics": [
         "accounting",
@@ -186,11 +186,11 @@
         "webdav"
       ],
       "releasesUrl": "https://api.github.com/repos/TNT-Likely/BeeCount/releases{/id}",
-      "updatedAt": "2026-12-21T09:13:58Z",
+      "updatedAt": "2026-12-22T08:29:22Z",
       "createdAt": "2025-09-06T02:15:06Z",
-      "pushedAt": "2026-12-21T10:52:57Z",
-      "downloadCount": 66899,
-      "openIssuesCount": 172,
+      "pushedAt": "2026-12-22T08:30:25Z",
+      "downloadCount": 67235,
+      "openIssuesCount": 157,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -209,7 +209,6 @@
       "latestReleaseDate": "2026-12-20T11:03:37Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "trendingScore": 176.68,
       "iconUrl": "https://raw.githubusercontent.com/TNT-Likely/BeeCount/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -230,7 +229,8 @@
         "ai-chat",
         "cloud-storage",
         "finance-manager",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -278,7 +278,7 @@
       "releaseRecency": 122,
       "releaseRecencyText": "Released 122 days ago",
       "trendingScore": 25.1,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/RIP-Comm/sossoldi/main/metadata/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -508,7 +508,7 @@
       "releaseRecency": 56,
       "releaseRecencyText": "Released 56 days ago",
       "trendingScore": 31.79,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/dreautall/waterfly-iii/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -527,6 +527,149 @@
       "categories": [
         "finance-manager",
         "trending"
+      ]
+    },
+    {
+      "id": 19961514,
+      "name": "android-money-manager-ex",
+      "fullName": "moneymanagerex/android-money-manager-ex",
+      "owner": {
+        "login": "moneymanagerex",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5001560?v=4"
+      },
+      "description": "Local-first personal finance app. Encrypted, self-hosted, sync across devices.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/moneymanagerex/android-money-manager-ex",
+      "stargazersCount": 728,
+      "forksCount": 239,
+      "language": "Java",
+      "topics": [
+        "cipher",
+        "encryption",
+        "finance",
+        "mmex4android",
+        "moneymanagerex"
+      ],
+      "releasesUrl": "https://api.github.com/repos/moneymanagerex/android-money-manager-ex/releases{/id}",
+      "updatedAt": "2026-12-21T08:03:30Z",
+      "createdAt": "2014-05-19T23:49:58Z",
+      "pushedAt": "2026-12-22T08:29:11Z",
+      "downloadCount": 95619,
+      "openIssuesCount": 31,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "5.6.2",
+          "publishedAt": "2026-12-17T10:50:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "5.6.2",
+        "fileName": "ammx-5.6.2-foss.apk",
+        "apkUrl": "https://github.com/moneymanagerex/android-money-manager-ex/releases/download/5.6.2/ammx-5.6.2-foss.apk",
+        "size": 33049978,
+        "publishedAt": "2026-12-17T10:50:19Z"
+      },
+      "latestReleaseDate": "2026-12-17T10:50:19Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/moneymanagerex/android-money-manager-ex/master/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-encryption",
+        "finance-manager",
+        "money",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1022165857,
+      "name": "pennywiseai-tracker",
+      "fullName": "sarim2000/pennywiseai-tracker",
+      "owner": {
+        "login": "sarim2000",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50093514?v=4"
+      },
+      "description": "PennyWise automatically reads transaction SMS messages and transforms them    into organized financial data with on-device AI assistance. No manual   entry, no cloud processing, complete privacy.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sarim2000/pennywiseai-tracker",
+      "stargazersCount": 652,
+      "forksCount": 194,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "budget-manager",
+        "budget-tracker",
+        "expense-tracker",
+        "finance-management",
+        "finance-tracker",
+        "kotlin",
+        "mediapipe",
+        "on-device-ai",
+        "sms-parser",
+        "sms-parsing"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sarim2000/pennywiseai-tracker/releases{/id}",
+      "updatedAt": "2026-12-21T08:51:59Z",
+      "createdAt": "2025-07-18T15:07:31Z",
+      "pushedAt": "2026-12-22T05:34:30Z",
+      "downloadCount": 12120,
+      "openIssuesCount": 22,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.29.0",
+          "publishedAt": "2026-12-22T02:54:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.29.0",
+        "fileName": "PennyWise-v2.29.0-universal.apk",
+        "apkUrl": "https://github.com/sarim2000/pennywiseai-tracker/releases/download/v2.29.0/PennyWise-v2.29.0-universal.apk",
+        "size": 99022827,
+        "publishedAt": "2026-12-22T02:54:16Z"
+      },
+      "latestReleaseDate": "2026-12-22T02:54:16Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/sarim2000/pennywiseai-tracker/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "finance-manager",
+        "phone-sms",
+        "security",
+        "new-releases"
       ]
     },
     {
@@ -825,7 +968,7 @@
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
       "trendingScore": 19.56,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/IamAndelib/Tally-android/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -850,7 +993,8 @@
         "note",
         "security",
         "theming",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -904,7 +1048,7 @@
       "releaseRecency": 8,
       "releaseRecencyText": "Released 8 days ago",
       "trendingScore": 47.85,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/azimul-kabir/actua/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -922,7 +1066,169 @@
       },
       "categories": [
         "finance-manager",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 916524168,
+      "name": "MarketMonk",
+      "fullName": "brandonp2412/MarketMonk",
+      "owner": {
+        "login": "brandonp2412",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/14083541?v=4"
+      },
+      "description": "Stock charts and portfolio tracking for Android, Windows, and Linux. Yahoo Finance data, customizable dashboards, and optional read-only Interactive Brokers support.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/brandonp2412/MarketMonk",
+      "stargazersCount": 73,
+      "forksCount": 5,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "charts",
+        "dart",
+        "data-visualization",
+        "fdroid",
+        "finance",
+        "flutter",
+        "investment",
+        "linux",
+        "open-source",
+        "portfolio-tracker",
+        "stock-tracker",
+        "stocks",
+        "windows",
+        "yahoo-finance"
+      ],
+      "releasesUrl": "https://api.github.com/repos/brandonp2412/MarketMonk/releases{/id}",
+      "updatedAt": "2026-12-14T20:19:41Z",
+      "createdAt": "2025-01-14T09:09:57Z",
+      "pushedAt": "2026-12-21T05:15:51Z",
+      "downloadCount": 7478,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.5",
+          "publishedAt": "2026-12-09T06:58:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.5",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/brandonp2412/MarketMonk/releases/download/v2.0.5/app-arm64-v8a-release.apk",
+        "size": 25422220,
+        "publishedAt": "2026-12-09T06:58:37Z"
+      },
+      "latestReleaseDate": "2026-12-09T06:58:37Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/brandonp2412/MarketMonk/main/android/app/src/main/ic_launcher-playstore.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "money",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1406084909,
+      "name": "Leftovers",
+      "fullName": "saisaharsh3/Leftovers",
+      "owner": {
+        "login": "saisaharsh3",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/187110351?v=4"
+      },
+      "description": "A fast, private expense tracker for Android: log a spend in two taps, see what's safe to spend today, and plan ahead. Data stays on your phone.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/saisaharsh3/Leftovers",
+      "stargazersCount": 59,
+      "forksCount": 9,
+      "language": "Kotlin",
+      "topics": [
+        "ai-assistant",
+        "android",
+        "android-app",
+        "budget",
+        "budget-tracker",
+        "compose",
+        "expense-manager",
+        "expense-tracker",
+        "finance",
+        "jetpack-compose",
+        "kotlin",
+        "material-you",
+        "material3",
+        "money-manager",
+        "no-ads",
+        "offline-first",
+        "open-source",
+        "personal-finance",
+        "privacy",
+        "upi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/saisaharsh3/Leftovers/releases{/id}",
+      "updatedAt": "2026-12-21T17:41:49Z",
+      "createdAt": "2026-10-05T16:39:22Z",
+      "pushedAt": "2026-12-21T15:48:06Z",
+      "downloadCount": 1438,
+      "openIssuesCount": 23,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.11.1",
+          "publishedAt": "2026-12-21T12:34:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.11.1",
+        "fileName": "leftovers-v1.11.1-ai.apk",
+        "apkUrl": "https://github.com/saisaharsh3/Leftovers/releases/download/v1.11.1/leftovers-v1.11.1-ai.apk",
+        "size": 7113837,
+        "publishedAt": "2026-12-21T12:34:41Z"
+      },
+      "latestReleaseDate": "2026-12-21T12:34:41Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "finance-manager",
+        "security",
+        "theming",
+        "new-releases"
       ]
     },
     {
@@ -1005,7 +1311,83 @@
         "finance-manager",
         "password-2fa",
         "security",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1284246555,
+      "name": "tallybook",
+      "fullName": "herrerad85/tallybook",
+      "owner": {
+        "login": "herrerad85",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/35614502?v=4"
+      },
+      "description": "Maintained community fork of MoneyWallet: a private, offline-first Android expense and budget tracker. No account, no trackers, backups to your own WebDAV server. On F-Droid.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/herrerad85/tallybook",
+      "stargazersCount": 33,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "backup",
+        "budget",
+        "expense-manager",
+        "expense-tracker",
+        "fdroid",
+        "foss",
+        "gpl",
+        "moneywallet",
+        "offline-first",
+        "personal-finance",
+        "tallybook",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/herrerad85/tallybook/releases{/id}",
+      "updatedAt": "2026-12-21T23:11:58Z",
+      "createdAt": "2026-06-29T17:05:19Z",
+      "pushedAt": "2026-12-22T04:42:55Z",
+      "downloadCount": 1309,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.22.0",
+          "publishedAt": "2026-12-17T02:24:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.22.0",
+        "fileName": "Tallybook-1.22.0-floss-osm.apk",
+        "apkUrl": "https://github.com/herrerad85/tallybook/releases/download/v1.22.0/Tallybook-1.22.0-floss-osm.apk",
+        "size": 18121168,
+        "publishedAt": "2026-12-17T02:24:06Z"
+      },
+      "latestReleaseDate": "2026-12-17T02:24:06Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "finance-manager",
+        "new-releases"
       ]
     },
     {
@@ -1053,7 +1435,7 @@
       "releaseRecency": 2643,
       "releaseRecencyText": "Released 2643 days ago",
       "trendingScore": 48.21,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/xorum-io/open_money_tracker/dev/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1076,6 +1458,296 @@
         "finance-manager",
         "money",
         "trending"
+      ]
+    },
+    {
+      "id": 1482222976,
+      "name": "rstar-jizhang",
+      "fullName": "SSRYLJRSS/rstar-jizhang",
+      "owner": {
+        "login": "SSRYLJRSS",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/104663406?v=4"
+      },
+      "description": "R星记账：Flutter + Rust + SQLite 的本地记账 App，无账号、无云同步依赖",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SSRYLJRSS/rstar-jizhang",
+      "stargazersCount": 18,
+      "forksCount": 3,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "bookkeeping",
+        "flutter",
+        "flutter-rust-bridge",
+        "offline-first",
+        "rust",
+        "sqlite"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SSRYLJRSS/rstar-jizhang/releases{/id}",
+      "updatedAt": "2026-12-22T02:19:47Z",
+      "createdAt": "2026-12-03T14:07:24Z",
+      "pushedAt": "2026-12-21T23:59:47Z",
+      "downloadCount": 320,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.91",
+          "publishedAt": "2026-12-15T08:30:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.91",
+        "fileName": "rstar-v1.91.apk",
+        "apkUrl": "https://github.com/SSRYLJRSS/rstar-jizhang/releases/download/v1.91/rstar-v1.91.apk",
+        "size": 56711657,
+        "publishedAt": "2026-12-15T08:30:09Z"
+      },
+      "latestReleaseDate": "2026-12-15T08:30:09Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1328143507,
+      "name": "PappusTravelPlanner",
+      "fullName": "Calyptra-Software/PappusTravelPlanner",
+      "owner": {
+        "login": "Calyptra-Software",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/314724227?v=4"
+      },
+      "description": "Cross platform travel planner app written with flutter",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Calyptra-Software/PappusTravelPlanner",
+      "stargazersCount": 17,
+      "forksCount": 3,
+      "language": "Dart",
+      "topics": [
+        "expense-tracker",
+        "flutter",
+        "maps",
+        "navigation",
+        "openstreetmap",
+        "routing",
+        "transitous",
+        "travel",
+        "travel-app",
+        "travel-planner",
+        "trip-planner"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Calyptra-Software/PappusTravelPlanner/releases{/id}",
+      "updatedAt": "2026-12-17T04:54:00Z",
+      "createdAt": "2026-08-08T20:34:01Z",
+      "pushedAt": "2026-12-20T15:57:53Z",
+      "downloadCount": 907,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.19.0",
+          "publishedAt": "2026-12-11T22:11:37Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.19.0",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/Calyptra-Software/PappusTravelPlanner/releases/download/v1.19.0/app-arm64-v8a-release.apk",
+        "size": 31391418,
+        "publishedAt": "2026-12-11T22:11:37Z"
+      },
+      "latestReleaseDate": "2026-12-11T22:11:37Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Calyptra-Software/PappusTravelPlanner/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "navigation",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1482005328,
+      "name": "Bill_Reminder",
+      "fullName": "suryadeepbanerjeein/Bill_Reminder",
+      "owner": {
+        "login": "suryadeepbanerjeein",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/231277065?v=4"
+      },
+      "description": "Open-source Android app and web dashboard to track recurring bills, manage bills with your household, and get daily push and email reminders for upcoming, due, and overdue payments.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/suryadeepbanerjeein/Bill_Reminder",
+      "stargazersCount": 17,
+      "forksCount": 4,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "bill-reminder",
+        "bill-tracker",
+        "expo",
+        "household-finance",
+        "personal-finance",
+        "push-notifications",
+        "react-native",
+        "reccuring-expenses-tracker",
+        "supabase",
+        "typescript"
+      ],
+      "releasesUrl": "https://api.github.com/repos/suryadeepbanerjeein/Bill_Reminder/releases{/id}",
+      "updatedAt": "2026-12-19T19:11:39Z",
+      "createdAt": "2026-12-03T10:50:51Z",
+      "pushedAt": "2026-12-17T21:28:42Z",
+      "downloadCount": 15,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-12-07T09:46:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "Bill-Reminder-Universal.apk",
+        "apkUrl": "https://github.com/suryadeepbanerjeein/Bill_Reminder/releases/download/v1.0.0/Bill-Reminder-Universal.apk",
+        "size": 91154657,
+        "publishedAt": "2026-12-07T09:46:22Z"
+      },
+      "latestReleaseDate": "2026-12-07T09:46:22Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "email",
+        "finance-manager",
+        "task",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1362315964,
+      "name": "ToolixHub",
+      "fullName": "Zykrave/ToolixHub",
+      "owner": {
+        "login": "Zykrave",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/233752477?v=4"
+      },
+      "description": "An all-in-one native Android multitool app built with Kotlin and Jetpack Compose. 30+ everyday utilities for calculations, text, images, finance, QR codes, sensors, timers, and more. Offline-first, privacy-focused, and open source.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Zykrave/ToolixHub",
+      "stargazersCount": 16,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "material3",
+        "multitool",
+        "multitools",
+        "offline-first",
+        "offline-first-app",
+        "utilities"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Zykrave/ToolixHub/releases{/id}",
+      "updatedAt": "2026-12-10T14:45:02Z",
+      "createdAt": "2026-09-09T06:52:26Z",
+      "pushedAt": "2026-12-14T08:21:09Z",
+      "downloadCount": 1365,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.0",
+          "publishedAt": "2026-12-14T08:21:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/Zykrave/ToolixHub/releases/download/v1.3.0/app-release.apk",
+        "size": 12600515,
+        "publishedAt": "2026-12-14T08:21:09Z"
+      },
+      "latestReleaseDate": "2026-12-14T08:21:09Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Zykrave/ToolixHub/master/app/src/main/res/mipmap-hdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "security",
+        "tools",
+        "new-releases"
       ]
     },
     {
@@ -1157,7 +1829,989 @@
         "finance-manager",
         "inventory",
         "tools",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1153615928,
+      "name": "Wallet-Flutter",
+      "fullName": "mrdarksidetm/Wallet-Flutter",
+      "owner": {
+        "login": "mrdarksidetm",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/117047324?v=4"
+      },
+      "description": "An offline-first, privacy-focused personal finance and expense tracking app built entirely with Flutter. Features local storage via Isar, smart spending insights, and Material 3 design.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mrdarksidetm/Wallet-Flutter",
+      "stargazersCount": 4,
+      "forksCount": 0,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "clean-architecture",
+        "dart",
+        "expense-tracker",
+        "flutter",
+        "material-design",
+        "material-ui",
+        "personal-finance",
+        "wallet"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mrdarksidetm/Wallet-Flutter/releases{/id}",
+      "updatedAt": "2026-12-21T06:02:35Z",
+      "createdAt": "2026-02-09T14:02:05Z",
+      "pushedAt": "2026-12-22T07:35:29Z",
+      "downloadCount": 101,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.0.0",
+          "publishedAt": "2026-12-22T07:26:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.0.0",
+        "fileName": "wallet-universal.apk",
+        "apkUrl": "https://github.com/mrdarksidetm/Wallet-Flutter/releases/download/v6.0.0/wallet-universal.apk",
+        "size": 96721660,
+        "publishedAt": "2026-12-22T07:26:34Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:26:34Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/mrdarksidetm/Wallet-Flutter/main/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "security",
+        "wallet",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1378504055,
+      "name": "Fynzo",
+      "fullName": "lowdevco/Fynzo",
+      "owner": {
+        "login": "lowdevco",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/128047252?v=4"
+      },
+      "description": "Fynzo - Personal Finance App",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/lowdevco/Fynzo",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "budgeting",
+        "finance",
+        "finance-app",
+        "kotlin",
+        "kotlin-android"
+      ],
+      "releasesUrl": "https://api.github.com/repos/lowdevco/Fynzo/releases{/id}",
+      "updatedAt": "2026-12-19T06:40:03Z",
+      "createdAt": "2026-09-20T15:47:31Z",
+      "pushedAt": "2026-12-22T08:30:53Z",
+      "downloadCount": 2,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.0",
+          "publishedAt": "2026-12-22T08:30:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.0",
+        "fileName": "Fynzo-v1.2.0.apk",
+        "apkUrl": "https://github.com/lowdevco/Fynzo/releases/download/v1.2.0/Fynzo-v1.2.0.apk",
+        "size": 12293709,
+        "publishedAt": "2026-12-22T08:30:54Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:30:54Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1500104332,
+      "name": "toufins",
+      "fullName": "Toufulabs/toufins",
+      "owner": {
+        "login": "Toufulabs",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/293341894?v=4"
+      },
+      "description": "Aplikasi pencatat keuangan pribadi untuk mencatat pemasukan, pengeluaran, dan memantau saldo per periode | Build With React Native",
+      "defaultBranch": "development",
+      "htmlUrl": "https://github.com/Toufulabs/toufins",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "expo",
+        "finance-app",
+        "mobile-app",
+        "nativewind",
+        "nativewind-reactnative",
+        "personal-finance",
+        "react-native",
+        "typescript"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Toufulabs/toufins/releases{/id}",
+      "updatedAt": "2026-12-22T06:24:14Z",
+      "createdAt": "2026-12-17T03:30:19Z",
+      "pushedAt": "2026-12-22T07:54:58Z",
+      "downloadCount": 173,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7.17",
+          "publishedAt": "2026-12-22T07:42:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7.17",
+        "fileName": "toufins-v1.7.17-arm64-v8a.apk",
+        "apkUrl": "https://github.com/Toufulabs/toufins/releases/download/v1.7.17/toufins-v1.7.17-arm64-v8a.apk",
+        "size": 36765512,
+        "publishedAt": "2026-12-22T07:42:54Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:42:54Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1418527816,
+      "name": "ivy-wallet",
+      "fullName": "joravarsinghing/ivy-wallet",
+      "owner": {
+        "login": "joravarsinghing",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/130782077?v=4"
+      },
+      "description": "Jvy Wallet is a privacy-first, local-only Android money manager for tracking accounts, spending, budgets, goals, and upcoming cash flow.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/joravarsinghing/ivy-wallet",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "budgeting",
+        "expense-tracker",
+        "kotlin",
+        "offline-first",
+        "open-source",
+        "personal-finance",
+        "privacy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/joravarsinghing/ivy-wallet/releases{/id}",
+      "updatedAt": "2026-12-15T06:46:16Z",
+      "createdAt": "2026-10-14T07:22:02Z",
+      "pushedAt": "2026-12-22T07:25:48Z",
+      "downloadCount": 25,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.7.18",
+          "publishedAt": "2026-12-15T06:40:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.7.18",
+        "fileName": "Jvy_wallet_v0.7.18.apk",
+        "apkUrl": "https://github.com/joravarsinghing/ivy-wallet/releases/download/v0.7.18/Jvy_wallet_v0.7.18.apk",
+        "size": 13735091,
+        "publishedAt": "2026-12-15T06:40:58Z"
+      },
+      "latestReleaseDate": "2026-12-15T06:40:58Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "money",
+        "security",
+        "wallet",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1186263545,
+      "name": "DiviShareKmp",
+      "fullName": "Jaimerb99/DiviShareKmp",
+      "owner": {
+        "login": "Jaimerb99",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/132143501?v=4"
+      },
+      "description": "DiviShare, A cross-platform expense-sharing app built with Kotlin Multiplatform (KMP). Features Android, iOS & Desktop support using Compose Multiplatform, Supabase, Ktor, Room KMP for offline-first caching, and a clean MVI architecture. The modern open-source split expenses app.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Jaimerb99/DiviShareKmp",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "api",
+        "api-integration",
+        "api-rest",
+        "kmp",
+        "koin",
+        "koin-injection",
+        "koin-kotlin",
+        "kotlin",
+        "kotlin-android",
+        "kotlin-coroutines",
+        "kotlin-flow",
+        "kotlin-multiplatform",
+        "kotlin-native",
+        "mvi-architecture",
+        "mvi-clean-architecture",
+        "mvi-coroutines-flow",
+        "offline-first"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Jaimerb99/DiviShareKmp/releases{/id}",
+      "updatedAt": "2026-12-21T01:40:25Z",
+      "createdAt": "2026-03-19T12:50:21Z",
+      "pushedAt": "2026-12-11T02:29:33Z",
+      "downloadCount": 11,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.2",
+          "publishedAt": "2026-12-11T02:34:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.2",
+        "fileName": "DiviShare-v1.0.2.apk",
+        "apkUrl": "https://github.com/Jaimerb99/DiviShareKmp/releases/download/v1.0.2/DiviShare-v1.0.2.apk",
+        "size": 31688241,
+        "publishedAt": "2026-12-11T02:34:36Z"
+      },
+      "latestReleaseDate": "2026-12-11T02:34:36Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1504806484,
+      "name": "MoneyLog",
+      "fullName": "moh-sd2/MoneyLog",
+      "owner": {
+        "login": "moh-sd2",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/10480220?v=4"
+      },
+      "description": "Offline budgeting from bank SMS · Zakat · Wealth tracker",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/moh-sd2/MoneyLog",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "HTML",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "budget",
+        "budget-analysis",
+        "budget-app",
+        "budget-management",
+        "budget-manager",
+        "budget-optimization",
+        "budget-planner",
+        "budget-tracker",
+        "budgeting",
+        "budgets",
+        "sms",
+        "zakat",
+        "zakat-app-android",
+        "zakat-calculator",
+        "zakat-management",
+        "zakath"
+      ],
+      "releasesUrl": "https://api.github.com/repos/moh-sd2/MoneyLog/releases{/id}",
+      "updatedAt": "2026-12-21T21:29:29Z",
+      "createdAt": "2026-12-20T20:35:44Z",
+      "pushedAt": "2026-12-21T21:31:09Z",
+      "downloadCount": 11,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.2",
+          "publishedAt": "2026-12-21T21:31:10Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.2",
+        "fileName": "MoneyLog-3.2.apk",
+        "apkUrl": "https://github.com/moh-sd2/MoneyLog/releases/download/v3.2/MoneyLog-3.2.apk",
+        "size": 1311971,
+        "publishedAt": "2026-12-21T21:31:10Z"
+      },
+      "latestReleaseDate": "2026-12-21T21:31:10Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "7202cc58f239ade8e319e4a2cb01fce0d55f273999f149a8538ed08ddf51d0dc",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:36Z"
+      },
+      "categories": [
+        "finance-manager",
+        "phone-sms",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1418227699,
+      "name": "RP-Android-Apps",
+      "fullName": "universalrp2003/RP-Android-Apps",
+      "owner": {
+        "login": "universalrp2003",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/214223127?v=4"
+      },
+      "description": "25 free open-source Tamil & English Android apps — Tamilan Keyboard & Store, SMS/Live Guard, Ramesh Radio, Oor Arivippu, PulseEQ, TV Guard, Elderly Launcher, finance, voice & more. Offline-first, no backend, GPL-3.0.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/universalrp2003/RP-Android-Apps",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "android",
+        "android-apps",
+        "android-tv",
+        "elderly",
+        "india",
+        "jetpack-compose",
+        "kotlin",
+        "offline-first",
+        "open-source",
+        "privacy-focused",
+        "tamil",
+        "tamil-app",
+        "tamil-language"
+      ],
+      "releasesUrl": "https://api.github.com/repos/universalrp2003/RP-Android-Apps/releases{/id}",
+      "updatedAt": "2026-12-21T09:18:33Z",
+      "createdAt": "2026-10-14T01:50:19Z",
+      "pushedAt": "2026-12-22T08:39:30Z",
+      "downloadCount": 28935,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "tvguard-v1.5.12",
+          "publishedAt": "2026-12-21T04:53:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "tvguard-v1.5.12",
+        "fileName": "Android-TV-Guard-v1.5.12.apk",
+        "apkUrl": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/tvguard-v1.5.12/Android-TV-Guard-v1.5.12.apk",
+        "size": 12086119,
+        "publishedAt": "2026-12-21T04:53:49Z"
+      },
+      "latestReleaseDate": "2026-12-21T04:53:49Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "keyboard-ime",
+        "launcher",
+        "phone-sms",
+        "radio",
+        "system",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1489308898,
+      "name": "XRPL-DeFi",
+      "fullName": "CauseIam1/XRPL-DeFi",
+      "owner": {
+        "login": "CauseIam1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/75154093?v=4"
+      },
+      "description": "XRPL DeFi - Stand alone Kotlin + Jetpack Compose Android viewer that tracks a rolling 60-ledger window, reconstructs swap cost basis via an r-address walkback, and pairs non-custodial alerts with Xaman sign requests.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CauseIam1/XRPL-DeFi",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "amm",
+        "android-app",
+        "defi",
+        "jetpack-android",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "mit-license",
+        "peak-detection",
+        "private-data",
+        "profit-threshold",
+        "quiescence",
+        "rolling-window",
+        "swapping-algorithm",
+        "xrp-ledger"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CauseIam1/XRPL-DeFi/releases{/id}",
+      "updatedAt": "2026-12-21T03:35:01Z",
+      "createdAt": "2026-12-09T03:00:02Z",
+      "pushedAt": "2026-12-21T03:32:54Z",
+      "downloadCount": 4,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "XRPL-DeFi",
+          "publishedAt": "2026-12-21T03:32:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "XRPL-DeFi",
+        "fileName": "xrpl_defi.apk",
+        "apkUrl": "https://github.com/CauseIam1/XRPL-DeFi/releases/download/XRPL-DeFi/xrpl_defi.apk",
+        "size": 19580945,
+        "publishedAt": "2026-12-21T03:32:54Z"
+      },
+      "latestReleaseDate": "2026-12-21T03:32:54Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1479438539,
+      "name": "xiaozhangben",
+      "fullName": "chyWhal21/xiaozhangben",
+      "owner": {
+        "login": "chyWhal21",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/313889469?v=4"
+      },
+      "description": "小账本 — 本地优先的 Android 记账应用：多账本、预算、自动记账、账单导入、AI 截图识别",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/chyWhal21/xiaozhangben",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "ai-ocr",
+        "android",
+        "android-app",
+        "bookkeeping",
+        "budget",
+        "expense-tracker",
+        "kotlin",
+        "local-first",
+        "material-design",
+        "offline-first",
+        "personal-finance",
+        "privacy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/chyWhal21/xiaozhangben/releases{/id}",
+      "updatedAt": "2026-12-22T06:51:42Z",
+      "createdAt": "2026-12-01T14:37:31Z",
+      "pushedAt": "2026-12-22T06:54:41Z",
+      "downloadCount": 33,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.0.2",
+          "publishedAt": "2026-12-18T10:46:15Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.0.2",
+        "fileName": "xiaozhangben-v6.0.2.apk",
+        "apkUrl": "https://github.com/chyWhal21/xiaozhangben/releases/download/v6.0.2/xiaozhangben-v6.0.2.apk",
+        "size": 5404838,
+        "publishedAt": "2026-12-18T10:46:15Z"
+      },
+      "latestReleaseDate": "2026-12-18T10:46:15Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "finance-manager",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1444165813,
+      "name": "Starwish",
+      "fullName": "kelsuita/Starwish",
+      "owner": {
+        "login": "kelsuita",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/97335977?v=4"
+      },
+      "description": "Starwish: a Kotlin + Jetpack Compose savings-goal app for Android with a MIUIX-style interface. | 星愿：Kotlin + Jetpack Compose 的 MIUIX 风格攒钱目标 Android 应用",
+      "defaultBranch": "Miuix_0.9.5",
+      "htmlUrl": "https://github.com/kelsuita/Starwish",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "compose",
+        "glassmorphism",
+        "goal-tracker",
+        "hyperos",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "liquid-glass",
+        "miui",
+        "miuix",
+        "money",
+        "personal-finance",
+        "savings-goal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kelsuita/Starwish/releases{/id}",
+      "updatedAt": "2026-12-16T03:31:14Z",
+      "createdAt": "2026-11-03T10:59:40Z",
+      "pushedAt": "2026-12-18T03:58:30Z",
+      "downloadCount": 400,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.0.0",
+          "publishedAt": "2026-12-18T03:59:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.0.0",
+        "fileName": "app-universal-release.apk",
+        "apkUrl": "https://github.com/kelsuita/Starwish/releases/download/v3.0.0/app-universal-release.apk",
+        "size": 2872248,
+        "publishedAt": "2026-12-18T03:59:43Z"
+      },
+      "latestReleaseDate": "2026-12-18T03:59:43Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "money",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1486820795,
+      "name": "LedgeX",
+      "fullName": "abidursaim/LedgeX",
+      "owner": {
+        "login": "abidursaim",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/125815226?v=4"
+      },
+      "description": " An offline-first, open-source Android investment ledger and stock portfolio manager. Track investments privately with DSE, CSE, NASDAQ, NYSE and local data support.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/abidursaim/LedgeX",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "bangladesh",
+        "investment-ledger",
+        "investment-tracker",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "material3",
+        "mit-license",
+        "offline-first",
+        "portfolio-management",
+        "privacy-first",
+        "room-database",
+        "stock-market-analysis",
+        "stock-market-data"
+      ],
+      "releasesUrl": "https://api.github.com/repos/abidursaim/LedgeX/releases{/id}",
+      "updatedAt": "2026-12-10T18:41:54Z",
+      "createdAt": "2026-12-07T09:30:47Z",
+      "pushedAt": "2026-12-14T11:02:21Z",
+      "downloadCount": 43,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.1",
+          "publishedAt": "2026-12-14T11:02:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.1",
+        "fileName": "LedgeX-v4.1.apk",
+        "apkUrl": "https://github.com/abidursaim/LedgeX/releases/download/v4.1/LedgeX-v4.1.apk",
+        "size": 15141090,
+        "publishedAt": "2026-12-14T11:02:22Z"
+      },
+      "latestReleaseDate": "2026-12-14T11:02:22Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/abidursaim/LedgeX/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "money",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1290668422,
+      "name": "saldo",
+      "fullName": "fiorenzobrioni/saldo",
+      "owner": {
+        "login": "fiorenzobrioni",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/19690483?v=4"
+      },
+      "description": "💶 Gestore finanziario personale: monitora spese, entrate e abbonamenti su più conti.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/fiorenzobrioni/saldo",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "expense-tracker",
+        "jetpack-compose",
+        "kotlin",
+        "material-you",
+        "material3",
+        "personal-finance"
+      ],
+      "releasesUrl": "https://api.github.com/repos/fiorenzobrioni/saldo/releases{/id}",
+      "updatedAt": "2026-11-12T12:28:45Z",
+      "createdAt": "2026-07-06T06:21:36Z",
+      "pushedAt": "2026-12-22T08:32:08Z",
+      "downloadCount": 33,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.0",
+          "publishedAt": "2026-12-09T12:08:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.0",
+        "fileName": "saldo-v2.4.0.apk",
+        "apkUrl": "https://github.com/fiorenzobrioni/saldo/releases/download/v2.4.0/saldo-v2.4.0.apk",
+        "size": 7117767,
+        "publishedAt": "2026-12-09T12:08:50Z"
+      },
+      "latestReleaseDate": "2026-12-09T12:08:50Z",
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "theming",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1465578589,
+      "name": "mibt",
+      "fullName": "ibt-si/mibt",
+      "owner": {
+        "login": "ibt-si",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/339057503?v=4"
+      },
+      "description": "An Android app that accompanies Vadim N. Cherashev’s book \"The Physics of Money according to IBT\". It is a digital version of the book’s \"Flight log\"",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/ibt-si/mibt",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "budgeting",
+        "budgeting-app",
+        "finance",
+        "financial-literacy",
+        "ibt",
+        "jetpack-compose",
+        "journaling",
+        "kotlin",
+        "kotlin-android",
+        "offline-first",
+        "privacy",
+        "russian",
+        "self-improvement"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ibt-si/mibt/releases{/id}",
+      "updatedAt": "2026-12-08T14:11:26Z",
+      "createdAt": "2026-11-20T15:16:36Z",
+      "pushedAt": "2026-12-21T09:46:06Z",
+      "downloadCount": 51,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.1-8",
+          "publishedAt": "2026-12-08T13:38:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.1-8",
+        "fileName": "mibt-2.0.1-8-release.apk",
+        "apkUrl": "https://github.com/ibt-si/mibt/releases/download/v2.0.1-8/mibt-2.0.1-8-release.apk",
+        "size": 3151309,
+        "publishedAt": "2026-12-08T13:38:57Z"
+      },
+      "latestReleaseDate": "2026-12-08T13:38:57Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "money",
+        "reading",
+        "science-education",
+        "security",
+        "new-releases"
       ]
     }
   ]

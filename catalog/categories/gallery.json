@@ -4,8 +4,8 @@
   "name": "Gallery",
   "stringKey": "cat_name_gallery",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 31,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 45,
   "repositories": [
     {
       "id": 455229168,
@@ -18,8 +18,8 @@
       "description": "High performance self-hosted photo and video management solution.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/immich-app/immich",
-      "stargazersCount": 123333,
-      "forksCount": 8003,
+      "stargazersCount": 123499,
+      "forksCount": 8028,
       "language": "TypeScript",
       "topics": [
         "backup-tool",
@@ -40,39 +40,36 @@
         "videos"
       ],
       "releasesUrl": "https://api.github.com/repos/immich-app/immich/releases{/id}",
-      "updatedAt": "2026-12-21T11:24:27Z",
+      "updatedAt": "2026-12-22T08:40:19Z",
       "createdAt": "2022-02-03T15:56:27Z",
-      "pushedAt": "2026-12-21T11:32:05Z",
-      "downloadCount": 7033846,
-      "openIssuesCount": 653,
+      "pushedAt": "2026-12-22T08:05:25Z",
+      "downloadCount": 7066275,
+      "openIssuesCount": 665,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v4.0.0",
-          "publishedAt": "2026-12-18T14:12:14Z"
+          "tag": "v4.0.1",
+          "publishedAt": "2026-12-21T18:21:58Z"
         }
       },
       "androidApk": {
-        "tag": "v4.0.0",
+        "tag": "v4.0.1",
         "fileName": "app-arm64-v8a-release.apk",
-        "apkUrl": "https://github.com/immich-app/immich/releases/download/v4.0.0/app-arm64-v8a-release.apk",
-        "size": 74006427,
-        "publishedAt": "2026-12-18T14:12:14Z"
+        "apkUrl": "https://github.com/immich-app/immich/releases/download/v4.0.1/app-arm64-v8a-release.apk",
+        "size": 73990043,
+        "publishedAt": "2026-12-21T18:21:58Z"
       },
-      "latestReleaseDate": "2026-12-18T14:12:14Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 1384.99,
+      "latestReleaseDate": "2026-12-21T18:21:58Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v2+"
-        ],
-        "sha256": "a056dd98227ee107b56d888fe07ee829deaee163b46727778a177a50c047adfe",
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -80,12 +77,13 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": "2026-12-21T08:51:57Z"
+        "checkedAt": null
       },
       "categories": [
         "gallery",
         "video-players",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -99,8 +97,8 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ente/ente",
-      "stargazersCount": 31214,
-      "forksCount": 2007,
+      "stargazersCount": 31235,
+      "forksCount": 2012,
       "language": "Dart",
       "topics": [
         "2fa",
@@ -122,11 +120,11 @@
         "zero-knowledge"
       ],
       "releasesUrl": "https://api.github.com/repos/ente/ente/releases{/id}",
-      "updatedAt": "2026-12-21T10:43:38Z",
+      "updatedAt": "2026-12-22T08:24:29Z",
       "createdAt": "2022-11-01T06:10:25Z",
-      "pushedAt": "2026-12-21T11:27:00Z",
-      "downloadCount": 1568273,
-      "openIssuesCount": 193,
+      "pushedAt": "2026-12-22T08:37:31Z",
+      "downloadCount": 1571995,
+      "openIssuesCount": 196,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -145,7 +143,6 @@
       "latestReleaseDate": "2026-12-21T09:33:32Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 450.16,
       "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -167,7 +164,8 @@
         "gallery",
         "password-2fa",
         "security",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -401,8 +399,8 @@
       "description": "Pixiv第三方Android客户端",
       "defaultBranch": "classic",
       "htmlUrl": "https://github.com/CeuiLiSA/Pixiv-Shaft",
-      "stargazersCount": 8691,
-      "forksCount": 283,
+      "stargazersCount": 8699,
+      "forksCount": 284,
       "language": "Kotlin",
       "topics": [
         "android-app",
@@ -411,11 +409,11 @@
         "pixiv"
       ],
       "releasesUrl": "https://api.github.com/repos/CeuiLiSA/Pixiv-Shaft/releases{/id}",
-      "updatedAt": "2026-12-21T11:13:53Z",
+      "updatedAt": "2026-12-22T00:03:26Z",
       "createdAt": "2019-04-01T09:59:09Z",
-      "pushedAt": "2026-12-21T10:28:30Z",
-      "downloadCount": 857602,
-      "openIssuesCount": 10,
+      "pushedAt": "2026-12-22T05:21:12Z",
+      "downloadCount": 858451,
+      "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -432,9 +430,8 @@
         "publishedAt": "2026-12-16T06:44:26Z"
       },
       "latestReleaseDate": "2026-12-16T06:44:26Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 98.62,
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
       "iconUrl": "https://raw.githubusercontent.com/CeuiLiSA/Pixiv-Shaft/classic/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
@@ -453,7 +450,8 @@
       },
       "categories": [
         "gallery",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -927,8 +925,8 @@
       "description": "伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/aquamarine5/ChaoxingSignFaker",
-      "stargazersCount": 1990,
-      "forksCount": 137,
+      "stargazersCount": 2001,
+      "forksCount": 139,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -941,30 +939,29 @@
         "xuexitong"
       ],
       "releasesUrl": "https://api.github.com/repos/aquamarine5/ChaoxingSignFaker/releases{/id}",
-      "updatedAt": "2026-12-21T10:01:05Z",
+      "updatedAt": "2026-12-22T07:13:02Z",
       "createdAt": "2025-03-11T12:03:37Z",
-      "pushedAt": "2026-12-21T05:16:04Z",
-      "downloadCount": 10895,
+      "pushedAt": "2026-12-22T06:31:54Z",
+      "downloadCount": 11147,
       "openIssuesCount": 35,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "1.20.2-stable",
-          "publishedAt": "2026-12-16T09:31:06Z"
+          "tag": "1.21.0-stable",
+          "publishedAt": "2026-12-21T13:04:52Z"
         }
       },
       "androidApk": {
-        "tag": "1.20.2-stable",
+        "tag": "1.21.0-stable",
         "fileName": "app-release.apk",
-        "apkUrl": "https://github.com/aquamarine5/ChaoxingSignFaker/releases/download/1.20.2-stable/app-release.apk",
-        "size": 55781887,
-        "publishedAt": "2026-12-16T09:31:06Z"
+        "apkUrl": "https://github.com/aquamarine5/ChaoxingSignFaker/releases/download/1.21.0-stable/app-release.apk",
+        "size": 55780515,
+        "publishedAt": "2026-12-21T13:04:52Z"
       },
-      "latestReleaseDate": "2026-12-16T09:31:06Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 95.33,
+      "latestReleaseDate": "2026-12-21T13:04:52Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "iconUrl": "https://raw.githubusercontent.com/aquamarine5/ChaoxingSignFaker/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -984,7 +981,8 @@
       "categories": [
         "gallery",
         "location-tracker",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1034,7 +1032,7 @@
       "releaseRecency": 13,
       "releaseRecencyText": "Released 13 days ago",
       "trendingScore": 44.42,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/rosuH/EasyWatermark/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1070,7 +1068,7 @@
       "description": "Take a gander at any file. Offline, zero-permission Android viewer for PDF, Word, Excel, PowerPoint, ODT, RTF, ZIP, STL, photos, video, audio, Markdown and code.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mokshablr/gander",
-      "stargazersCount": 1531,
+      "stargazersCount": 1532,
       "forksCount": 89,
       "language": "JavaScript",
       "topics": [
@@ -1096,11 +1094,11 @@
         "xlsx"
       ],
       "releasesUrl": "https://api.github.com/repos/mokshablr/gander/releases{/id}",
-      "updatedAt": "2026-12-21T07:56:15Z",
+      "updatedAt": "2026-12-22T08:38:58Z",
       "createdAt": "2026-07-19T08:40:10Z",
       "pushedAt": "2026-12-21T08:36:31Z",
-      "downloadCount": 42163,
-      "openIssuesCount": 5,
+      "downloadCount": 42609,
+      "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1119,7 +1117,6 @@
       "latestReleaseDate": "2026-12-20T11:20:34Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "trendingScore": 243.55,
       "iconUrl": "https://raw.githubusercontent.com/mokshablr/gander/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1142,7 +1139,8 @@
         "video-players",
         "security",
         "writing",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1204,7 +1202,7 @@
       "releaseRecency": 63,
       "releaseRecencyText": "Released 63 days ago",
       "trendingScore": 24.05,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/fregie/pho/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1226,6 +1224,94 @@
         "gallery",
         "security",
         "trending"
+      ]
+    },
+    {
+      "id": 1154749803,
+      "name": "Artefact",
+      "fullName": "ArtefactApp/Artefact",
+      "owner": {
+        "login": "ArtefactApp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/366100139?v=4"
+      },
+      "description": "Free, open-source PDF reader and document editor for Android. Edit PDF, Word and Excel files offline, with notes, lists, photos and voice memos. Rust engine, Kotlin and Jetpack Compose.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ArtefactApp/Artefact",
+      "stargazersCount": 1135,
+      "forksCount": 120,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "document-scanner",
+        "docx",
+        "image-editor",
+        "jetpack-compose",
+        "kotlin",
+        "liquid-glass",
+        "markdown",
+        "offline",
+        "open-source",
+        "pdf",
+        "pdf-editor",
+        "pdf-reader",
+        "pdf-tools",
+        "pdf-viewer",
+        "pptx",
+        "privacy",
+        "rust",
+        "spreadsheet-editor",
+        "xlsx"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ArtefactApp/Artefact/releases{/id}",
+      "updatedAt": "2026-12-22T06:26:32Z",
+      "createdAt": "2026-02-10T18:28:19Z",
+      "pushedAt": "2026-12-22T07:11:38Z",
+      "downloadCount": 64469,
+      "openIssuesCount": 23,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.0.0-beta.13",
+          "publishedAt": "2026-12-18T14:46:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.0.0-beta.13",
+        "fileName": "Artefact-v3.0.0-beta.13-universal.apk",
+        "apkUrl": "https://github.com/ArtefactApp/Artefact/releases/download/v3.0.0-beta.13/Artefact-v3.0.0-beta.13-universal.apk",
+        "size": 376195291,
+        "publishedAt": "2026-12-18T14:46:24Z"
+      },
+      "latestReleaseDate": "2026-12-18T14:46:24Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "ebook-reader",
+        "gallery",
+        "graphics",
+        "note",
+        "reading",
+        "security",
+        "writing",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -1442,7 +1528,82 @@
       "categories": [
         "gallery",
         "wallpaper",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1386442796,
+      "name": "HushFacebook",
+      "fullName": "SysAdminDoc/HushFacebook",
+      "owner": {
+        "login": "SysAdminDoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/54586742?v=4"
+      },
+      "description": "Hushfacebook Morphe patches for Facebook. Hide ads, suggested posts, save videos and photos, tune playback and Reels, and use a focused Marketplace mode, and much more.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SysAdminDoc/HushFacebook",
+      "stargazersCount": 690,
+      "forksCount": 38,
+      "language": "Java",
+      "topics": [
+        "ad-blocker",
+        "android",
+        "customization",
+        "facebook",
+        "morphe",
+        "morphe-patches",
+        "patches",
+        "privacy",
+        "revanced"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SysAdminDoc/HushFacebook/releases{/id}",
+      "updatedAt": "2026-12-22T07:20:47Z",
+      "createdAt": "2026-09-24T22:34:55Z",
+      "pushedAt": "2026-12-22T07:56:25Z",
+      "downloadCount": 363477,
+      "openIssuesCount": 66,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.28.0",
+          "publishedAt": "2026-12-13T05:13:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.28.0",
+        "fileName": "hush-unpacker-0.28.0.apk",
+        "apkUrl": "https://github.com/SysAdminDoc/HushFacebook/releases/download/v0.28.0/hush-unpacker-0.28.0.apk",
+        "size": 125996,
+        "publishedAt": "2026-12-13T05:13:08Z"
+      },
+      "latestReleaseDate": "2026-12-13T05:13:08Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/SysAdminDoc/HushFacebook/main/assets/icon.png",
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "521e759c529baa44c90954b8eb3df1dbf5fa6589471f5375bc421cab1400a4bc",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:35Z"
+      },
+      "categories": [
+        "dns-hosts",
+        "gallery",
+        "security",
+        "new-releases"
       ]
     },
     {
@@ -1456,7 +1617,7 @@
       "description": "📸 A convenient Android gallery for your PhotoPrism library with plenty of useful features",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Radiokot/photoprism-android-client",
-      "stargazersCount": 623,
+      "stargazersCount": 624,
       "forksCount": 58,
       "language": "Kotlin",
       "topics": [
@@ -1471,10 +1632,10 @@
         "self-hosted"
       ],
       "releasesUrl": "https://api.github.com/repos/Radiokot/photoprism-android-client/releases{/id}",
-      "updatedAt": "2026-12-21T03:21:08Z",
+      "updatedAt": "2026-12-21T13:27:19Z",
       "createdAt": "2023-03-12T09:17:29Z",
       "pushedAt": "2026-12-19T09:21:53Z",
-      "downloadCount": 26784,
+      "downloadCount": 27149,
       "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1494,7 +1655,6 @@
       "latestReleaseDate": "2026-12-19T09:29:26Z",
       "releaseRecency": 2,
       "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 103.03,
       "iconUrl": "https://raw.githubusercontent.com/Radiokot/photoprism-android-client/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1513,7 +1673,8 @@
       },
       "categories": [
         "gallery",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1653,7 +1814,8 @@
         "cloud-storage",
         "gallery",
         "multimedia",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1784,7 +1946,7 @@
       "releaseRecency": 85,
       "releaseRecencyText": "Released 85 days ago",
       "trendingScore": 36.11,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/yellowbluesky/PixivforMuzei3/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1809,6 +1971,75 @@
         "streaming-app",
         "wallpaper",
         "trending"
+      ]
+    },
+    {
+      "id": 1339321403,
+      "name": "Photon_Gallery",
+      "fullName": "Bn5prS/Photon_Gallery",
+      "owner": {
+        "login": "Bn5prS",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/42484692?v=4"
+      },
+      "description": "An open-source, privacy-focused Android gallery app built with Material 3 Expressive design and smart  features.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Bn5prS/Photon_Gallery",
+      "stargazersCount": 174,
+      "forksCount": 20,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "foss",
+        "gallery",
+        "jetpack-compose",
+        "kotlin",
+        "local-first",
+        "material3-expressive"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Bn5prS/Photon_Gallery/releases{/id}",
+      "updatedAt": "2026-12-22T01:37:07Z",
+      "createdAt": "2026-08-19T08:44:22Z",
+      "pushedAt": "2026-12-22T04:38:25Z",
+      "downloadCount": 13631,
+      "openIssuesCount": 28,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.4.4",
+          "publishedAt": "2026-12-12T07:40:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.4.4",
+        "fileName": "PhotonGallery-universal.apk",
+        "apkUrl": "https://github.com/Bn5prS/Photon_Gallery/releases/download/v4.4.4/PhotonGallery-universal.apk",
+        "size": 68485446,
+        "publishedAt": "2026-12-12T07:40:56Z"
+      },
+      "latestReleaseDate": "2026-12-12T07:40:56Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Bn5prS/Photon_Gallery/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "gallery",
+        "security",
+        "new-releases"
       ]
     },
     {
@@ -2098,7 +2329,7 @@
       "releaseRecency": 548,
       "releaseRecencyText": "Released 548 days ago",
       "trendingScore": 33.85,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/fast4x/RiGallery/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2194,7 +2425,8 @@
       "categories": [
         "gallery",
         "security",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -2327,7 +2559,7 @@
       "releaseRecency": 9,
       "releaseRecencyText": "Released 9 days ago",
       "trendingScore": 33.64,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/BOTPanzer/Coon-Gallery/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2347,7 +2579,845 @@
         "gallery",
         "video-players",
         "security",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1497325059,
+      "name": "Pexiov",
+      "fullName": "Rinrroy/Pexiov",
+      "owner": {
+        "login": "Rinrroy",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/91936347?v=4"
+      },
+      "description": "pixiv 排行/搜索/收藏 Android 客户端 · NexioUI 液态玻璃",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Rinrroy/Pexiov",
+      "stargazersCount": 36,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Rinrroy/Pexiov/releases{/id}",
+      "updatedAt": "2026-12-22T05:53:35Z",
+      "createdAt": "2026-12-15T05:47:38Z",
+      "pushedAt": "2026-12-22T05:18:55Z",
+      "downloadCount": 182,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.121",
+          "publishedAt": "2026-12-21T15:47:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6.121",
+        "fileName": "Pexiov-1.6.121.apk",
+        "apkUrl": "https://github.com/Rinrroy/Pexiov/releases/download/v1.6.121/Pexiov-1.6.121.apk",
+        "size": 4557339,
+        "publishedAt": "2026-12-21T15:47:04Z"
+      },
+      "latestReleaseDate": "2026-12-21T15:47:04Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "gallery",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1404727830,
+      "name": "dsh-mobile",
+      "fullName": "pavel-logachev/dsh-mobile",
+      "owner": {
+        "login": "pavel-logachev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/284014487?v=4"
+      },
+      "description": "Unofficial Android app for DeepSeek Harness (0.2.0-0.3.0): control your desktop agent over Wi-Fi or Tailscale with bundled offline voice dictation (tinyasr), syntax-highlighted replies, photos/files, steer, agent questions and demo mode. GPL-3.0.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/pavel-logachev/dsh-mobile",
+      "stargazersCount": 27,
+      "forksCount": 10,
+      "language": "Kotlin",
+      "topics": [
+        "agent-harness",
+        "agentic-ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-coding-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "jetpack-compose",
+        "kotlin",
+        "local-first",
+        "mobile-app",
+        "open-source",
+        "remote-control",
+        "self-hosted",
+        "tailscale"
+      ],
+      "releasesUrl": "https://api.github.com/repos/pavel-logachev/dsh-mobile/releases{/id}",
+      "updatedAt": "2026-12-18T07:31:56Z",
+      "createdAt": "2026-10-04T18:35:25Z",
+      "pushedAt": "2026-12-21T22:46:21Z",
+      "downloadCount": 1534,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-12-12T18:56:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "dsh-mobile-1.0.0.apk",
+        "apkUrl": "https://github.com/pavel-logachev/dsh-mobile/releases/download/v1.0.0/dsh-mobile-1.0.0.apk",
+        "size": 41093290,
+        "publishedAt": "2026-12-12T18:56:02Z"
+      },
+      "latestReleaseDate": "2026-12-12T18:56:02Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "connectivity",
+        "gallery",
+        "remote-controller",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1419058719,
+      "name": "usugami",
+      "fullName": "Nath-Goa/usugami",
+      "owner": {
+        "login": "Nath-Goa",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/279220685?v=4"
+      },
+      "description": "Free, ad-free PDF toolkit for Android, on Google Play and GitHub: scan documents, turn photos, Word, PowerPoint, Excel and EPUB files into PDFs, and read, annotate, merge, split, reorganize, sign, compress, redact and translate PDFs on your phone. No tracking, no account, no uploads. OCR in seven languages.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Nath-Goa/usugami",
+      "stargazersCount": 26,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "document-scanner",
+        "foss",
+        "ilovepdf-alternative",
+        "image-to-pdf",
+        "kotlin",
+        "no-ads",
+        "ocr",
+        "offline-first",
+        "pdf",
+        "pdf-compressor",
+        "pdf-converter",
+        "pdf-merger",
+        "pdf-splitter",
+        "pdf-tools",
+        "pdf-utilities",
+        "privacy",
+        "privacy-focused",
+        "word-to-pdf"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Nath-Goa/usugami/releases{/id}",
+      "updatedAt": "2026-12-19T09:49:32Z",
+      "createdAt": "2026-10-14T13:56:57Z",
+      "pushedAt": "2026-12-20T15:52:32Z",
+      "downloadCount": 1494,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.4.1",
+          "publishedAt": "2026-12-17T12:04:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.4.1",
+        "fileName": "Usugami-lite.apk",
+        "apkUrl": "https://github.com/Nath-Goa/usugami/releases/download/v4.4.1/Usugami-lite.apk",
+        "size": 5252015,
+        "publishedAt": "2026-12-17T12:04:58Z"
+      },
+      "latestReleaseDate": "2026-12-17T12:04:58Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Nath-Goa/usugami/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ebook-reader",
+        "gallery",
+        "security",
+        "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1402978043,
+      "name": "TinyModels",
+      "fullName": "vengateshk18/TinyModels",
+      "owner": {
+        "login": "vengateshk18",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/117932663?v=4"
+      },
+      "description": "Run open AI models entirely on your phone — private, offline on-device chat with streaming replies, photos, web search, model benchmarks, and smart context management. No account, no cloud. ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/vengateshk18/TinyModels",
+      "stargazersCount": 20,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "gguf",
+        "gguf-runner",
+        "litert-for-android",
+        "litert-lm",
+        "ondevice-ai"
+      ],
+      "releasesUrl": "https://api.github.com/repos/vengateshk18/TinyModels/releases{/id}",
+      "updatedAt": "2026-12-21T05:42:04Z",
+      "createdAt": "2026-10-03T10:00:29Z",
+      "pushedAt": "2026-12-20T09:28:48Z",
+      "downloadCount": 161,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.2.0",
+          "publishedAt": "2026-12-13T16:57:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.2.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/vengateshk18/TinyModels/releases/download/1.2.0/app-release.apk",
+        "size": 47748038,
+        "publishedAt": "2026-12-13T16:57:12Z"
+      },
+      "latestReleaseDate": "2026-12-13T16:57:12Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "gallery",
+        "messaging",
+        "online-media-player",
+        "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 717755701,
+      "name": "sketches",
+      "fullName": "yuriy-budiyev/sketches",
+      "owner": {
+        "login": "yuriy-budiyev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/11834224?v=4"
+      },
+      "description": "Android gallery app with video and zoom support. Based on compose, coroutines/flow, navigation3, room3, media3 and coil3.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yuriy-budiyev/sketches",
+      "stargazersCount": 17,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "coil3",
+        "compose",
+        "exoplayer",
+        "gallery",
+        "hilt",
+        "image",
+        "kotlin",
+        "ksp",
+        "material3",
+        "media3",
+        "navigation3",
+        "video",
+        "zoom",
+        "zoom-image",
+        "zoom-video"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yuriy-budiyev/sketches/releases{/id}",
+      "updatedAt": "2026-12-21T00:12:10Z",
+      "createdAt": "2023-11-12T13:48:56Z",
+      "pushedAt": "2026-12-22T07:33:41Z",
+      "downloadCount": 779,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.8.9",
+          "publishedAt": "2026-12-21T00:06:52Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.8.9",
+        "fileName": "sketches-v1.8.9.apk",
+        "apkUrl": "https://github.com/yuriy-budiyev/sketches/releases/download/v1.8.9/sketches-v1.8.9.apk",
+        "size": 2848736,
+        "publishedAt": "2026-12-21T00:06:52Z"
+      },
+      "latestReleaseDate": "2026-12-21T00:06:52Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "gallery",
+        "video-players",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1367757577,
+      "name": "AstryxBook",
+      "fullName": "ofirc73/AstryxBook",
+      "owner": {
+        "login": "ofirc73",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/58728925?v=4"
+      },
+      "description": "Official repository of Astryxbook, an ad-free Android app for Facebook's mobile site: picture-in-picture with lock-screen audio, Messages in desktop mode, sharing photos and videos into Facebook, downloads, app lock and Facebook notifications. Open source (GPL-3.0).",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ofirc73/AstryxBook",
+      "stargazersCount": 9,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "adblock",
+        "alternative-client",
+        "alternative-facebook-app",
+        "amoled-black",
+        "android",
+        "facebook",
+        "facebook-apk",
+        "facebook-client",
+        "facebook-wrapper",
+        "foss",
+        "gpl-3",
+        "kotlin",
+        "lightweight",
+        "material-design",
+        "no-ads",
+        "open-source",
+        "picture-in-picture",
+        "privacy",
+        "privacy-friendly-facebook",
+        "webview"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ofirc73/AstryxBook/releases{/id}",
+      "updatedAt": "2026-12-13T02:51:14Z",
+      "createdAt": "2026-09-12T22:34:52Z",
+      "pushedAt": "2026-12-22T06:06:11Z",
+      "downloadCount": 939,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.66.0",
+          "publishedAt": "2026-12-22T06:16:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.66.0",
+        "fileName": "Astryxbook-1.66.0.apk",
+        "apkUrl": "https://github.com/ofirc73/AstryxBook/releases/download/v1.66.0/Astryxbook-1.66.0.apk",
+        "size": 6186060,
+        "publishedAt": "2026-12-22T06:16:46Z"
+      },
+      "latestReleaseDate": "2026-12-22T06:16:46Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "dns-hosts",
+        "gallery",
+        "music-audio",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1349614351,
+      "name": "ComfortDL",
+      "fullName": "d-gibr1l/ComfortDL",
+      "owner": {
+        "login": "d-gibr1l",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/86239430?v=4"
+      },
+      "description": "ComfortDL (Comfort DL): free, open-source downloader for videos, galleries and music on Android, built on yt-dlp, gallery-dl and Instaloader",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/d-gibr1l/ComfortDL",
+      "stargazersCount": 9,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "downloader",
+        "downloader-for-youtube",
+        "downloadervideo",
+        "downloading",
+        "gallery-dl",
+        "gallery-dl-gui",
+        "instaloader",
+        "jetpack-compose",
+        "kotlin",
+        "music-download-tool",
+        "music-downloader",
+        "seal-alternative",
+        "spotify",
+        "spotify-downloader",
+        "spotify-playlist",
+        "yt-dlp",
+        "yt-dlp-gui",
+        "yt-dlp-wrapper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/d-gibr1l/ComfortDL/releases{/id}",
+      "updatedAt": "2026-12-20T14:56:58Z",
+      "createdAt": "2026-08-28T13:11:58Z",
+      "pushedAt": "2026-12-21T22:50:44Z",
+      "downloadCount": 913,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7.0",
+          "publishedAt": "2026-12-21T22:50:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7.0",
+        "fileName": "Comfort-1.7.0-universal.apk",
+        "apkUrl": "https://github.com/d-gibr1l/ComfortDL/releases/download/v1.7.0/Comfort-1.7.0-universal.apk",
+        "size": 53772913,
+        "publishedAt": "2026-12-21T22:50:26Z"
+      },
+      "latestReleaseDate": "2026-12-21T22:50:26Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/d-gibr1l/ComfortDL/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-transfer",
+        "gallery",
+        "internet",
+        "music-audio",
+        "online-media-player",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1314237044,
+      "name": "Local-Album",
+      "fullName": "r-y-ren/Local-Album",
+      "owner": {
+        "login": "r-y-ren",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/174572917?v=4"
+      },
+      "description": "LocalAlbum is an Android 10+ photo library. Indexing, search, and AI stay on your phone, or move to a computer you control over a private network. There is no account, and photos are not uploaded to a public cloud.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/r-y-ren/Local-Album",
+      "stargazersCount": 3,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "album",
+        "android",
+        "android-app",
+        "local-ai"
+      ],
+      "releasesUrl": "https://api.github.com/repos/r-y-ren/Local-Album/releases{/id}",
+      "updatedAt": "2026-12-10T11:54:47Z",
+      "createdAt": "2026-07-27T20:09:16Z",
+      "pushedAt": "2026-12-21T15:30:15Z",
+      "downloadCount": 299,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.4.1",
+          "publishedAt": "2026-12-18T07:07:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.4.1",
+        "fileName": "LocalAlbum-v0.4.1-c10-fullRelease.apk",
+        "apkUrl": "https://github.com/r-y-ren/Local-Album/releases/download/v0.4.1/LocalAlbum-v0.4.1-c10-fullRelease.apk",
+        "size": 1490597634,
+        "publishedAt": "2026-12-18T07:07:42Z"
+      },
+      "latestReleaseDate": "2026-12-18T07:07:42Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/r-y-ren/Local-Album/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "gallery",
+        "network-analyzer",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1462748535,
+      "name": "Randomizer",
+      "fullName": "RonovaMain/Randomizer",
+      "owner": {
+        "login": "RonovaMain",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/318207241?v=4"
+      },
+      "description": "Offline Android cascade decision wheel with conditional rules, presets, history, and rich cheat sheets (text + photos). Built with Kotlin, Jetpack Compose (Material 3), and Room.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/RonovaMain/Randomizer",
+      "stargazersCount": 2,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "kotlin",
+        "kotlin-android",
+        "mobile-app",
+        "picker",
+        "randomizer",
+        "roulette",
+        "roulette-wheel",
+        "spinner",
+        "utility-app",
+        "wheel-of-fortune"
+      ],
+      "releasesUrl": "https://api.github.com/repos/RonovaMain/Randomizer/releases{/id}",
+      "updatedAt": "2026-11-28T12:58:22Z",
+      "createdAt": "2026-11-18T12:08:17Z",
+      "pushedAt": "2026-12-09T11:16:30Z",
+      "downloadCount": 42,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.1.9",
+          "publishedAt": "2026-12-09T11:16:31Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.1.9",
+        "fileName": "Randomizer-release.apk",
+        "apkUrl": "https://github.com/RonovaMain/Randomizer/releases/download/1.1.9/Randomizer-release.apk",
+        "size": 1782323,
+        "publishedAt": "2026-12-09T11:16:31Z"
+      },
+      "latestReleaseDate": "2026-12-09T11:16:31Z",
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "8865596ef156ec0e3c4fa6437672cf56e343f7977efd2d36491ff3f6bdc7eb7b",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:37Z"
+      },
+      "categories": [
+        "gallery",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1458853211,
+      "name": "clearcut",
+      "fullName": "CustomGPTer/clearcut",
+      "owner": {
+        "login": "CustomGPTer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/215191807?v=4"
+      },
+      "description": "Clearcut: A background remover that works on your phone. One tap cuts the subject out of a photo, and hand tools tidy the rest. Save it see-through, put something new behind it, or make it a WhatsApp sticker. Your photos are never uploaded. Free Android app (APK). No adverts. Download: torusapps.com/clearcut",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CustomGPTer/clearcut",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": null,
+      "topics": [
+        "android",
+        "android-app",
+        "apk",
+        "background-remover",
+        "free",
+        "no-ads",
+        "photo-editor",
+        "privacy",
+        "torus-apps"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CustomGPTer/clearcut/releases{/id}",
+      "updatedAt": "2026-12-21T15:52:41Z",
+      "createdAt": "2026-11-15T13:53:38Z",
+      "pushedAt": "2026-12-21T11:21:09Z",
+      "downloadCount": 132,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.3",
+          "publishedAt": "2026-12-21T11:21:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.3",
+        "fileName": "Clearcut.apk",
+        "apkUrl": "https://github.com/CustomGPTer/clearcut/releases/download/v1.4.3/Clearcut.apk",
+        "size": 103723813,
+        "publishedAt": "2026-12-21T11:21:09Z"
+      },
+      "latestReleaseDate": "2026-12-21T11:21:09Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "gallery",
+        "graphics",
+        "messaging",
+        "security",
+        "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1483742586,
+      "name": "batchresize",
+      "fullName": "CustomGPTer/batchresize",
+      "owner": {
+        "login": "CustomGPTer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/215191807?v=4"
+      },
+      "description": "Batch Resize: Shrink whole albums of photos, privately. Batch Resize shrinks any number of photos at once. Pick from your gallery, a folder or the Share menu, see the new total size before you start, then let it run, even with the screen off. Free Android app (APK). No adverts. Download: torusapps.com/batchresize",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CustomGPTer/batchresize",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": null,
+      "topics": [
+        "android",
+        "android-app",
+        "apk",
+        "free",
+        "image-resizer",
+        "no-ads",
+        "offline",
+        "photo-resizer",
+        "privacy",
+        "torus-apps"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CustomGPTer/batchresize/releases{/id}",
+      "updatedAt": "2026-12-21T16:06:18Z",
+      "createdAt": "2026-12-04T16:27:05Z",
+      "pushedAt": "2026-12-21T11:17:47Z",
+      "downloadCount": 23,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.4",
+          "publishedAt": "2026-12-21T11:17:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.4",
+        "fileName": "BatchResize.apk",
+        "apkUrl": "https://github.com/CustomGPTer/batchresize/releases/download/v1.0.4/BatchResize.apk",
+        "size": 3193620,
+        "publishedAt": "2026-12-21T11:17:48Z"
+      },
+      "latestReleaseDate": "2026-12-21T11:17:48Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "gallery",
+        "security",
+        "new-releases"
       ]
     }
   ]

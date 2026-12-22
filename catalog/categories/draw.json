@@ -4,8 +4,8 @@
   "name": "Draw",
   "stringKey": "cat_name_draw",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 8,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 21,
   "repositories": [
     {
       "id": 478710402,
@@ -92,6 +92,88 @@
         "theming",
         "tools",
         "trending"
+      ]
+    },
+    {
+      "id": 1188652883,
+      "name": "OpenCADStudio",
+      "fullName": "HakanSeven12/OpenCADStudio",
+      "owner": {
+        "login": "HakanSeven12",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/3831435?v=4"
+      },
+      "description": "A CAD application built with Rust — 2D/3D drawing, DWG/DXF support, and GPU-accelerated rendering",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/HakanSeven12/OpenCADStudio",
+      "stargazersCount": 4682,
+      "forksCount": 615,
+      "language": "Rust",
+      "topics": [
+        "cad",
+        "dwg",
+        "dwg-compatible",
+        "dwg-editor",
+        "dwg-files",
+        "dwg-parser",
+        "dwg-reader",
+        "dwg-support",
+        "dwg-viewer",
+        "dwg-writer",
+        "dxf",
+        "dxf-compatible",
+        "dxf-editor",
+        "dxf-files",
+        "dxf-parser",
+        "dxf-reader",
+        "dxf-support",
+        "dxf-viewer",
+        "dxf-writer",
+        "rust"
+      ],
+      "releasesUrl": "https://api.github.com/repos/HakanSeven12/OpenCADStudio/releases{/id}",
+      "updatedAt": "2026-12-22T08:29:51Z",
+      "createdAt": "2026-03-22T11:53:50Z",
+      "pushedAt": "2026-12-22T08:20:38Z",
+      "downloadCount": 314411,
+      "openIssuesCount": 51,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2026.52",
+          "publishedAt": "2026-12-21T05:17:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2026.52",
+        "fileName": "OpenCADStudio-v2026.52-android-arm64.apk",
+        "apkUrl": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.52/OpenCADStudio-v2026.52-android-arm64.apk",
+        "size": 117613173,
+        "publishedAt": "2026-12-21T05:17:58Z"
+      },
+      "latestReleaseDate": "2026-12-21T05:17:58Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "draw",
+        "graphics",
+        "new-releases"
       ]
     },
     {
@@ -236,7 +318,7 @@
       "releaseRecency": 9,
       "releaseRecencyText": "Released 9 days ago",
       "trendingScore": 47.72,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/LinwoodDev/Butterfly/develop/metadata/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -348,6 +430,245 @@
       ]
     },
     {
+      "id": 1332399543,
+      "name": "floe-agent",
+      "fullName": "JiangNanGenius/floe-agent",
+      "owner": {
+        "login": "JiangNanGenius",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/79638157?v=4"
+      },
+      "description": "Open-source AI Agent for iOS, iPadOS and Android, designed primarily for iPadOS. On-device Linux, 3D/CAD, Notes, Office, Canvas, Python/Node.js, terminal, Git, voice and Skill Hub. BYOK AI; supported local models and native 3D editing on iOS. 开源设备端 AI 工作台，以 iPadOS 体验为核心。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/JiangNanGenius/floe-agent",
+      "stargazersCount": 594,
+      "forksCount": 82,
+      "language": "Swift",
+      "topics": [
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "byok",
+        "ios",
+        "ios-ai-agent",
+        "ipad",
+        "ipados",
+        "iphone",
+        "linux",
+        "llm",
+        "on-device",
+        "on-device-ai",
+        "open-source",
+        "productivity",
+        "remote-desktop",
+        "ssh",
+        "swift",
+        "swiftui",
+        "vnc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/JiangNanGenius/floe-agent/releases{/id}",
+      "updatedAt": "2026-12-20T07:45:16Z",
+      "createdAt": "2026-08-12T19:57:04Z",
+      "pushedAt": "2026-12-22T07:17:38Z",
+      "downloadCount": 7787,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android/v1.0.36",
+          "publishedAt": "2026-12-20T15:46:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android/v1.0.36",
+        "fileName": "Floe-Android-1.0.36-full-arm64-v8a.apk",
+        "apkUrl": "https://github.com/JiangNanGenius/floe-agent/releases/download/android/v1.0.36/Floe-Android-1.0.36-full-arm64-v8a.apk",
+        "size": 190789122,
+        "publishedAt": "2026-12-20T15:46:54Z"
+      },
+      "latestReleaseDate": "2026-12-20T15:46:54Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "development",
+        "draw",
+        "graphics",
+        "note",
+        "remote-controller",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1332818329,
+      "name": "ReveriePaint",
+      "fullName": "LanRhyme/ReveriePaint",
+      "owner": {
+        "login": "LanRhyme",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/113491998?v=4"
+      },
+      "description": "A native Android digital painting app powered by the Krita core engine | 基于 Krita 核心引擎的 Android 原生数字绘画应用",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/LanRhyme/ReveriePaint",
+      "stargazersCount": 527,
+      "forksCount": 30,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "art",
+        "digital-painting",
+        "drawing",
+        "krita",
+        "reveriepaint",
+        "stylus"
+      ],
+      "releasesUrl": "https://api.github.com/repos/LanRhyme/ReveriePaint/releases{/id}",
+      "updatedAt": "2026-12-22T07:29:09Z",
+      "createdAt": "2026-08-13T07:13:59Z",
+      "pushedAt": "2026-12-22T08:28:00Z",
+      "downloadCount": 55702,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.15.1",
+          "publishedAt": "2026-12-20T15:59:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.15.1",
+        "fileName": "ReveriePaint-v1.15.1-arm64-v8a.apk",
+        "apkUrl": "https://github.com/LanRhyme/ReveriePaint/releases/download/v1.15.1/ReveriePaint-v1.15.1-arm64-v8a.apk",
+        "size": 130476918,
+        "publishedAt": "2026-12-20T15:59:46Z"
+      },
+      "latestReleaseDate": "2026-12-20T15:59:46Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "draw",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1497227006,
+      "name": "freefall",
+      "fullName": "colonelpanic8/freefall",
+      "owner": {
+        "login": "colonelpanic8",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1246619?v=4"
+      },
+      "description": "Use OpenAI Skydive on Linux (Wayland/X11), Windows and Android. Ask by voice or text, draw click-through hints over apps and control them in real time. Unofficial open-source client built with Rust, Kotlin and WebRTC.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/colonelpanic8/freefall",
+      "stargazersCount": 340,
+      "forksCount": 70,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "codex",
+        "computer-use",
+        "desktop-automation",
+        "hyprland",
+        "kotlin",
+        "linux",
+        "niri",
+        "nixos",
+        "openai",
+        "openai-skydive",
+        "rust",
+        "shizuku",
+        "skydive",
+        "sway",
+        "voice-assistant",
+        "wayland",
+        "webrtc",
+        "windows",
+        "x11"
+      ],
+      "releasesUrl": "https://api.github.com/repos/colonelpanic8/freefall/releases{/id}",
+      "updatedAt": "2026-12-22T07:03:49Z",
+      "createdAt": "2026-12-15T03:47:52Z",
+      "pushedAt": "2026-12-22T05:50:45Z",
+      "downloadCount": 12345,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.15.0",
+          "publishedAt": "2026-12-22T05:50:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.15.0",
+        "fileName": "freefall.apk",
+        "apkUrl": "https://github.com/colonelpanic8/freefall/releases/download/v0.15.0/freefall.apk",
+        "size": 59029140,
+        "publishedAt": "2026-12-22T05:50:45Z"
+      },
+      "latestReleaseDate": "2026-12-22T05:50:45Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "app-manager",
+        "draw",
+        "time",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1030808254,
       "name": "DrawAnywhere",
       "fullName": "DrawAnywhere/DrawAnywhere",
@@ -394,7 +715,7 @@
       "releaseRecency": 196,
       "releaseRecencyText": "Released 196 days ago",
       "trendingScore": 44.99,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/DrawAnywhere/DrawAnywhere/main/metadata/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -665,6 +986,700 @@
         "gallery",
         "reading",
         "trending"
+      ]
+    },
+    {
+      "id": 1425663028,
+      "name": "folio",
+      "fullName": "allient/folio",
+      "owner": {
+        "login": "allient",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/69184412?v=4"
+      },
+      "description": "Handwritten Notes & eReader App with Stylus support",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/allient/folio",
+      "stargazersCount": 37,
+      "forksCount": 12,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "canvas",
+        "ereader",
+        "handwriting",
+        "ink",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-multiplatform",
+        "note-taking",
+        "notes",
+        "pdf",
+        "stylus",
+        "tablet"
+      ],
+      "releasesUrl": "https://api.github.com/repos/allient/folio/releases{/id}",
+      "updatedAt": "2026-12-22T03:49:19Z",
+      "createdAt": "2026-10-19T13:31:00Z",
+      "pushedAt": "2026-12-22T03:31:03Z",
+      "downloadCount": 285,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.53",
+          "publishedAt": "2026-12-21T22:15:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.53",
+        "fileName": "Folio-1.0.53.apk",
+        "apkUrl": "https://github.com/allient/folio/releases/download/v1.0.53/Folio-1.0.53.apk",
+        "size": 132796685,
+        "publishedAt": "2026-12-21T22:15:00Z"
+      },
+      "latestReleaseDate": "2026-12-21T22:15:00Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "draw",
+        "note",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1156031788,
+      "name": "notepad",
+      "fullName": "deepanjanxyz/notepad",
+      "owner": {
+        "login": "deepanjanxyz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/257700593?v=4"
+      },
+      "description": "Private by design. Elite Memo Pro is a local-first Android notes app that unites text notes, checklists and freehand drawing — organised with labels, colours, pins, search and reminders. Everything stays on your device: no account, no ads, no tracking. Built with Kotlin and Jetpack Compose.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/deepanjanxyz/notepad",
+      "stargazersCount": 33,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "clean-architecture",
+        "drawing",
+        "jetpack-compose",
+        "kotlin",
+        "local-first",
+        "material3",
+        "note-taking",
+        "notepad",
+        "notes-app",
+        "offline-first",
+        "privacy",
+        "productivity",
+        "room-database"
+      ],
+      "releasesUrl": "https://api.github.com/repos/deepanjanxyz/notepad/releases{/id}",
+      "updatedAt": "2026-12-15T20:31:40Z",
+      "createdAt": "2026-02-12T07:16:13Z",
+      "pushedAt": "2026-12-21T20:57:06Z",
+      "downloadCount": 1754,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.0",
+          "publishedAt": "2026-12-11T16:27:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.0",
+        "fileName": "EliteMemoPro-v1.2.0-36-universal.apk",
+        "apkUrl": "https://github.com/deepanjanxyz/notepad/releases/download/v1.2.0/EliteMemoPro-v1.2.0-36-universal.apk",
+        "size": 3750743,
+        "publishedAt": "2026-12-11T16:27:50Z"
+      },
+      "latestReleaseDate": "2026-12-11T16:27:50Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/deepanjanxyz/notepad/main/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "draw",
+        "note",
+        "security",
+        "text-editor",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1462819533,
+      "name": "ScriptBoard",
+      "fullName": "mcxen/ScriptBoard",
+      "owner": {
+        "login": "mcxen",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/83444002?v=4"
+      },
+      "description": "盯盯板 · ScriptBoard: scripts draw cards and charts. Native UI with MyGo, scripts in moejs; data sources, AI usage, MCP, signed auto-updates.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mcxen/ScriptBoard",
+      "stargazersCount": 16,
+      "forksCount": 1,
+      "language": "Go",
+      "topics": [
+        "android",
+        "cloudflare-workers",
+        "cross-platform",
+        "dashboard",
+        "desktop-app",
+        "macos",
+        "mcp",
+        "menu-bar",
+        "moejs",
+        "monitoring",
+        "mygo",
+        "open-source",
+        "scriptable",
+        "tauri-alternative",
+        "widget",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mcxen/ScriptBoard/releases{/id}",
+      "updatedAt": "2026-12-20T13:51:01Z",
+      "createdAt": "2026-11-18T13:13:10Z",
+      "pushedAt": "2026-12-22T07:22:32Z",
+      "downloadCount": 3449,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.47",
+          "publishedAt": "2026-12-22T07:33:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.47",
+        "fileName": "scriptboard-0.1.47.apk",
+        "apkUrl": "https://github.com/mcxen/ScriptBoard/releases/download/v0.1.47/scriptboard-0.1.47.apk",
+        "size": 155885991,
+        "publishedAt": "2026-12-22T07:33:43Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:33:43Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "draw",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1448310759,
+      "name": "Coursive",
+      "fullName": "WALKERKILLER/Coursive",
+      "owner": {
+        "login": "WALKERKILLER",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/189623296?v=4"
+      },
+      "description": "Coursive — weave lecture video, transcripts, slides, handwriting and AI understanding into one knowledge canvas.",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/WALKERKILLER/Coursive",
+      "stargazersCount": 12,
+      "forksCount": 2,
+      "language": "Dart",
+      "topics": [
+        "ai-assistant",
+        "flutter",
+        "go",
+        "infinite-canvas",
+        "knowledge-management",
+        "lecture-notes",
+        "local-first",
+        "note-taking",
+        "plugins",
+        "speech-to-text"
+      ],
+      "releasesUrl": "https://api.github.com/repos/WALKERKILLER/Coursive/releases{/id}",
+      "updatedAt": "2026-12-22T06:50:21Z",
+      "createdAt": "2026-11-06T13:41:51Z",
+      "pushedAt": "2026-12-22T08:10:41Z",
+      "downloadCount": 2106,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.0",
+          "publishedAt": "2026-12-17T05:23:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.0",
+        "fileName": "coursive-0.2.0-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/WALKERKILLER/Coursive/releases/download/v0.2.0/coursive-0.2.0-android-arm64-v8a.apk",
+        "size": 35889929,
+        "publishedAt": "2026-12-17T05:23:12Z"
+      },
+      "latestReleaseDate": "2026-12-17T05:23:12Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "draw",
+        "video-players",
+        "note",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1414208644,
+      "name": "slicepilot-android-public",
+      "fullName": "yemyatthu1990/slicepilot-android-public",
+      "owner": {
+        "login": "yemyatthu1990",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6486696?v=4"
+      },
+      "description": "On-device Android 3D slicer (native libslic3r), MakerWorld customizer & print controller for Elegoo Centauri Carbon 1/2 (AMS/Canvas), OpenCentauri COSMOS & Klipper/Moonraker with mid-print Skip Part",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yemyatthu1990/slicepilot-android-public",
+      "stargazersCount": 6,
+      "forksCount": 1,
+      "language": "C++",
+      "topics": [
+        "3d-printing",
+        "3mf",
+        "ams",
+        "android",
+        "centauri-carbon",
+        "centauri-carbon-2",
+        "cosmos-firmware",
+        "elegoo",
+        "exclude-object",
+        "gcode",
+        "klipper",
+        "libslic3r",
+        "makerworld",
+        "moonraker",
+        "opencentauri",
+        "slicer"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yemyatthu1990/slicepilot-android-public/releases{/id}",
+      "updatedAt": "2026-12-20T01:09:44Z",
+      "createdAt": "2026-10-11T10:22:38Z",
+      "pushedAt": "2026-12-22T06:55:18Z",
+      "downloadCount": 118,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.22.1",
+          "publishedAt": "2026-12-20T12:45:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.22.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/yemyatthu1990/slicepilot-android-public/releases/download/v1.22.1/app-release.apk",
+        "size": 145775728,
+        "publishedAt": "2026-12-20T12:45:39Z"
+      },
+      "latestReleaseDate": "2026-12-20T12:45:39Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "draw",
+        "graphics",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1355017758,
+      "name": "chiaro",
+      "fullName": "fiorenzobrioni/chiaro",
+      "owner": {
+        "login": "fiorenzobrioni",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/19690483?v=4"
+      },
+      "description": "☀️ Weather app that tells you what the sky will do: computed sky canvas, one-sentence forecasts, and sky moments with a verdict.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/fiorenzobrioni/chiaro",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "astronomy",
+        "glance",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "open-meteo",
+        "weather",
+        "weather-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/fiorenzobrioni/chiaro/releases{/id}",
+      "updatedAt": "2026-11-12T14:01:19Z",
+      "createdAt": "2026-09-02T17:00:10Z",
+      "pushedAt": "2026-12-21T21:21:07Z",
+      "downloadCount": 124,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.0",
+          "publishedAt": "2026-12-15T11:01:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.0",
+        "fileName": "chiaro-v2.1.0.apk",
+        "apkUrl": "https://github.com/fiorenzobrioni/chiaro/releases/download/v2.1.0/chiaro-v2.1.0.apk",
+        "size": 8516308,
+        "publishedAt": "2026-12-15T11:01:32Z"
+      },
+      "latestReleaseDate": "2026-12-15T11:01:32Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "draw",
+        "science-education",
+        "weather",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1497770326,
+      "name": "DenRecorder-APK",
+      "fullName": "Bkhangg/DenRecorder-APK",
+      "owner": {
+        "login": "Bkhangg",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/206538879?v=4"
+      },
+      "description": "DenRecorder — free lightweight Android screen recorder APK: full screen or area capture, 16:9 frame, H.264/H.265 up to 120 fps, device/mic audio, countdown, drawing, trim, no root, no ads, 19 languages, Xiaomi Super Island beta. Ứng dụng quay màn hình Android nhỏ gọn, tải APK ở Releases.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Bkhangg/DenRecorder-APK",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "apk",
+        "denrecorder",
+        "h264",
+        "h265",
+        "hyperos",
+        "java",
+        "media-codec",
+        "no-root",
+        "open-source",
+        "quay-man-hinh",
+        "recorder",
+        "screen-capture",
+        "screen-recorder",
+        "screen-recorder-apk",
+        "screen-recording",
+        "super-island",
+        "video-recorder",
+        "xiaomi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Bkhangg/DenRecorder-APK/releases{/id}",
+      "updatedAt": "2026-12-21T05:11:14Z",
+      "createdAt": "2026-12-15T12:43:25Z",
+      "pushedAt": "2026-12-21T03:40:21Z",
+      "downloadCount": 65,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.11.18",
+          "publishedAt": "2026-12-21T03:40:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.11.18",
+        "fileName": "DenRecorder-1.11.18.apk",
+        "apkUrl": "https://github.com/Bkhangg/DenRecorder-APK/releases/download/v1.11.18/DenRecorder-1.11.18.apk",
+        "size": 655080,
+        "publishedAt": "2026-12-21T03:40:32Z"
+      },
+      "latestReleaseDate": "2026-12-21T03:40:32Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/Bkhangg/DenRecorder-APK/main/icon.png",
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "3003b507ef45e79945577a4783eb0951c95a39861a3ca4ccbbefb7e52c61b62d",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:36Z"
+      },
+      "categories": [
+        "draw",
+        "multimedia",
+        "music-audio",
+        "time",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1485757072,
+      "name": "kritzelguess",
+      "fullName": "JensKSP/kritzelguess",
+      "owner": {
+        "login": "JensKSP",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/56653986?v=4"
+      },
+      "description": "KritzelGuess is a free, open-source drawing and guessing game for Android by Fred's Games. Draw one of 950 prompts while the AI guesses offline on your device. Play solo or with up to three friends.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/JensKSP/kritzelguess",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "drawing-game",
+        "jetpack-compose",
+        "kotlin",
+        "onnx-runtime"
+      ],
+      "releasesUrl": "https://api.github.com/repos/JensKSP/kritzelguess/releases{/id}",
+      "updatedAt": "2026-12-13T17:22:47Z",
+      "createdAt": "2026-12-06T12:42:16Z",
+      "pushedAt": "2026-12-22T07:35:21Z",
+      "downloadCount": 180,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.0",
+          "publishedAt": "2026-12-16T11:24:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.0",
+        "fileName": "KritzelGuess-v1.3.0-universal.apk",
+        "apkUrl": "https://github.com/JensKSP/kritzelguess/releases/download/v1.3.0/KritzelGuess-v1.3.0-universal.apk",
+        "size": 160164347,
+        "publishedAt": "2026-12-16T11:24:22Z"
+      },
+      "latestReleaseDate": "2026-12-16T11:24:22Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "draw",
+        "games",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1496573900,
+      "name": "Dotweave",
+      "fullName": "phonedu/Dotweave",
+      "owner": {
+        "login": "phonedu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/135960865?v=4"
+      },
+      "description": "Local-first cross-device pixel art and frame-by-frame animation editor.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/phonedu/Dotweave",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "animation",
+        "canvas",
+        "frame-animation",
+        "gif",
+        "linux",
+        "local-first",
+        "pixel-art",
+        "pixel-art-editor",
+        "pixel-editor",
+        "pwa",
+        "rust",
+        "sprite-editor",
+        "spritesheet",
+        "tauri",
+        "wasm",
+        "webassembly",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/phonedu/Dotweave/releases{/id}",
+      "updatedAt": "2026-12-16T23:12:53Z",
+      "createdAt": "2026-12-14T16:04:44Z",
+      "pushedAt": "2026-12-22T08:17:10Z",
+      "downloadCount": 74,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.9",
+          "publishedAt": "2026-12-15T13:41:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.9",
+        "fileName": "Dotweave_0.1.9_arm64.apk",
+        "apkUrl": "https://github.com/phonedu/Dotweave/releases/download/v0.1.9/Dotweave_0.1.9_arm64.apk",
+        "size": 12935896,
+        "publishedAt": "2026-12-15T13:41:19Z"
+      },
+      "latestReleaseDate": "2026-12-15T13:41:19Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "draw",
+        "graphics",
+        "new-releases"
       ]
     }
   ]

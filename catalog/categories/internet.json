@@ -4,8 +4,8 @@
   "name": "Internet",
   "stringKey": "cat_name_internet",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 49,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 95,
   "repositories": [
     {
       "id": 481797111,
@@ -81,6 +81,87 @@
       ]
     },
     {
+      "id": 1437814166,
+      "name": "misterdownloadmanager",
+      "fullName": "anefzaoui/misterdownloadmanager",
+      "owner": {
+        "login": "anefzaoui",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1832078?v=4"
+      },
+      "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/anefzaoui/misterdownloadmanager",
+      "stargazersCount": 26432,
+      "forksCount": 2176,
+      "language": "Rust",
+      "topics": [
+        "bittorrent-client",
+        "debrid",
+        "download-accelerator",
+        "download-manager",
+        "downloadmanager",
+        "egui",
+        "file-downloader",
+        "gallery-dl",
+        "idm",
+        "idm-alternative",
+        "internet-download-manager",
+        "m3u8-downloader",
+        "magnet",
+        "playlist-downloader",
+        "real-debrid",
+        "rust",
+        "torrent-client",
+        "video-downloader",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/anefzaoui/misterdownloadmanager/releases{/id}",
+      "updatedAt": "2026-12-22T08:32:49Z",
+      "createdAt": "2026-10-29T01:25:19Z",
+      "pushedAt": "2026-12-22T08:27:38Z",
+      "downloadCount": 2006456,
+      "openIssuesCount": 78,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.6.1",
+          "publishedAt": "2026-12-20T04:07:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.6.1",
+        "fileName": "MisterDownloadManager-0.6.1-android-universal.apk",
+        "apkUrl": "https://github.com/anefzaoui/misterdownloadmanager/releases/download/v0.6.1/MisterDownloadManager-0.6.1-android-universal.apk",
+        "size": 143606894,
+        "publishedAt": "2026-12-20T04:07:44Z"
+      },
+      "latestReleaseDate": "2026-12-20T04:07:44Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/anefzaoui/misterdownloadmanager/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "new-releases"
+      ]
+    },
+    {
       "id": 531380835,
       "name": "sherpa-onnx",
       "fullName": "k2-fsa/sherpa-onnx",
@@ -91,8 +172,8 @@
       "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/k2-fsa/sherpa-onnx",
-      "stargazersCount": 16752,
-      "forksCount": 2042,
+      "stargazersCount": 16787,
+      "forksCount": 2046,
       "language": "C++",
       "topics": [
         "aarch64",
@@ -117,11 +198,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/k2-fsa/sherpa-onnx/releases{/id}",
-      "updatedAt": "2026-12-21T10:14:40Z",
+      "updatedAt": "2026-12-22T08:21:35Z",
       "createdAt": "2022-09-01T05:47:33Z",
-      "pushedAt": "2026-12-20T08:30:52Z",
-      "downloadCount": 52969489,
-      "openIssuesCount": 718,
+      "pushedAt": "2026-12-22T08:37:46Z",
+      "downloadCount": 53237583,
+      "openIssuesCount": 717,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -134,13 +215,12 @@
         "tag": "mt-models",
         "fileName": "sherpa-onnx-voxnexus-mt-0.6b-int4-arm64-v8a.apk",
         "apkUrl": "https://github.com/k2-fsa/sherpa-onnx/releases/download/mt-models/sherpa-onnx-voxnexus-mt-0.6b-int4-arm64-v8a.apk",
-        "size": 434131845,
+        "size": 434186941,
         "publishedAt": "2026-12-17T06:00:25Z"
       },
       "latestReleaseDate": "2026-12-17T06:00:25Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 258.13,
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
       "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -160,7 +240,8 @@
       "categories": [
         "development",
         "internet",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -442,7 +523,7 @@
       "releaseRecency": 291,
       "releaseRecencyText": "Released 291 days ago",
       "trendingScore": 45.56,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/samuelclay/NewsBlur/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -480,8 +561,8 @@
       "description": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/plainhub/plain-app",
-      "stargazersCount": 7436,
-      "forksCount": 470,
+      "stargazersCount": 7441,
+      "forksCount": 471,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -506,30 +587,29 @@
         "web"
       ],
       "releasesUrl": "https://api.github.com/repos/plainhub/plain-app/releases{/id}",
-      "updatedAt": "2026-12-21T07:03:39Z",
+      "updatedAt": "2026-12-22T05:36:12Z",
       "createdAt": "2021-10-17T10:03:14Z",
-      "pushedAt": "2026-12-21T07:51:54Z",
-      "downloadCount": 112385,
+      "pushedAt": "2026-12-22T02:46:36Z",
+      "downloadCount": 113489,
       "openIssuesCount": 66,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v4.0.13",
-          "publishedAt": "2026-12-21T02:17:03Z"
+          "tag": "v4.0.14",
+          "publishedAt": "2026-12-22T01:11:20Z"
         }
       },
       "androidApk": {
-        "tag": "v4.0.13",
-        "fileName": "PlainApp-4.0.13-64bit-Recommended.apk",
-        "apkUrl": "https://github.com/plainhub/plain-app/releases/download/v4.0.13/PlainApp-4.0.13-64bit-Recommended.apk",
-        "size": 79957683,
-        "publishedAt": "2026-12-21T02:17:03Z"
+        "tag": "v4.0.14",
+        "fileName": "PlainApp-4.0.14-64bit-Recommended.apk",
+        "apkUrl": "https://github.com/plainhub/plain-app/releases/download/v4.0.14/PlainApp-4.0.14-64bit-Recommended.apk",
+        "size": 79958195,
+        "publishedAt": "2026-12-22T01:11:20Z"
       },
-      "latestReleaseDate": "2026-12-21T02:17:03Z",
+      "latestReleaseDate": "2026-12-22T01:11:20Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 157.65,
       "iconUrl": "https://raw.githubusercontent.com/plainhub/plain-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -558,7 +638,8 @@
         "science-education",
         "theming",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -748,7 +829,7 @@
       "releaseRecency": 141,
       "releaseRecencyText": "Released 141 days ago",
       "trendingScore": 36.1,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/M66B/NetGuard/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1002,8 +1083,8 @@
       "description": " Offline gym log for Android. No account, no ads, no internet.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/InlitX/GymMane",
-      "stargazersCount": 2625,
-      "forksCount": 315,
+      "stargazersCount": 2635,
+      "forksCount": 317,
       "language": "Dart",
       "topics": [
         "android",
@@ -1023,11 +1104,11 @@
         "workout-tracker"
       ],
       "releasesUrl": "https://api.github.com/repos/InlitX/GymMane/releases{/id}",
-      "updatedAt": "2026-12-21T10:19:22Z",
+      "updatedAt": "2026-12-22T07:40:42Z",
       "createdAt": "2026-08-05T12:02:49Z",
       "pushedAt": "2026-12-20T11:35:50Z",
-      "downloadCount": 53460,
-      "openIssuesCount": 65,
+      "downloadCount": 53896,
+      "openIssuesCount": 67,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1044,9 +1125,8 @@
         "publishedAt": "2026-12-15T19:55:49Z"
       },
       "latestReleaseDate": "2026-12-15T19:55:49Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 428.21,
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
       "iconUrl": "https://raw.githubusercontent.com/InlitX/GymMane/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1068,7 +1148,8 @@
         "security",
         "sports-health",
         "workout",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1082,7 +1163,7 @@
       "description": "Twine: A multiplatform RSS reader built using Kotlin and Compose",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/msasikanth/twine",
-      "stargazersCount": 2482,
+      "stargazersCount": 2483,
       "forksCount": 144,
       "language": "Kotlin",
       "topics": [
@@ -1091,30 +1172,29 @@
         "rss-reader"
       ],
       "releasesUrl": "https://api.github.com/repos/msasikanth/twine/releases{/id}",
-      "updatedAt": "2026-12-21T07:10:30Z",
+      "updatedAt": "2026-12-22T02:48:23Z",
       "createdAt": "2023-04-26T08:01:11Z",
-      "pushedAt": "2026-12-21T09:21:50Z",
-      "downloadCount": 17571,
-      "openIssuesCount": 18,
+      "pushedAt": "2026-12-22T08:37:08Z",
+      "downloadCount": 17791,
+      "openIssuesCount": 20,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v3.14.0",
-          "publishedAt": "2026-12-13T23:53:53Z"
+          "tag": "v3.15.0",
+          "publishedAt": "2026-12-21T23:45:52Z"
         }
       },
       "androidApk": {
-        "tag": "v3.14.0",
-        "fileName": "androidApp-foss-release.apk",
-        "apkUrl": "https://github.com/msasikanth/twine/releases/download/v3.14.0/androidApp-foss-release.apk",
-        "size": 19353607,
-        "publishedAt": "2026-12-13T23:53:53Z"
+        "tag": "v3.15.0",
+        "fileName": "androidApp-foss-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/msasikanth/twine/releases/download/v3.15.0/androidApp-foss-arm64-v8a-release.apk",
+        "size": 24024483,
+        "publishedAt": "2026-12-21T23:45:52Z"
       },
-      "latestReleaseDate": "2026-12-13T23:53:53Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
-      "trendingScore": 67.18,
+      "latestReleaseDate": "2026-12-21T23:45:52Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "iconUrl": "https://raw.githubusercontent.com/msasikanth/twine/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1135,7 +1215,8 @@
         "internet",
         "news",
         "reading",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1149,7 +1230,7 @@
       "description": "Your music is infinite with Stash. Connect your service & experience the joy of music. Free and open source forever. ",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/rawnaldclark/Stash",
-      "stargazersCount": 1975,
+      "stargazersCount": 1979,
       "forksCount": 76,
       "language": "Kotlin",
       "topics": [
@@ -1173,11 +1254,11 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/rawnaldclark/Stash/releases{/id}",
-      "updatedAt": "2026-12-21T05:45:10Z",
+      "updatedAt": "2026-12-22T06:37:09Z",
       "createdAt": "2026-03-25T13:56:36Z",
-      "pushedAt": "2026-12-20T20:34:44Z",
-      "downloadCount": 261172,
-      "openIssuesCount": 24,
+      "pushedAt": "2026-12-22T08:40:54Z",
+      "downloadCount": 262488,
+      "openIssuesCount": 36,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1194,9 +1275,8 @@
         "publishedAt": "2026-12-18T14:55:06Z"
       },
       "latestReleaseDate": "2026-12-18T14:55:06Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 194.3,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
       "iconUrl": "https://raw.githubusercontent.com/rawnaldclark/Stash/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -1219,7 +1299,8 @@
         "music-audio",
         "video-players",
         "online-media-player",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1268,7 +1349,7 @@
       "releaseRecency": 48,
       "releaseRecencyText": "Released 48 days ago",
       "trendingScore": 35.52,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/yang991178/fluent-reader-lite/master/android/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1445,7 +1526,95 @@
         "internet",
         "news",
         "reading",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1441873455,
+      "name": "Maglev",
+      "fullName": "Kaos599/Maglev",
+      "owner": {
+        "login": "Kaos599",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/115716485?v=4"
+      },
+      "description": "Download anything on Android: a free, open-source torrent client, download manager and video downloader in one app. Save YouTube, Instagram Reels and X videos, pause and resume links, auto-fetch subtitles for movies and series, search 50+ sources, auto-download RSS. Ad-free browser, no account. Alternative to 1DM, Seal, BitTorrent, Flud",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Kaos599/Maglev",
+      "stargazersCount": 1441,
+      "forksCount": 72,
+      "language": "TypeScript",
+      "topics": [
+        "1dm-alternative",
+        "adblock",
+        "android",
+        "bittorrent",
+        "bittorrent-client",
+        "download-manager",
+        "idm-alternative",
+        "instagram-reels-downloader",
+        "magnet",
+        "obtainium",
+        "seal-alternative",
+        "subtitle-downloader",
+        "subtitles",
+        "torrent",
+        "torrent-client",
+        "torrent-downloader",
+        "torrent-search",
+        "twitter-video-downloader",
+        "video-downloader",
+        "youtube-downloader"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Kaos599/Maglev/releases{/id}",
+      "updatedAt": "2026-12-22T08:39:17Z",
+      "createdAt": "2026-11-01T13:56:24Z",
+      "pushedAt": "2026-12-22T06:39:34Z",
+      "downloadCount": 547966,
+      "openIssuesCount": 94,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7",
+          "publishedAt": "2026-12-20T15:57:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7",
+        "fileName": "Maglev-v1.7-universal.apk",
+        "apkUrl": "https://github.com/Kaos599/Maglev/releases/download/v1.7/Maglev-v1.7-universal.apk",
+        "size": 115448347,
+        "publishedAt": "2026-12-20T15:57:54Z"
+      },
+      "latestReleaseDate": "2026-12-20T15:57:54Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "dns-hosts",
+        "file-transfer",
+        "internet",
+        "video-players",
+        "news",
+        "online-media-player",
+        "new-releases"
       ]
     },
     {
@@ -1496,7 +1665,7 @@
       "releaseRecency": 263,
       "releaseRecencyText": "Released 263 days ago",
       "trendingScore": 29.38,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/LeetaoGoooo/RSSAid/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1706,7 +1875,7 @@
       "description": "📺 Highly customizable, privacy-focused YouTube client for power users. Also follows Twitch, SoundCloud, PeerTube, podcasts, RSS, and anything yt-dlp can play.",
       "defaultBranch": "development",
       "htmlUrl": "https://github.com/OpenTubeX/OpenTubeX",
-      "stargazersCount": 890,
+      "stargazersCount": 908,
       "forksCount": 57,
       "language": "JavaScript",
       "topics": [
@@ -1732,11 +1901,11 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/OpenTubeX/OpenTubeX/releases{/id}",
-      "updatedAt": "2026-12-21T11:31:20Z",
+      "updatedAt": "2026-12-22T08:20:26Z",
       "createdAt": "2025-12-29T23:15:50Z",
-      "pushedAt": "2026-12-21T11:13:15Z",
-      "downloadCount": 151692,
-      "openIssuesCount": 79,
+      "pushedAt": "2026-12-22T08:28:25Z",
+      "downloadCount": 155365,
+      "openIssuesCount": 76,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1753,9 +1922,8 @@
         "publishedAt": "2026-12-17T23:31:48Z"
       },
       "latestReleaseDate": "2026-12-17T23:31:48Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 65.0,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
       "iconUrl": "https://raw.githubusercontent.com/OpenTubeX/OpenTubeX/development/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1782,7 +1950,8 @@
         "podcast",
         "security",
         "streaming-app",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1990,7 +2159,7 @@
       "releaseRecency": 4,
       "releaseRecencyText": "Released 4 days ago",
       "trendingScore": 35.41,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Begzar/BegzarApp/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2010,6 +2179,70 @@
         "internet",
         "vpn",
         "trending"
+      ]
+    },
+    {
+      "id": 1102719615,
+      "name": "quick-search",
+      "fullName": "teja2495/quick-search",
+      "owner": {
+        "login": "teja2495",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/28596758?v=4"
+      },
+      "description": "Universal search app for Android which can search apps, shortcuts, contacts, files, calendar events, notes, settings and the internet.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/teja2495/quick-search",
+      "stargazersCount": 717,
+      "forksCount": 64,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/teja2495/quick-search/releases{/id}",
+      "updatedAt": "2026-12-21T20:54:19Z",
+      "createdAt": "2025-11-24T00:17:23Z",
+      "pushedAt": "2026-12-22T06:01:33Z",
+      "downloadCount": 23542,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.6-122",
+          "publishedAt": "2026-12-21T20:03:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.6-122",
+        "fileName": "quick-search-v5.6-122.apk",
+        "apkUrl": "https://github.com/teja2495/quick-search/releases/download/v5.6-122/quick-search-v5.6-122.apk",
+        "size": 10939518,
+        "publishedAt": "2026-12-21T20:03:02Z"
+      },
+      "latestReleaseDate": "2026-12-21T20:03:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/teja2495/quick-search/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "contact",
+        "internet",
+        "note",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -2100,6 +2333,88 @@
       ]
     },
     {
+      "id": 1297304324,
+      "name": "aerium-browser-core",
+      "fullName": "aerium-browser/aerium-browser-core",
+      "owner": {
+        "login": "aerium-browser",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/307560897?v=4"
+      },
+      "description": "Fast, private Chromium browser for Android with desktop extensions and a built-in ad blocker using extensions.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/aerium-browser/aerium-browser-core",
+      "stargazersCount": 369,
+      "forksCount": 15,
+      "language": "Java",
+      "topics": [
+        "ad-block",
+        "android",
+        "android-browser",
+        "anti-fingerprinting",
+        "anti-tracking",
+        "browser",
+        "chrome-extensions",
+        "chromium",
+        "chromium-browser",
+        "chromium-fork",
+        "extensions",
+        "mobile-browers",
+        "mobile-browsers",
+        "open-source",
+        "privacy",
+        "privacy-browser",
+        "privacy-focused",
+        "ublock-origin",
+        "web-browser"
+      ],
+      "releasesUrl": "https://api.github.com/repos/aerium-browser/aerium-browser-core/releases{/id}",
+      "updatedAt": "2026-12-22T06:04:24Z",
+      "createdAt": "2026-07-11T09:26:28Z",
+      "pushedAt": "2026-12-22T07:37:37Z",
+      "downloadCount": 18242,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v160.0.8195.15",
+          "publishedAt": "2026-12-07T16:03:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v160.0.8195.15",
+        "fileName": "aerium-160.0.8195.15-arm64-v8a.apk",
+        "apkUrl": "https://github.com/aerium-browser/aerium-browser-core/releases/download/v160.0.8195.15/aerium-160.0.8195.15-arm64-v8a.apk",
+        "size": 185921140,
+        "publishedAt": "2026-12-07T16:03:46Z"
+      },
+      "latestReleaseDate": "2026-12-07T16:03:46Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "internet",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1168915456,
       "name": "podium",
       "fullName": "aimok04/podium",
@@ -2175,6 +2490,93 @@
         "podcast",
         "theming",
         "trending"
+      ]
+    },
+    {
+      "id": 893814078,
+      "name": "pt-tools",
+      "fullName": "sunerpy/pt-tools",
+      "owner": {
+        "login": "sunerpy",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/30691040?v=4"
+      },
+      "description": "PT 站点自动化管理（PTTools）：RSS 下载、刷流、IYUU 辅种、媒体库订阅与整理、签到与保号提醒、数据统计，统一管理 qBittorrent 和 Transmission；手机 App 远程查看和操作，也可以在 QQ、Telegram 里控制。 Self-hosted private tracker automation: seed boosting, IYUU cross-seeding, following shows into your media library, RSS downloads, and qBittorrent/Transmission management.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sunerpy/pt-tools",
+      "stargazersCount": 248,
+      "forksCount": 35,
+      "language": "Go",
+      "topics": [
+        "auto-checkin",
+        "chatops",
+        "cross-seed",
+        "docker",
+        "flutter",
+        "golang",
+        "iyuu",
+        "mcp",
+        "media-library",
+        "nas",
+        "onebot",
+        "private-tracker",
+        "pt",
+        "qbittorrent",
+        "rss",
+        "seedbox",
+        "self-hosted",
+        "telegram-bot",
+        "torrent",
+        "transmission"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sunerpy/pt-tools/releases{/id}",
+      "updatedAt": "2026-12-22T08:21:05Z",
+      "createdAt": "2024-11-25T09:01:22Z",
+      "pushedAt": "2026-12-21T23:00:09Z",
+      "downloadCount": 7765,
+      "openIssuesCount": 16,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.0",
+          "publishedAt": "2026-12-19T12:43:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.0",
+        "fileName": "pt-tools-app-arm64-v8a.apk",
+        "apkUrl": "https://github.com/sunerpy/pt-tools/releases/download/v1.5.0/pt-tools-app-arm64-v8a.apk",
+        "size": 29305852,
+        "publishedAt": "2026-12-19T12:43:42Z"
+      },
+      "latestReleaseDate": "2026-12-19T12:43:42Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-transfer",
+        "internet",
+        "messaging",
+        "multimedia",
+        "news",
+        "system",
+        "tools",
+        "new-releases"
       ]
     },
     {
@@ -2338,7 +2740,8 @@
         "video-players",
         "online-media-player",
         "security",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -2580,6 +2983,90 @@
       ]
     },
     {
+      "id": 1459201560,
+      "name": "tarn-browser",
+      "fullName": "Quavon-dev/tarn-browser",
+      "owner": {
+        "login": "Quavon-dev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/200292274?v=4"
+      },
+      "description": "Open-source Arc & Dia alternative: a keyboard-first browser built in Rust, with vertical tabs, Spaces, split view and built-in ad and tracker blocking. No account, no telemetry. On macOS, Windows, Linux, iOS and Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Quavon-dev/tarn-browser",
+      "stargazersCount": 109,
+      "forksCount": 12,
+      "language": "Rust",
+      "topics": [
+        "adblock",
+        "android",
+        "arc-alternative",
+        "browser",
+        "chromium",
+        "dia-alternative",
+        "gpui",
+        "ios",
+        "linux",
+        "macos",
+        "open-source-browser",
+        "privacy",
+        "rust",
+        "split-view",
+        "tracker-blocker",
+        "vertical-tabs",
+        "web-browser",
+        "webkit",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Quavon-dev/tarn-browser/releases{/id}",
+      "updatedAt": "2026-12-22T07:43:54Z",
+      "createdAt": "2026-11-15T20:12:43Z",
+      "pushedAt": "2026-12-22T08:12:05Z",
+      "downloadCount": 11582,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.0",
+          "publishedAt": "2026-12-07T09:38:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.0",
+        "fileName": "Tarn-v0.2.0-android.apk",
+        "apkUrl": "https://github.com/Quavon-dev/tarn-browser/releases/download/v0.2.0/Tarn-v0.2.0-android.apk",
+        "size": 73825708,
+        "publishedAt": "2026-12-07T09:38:09Z"
+      },
+      "latestReleaseDate": "2026-12-07T09:38:09Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "dns-hosts",
+        "internet",
+        "keyboard-ime",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
       "id": 775277201,
       "name": "bitscoper_cyberkit",
       "fullName": "bitscoper/bitscoper_cyberkit",
@@ -2639,7 +3126,7 @@
       "releaseRecency": 17,
       "releaseRecencyText": "Released 17 days ago",
       "trendingScore": 26.95,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/bitscoper/bitscoper_cyberkit/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2675,7 +3162,7 @@
       "description": "Self-hosted music server for a family, with native iPhone and Android apps: songs from YouTube or your own files, synced lyrics, car autoplay, offline favorites",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/aaronsuns/melarka",
-      "stargazersCount": 94,
+      "stargazersCount": 95,
       "forksCount": 5,
       "language": "Go",
       "topics": [
@@ -2701,10 +3188,10 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/aaronsuns/melarka/releases{/id}",
-      "updatedAt": "2026-12-20T12:01:14Z",
+      "updatedAt": "2026-12-22T08:26:10Z",
       "createdAt": "2026-10-09T11:13:29Z",
       "pushedAt": "2026-12-19T22:11:41Z",
-      "downloadCount": 454,
+      "downloadCount": 488,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2722,10 +3209,9 @@
         "publishedAt": "2026-12-19T22:19:56Z"
       },
       "latestReleaseDate": "2026-12-19T22:19:56Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 35.75,
-      "iconUrl": null,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/aaronsuns/melarka/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -2749,7 +3235,8 @@
         "music-audio",
         "video-players",
         "online-media-player",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -2802,7 +3289,7 @@
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
       "trendingScore": 19.56,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/IamAndelib/Tally-android/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -2827,7 +3314,8 @@
         "note",
         "security",
         "theming",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -2880,7 +3368,7 @@
       "releaseRecency": 9,
       "releaseRecencyText": "Released 9 days ago",
       "trendingScore": 20.15,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/dracarys18/cartero/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2915,7 +3403,7 @@
       "description": "Android app that shows what drains your battery (batterystats diagnosis, charging monitor, reversible fixes). No internet permission.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FoxSoftware-code/BatteryWatch",
-      "stargazersCount": 74,
+      "stargazersCount": 75,
       "forksCount": 6,
       "language": "Kotlin",
       "topics": [
@@ -2933,10 +3421,10 @@
         "shizuku"
       ],
       "releasesUrl": "https://api.github.com/repos/FoxSoftware-code/BatteryWatch/releases{/id}",
-      "updatedAt": "2026-12-20T09:46:14Z",
+      "updatedAt": "2026-12-22T04:39:52Z",
       "createdAt": "2026-11-25T21:56:16Z",
       "pushedAt": "2026-12-16T19:11:16Z",
-      "downloadCount": 2956,
+      "downloadCount": 2999,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2954,9 +3442,8 @@
         "publishedAt": "2026-12-15T08:04:47Z"
       },
       "latestReleaseDate": "2026-12-15T08:04:47Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
-      "trendingScore": 111.2,
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
       "iconUrl": "https://raw.githubusercontent.com/FoxSoftware-code/BatteryWatch/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -2980,7 +3467,8 @@
         "battery",
         "development",
         "internet",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -3044,7 +3532,7 @@
       "releaseRecency": 36,
       "releaseRecencyText": "Released 36 days ago",
       "trendingScore": 33.79,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/dznass-cmd/RadarRSS/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -3154,6 +3642,89 @@
         "online-media-player",
         "podcast",
         "trending"
+      ]
+    },
+    {
+      "id": 1340113964,
+      "name": "expanda",
+      "fullName": "diegomarzaa/expanda",
+      "owner": {
+        "login": "diegomarzaa",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/108425111?v=4"
+      },
+      "description": "Offline text expander for Android. Use Espanso YAML snippets, forms and custom text actions with your keyboard. No Internet permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/diegomarzaa/expanda",
+      "stargazersCount": 64,
+      "forksCount": 8,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility-service",
+        "android",
+        "android-app",
+        "automation",
+        "espanso",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "offline-first",
+        "open-source",
+        "privacy",
+        "productivity",
+        "snippets",
+        "text-expander",
+        "text-expansion",
+        "text-replacement"
+      ],
+      "releasesUrl": "https://api.github.com/repos/diegomarzaa/expanda/releases{/id}",
+      "updatedAt": "2026-12-22T06:21:35Z",
+      "createdAt": "2026-08-19T23:43:09Z",
+      "pushedAt": "2026-12-20T12:09:57Z",
+      "downloadCount": 1519,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.4.1",
+          "publishedAt": "2026-12-20T12:09:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.4.1",
+        "fileName": "Expanda-v0.4.1-foss-release.apk",
+        "apkUrl": "https://github.com/diegomarzaa/expanda/releases/download/v0.4.1/Expanda-v0.4.1-foss-release.apk",
+        "size": 3221320,
+        "publishedAt": "2026-12-20T12:09:57Z"
+      },
+      "latestReleaseDate": "2026-12-20T12:09:57Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/diegomarzaa/expanda/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "keyboard-ime",
+        "security",
+        "system",
+        "tools",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -3400,6 +3971,93 @@
       ]
     },
     {
+      "id": 1424484523,
+      "name": "lumtub",
+      "fullName": "0x696c757a696f/lumtub",
+      "owner": {
+        "login": "0x696c757a696f",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/39948247?v=4"
+      },
+      "description": "Cross-platform YouTube client with mpv playback, local recommendations, bilingual subtitles and live danmaku.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/0x696c757a696f/lumtub",
+      "stargazersCount": 56,
+      "forksCount": 6,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-tv",
+        "bilingual-subtitles",
+        "danmuku",
+        "desktop-app",
+        "flutter",
+        "ios",
+        "ipados",
+        "libmpv",
+        "linux",
+        "macos",
+        "mobile-app",
+        "mpv",
+        "privacy",
+        "rust",
+        "sponsorblock",
+        "windows",
+        "youtube",
+        "youtube-client",
+        "yt-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/0x696c757a696f/lumtub/releases{/id}",
+      "updatedAt": "2026-12-16T17:38:32Z",
+      "createdAt": "2026-10-18T14:51:48Z",
+      "pushedAt": "2026-12-22T08:03:46Z",
+      "downloadCount": 16928,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.95-845c6ef",
+          "publishedAt": "2026-12-19T16:28:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.95-845c6ef",
+        "fileName": "Lumtub_0.2.95-845c6ef_android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/0x696c757a696f/lumtub/releases/download/v0.2.95-845c6ef/Lumtub_0.2.95-845c6ef_android-arm64-v8a.apk",
+        "size": 67846972,
+        "publishedAt": "2026-12-19T16:28:57Z"
+      },
+      "latestReleaseDate": "2026-12-19T16:28:57Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/0x696c757a696f/lumtub/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "local-media-player",
+        "video-players",
+        "online-media-player",
+        "security",
+        "streaming-app",
+        "translation-dictionary",
+        "new-releases"
+      ]
+    },
+    {
       "id": 981425954,
       "name": "Moonala-Web-Browser",
       "fullName": "MoonDevelopmentsLLC/Moonala-Web-Browser",
@@ -3488,7 +4146,7 @@
       "description": "Fast, privacy-focused Android browser with a built-in ad blocker, smart popup guard, media player and universal video downloader. Built with Kotlin and Jetpack Compose.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/aman-nitb-cse/Aurex-Browser",
-      "stargazersCount": 47,
+      "stargazersCount": 48,
       "forksCount": 6,
       "language": "Kotlin",
       "topics": [
@@ -3514,10 +4172,10 @@
         "yt-dlp-gui"
       ],
       "releasesUrl": "https://api.github.com/repos/aman-nitb-cse/Aurex-Browser/releases{/id}",
-      "updatedAt": "2026-12-20T22:11:03Z",
+      "updatedAt": "2026-12-22T06:03:53Z",
       "createdAt": "2026-11-15T10:19:48Z",
       "pushedAt": "2026-12-13T19:54:38Z",
-      "downloadCount": 6719,
+      "downloadCount": 6842,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3535,9 +4193,8 @@
         "publishedAt": "2026-12-11T17:18:11Z"
       },
       "latestReleaseDate": "2026-12-11T17:18:11Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 93.11,
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
       "iconUrl": "https://raw.githubusercontent.com/aman-nitb-cse/Aurex-Browser/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
       "apkSecurity": {
         "status": "pending",
@@ -3562,7 +4219,253 @@
         "multimedia",
         "video-players",
         "security",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1397132489,
+      "name": "klipino",
+      "fullName": "saroo98/klipino",
+      "owner": {
+        "login": "saroo98",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/52630822?v=4"
+      },
+      "description": "Offline clipboard history for Android. Save text and pictures, search past copies and paste with any keyboard. Powered by Shizuku. No ads, telemetry or internet permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/saroo98/klipino",
+      "stargazersCount": 41,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-clipboard",
+        "android-widget",
+        "clipboard",
+        "clipboard-history",
+        "clipboard-manager",
+        "copy-paste",
+        "kotlin",
+        "offline-first",
+        "privacy",
+        "quick-settings-tile",
+        "shizuku",
+        "shizuku-api"
+      ],
+      "releasesUrl": "https://api.github.com/repos/saroo98/klipino/releases{/id}",
+      "updatedAt": "2026-12-22T05:48:28Z",
+      "createdAt": "2026-09-30T06:06:38Z",
+      "pushedAt": "2026-12-22T00:50:51Z",
+      "downloadCount": 1450,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.0",
+          "publishedAt": "2026-12-21T22:54:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.0",
+        "fileName": "Klipino.apk",
+        "apkUrl": "https://github.com/saroo98/klipino/releases/download/v2.0.0/Klipino.apk",
+        "size": 3715133,
+        "publishedAt": "2026-12-21T22:54:38Z"
+      },
+      "latestReleaseDate": "2026-12-21T22:54:38Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "app-manager",
+        "internet",
+        "keyboard-ime",
+        "security",
+        "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1452793364,
+      "name": "gamut",
+      "fullName": "serptail/gamut",
+      "owner": {
+        "login": "serptail",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/121260820?v=4"
+      },
+      "description": "Free, open source music app for Android. Stream any song, download for offline, identify music with Shazam, equalizer and Mods, synced lyrics, and automatic in-app updates. No ads, no account needed.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/serptail/gamut",
+      "stargazersCount": 41,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "ad-free",
+        "android",
+        "android-app",
+        "foss",
+        "jetpack-compos",
+        "kotlin",
+        "material3",
+        "media3",
+        "music-player",
+        "music-streamin",
+        "newpipe",
+        "shazam",
+        "synced-lyrics",
+        "youtube-music",
+        "yt-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/serptail/gamut/releases{/id}",
+      "updatedAt": "2026-12-21T09:15:01Z",
+      "createdAt": "2026-11-10T14:46:39Z",
+      "pushedAt": "2026-12-19T16:42:25Z",
+      "downloadCount": 12683,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.0",
+          "publishedAt": "2026-12-19T16:32:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.0",
+        "fileName": "gamut-release-universal-2.0.0.apk",
+        "apkUrl": "https://github.com/serptail/gamut/releases/download/v2.0.0/gamut-release-universal-2.0.0.apk",
+        "size": 69778955,
+        "publishedAt": "2026-12-19T16:32:20Z"
+      },
+      "latestReleaseDate": "2026-12-19T16:32:20Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1337552957,
+      "name": "CassetteCat",
+      "fullName": "samyyy2311/CassetteCat",
+      "owner": {
+        "login": "samyyy2311",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/142334685?v=4"
+      },
+      "description": "A music player for Android. Plays your own files, Jellyfin and Navidrome/Subsonic servers, and internet radio, with synced lyrics, an equalizer, Android Auto and a Listening Record. No account or tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/samyyy2311/CassetteCat",
+      "stargazersCount": 38,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "android-auto",
+        "equalizer",
+        "fdroid",
+        "hi-res-audio",
+        "internet-radio-player",
+        "jellyfin",
+        "jetpack-compose",
+        "kotlin",
+        "librefm",
+        "local-first",
+        "lrclib",
+        "mp3",
+        "music",
+        "music-player",
+        "navidrome",
+        "offline-first",
+        "open-source",
+        "scrobbling",
+        "subsonic"
+      ],
+      "releasesUrl": "https://api.github.com/repos/samyyy2311/CassetteCat/releases{/id}",
+      "updatedAt": "2026-12-21T05:40:30Z",
+      "createdAt": "2026-08-17T19:10:26Z",
+      "pushedAt": "2026-12-21T11:36:50Z",
+      "downloadCount": 1568,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.12.0",
+          "publishedAt": "2026-12-12T13:17:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.12.0",
+        "fileName": "CassetteCat-v1.12.0.apk",
+        "apkUrl": "https://github.com/samyyy2311/CassetteCat/releases/download/v1.12.0/CassetteCat-v1.12.0.apk",
+        "size": 8401600,
+        "publishedAt": "2026-12-12T13:17:45Z"
+      },
+      "latestReleaseDate": "2026-12-12T13:17:45Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "online-media-player",
+        "radio",
+        "new-releases"
       ]
     },
     {
@@ -3636,7 +4539,85 @@
         "file-transfer",
         "internet",
         "news",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1253420076,
+      "name": "QuickSlate",
+      "fullName": "musaddiqbaluch/QuickSlate",
+      "owner": {
+        "login": "musaddiqbaluch",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/288562449?v=4"
+      },
+      "description": "QuickSlate is a lightweight Android Quick Settings tile utility toolkit providing fast, offline system tools, shortcuts, and utilities directly from the notification shade. Built for speed and minimalism, it enables instant system-level actions without opening apps, background services, or internet access.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/musaddiqbaluch/QuickSlate",
+      "stargazersCount": 29,
+      "forksCount": 1,
+      "language": "Java",
+      "topics": [
+        "android-app",
+        "android-tools",
+        "android-utility",
+        "java",
+        "material-design",
+        "offline",
+        "productivity-app",
+        "quick-settings-tile",
+        "shizuku",
+        "shizuku-android",
+        "shizuku-app",
+        "tiles",
+        "utility"
+      ],
+      "releasesUrl": "https://api.github.com/repos/musaddiqbaluch/QuickSlate/releases{/id}",
+      "updatedAt": "2026-12-22T04:45:35Z",
+      "createdAt": "2026-05-29T12:49:49Z",
+      "pushedAt": "2026-12-19T12:16:43Z",
+      "downloadCount": 2310,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6",
+          "publishedAt": "2026-12-19T11:55:27Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6",
+        "fileName": "QuickSlate.1.6.apk",
+        "apkUrl": "https://github.com/musaddiqbaluch/QuickSlate/releases/download/v1.6/QuickSlate.1.6.apk",
+        "size": 10099716,
+        "publishedAt": "2026-12-19T11:55:27Z"
+      },
+      "latestReleaseDate": "2026-12-19T11:55:27Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "app-manager",
+        "internet",
+        "system",
+        "tools",
+        "new-releases"
       ]
     },
     {
@@ -3724,6 +4705,77 @@
       ]
     },
     {
+      "id": 1155537252,
+      "name": "KyuubiMask",
+      "fullName": "soraiyu/KyuubiMask",
+      "owner": {
+        "login": "soraiyu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/3414347?v=4"
+      },
+      "description": "Privacy-first Android app that masks notification content to prevent shoulder surfing. No internet, no data collection. / 通知内容を隠すプライバシー優先のAndroidアプリ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/soraiyu/KyuubiMask",
+      "stargazersCount": 24,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "fdroid",
+        "kotlin",
+        "notification",
+        "notification-masking",
+        "open-source",
+        "privacy",
+        "shoulder-surfing"
+      ],
+      "releasesUrl": "https://api.github.com/repos/soraiyu/KyuubiMask/releases{/id}",
+      "updatedAt": "2026-12-17T03:50:11Z",
+      "createdAt": "2026-02-11T16:14:27Z",
+      "pushedAt": "2026-12-20T14:33:17Z",
+      "downloadCount": 470,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.9.5",
+          "publishedAt": "2026-12-15T12:26:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.9.5",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/soraiyu/KyuubiMask/releases/download/v1.9.5/app-release.apk",
+        "size": 2196046,
+        "publishedAt": "2026-12-15T12:26:56Z"
+      },
+      "latestReleaseDate": "2026-12-15T12:26:56Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1137055614,
       "name": "freqcast",
       "fullName": "z0rats/freqcast",
@@ -3799,7 +4851,85 @@
         "online-media-player",
         "radio",
         "streaming-app",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1479075225,
+      "name": "modafox-browser",
+      "fullName": "abidhasansojib/modafox-browser",
+      "owner": {
+        "login": "abidhasansojib",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/132114353?v=4"
+      },
+      "description": "ModaFox - Android browser built on Mozilla GeckoView with Firefox add-ons, media capture, and a multi-part download manager.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/abidhasansojib/modafox-browser",
+      "stargazersCount": 21,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-browser",
+        "arkstore",
+        "browser",
+        "download-manager",
+        "firefox",
+        "firefox-addons",
+        "firefox-extensions",
+        "geckoview",
+        "modafox",
+        "modafox-browser",
+        "open-source",
+        "privacy-browser",
+        "web-browser"
+      ],
+      "releasesUrl": "https://api.github.com/repos/abidhasansojib/modafox-browser/releases{/id}",
+      "updatedAt": "2026-12-21T20:49:57Z",
+      "createdAt": "2026-12-01T09:17:41Z",
+      "pushedAt": "2026-12-22T08:32:43Z",
+      "downloadCount": 1626,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7.1",
+          "publishedAt": "2026-12-22T08:32:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7.1",
+        "fileName": "ModaFox-1.7.1-universal.apk",
+        "apkUrl": "https://github.com/abidhasansojib/modafox-browser/releases/download/v1.7.1/ModaFox-1.7.1-universal.apk",
+        "size": 261675591,
+        "publishedAt": "2026-12-22T08:32:04Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:32:04Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "internet",
+        "multimedia",
+        "new-releases"
       ]
     },
     {
@@ -3875,6 +5005,2489 @@
         "sports-health",
         "time",
         "trending"
+      ]
+    },
+    {
+      "id": 1318976394,
+      "name": "StarStream",
+      "fullName": "xuewexin/StarStream",
+      "owner": {
+        "login": "xuewexin",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/180822944?v=4"
+      },
+      "description": "🌟 星流 StarStream | 网页视频嗅探 + M3U8/HLS 多线程下载器 | 猫抓(CatCatch)/IDM 现代替代 | Chrome/Edge 扩展 + Windows 客户端 | 自动展开 1080P/4K 全清晰度 | 支持直播式 HLS 录制 | Web video sniffer & m3u8 downloader powered by FFmpeg / N_m3u8DL-RE / yt-dlp",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/xuewexin/StarStream",
+      "stargazersCount": 19,
+      "forksCount": 0,
+      "language": "Python",
+      "topics": [
+        "bilibili-downloader",
+        "browser-extension",
+        "cat-catch",
+        "catcatch",
+        "chrome-extension",
+        "dash",
+        "douyin-downloader",
+        "ffmpeg",
+        "hls",
+        "hls-downloader",
+        "idm",
+        "m3u8",
+        "m3u8-downloader",
+        "manifest-v3",
+        "media-downloader",
+        "n-m3u8dl-re",
+        "stream-downloader",
+        "video-downloader",
+        "video-sniffer",
+        "yt-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xuewexin/StarStream/releases{/id}",
+      "updatedAt": "2026-12-17T12:12:45Z",
+      "createdAt": "2026-08-01T04:53:36Z",
+      "pushedAt": "2026-12-17T15:59:35Z",
+      "downloadCount": 394,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.4.1",
+          "publishedAt": "2026-12-17T15:59:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.4.1",
+        "fileName": "StarStream-Android-v3.4.1.apk",
+        "apkUrl": "https://github.com/xuewexin/StarStream/releases/download/v3.4.1/StarStream-Android-v3.4.1.apk",
+        "size": 89005959,
+        "publishedAt": "2026-12-17T15:59:35Z"
+      },
+      "latestReleaseDate": "2026-12-17T15:59:35Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-transfer",
+        "internet",
+        "multimedia",
+        "video-players",
+        "network-analyzer",
+        "online-media-player",
+        "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1498250782,
+      "name": "mohnish-island",
+      "fullName": "mohnish-ydv/mohnish-island",
+      "owner": {
+        "login": "mohnish-ydv",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/298659082?v=4"
+      },
+      "description": "Free, open-source Dynamic Island-style live activities pill for Android. No ads, no tracking, no INTERNET permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mohnish-ydv/mohnish-island",
+      "stargazersCount": 15,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "customization",
+        "dynamic-island",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "live-activities",
+        "notification",
+        "open-source"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mohnish-ydv/mohnish-island/releases{/id}",
+      "updatedAt": "2026-12-21T20:09:03Z",
+      "createdAt": "2026-12-15T19:16:22Z",
+      "pushedAt": "2026-12-21T17:03:06Z",
+      "downloadCount": 1096,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.2.40",
+          "publishedAt": "2026-12-19T01:50:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.2.40",
+        "fileName": "Mohnish-Island-v4.2.40.apk",
+        "apkUrl": "https://github.com/mohnish-ydv/mohnish-island/releases/download/v4.2.40/Mohnish-Island-v4.2.40.apk",
+        "size": 9328218,
+        "publishedAt": "2026-12-19T01:50:49Z"
+      },
+      "latestReleaseDate": "2026-12-19T01:50:49Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/mohnish-ydv/mohnish-island/main/docs/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1335937795,
+      "name": "moyue",
+      "fullName": "ouyangyanhuo/moyue",
+      "owner": {
+        "login": "ouyangyanhuo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/48152281?v=4"
+      },
+      "description": "一款面向手机阅读场景原生的 Markdown、HTML、TXT、EPUB 和 RSS 原生高性能解析阅读器。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ouyangyanhuo/moyue",
+      "stargazersCount": 14,
+      "forksCount": 2,
+      "language": "Dart",
+      "topics": [
+        "atom-reader",
+        "flutter",
+        "html-reader",
+        "liquid-glass",
+        "markdown-editor",
+        "markdown-reader",
+        "rss-reader",
+        "txt-reader"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ouyangyanhuo/moyue/releases{/id}",
+      "updatedAt": "2026-12-17T06:02:02Z",
+      "createdAt": "2026-08-16T13:01:10Z",
+      "pushedAt": "2026-12-22T07:30:32Z",
+      "downloadCount": 195,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.5",
+          "publishedAt": "2026-12-17T12:34:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.5",
+        "fileName": "moyue-application-1.1.5-universal.apk",
+        "apkUrl": "https://github.com/ouyangyanhuo/moyue/releases/download/v1.1.5/moyue-application-1.1.5-universal.apk",
+        "size": 94971094,
+        "publishedAt": "2026-12-17T12:34:36Z"
+      },
+      "latestReleaseDate": "2026-12-17T12:34:36Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/ouyangyanhuo/moyue/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ebook-reader",
+        "internet",
+        "news",
+        "text-editor",
+        "writing",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1201004084,
+      "name": "Scanly",
+      "fullName": "c1ph3rj/Scanly",
+      "owner": {
+        "login": "c1ph3rj",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/77578241?v=4"
+      },
+      "description": "Scanly is an open-source Android document scanner that uses on-device AI to detect document edges and corners, delivering clean, precise scans — no internet or login required.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/c1ph3rj/Scanly",
+      "stargazersCount": 10,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "android-application",
+        "android-document-viewer",
+        "android-scanner",
+        "document-scan",
+        "document-scanner",
+        "document-scanner-app",
+        "document-scanning",
+        "open-source"
+      ],
+      "releasesUrl": "https://api.github.com/repos/c1ph3rj/Scanly/releases{/id}",
+      "updatedAt": "2026-11-29T17:33:39Z",
+      "createdAt": "2026-04-04T04:49:03Z",
+      "pushedAt": "2026-12-22T07:05:56Z",
+      "downloadCount": 324,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.26",
+          "publishedAt": "2026-12-20T05:11:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.26",
+        "fileName": "scanly-v1.0.26.apk",
+        "apkUrl": "https://github.com/c1ph3rj/Scanly/releases/download/v1.0.26/scanly-v1.0.26.apk",
+        "size": 121143479,
+        "publishedAt": "2026-12-20T05:11:55Z"
+      },
+      "latestReleaseDate": "2026-12-20T05:11:55Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/c1ph3rj/Scanly/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "internet",
+        "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1349614351,
+      "name": "ComfortDL",
+      "fullName": "d-gibr1l/ComfortDL",
+      "owner": {
+        "login": "d-gibr1l",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/86239430?v=4"
+      },
+      "description": "ComfortDL (Comfort DL): free, open-source downloader for videos, galleries and music on Android, built on yt-dlp, gallery-dl and Instaloader",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/d-gibr1l/ComfortDL",
+      "stargazersCount": 9,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "downloader",
+        "downloader-for-youtube",
+        "downloadervideo",
+        "downloading",
+        "gallery-dl",
+        "gallery-dl-gui",
+        "instaloader",
+        "jetpack-compose",
+        "kotlin",
+        "music-download-tool",
+        "music-downloader",
+        "seal-alternative",
+        "spotify",
+        "spotify-downloader",
+        "spotify-playlist",
+        "yt-dlp",
+        "yt-dlp-gui",
+        "yt-dlp-wrapper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/d-gibr1l/ComfortDL/releases{/id}",
+      "updatedAt": "2026-12-20T14:56:58Z",
+      "createdAt": "2026-08-28T13:11:58Z",
+      "pushedAt": "2026-12-21T22:50:44Z",
+      "downloadCount": 913,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7.0",
+          "publishedAt": "2026-12-21T22:50:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7.0",
+        "fileName": "Comfort-1.7.0-universal.apk",
+        "apkUrl": "https://github.com/d-gibr1l/ComfortDL/releases/download/v1.7.0/Comfort-1.7.0-universal.apk",
+        "size": 53772913,
+        "publishedAt": "2026-12-21T22:50:26Z"
+      },
+      "latestReleaseDate": "2026-12-21T22:50:26Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/d-gibr1l/ComfortDL/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-transfer",
+        "gallery",
+        "internet",
+        "music-audio",
+        "online-media-player",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1327394224,
+      "name": "fips2go",
+      "fullName": "fr34aky/fips2go",
+      "owner": {
+        "login": "fr34aky",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/162515565?v=4"
+      },
+      "description": "FIPS mesh node on Android: the apps you choose reach the mesh by .fips names and keep their normal internet. Exit nodes, public domains over the mesh, Bluetooth links, and updates that work with no internet. Reproducible builds.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/fr34aky/fips2go",
+      "stargazersCount": 9,
+      "forksCount": 2,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "fips",
+        "ipv6",
+        "kotlin",
+        "mesh-network",
+        "nostr",
+        "rust",
+        "vpnservice"
+      ],
+      "releasesUrl": "https://api.github.com/repos/fr34aky/fips2go/releases{/id}",
+      "updatedAt": "2026-12-09T14:47:51Z",
+      "createdAt": "2026-08-08T03:56:47Z",
+      "pushedAt": "2026-12-22T07:10:49Z",
+      "downloadCount": 1684,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.21.0",
+          "publishedAt": "2026-12-14T16:24:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.21.0",
+        "fileName": "fips-android-v0.21.0-universal.apk",
+        "apkUrl": "https://github.com/fr34aky/fips2go/releases/download/v0.21.0/fips-android-v0.21.0-universal.apk",
+        "size": 77093438,
+        "publishedAt": "2026-12-14T16:24:36Z"
+      },
+      "latestReleaseDate": "2026-12-14T16:24:36Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "connectivity",
+        "internet",
+        "social-network",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1257208471,
+      "name": "DocBox",
+      "fullName": "yuzlyn/DocBox",
+      "owner": {
+        "login": "yuzlyn",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/118119767?v=4"
+      },
+      "description": "Markdown notebook and ebook reader for Android: local-first, vertical (top-to-bottom) text, Material 3 Expressive. Plain .md files, no account, no INTERNET permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yuzlyn/DocBox",
+      "stargazersCount": 7,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "apk",
+        "ebook-reader",
+        "epub",
+        "jetpack-compose",
+        "kotlin",
+        "local-first",
+        "markdown",
+        "markdown-editor",
+        "material-design",
+        "material3",
+        "note-taking",
+        "notes",
+        "offline",
+        "privacy",
+        "room",
+        "vertical-text"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yuzlyn/DocBox/releases{/id}",
+      "updatedAt": "2026-12-22T04:23:09Z",
+      "createdAt": "2026-06-02T13:15:28Z",
+      "pushedAt": "2026-12-22T02:13:10Z",
+      "downloadCount": 254,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.10",
+          "publishedAt": "2026-12-22T02:19:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.10",
+        "fileName": "DocBox-2.4.10.apk",
+        "apkUrl": "https://github.com/yuzlyn/DocBox/releases/download/v2.4.10/DocBox-2.4.10.apk",
+        "size": 61448370,
+        "publishedAt": "2026-12-22T02:19:50Z"
+      },
+      "latestReleaseDate": "2026-12-22T02:19:50Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ebook-reader",
+        "internet",
+        "note",
+        "reading",
+        "security",
+        "text-editor",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1496509960,
+      "name": "VidSave",
+      "fullName": "12378712778/VidSave",
+      "owner": {
+        "login": "12378712778",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/233744549?v=4"
+      },
+      "description": "Free, ad-free open-source Android video downloader, M3U8 downloader, HLS & WebView video sniffer: yt-dlp (YouTube/X/Twitter/Telegram), FFmpeg M3U8 to MP4, 403 self-healing resume & AES-256-GCM encrypted private video vault (GPL-3.0 APK). 免费无广告开源安卓视频下载器：网页视频嗅探(猫抓)、M3U8下载转MP4、HLS下载、推特视频下载、电报TG视频下载、断点续传防403、本地加密隐藏视频、私密相册与私密视频保险箱。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/12378712778/VidSave",
+      "stargazersCount": 5,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "encryption",
+        "exoplayer",
+        "ffmpeg",
+        "hls",
+        "hls-downloader",
+        "kotlin",
+        "m3u8",
+        "m3u8-downloader",
+        "open-source",
+        "privacy",
+        "telegram-downloader",
+        "twitter-downloader",
+        "video-downloader",
+        "video-sniffer",
+        "video-vault",
+        "webview",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/12378712778/VidSave/releases{/id}",
+      "updatedAt": "2026-12-22T04:00:06Z",
+      "createdAt": "2026-12-14T15:15:12Z",
+      "pushedAt": "2026-12-22T03:33:44Z",
+      "downloadCount": 47,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.6.16",
+          "publishedAt": "2026-12-22T03:37:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.6.16",
+        "fileName": "VidSave-v4.6.16-arm64-v8a.apk",
+        "apkUrl": "https://github.com/12378712778/VidSave/releases/download/v4.6.16/VidSave-v4.6.16-arm64-v8a.apk",
+        "size": 57129010,
+        "publishedAt": "2026-12-22T03:37:16Z"
+      },
+      "latestReleaseDate": "2026-12-22T03:37:16Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/12378712778/VidSave/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "file-encryption",
+        "file-transfer",
+        "internet",
+        "messaging",
+        "multimedia",
+        "video-players",
+        "network-analyzer",
+        "online-media-player",
+        "security",
+        "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1502715796,
+      "name": "smartisan-reader-rss",
+      "fullName": "BBBBQAQ/smartisan-reader-rss",
+      "owner": {
+        "login": "BBBBQAQ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/256494786?v=4"
+      },
+      "description": "锤子阅读 · RSS 版 —— 优雅阅读永不过时。基于原版锤子阅读深度改造的纯 RSS 阅读器，无登录、无推送、无广告。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/BBBBQAQ/smartisan-reader-rss",
+      "stargazersCount": 5,
+      "forksCount": 1,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "feed-reader",
+        "rss",
+        "rss-reader",
+        "smartisan-reader"
+      ],
+      "releasesUrl": "https://api.github.com/repos/BBBBQAQ/smartisan-reader-rss/releases{/id}",
+      "updatedAt": "2026-12-20T04:46:10Z",
+      "createdAt": "2026-12-19T00:50:01Z",
+      "pushedAt": "2026-12-22T02:41:59Z",
+      "downloadCount": 136,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.6.48",
+          "publishedAt": "2026-12-22T02:40:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.6.48",
+        "fileName": "smartisan-reader-rss-5.6.48.apk",
+        "apkUrl": "https://github.com/BBBBQAQ/smartisan-reader-rss/releases/download/v5.6.48/smartisan-reader-rss-5.6.48.apk",
+        "size": 19926076,
+        "publishedAt": "2026-12-22T02:40:43Z"
+      },
+      "latestReleaseDate": "2026-12-22T02:40:43Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/BBBBQAQ/smartisan-reader-rss/main/assets/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "news",
+        "reading",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1413474191,
+      "name": "upr-proxy",
+      "fullName": "storm2801/upr-proxy",
+      "owner": {
+        "login": "storm2801",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/136759638?v=4"
+      },
+      "description": "Navega por Internet en la WiFi de la UPR desde Android. VPN local, login automático del portal cautivo y actualizaciones firmadas.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/storm2801/upr-proxy",
+      "stargazersCount": 5,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "app",
+        "captive-portal",
+        "cuba",
+        "java",
+        "pfsense",
+        "proxy",
+        "proxy-server",
+        "university",
+        "upr",
+        "vpn",
+        "vpn-service"
+      ],
+      "releasesUrl": "https://api.github.com/repos/storm2801/upr-proxy/releases{/id}",
+      "updatedAt": "2026-12-22T00:52:36Z",
+      "createdAt": "2026-10-10T17:27:38Z",
+      "pushedAt": "2026-12-21T22:08:59Z",
+      "downloadCount": 211,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.2",
+          "publishedAt": "2026-12-21T22:13:33Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.2",
+        "fileName": "UPRProxy-2.0.2.apk",
+        "apkUrl": "https://github.com/storm2801/upr-proxy/releases/download/v2.0.2/UPRProxy-2.0.2.apk",
+        "size": 4553046,
+        "publishedAt": "2026-12-21T22:13:33Z"
+      },
+      "latestReleaseDate": "2026-12-21T22:13:33Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/storm2801/upr-proxy/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "connectivity",
+        "internet",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1438217274,
+      "name": "buerstli",
+      "fullName": "damnms/buerstli",
+      "owner": {
+        "login": "damnms",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/40913090?v=4"
+      },
+      "description": "Android app for Bluetooth toothbrushes – no account, no internet permission. Laifen, Philips Sonicare, Oral-B, Oclean, Xiaomi.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/damnms/buerstli",
+      "stargazersCount": 5,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "ble",
+        "bluetooth-low-energy",
+        "degoogle",
+        "electric-toothbrush",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "laifen",
+        "obtainium",
+        "obtainium-apps",
+        "oclean",
+        "oral-b",
+        "privacy",
+        "sonicare",
+        "toothbrush",
+        "xiaomi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/damnms/buerstli/releases{/id}",
+      "updatedAt": "2026-12-22T00:45:42Z",
+      "createdAt": "2026-10-29T09:41:54Z",
+      "pushedAt": "2026-12-21T13:23:03Z",
+      "downloadCount": 147,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.22.0",
+          "publishedAt": "2026-12-16T14:52:33Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.22.0",
+        "fileName": "buerstli-0.22.0.apk",
+        "apkUrl": "https://github.com/damnms/buerstli/releases/download/v0.22.0/buerstli-0.22.0.apk",
+        "size": 1424206,
+        "publishedAt": "2026-12-16T14:52:33Z"
+      },
+      "latestReleaseDate": "2026-12-16T14:52:33Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "16b97d27016b20d1b111ab58e80541ce180b75da2e48ccf026a9f0c063b57d01",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:37Z"
+      },
+      "categories": [
+        "connectivity",
+        "internet",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1503734034,
+      "name": "DastLauncher",
+      "fullName": "danielsebesta/DastLauncher",
+      "owner": {
+        "login": "danielsebesta",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/44812120?v=4"
+      },
+      "description": "Yet another minimal list-based Android launcher. One-handed, Material 3 Expressive, no internet permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/danielsebesta/DastLauncher",
+      "stargazersCount": 4,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-launcher",
+        "foss",
+        "jetpack-compose",
+        "kotlin",
+        "launcher",
+        "material-you",
+        "material3",
+        "offline-first",
+        "one-handed",
+        "privacy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/danielsebesta/DastLauncher/releases{/id}",
+      "updatedAt": "2026-12-20T16:56:24Z",
+      "createdAt": "2026-12-19T21:59:18Z",
+      "pushedAt": "2026-12-22T08:31:06Z",
+      "downloadCount": 63,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.4",
+          "publishedAt": "2026-12-22T03:46:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.4",
+        "fileName": "DastLauncher-v0.1.4.apk",
+        "apkUrl": "https://github.com/danielsebesta/DastLauncher/releases/download/v0.1.4/DastLauncher-v0.1.4.apk",
+        "size": 9654020,
+        "publishedAt": "2026-12-22T03:46:56Z"
+      },
+      "latestReleaseDate": "2026-12-22T03:46:56Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/danielsebesta/DastLauncher/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "launcher",
+        "security",
+        "theming",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1230701102,
+      "name": "sonixy",
+      "fullName": "nourddinak/sonixy",
+      "owner": {
+        "login": "nourddinak",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/123008690?v=4"
+      },
+      "description": "Free music downloader & offline player for Android. Paste a Spotify, YouTube Music, SoundCloud, Deezer or Apple Music link: tagged songs with cover art, synced lyrics you can translate, and music videos. Sonixy Connect plays it on Windows & Mac. No ads, no account.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/nourddinak/sonixy",
+      "stargazersCount": 4,
+      "forksCount": 0,
+      "language": "HTML",
+      "topics": [
+        "android",
+        "android-app",
+        "apk",
+        "freeware",
+        "jetpack-compose",
+        "kotlin",
+        "lyrics",
+        "macos",
+        "mp3-downloader",
+        "music-downloader",
+        "music-player",
+        "music-videos",
+        "no-ads",
+        "offline-music",
+        "soundcloud-downloader",
+        "spotify-downloader",
+        "synced-lyrics",
+        "windows-app",
+        "youtube-music-downloader",
+        "yt-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nourddinak/sonixy/releases{/id}",
+      "updatedAt": "2026-12-21T12:47:19Z",
+      "createdAt": "2026-05-06T08:35:09Z",
+      "pushedAt": "2026-12-21T09:23:00Z",
+      "downloadCount": 869,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.17",
+          "publishedAt": "2026-12-21T09:22:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.17",
+        "fileName": "Sonixy-v1.4.17-code29-release.apk",
+        "apkUrl": "https://github.com/nourddinak/sonixy/releases/download/v1.4.17/Sonixy-v1.4.17-code29-release.apk",
+        "size": 39574453,
+        "publishedAt": "2026-12-21T09:22:12Z"
+      },
+      "latestReleaseDate": "2026-12-21T09:22:12Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-transfer",
+        "internet",
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1387862538,
+      "name": "zenithw-android",
+      "fullName": "boranseasonnew/zenithw-android",
+      "owner": {
+        "login": "boranseasonnew",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/214559288?v=4"
+      },
+      "description": "⚡ ZenithW for Android — a native Kotlin + Jetpack Compose video downloader powered by yt-dlp. Fast, clean and open-source.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/boranseasonnew/zenithw-android",
+      "stargazersCount": 4,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "convert",
+        "converter",
+        "image",
+        "image-processing",
+        "instagram",
+        "instagram-downloader",
+        "mediatools",
+        "remux",
+        "seal",
+        "youtube",
+        "youtube-downloader",
+        "yt-dlp-gui",
+        "yt-downloader"
+      ],
+      "releasesUrl": "https://api.github.com/repos/boranseasonnew/zenithw-android/releases{/id}",
+      "updatedAt": "2026-12-15T07:05:45Z",
+      "createdAt": "2026-09-25T16:24:11Z",
+      "pushedAt": "2026-12-21T22:20:19Z",
+      "downloadCount": 587,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.1.4",
+          "publishedAt": "2026-12-20T16:09:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.1.4",
+        "fileName": "Zenith-3.1.4-stable-arm64-v8a.apk",
+        "apkUrl": "https://github.com/boranseasonnew/zenithw-android/releases/download/v3.1.4/Zenith-3.1.4-stable-arm64-v8a.apk",
+        "size": 72304884,
+        "publishedAt": "2026-12-20T16:09:13Z"
+      },
+      "latestReleaseDate": "2026-12-20T16:09:13Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/boranseasonnew/zenithw-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-transfer",
+        "internet",
+        "video-players",
+        "online-media-player",
+        "unit-converter",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1332070993,
+      "name": "Kanarek",
+      "fullName": "travnie/Kanarek",
+      "owner": {
+        "login": "travnie",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/322703530?v=4"
+      },
+      "description": "🐤 Kanarek aplikacja na Android z workerem Cloudflare",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/travnie/Kanarek",
+      "stargazersCount": 3,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "apk",
+        "atom-feed",
+        "compose",
+        "fdroid",
+        "iptv",
+        "kotlin",
+        "pl",
+        "player",
+        "playlist",
+        "radio",
+        "reader",
+        "rss",
+        "rss-feed",
+        "streams",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/travnie/Kanarek/releases{/id}",
+      "updatedAt": "2026-11-12T03:27:33Z",
+      "createdAt": "2026-08-12T13:39:36Z",
+      "pushedAt": "2026-12-22T07:31:22Z",
+      "downloadCount": 18,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "kanarek-latest",
+          "publishedAt": "2026-12-22T07:31:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "kanarek-latest",
+        "fileName": "kanarek-foss.apk",
+        "apkUrl": "https://github.com/travnie/Kanarek/releases/download/kanarek-latest/kanarek-foss.apk",
+        "size": 11714851,
+        "publishedAt": "2026-12-22T07:31:22Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:31:22Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "video-players",
+        "news",
+        "online-media-player",
+        "radio",
+        "reading",
+        "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1456734148,
+      "name": "optmobileku",
+      "fullName": "qioceky/optmobileku",
+      "owner": {
+        "login": "qioceky",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/217297688?v=4"
+      },
+      "description": "Optimasi & debloat Android tanpa root via Shizuku — Android optimizer/debloater, no root, snapshot & restore, no ads/internet.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/qioceky/optmobileku",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-optimization",
+        "app-manager",
+        "battery-optimization",
+        "bloatware-remover",
+        "debloat",
+        "jetpack-compose",
+        "kotlin",
+        "no-root",
+        "shizuku"
+      ],
+      "releasesUrl": "https://api.github.com/repos/qioceky/optmobileku/releases{/id}",
+      "updatedAt": "2026-12-22T03:58:25Z",
+      "createdAt": "2026-11-13T14:59:11Z",
+      "pushedAt": "2026-12-22T08:37:01Z",
+      "downloadCount": 128,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.1",
+          "publishedAt": "2026-12-22T08:37:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.1",
+        "fileName": "optmobileku-v1.3.1.apk",
+        "apkUrl": "https://github.com/qioceky/optmobileku/releases/download/v1.3.1/optmobileku-v1.3.1.apk",
+        "size": 8132105,
+        "publishedAt": "2026-12-22T08:37:02Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:37:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "app-manager",
+        "internet",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1157501831,
+      "name": "jiyad",
+      "fullName": "SMSMy/jiyad",
+      "owner": {
+        "login": "SMSMy",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/94212436?v=4"
+      },
+      "description": "🐎 جياد (Jiyad) — مدير تنزيلات عربي بسيط وسريع لأندرويد: فيديو وصوت وتورنت ومتصفح بدون إعلانات. Arabic-first Android downloader rebased on Maglev.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SMSMy/jiyad",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "TypeScript",
+      "topics": [
+        "1dm-alternative",
+        "adblock",
+        "android",
+        "android-app",
+        "arabic",
+        "audio-downloader",
+        "bittorrent",
+        "browser",
+        "download-manager",
+        "downloader",
+        "maglev",
+        "magnet",
+        "open-source",
+        "react-native",
+        "rtl",
+        "seal-alternative",
+        "torrent-client",
+        "torrent-downloader",
+        "video-downloader",
+        "yt-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SMSMy/jiyad/releases{/id}",
+      "updatedAt": "2026-12-21T23:03:08Z",
+      "createdAt": "2026-02-13T22:26:09Z",
+      "pushedAt": "2026-12-21T23:57:32Z",
+      "downloadCount": 22,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.1.0",
+          "publishedAt": "2026-12-21T23:57:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.1.0",
+        "fileName": "Jiyad-v3.1.0-universal.apk",
+        "apkUrl": "https://github.com/SMSMy/jiyad/releases/download/v3.1.0/Jiyad-v3.1.0-universal.apk",
+        "size": 115801577,
+        "publishedAt": "2026-12-21T23:57:32Z"
+      },
+      "latestReleaseDate": "2026-12-21T23:57:32Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "dns-hosts",
+        "file-transfer",
+        "internet",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1467469356,
+      "name": "dot-island",
+      "fullName": "isumitjatav/dot-island",
+      "owner": {
+        "login": "isumitjatav",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/334241730?v=4"
+      },
+      "description": "Dynamic Island & interactive punch-hole overlay for Android — 100% offline, zero internet permissions.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/isumitjatav/dot-island",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "dialer",
+        "dynamic-capsule",
+        "dynamic-island",
+        "jetpack-compose",
+        "kotlin",
+        "nothing-os",
+        "nothing-phone",
+        "offline",
+        "privacy",
+        "punch-hole"
+      ],
+      "releasesUrl": "https://api.github.com/repos/isumitjatav/dot-island/releases{/id}",
+      "updatedAt": "2026-12-22T00:33:27Z",
+      "createdAt": "2026-11-22T11:03:41Z",
+      "pushedAt": "2026-12-21T17:28:34Z",
+      "downloadCount": 163,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.0",
+          "publishedAt": "2026-12-21T17:12:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.0",
+        "fileName": "DotIsland-v1.4.0.apk",
+        "apkUrl": "https://github.com/isumitjatav/dot-island/releases/download/v1.4.0/DotIsland-v1.4.0.apk",
+        "size": 5044835,
+        "publishedAt": "2026-12-21T17:12:41Z"
+      },
+      "latestReleaseDate": "2026-12-21T17:12:41Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "dns-hosts",
+        "internet",
+        "phone-sms",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1473549820,
+      "name": "psppro",
+      "fullName": "CustomGPTer/psppro",
+      "owner": {
+        "login": "CustomGPTer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/215191807?v=4"
+      },
+      "description": "PSPPro: Plays your own PSP games, privately. PSPPro plays the PSP game files you own with the PPSSPP engine: ten save slots with pictures, eight controller skins, two-phone play over its own hotspot, an app lock and a game engine that is blocked from the internet. Free Android app (APK). No adverts. Download: torusapps.com/psppro",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CustomGPTer/psppro",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": null,
+      "topics": [
+        "android",
+        "android-app",
+        "android-game",
+        "apk",
+        "emulator",
+        "free",
+        "no-ads",
+        "privacy",
+        "psp-emulator",
+        "torus-apps"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CustomGPTer/psppro/releases{/id}",
+      "updatedAt": "2026-12-21T16:43:20Z",
+      "createdAt": "2026-11-26T18:44:22Z",
+      "pushedAt": "2026-12-21T09:29:38Z",
+      "downloadCount": 32,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.1",
+          "publishedAt": "2026-12-21T09:29:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.1",
+        "fileName": "PSPPro.apk",
+        "apkUrl": "https://github.com/CustomGPTer/psppro/releases/download/v1.0.1/PSPPro.apk",
+        "size": 30176476,
+        "publishedAt": "2026-12-21T09:29:39Z"
+      },
+      "latestReleaseDate": "2026-12-21T09:29:39Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "connectivity",
+        "internet",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1485583286,
+      "name": "Y-Play",
+      "fullName": "yuan-desu-ultea/Y-Play",
+      "owner": {
+        "login": "yuan-desu-ultea",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/365493195?v=4"
+      },
+      "description": "Native Android 10–16 video & audio player (Kotlin, Compose, Media3, yt-dlp, FFmpeg) — v1.5.0-Stable with Custom DoH DNS & AdBlock, Video+Audio Mux Downloader, Live FFT, FixedScale UI & 8-Rank XiTrue.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yuan-desu-ultea/Y-Play",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "adblocker",
+        "android",
+        "android-app",
+        "audio-player",
+        "audio-visualizer",
+        "equalizer",
+        "exoplayer",
+        "ffmpeg",
+        "hls-player",
+        "jetpack-compose",
+        "kotlin",
+        "media3",
+        "newpipe-extractor",
+        "picture-in-picture",
+        "private-dns",
+        "streaming-app",
+        "video-player",
+        "xitrue",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yuan-desu-ultea/Y-Play/releases{/id}",
+      "updatedAt": "2026-12-18T10:32:43Z",
+      "createdAt": "2026-12-06T09:14:01Z",
+      "pushedAt": "2026-12-21T19:06:28Z",
+      "downloadCount": 191,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.0-Stable",
+          "publishedAt": "2026-12-19T10:59:47Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6.0-Stable",
+        "fileName": "yplay-v1.6.0-Stable-universal-optimized-release-signed.apk",
+        "apkUrl": "https://github.com/yuan-desu-ultea/Y-Play/releases/download/v1.6.0-Stable/yplay-v1.6.0-Stable-universal-optimized-release-signed.apk",
+        "size": 210625010,
+        "publishedAt": "2026-12-19T10:59:47Z"
+      },
+      "latestReleaseDate": "2026-12-19T10:59:47Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "dns-hosts",
+        "file-transfer",
+        "internet",
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1488762337,
+      "name": "priva-browser",
+      "fullName": "prathmkhedkar63-oss/priva-browser",
+      "owner": {
+        "login": "prathmkhedkar63-oss",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/311047276?v=4"
+      },
+      "description": "PRIVA Browser — Open-source, privacy-first desktop (Windows) & Android web browser with built-in ad/tracker/streaming ad blocking, bottom omnibox, and dark AMOLED UI.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/prathmkhedkar63-oss/priva-browser",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "TypeScript",
+      "topics": [
+        "adblocker",
+        "android",
+        "android-browser",
+        "browser",
+        "capacitor",
+        "desktop-browser",
+        "electron",
+        "open-source",
+        "privacy",
+        "privacy-browser",
+        "react",
+        "sqlite",
+        "tailwindcss",
+        "typescript",
+        "vite",
+        "web-browser"
+      ],
+      "releasesUrl": "https://api.github.com/repos/prathmkhedkar63-oss/priva-browser/releases{/id}",
+      "updatedAt": "2026-12-20T17:09:04Z",
+      "createdAt": "2026-12-08T16:52:43Z",
+      "pushedAt": "2026-12-22T07:48:01Z",
+      "downloadCount": 89,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.7.6",
+          "publishedAt": "2026-12-22T07:50:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.7.6",
+        "fileName": "PRIVA-v1.7.6-android-release.apk",
+        "apkUrl": "https://github.com/prathmkhedkar63-oss/priva-browser/releases/download/v1.7.6/PRIVA-v1.7.6-android-release.apk",
+        "size": 3180158,
+        "publishedAt": "2026-12-22T07:50:24Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:50:24Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "internet",
+        "online-media-player",
+        "security",
+        "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1475543481,
+      "name": "UniDeck",
+      "fullName": "babbychillo/UniDeck",
+      "owner": {
+        "login": "babbychillo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/258380333?v=4"
+      },
+      "description": "Offline First all-in-one academic package - offers atendance tracking, timetables, exam scores and smart bunk calculator. All feature works natively on device without you needing an internet connection!  Please download if you love :)",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/babbychillo/UniDeck",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "attendance-tracker",
+        "cgpa-calculator",
+        "college",
+        "foss",
+        "gpa-calculator",
+        "material-ui",
+        "material-you",
+        "material3",
+        "offline-first",
+        "open-source",
+        "student-app",
+        "university"
+      ],
+      "releasesUrl": "https://api.github.com/repos/babbychillo/UniDeck/releases{/id}",
+      "updatedAt": "2026-12-15T02:53:50Z",
+      "createdAt": "2026-11-28T12:14:09Z",
+      "pushedAt": "2026-12-22T08:33:00Z",
+      "downloadCount": 64,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.0",
+          "publishedAt": "2026-12-22T07:46:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.0",
+        "fileName": "unideck.apk",
+        "apkUrl": "https://github.com/babbychillo/UniDeck/releases/download/v2.1.0/unideck.apk",
+        "size": 5387900,
+        "publishedAt": "2026-12-22T07:46:59Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:46:59Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/babbychillo/UniDeck/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calculator",
+        "internet",
+        "theming",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1496398938,
+      "name": "mimir-offline-ai-android",
+      "fullName": "Solarity-AI/mimir-offline-ai-android",
+      "owner": {
+        "login": "Solarity-AI",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/216348890?v=4"
+      },
+      "description": "Mimir: private offline AI on Android - run local language models on your phone, no internet needed",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Solarity-AI/mimir-offline-ai-android",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "galaxy-s25",
+        "gguf",
+        "llama-cpp",
+        "llm",
+        "local-llm",
+        "mimir",
+        "offline-ai",
+        "on-device-ai",
+        "react-native"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Solarity-AI/mimir-offline-ai-android/releases{/id}",
+      "updatedAt": "2026-12-16T05:24:08Z",
+      "createdAt": "2026-12-14T13:50:26Z",
+      "pushedAt": "2026-12-22T07:37:22Z",
+      "downloadCount": 140,
+      "openIssuesCount": 39,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.17",
+          "publishedAt": "2026-12-22T07:37:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.17",
+        "fileName": "mimir-v0.1.17-arm64.apk",
+        "apkUrl": "https://github.com/Solarity-AI/mimir-offline-ai-android/releases/download/v0.1.17/mimir-v0.1.17-arm64.apk",
+        "size": 278823281,
+        "publishedAt": "2026-12-22T07:37:23Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:37:23Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "internet",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1453227673,
+      "name": "orbit",
+      "fullName": "BallbeIan/orbit",
+      "owner": {
+        "login": "BallbeIan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/134149230?v=4"
+      },
+      "description": "A camera island for Android: a pill around your front camera for music, calls, timers, navigation, charging and alerts. Detects the camera (even under-display), foldable-aware, no internet permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/BallbeIan/orbit",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility-service",
+        "android",
+        "android-app",
+        "dynamic-island",
+        "foldable",
+        "kotlin",
+        "overlay"
+      ],
+      "releasesUrl": "https://api.github.com/repos/BallbeIan/orbit/releases{/id}",
+      "updatedAt": "2026-11-12T21:52:58Z",
+      "createdAt": "2026-11-10T21:48:12Z",
+      "pushedAt": "2026-12-22T07:25:28Z",
+      "downloadCount": 155,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.25",
+          "publishedAt": "2026-12-22T07:27:14Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.25",
+        "fileName": "Orbit-3.25.apk",
+        "apkUrl": "https://github.com/BallbeIan/orbit/releases/download/v3.25/Orbit-3.25.apk",
+        "size": 289722,
+        "publishedAt": "2026-12-22T07:27:14Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:27:14Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "bdd5ed9807f18db791accfd73cb5f658899ffb55a2b2457c5d2a26cf8e6225d3",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:35Z"
+      },
+      "categories": [
+        "internet",
+        "multimedia",
+        "music-audio",
+        "navigation",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1490100782,
+      "name": "Offline-SMS-Forwarder",
+      "fullName": "MrManiesh/Offline-SMS-Forwarder",
+      "owner": {
+        "login": "MrManiesh",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/55354313?v=4"
+      },
+      "description": "Offline Java Android app that forwards incoming SMS, OTPs, and alerts to another phone using only SMS—ideal for two-phone setups, travel, and zero-internet areas.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MrManiesh/Offline-SMS-Forwarder",
+      "stargazersCount": 1,
+      "forksCount": 2,
+      "language": "Java",
+      "topics": [
+        "android",
+        "java",
+        "offline",
+        "otp-forwarder",
+        "sms-forwarder"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MrManiesh/Offline-SMS-Forwarder/releases{/id}",
+      "updatedAt": "2026-12-10T07:30:38Z",
+      "createdAt": "2026-12-09T15:41:18Z",
+      "pushedAt": "2026-12-22T07:25:37Z",
+      "downloadCount": 261,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.0",
+          "publishedAt": "2026-12-22T07:25:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.0",
+        "fileName": "Offline-SMS-Forwarder.apk",
+        "apkUrl": "https://github.com/MrManiesh/Offline-SMS-Forwarder/releases/download/v3.0/Offline-SMS-Forwarder.apk",
+        "size": 994333,
+        "publishedAt": "2026-12-22T07:25:41Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:25:41Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/MrManiesh/Offline-SMS-Forwarder/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "d42648cc9bea52421e0c00501c11053d7ff54314c710ab2c9a2cca0d9728db34",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:36Z"
+      },
+      "categories": [
+        "internet",
+        "phone-sms",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1499702048,
+      "name": "qvrpro",
+      "fullName": "CustomGPTer/qvrpro",
+      "owner": {
+        "login": "CustomGPTer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/215191807?v=4"
+      },
+      "description": "QVR Pro: an open-source (GPL-3.0) private quick video recorder for Android. No internet permission at all, AES-256 encrypted recordings, password and fingerprint lock, records even while locked, hidden from screenshots. Every release checked against this code. No ads, no trackers. Free APK: torusapps.com/qvrpro",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CustomGPTer/qvrpro",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "apk",
+        "background-recorder",
+        "background-video-recorder",
+        "encryption",
+        "free",
+        "gpl-3",
+        "hidden-video-recorder",
+        "kimcy929",
+        "no-ads",
+        "offline",
+        "open-source",
+        "privacy",
+        "quick-video-recorder",
+        "screen-off-recorder",
+        "secret-video-recorder",
+        "security",
+        "torus-apps",
+        "video-recorder"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CustomGPTer/qvrpro/releases{/id}",
+      "updatedAt": "2026-12-20T15:05:18Z",
+      "createdAt": "2026-12-16T19:22:15Z",
+      "pushedAt": "2026-12-22T07:01:26Z",
+      "downloadCount": 52,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.10",
+          "publishedAt": "2026-12-22T07:01:27Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.10",
+        "fileName": "QVRPro.apk",
+        "apkUrl": "https://github.com/CustomGPTer/qvrpro/releases/download/v1.0.10/QVRPro.apk",
+        "size": 1067033,
+        "publishedAt": "2026-12-22T07:01:27Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:01:27Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "f740e74472ef0cd39487709dcc3a5284eb8fe9003ddf85a31f18f40f247e98ec",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:36Z"
+      },
+      "categories": [
+        "file-encryption",
+        "internet",
+        "music-audio",
+        "video-players",
+        "password-2fa",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1441190170,
+      "name": "Klip",
+      "fullName": "Avapage/Klip",
+      "owner": {
+        "login": "Avapage",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/85475589?v=4"
+      },
+      "description": "Android video and audio downloader powered by yt-dlp, with an in-app browser, HLS/DASH support, and direct APK downloads.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Avapage/Klip",
+      "stargazersCount": 1,
+      "forksCount": 1,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "android-downloader",
+        "audio-downloader",
+        "dash",
+        "ffmpeg",
+        "hls",
+        "java",
+        "media-downloader",
+        "video-downloader",
+        "webview",
+        "yt-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Avapage/Klip/releases{/id}",
+      "updatedAt": "2026-11-29T02:41:11Z",
+      "createdAt": "2026-10-31T19:30:59Z",
+      "pushedAt": "2026-12-21T21:01:05Z",
+      "downloadCount": 488,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "klip-v0.3.1",
+          "publishedAt": "2026-12-21T20:51:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "klip-v0.3.1",
+        "fileName": "Klip-0.3.1-Universal.apk",
+        "apkUrl": "https://github.com/Avapage/Klip/releases/download/klip-v0.3.1/Klip-0.3.1-Universal.apk",
+        "size": 156943948,
+        "publishedAt": "2026-12-21T20:51:30Z"
+      },
+      "latestReleaseDate": "2026-12-21T20:51:30Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "file-transfer",
+        "internet",
+        "multimedia",
+        "music-audio",
+        "video-players",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1255878158,
+      "name": "Monolith",
+      "fullName": "naveed-gung/Monolith",
+      "owner": {
+        "login": "naveed-gung",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/82323300?v=4"
+      },
+      "description": "Monolith is an offline-first Flutter music player built for local listening, managed downloads, playlist control, and system-grade playback surfaces across Android and iOS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/naveed-gung/Monolith",
+      "stargazersCount": 1,
+      "forksCount": 1,
+      "language": "Dart",
+      "topics": [
+        "android-app",
+        "dart",
+        "flutter",
+        "ios-16",
+        "ios-app",
+        "jailbreak",
+        "music-player",
+        "yt-dlp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/naveed-gung/Monolith/releases{/id}",
+      "updatedAt": "2026-11-27T11:35:28Z",
+      "createdAt": "2026-06-01T08:55:40Z",
+      "pushedAt": "2026-12-21T14:18:43Z",
+      "downloadCount": 875,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.4",
+          "publishedAt": "2026-12-21T14:19:05Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.4",
+        "fileName": "monolith.apk",
+        "apkUrl": "https://github.com/naveed-gung/Monolith/releases/download/v1.5.4/monolith.apk",
+        "size": 30463072,
+        "publishedAt": "2026-12-21T14:19:05Z"
+      },
+      "latestReleaseDate": "2026-12-21T14:19:05Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/naveed-gung/Monolith/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "local-media-player",
+        "music-audio",
+        "system",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1503440642,
+      "name": "MC-Pay",
+      "fullName": "charann-n/MC-Pay",
+      "owner": {
+        "login": "charann-n",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/214614481?v=4"
+      },
+      "description": "Offline UPI payments on Android via 123PAY IVR and USSD, no internet permission. not affiliated with NPCI.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/charann-n/MC-Pay",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "jetpack-compose",
+        "kotlin",
+        "offline",
+        "privacy",
+        "upi",
+        "ussd"
+      ],
+      "releasesUrl": "https://api.github.com/repos/charann-n/MC-Pay/releases{/id}",
+      "updatedAt": "2026-12-20T11:30:36Z",
+      "createdAt": "2026-12-19T16:11:29Z",
+      "pushedAt": "2026-12-22T07:14:49Z",
+      "downloadCount": 3,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-12-20T11:17:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "mcpay-1.0.0.apk",
+        "apkUrl": "https://github.com/charann-n/MC-Pay/releases/download/v1.0.0/mcpay-1.0.0.apk",
+        "size": 28557243,
+        "publishedAt": "2026-12-20T11:17:08Z"
+      },
+      "latestReleaseDate": "2026-12-20T11:17:08Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1486042411,
+      "name": "MikeTube",
+      "fullName": "Radinux/MikeTube",
+      "owner": {
+        "login": "Radinux",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/228412190?v=4"
+      },
+      "description": "📺 MikeTube — free YouTube client for Android ✨ No ads · SponsorBlock · 👎 Dislikes · For you feed · ⬇️ yt-dlp downloads · PiP · 🫧 Liquid glass — Kotlin + Jetpack Compose · GPL-3.0",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Radinux/MikeTube",
+      "stargazersCount": 1,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "jetpack-compose",
+        "kotlin",
+        "liquid-glass",
+        "newpipe",
+        "sponsorblock",
+        "youtube"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Radinux/MikeTube/releases{/id}",
+      "updatedAt": "2026-12-09T17:42:13Z",
+      "createdAt": "2026-12-06T17:35:07Z",
+      "pushedAt": "2026-12-22T08:18:32Z",
+      "downloadCount": 150,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.2.9",
+          "publishedAt": "2026-12-19T10:45:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.2.9",
+        "fileName": "MikeTube-4.2.9-armeabi-v7a.apk",
+        "apkUrl": "https://github.com/Radinux/MikeTube/releases/download/v4.2.9/MikeTube-4.2.9-armeabi-v7a.apk",
+        "size": 53282067,
+        "publishedAt": "2026-12-19T10:45:41Z"
+      },
+      "latestReleaseDate": "2026-12-19T10:45:41Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "video-players",
+        "news",
+        "online-media-player",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1438116629,
+      "name": "datapavan",
+      "fullName": "visadahyu/datapavan",
+      "owner": {
+        "login": "visadahyu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/349464615?v=4"
+      },
+      "description": "Android privacy audit: see what your apps can reach and how much they send. No internet permission, no account, no root.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/visadahyu/datapavan",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "android-app",
+        "encrypted-dns",
+        "kotlin",
+        "local-first",
+        "network-monitor",
+        "permissions",
+        "privacy",
+        "privacy-tools",
+        "rust",
+        "security",
+        "signature-verification",
+        "tracker-blocker",
+        "tracker-detection",
+        "trackers"
+      ],
+      "releasesUrl": "https://api.github.com/repos/visadahyu/datapavan/releases{/id}",
+      "updatedAt": "2026-11-26T17:27:57Z",
+      "createdAt": "2026-10-29T08:00:31Z",
+      "pushedAt": "2026-12-22T08:22:50Z",
+      "downloadCount": 108,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.1",
+          "publishedAt": "2026-12-13T08:41:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.1",
+        "fileName": "datapavan-advanced-0.2.1.apk",
+        "apkUrl": "https://github.com/visadahyu/datapavan/releases/download/v0.2.1/datapavan-advanced-0.2.1.apk",
+        "size": 15271919,
+        "publishedAt": "2026-12-13T08:41:09Z"
+      },
+      "latestReleaseDate": "2026-12-13T08:41:09Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "dns-hosts",
+        "internet",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1402319923,
+      "name": "muzik",
+      "fullName": "lordyhas/muzik",
+      "owner": {
+        "login": "lordyhas",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/89614553?v=4"
+      },
+      "description": "Muzik provides a seamless, fast, and elegant offline listening experience with zero ads and no internet connection required.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/lordyhas/muzik",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-auto",
+        "exoplayer",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "material3",
+        "media3",
+        "mp3-player",
+        "music-player",
+        "offline"
+      ],
+      "releasesUrl": "https://api.github.com/repos/lordyhas/muzik/releases{/id}",
+      "updatedAt": "2026-12-18T23:53:04Z",
+      "createdAt": "2026-10-02T20:24:10Z",
+      "pushedAt": "2026-12-21T16:10:06Z",
+      "downloadCount": 87,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.9.0",
+          "publishedAt": "2026-12-12T02:09:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.9.0",
+        "fileName": "muzik-v1.9.0.apk",
+        "apkUrl": "https://github.com/lordyhas/muzik/releases/download/v1.9.0/muzik-v1.9.0.apk",
+        "size": 18906044,
+        "publishedAt": "2026-12-12T02:09:01Z"
+      },
+      "latestReleaseDate": "2026-12-12T02:09:01Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/lordyhas/muzik/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "local-media-player",
+        "new-releases"
       ]
     }
   ]

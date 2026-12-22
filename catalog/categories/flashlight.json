@@ -4,8 +4,8 @@
   "name": "Flashlight",
   "stringKey": "cat_name_flashlight",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 6,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 8,
   "repositories": [
     {
       "id": 555295333,
@@ -209,7 +209,7 @@
       "releaseRecency": 71,
       "releaseRecencyText": "Released 71 days ago",
       "trendingScore": 39.02,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Crazy-Marvin/Flashy/development/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -285,7 +285,7 @@
       "releaseRecency": 473,
       "releaseRecencyText": "Released 473 days ago",
       "trendingScore": 35.86,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/WeilJimmer/SOSFlashlightApp/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -464,6 +464,172 @@
       "categories": [
         "flashlight",
         "trending"
+      ]
+    },
+    {
+      "id": 1486848945,
+      "name": "remapper",
+      "fullName": "lobhasap/remapper",
+      "owner": {
+        "login": "lobhasap",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/142318426?v=4"
+      },
+      "description": "Remapper - Essential Key remapper & Moto gestures for Nothing Phone (3): remap the Essential Key plus chop/twist/flip motion gestures to torch, camera shutter, screenshots and app launches, with rear Glyph flashes. Key Learn works on Samsung, Pixel, OnePlus, Xiaomi and more. No ads, no tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/lobhasap/remapper",
+      "stargazersCount": 6,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility-service",
+        "android",
+        "android-app",
+        "automation",
+        "essential-key",
+        "essential-key-remapper",
+        "gesture-controls",
+        "glyph",
+        "glyph-matrix",
+        "jetpack-compose",
+        "key-remapper",
+        "key-remapping",
+        "kotlin",
+        "moto-gesture",
+        "moto-gestures",
+        "nothing-glyph",
+        "nothing-os",
+        "nothing-phone",
+        "nothing-phone-3",
+        "remapper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/lobhasap/remapper/releases{/id}",
+      "updatedAt": "2026-12-17T14:05:08Z",
+      "createdAt": "2026-12-07T09:56:32Z",
+      "pushedAt": "2026-12-18T13:11:14Z",
+      "downloadCount": 105,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.9",
+          "publishedAt": "2026-12-14T17:26:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.9",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/lobhasap/remapper/releases/download/v2.9/app-release.apk",
+        "size": 2660735,
+        "publishedAt": "2026-12-14T17:26:06Z"
+      },
+      "latestReleaseDate": "2026-12-14T17:26:06Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "flashlight",
+        "multimedia",
+        "system",
+        "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1505603931,
+      "name": "Pixel-Watch-Stem-Remapper",
+      "fullName": "Bifacial02/Pixel-Watch-Stem-Remapper",
+      "owner": {
+        "login": "Bifacial02",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/371843784?v=4"
+      },
+      "description": "Controlling the additional button on Wear OS smartwatches (tested on Pixel Watch 3): launch apps quickly, control media playback (with protection against accidental activation when volume is ≤ 1%), toggle the flashlight, or trigger system actions—all via 1, 2, or 3 presses.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Bifacial02/Pixel-Watch-Stem-Remapper",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": null,
+      "topics": [
+        "accessibility-service",
+        "accessibility-services",
+        "android",
+        "android-app",
+        "apk",
+        "apk-build",
+        "apkdownload",
+        "button-remapper",
+        "pixel-watch",
+        "pixel-watch-2",
+        "pixel-watch-3",
+        "pixel-watch-4",
+        "pixel-watch-5",
+        "pixel-watch3",
+        "wear-os",
+        "wear-os-3",
+        "wear-os-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Bifacial02/Pixel-Watch-Stem-Remapper/releases{/id}",
+      "updatedAt": "2026-12-22T08:17:50Z",
+      "createdAt": "2026-12-21T12:20:01Z",
+      "pushedAt": "2026-12-22T06:49:13Z",
+      "downloadCount": 2,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.1",
+          "publishedAt": "2026-12-21T12:50:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.1",
+        "fileName": "PixelStemRemapper-v0.9.1-phone.apk",
+        "apkUrl": "https://github.com/Bifacial02/Pixel-Watch-Stem-Remapper/releases/download/v0.9.1/PixelStemRemapper-v0.9.1-phone.apk",
+        "size": 1454606,
+        "publishedAt": "2026-12-21T12:50:03Z"
+      },
+      "latestReleaseDate": "2026-12-21T12:50:03Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "db51ca674e733abf9694f7f372db659d742fa2d793edeb1cec3c3a163d21cc2e",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:37Z"
+      },
+      "categories": [
+        "flashlight",
+        "multimedia",
+        "system",
+        "new-releases"
       ]
     }
   ]

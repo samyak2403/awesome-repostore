@@ -4,8 +4,8 @@
   "name": "Radio",
   "stringKey": "cat_name_radio",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 10,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 18,
   "repositories": [
     {
       "id": 271154586,
@@ -82,7 +82,7 @@
       "description": "Made for listening, not logging in. Levyra is an open-source music player for Android and Windows, bringing music discovery, synced lyrics, radio and beautiful artwork together. No ads, no tracking, just music ♫",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LUC4N3X/Levyra-deepsound",
-      "stargazersCount": 4163,
+      "stargazersCount": 4168,
       "forksCount": 163,
       "language": "Kotlin",
       "topics": [
@@ -108,11 +108,11 @@
         "youtube-music"
       ],
       "releasesUrl": "https://api.github.com/repos/LUC4N3X/Levyra-deepsound/releases{/id}",
-      "updatedAt": "2026-12-21T09:38:02Z",
+      "updatedAt": "2026-12-22T06:09:56Z",
       "createdAt": "2026-06-28T19:00:45Z",
-      "pushedAt": "2026-12-21T09:38:30Z",
-      "downloadCount": 73672,
-      "openIssuesCount": 17,
+      "pushedAt": "2026-12-22T07:56:57Z",
+      "downloadCount": 74736,
+      "openIssuesCount": 16,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -129,9 +129,8 @@
         "publishedAt": "2026-12-19T19:57:59Z"
       },
       "latestReleaseDate": "2026-12-19T19:57:59Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 574.77,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
       "iconUrl": "https://raw.githubusercontent.com/LUC4N3X/Levyra-deepsound/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -156,7 +155,8 @@
         "video-players",
         "online-media-player",
         "radio",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -237,6 +237,233 @@
         "location-tracker",
         "radio",
         "trending"
+      ]
+    },
+    {
+      "id": 766697934,
+      "name": "kv4p-ht",
+      "fullName": "VanceVagell/kv4p-ht",
+      "owner": {
+        "login": "VanceVagell",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/12884754?v=4"
+      },
+      "description": "Open source handheld ham radio project KV4P-HT",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/VanceVagell/kv4p-ht",
+      "stargazersCount": 858,
+      "forksCount": 150,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/VanceVagell/kv4p-ht/releases{/id}",
+      "updatedAt": "2026-12-22T04:25:17Z",
+      "createdAt": "2024-03-04T00:10:42Z",
+      "pushedAt": "2026-12-22T05:04:05Z",
+      "downloadCount": 3371,
+      "openIssuesCount": 39,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.0.1",
+          "publishedAt": "2026-12-13T21:53:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.0.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/VanceVagell/kv4p-ht/releases/download/v2.1.0.1/app-release.apk",
+        "size": 12484992,
+        "publishedAt": "2026-12-13T21:53:13Z"
+      },
+      "latestReleaseDate": "2026-12-13T21:53:13Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "radio",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1396698081,
+      "name": "RFSentinel",
+      "fullName": "CIS-C0/RFSentinel",
+      "owner": {
+        "login": "CIS-C0",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/98189594?v=4"
+      },
+      "description": "RF Sentinel (RFSentinel): free, open-source police detector app for Android. Spots police body cams, Flock ALPR cameras, AirTag trackers, Remote ID drones, smart glasses and fake cell towers from Bluetooth LE and WiFi. No root.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CIS-C0/RFSentinel",
+      "stargazersCount": 399,
+      "forksCount": 37,
+      "language": "Kotlin",
+      "topics": [
+        "airtag",
+        "alpr",
+        "android",
+        "android-auto",
+        "anti-surveillance",
+        "bluetooth-low-energy",
+        "body-camera",
+        "counter-surveillance",
+        "drone-detection",
+        "flock-safety",
+        "police-detector",
+        "police-scanner",
+        "privacy",
+        "remote-id",
+        "rtl-sdr",
+        "sdr",
+        "surveillance-detection",
+        "tetra",
+        "tracker-detection",
+        "wifi"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CIS-C0/RFSentinel/releases{/id}",
+      "updatedAt": "2026-12-22T07:04:24Z",
+      "createdAt": "2026-09-29T23:16:02Z",
+      "pushedAt": "2026-12-22T02:14:23Z",
+      "downloadCount": 19569,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.52.0",
+          "publishedAt": "2026-12-13T18:03:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.52.0",
+        "fileName": "RFSentinel-v2.52.0-foss.apk",
+        "apkUrl": "https://github.com/CIS-C0/RFSentinel/releases/download/v2.52.0/RFSentinel-v2.52.0-foss.apk",
+        "size": 23458091,
+        "publishedAt": "2026-12-13T18:03:40Z"
+      },
+      "latestReleaseDate": "2026-12-13T18:03:40Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "connectivity",
+        "radio",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1441045164,
+      "name": "litedash",
+      "fullName": "IrvingGuerra/litedash",
+      "owner": {
+        "login": "IrvingGuerra",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/37481550?v=4"
+      },
+      "description": "Launcher para pantallas Android de auto: 2.4 MB con navegación sin conexión (43 países), escáner OBD2, presión de llantas (TPMS), radio FM de fábrica, Diseños con vidrio líquido y app de celular · Android 6+ · Lightweight car launcher for Android head units with offline navigation, OBD2, TPMS, FM radio and glass designs",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/IrvingGuerra/litedash",
+      "stargazersCount": 244,
+      "forksCount": 45,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-head-unit",
+        "android-launcher",
+        "car-launcher",
+        "car-radio",
+        "car-stereo",
+        "carplay",
+        "elm327",
+        "fm-radio",
+        "head-unit",
+        "jetpack-compose",
+        "kotlin",
+        "launcher",
+        "obd2",
+        "obd2-scanner",
+        "offline-maps",
+        "open-source",
+        "tire-pressure",
+        "tpms"
+      ],
+      "releasesUrl": "https://api.github.com/repos/IrvingGuerra/litedash/releases{/id}",
+      "updatedAt": "2026-12-22T02:43:01Z",
+      "createdAt": "2026-10-31T16:30:53Z",
+      "pushedAt": "2026-12-22T05:16:57Z",
+      "downloadCount": 136191,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.14.27",
+          "publishedAt": "2026-12-22T05:16:15Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.14.27",
+        "fileName": "litedash-1.14.27.apk",
+        "apkUrl": "https://github.com/IrvingGuerra/litedash/releases/download/v1.14.27/litedash-1.14.27.apk",
+        "size": 2660360,
+        "publishedAt": "2026-12-22T05:16:15Z"
+      },
+      "latestReleaseDate": "2026-12-22T05:16:15Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/IrvingGuerra/litedash/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "launcher",
+        "navigation",
+        "radio",
+        "unit-converter",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -362,7 +589,7 @@
       "releaseRecency": 33,
       "releaseRecencyText": "Released 33 days ago",
       "trendingScore": 32.69,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Azare77/sound_center/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -463,7 +690,94 @@
         "online-media-player",
         "radio",
         "streaming-app",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1337552957,
+      "name": "CassetteCat",
+      "fullName": "samyyy2311/CassetteCat",
+      "owner": {
+        "login": "samyyy2311",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/142334685?v=4"
+      },
+      "description": "A music player for Android. Plays your own files, Jellyfin and Navidrome/Subsonic servers, and internet radio, with synced lyrics, an equalizer, Android Auto and a Listening Record. No account or tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/samyyy2311/CassetteCat",
+      "stargazersCount": 38,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "android-auto",
+        "equalizer",
+        "fdroid",
+        "hi-res-audio",
+        "internet-radio-player",
+        "jellyfin",
+        "jetpack-compose",
+        "kotlin",
+        "librefm",
+        "local-first",
+        "lrclib",
+        "mp3",
+        "music",
+        "music-player",
+        "navidrome",
+        "offline-first",
+        "open-source",
+        "scrobbling",
+        "subsonic"
+      ],
+      "releasesUrl": "https://api.github.com/repos/samyyy2311/CassetteCat/releases{/id}",
+      "updatedAt": "2026-12-21T05:40:30Z",
+      "createdAt": "2026-08-17T19:10:26Z",
+      "pushedAt": "2026-12-21T11:36:50Z",
+      "downloadCount": 1568,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.12.0",
+          "publishedAt": "2026-12-12T13:17:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.12.0",
+        "fileName": "CassetteCat-v1.12.0.apk",
+        "apkUrl": "https://github.com/samyyy2311/CassetteCat/releases/download/v1.12.0/CassetteCat-v1.12.0.apk",
+        "size": 8401600,
+        "publishedAt": "2026-12-12T13:17:45Z"
+      },
+      "latestReleaseDate": "2026-12-12T13:17:45Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "local-media-player",
+        "multimedia",
+        "music-audio",
+        "online-media-player",
+        "radio",
+        "new-releases"
       ]
     },
     {
@@ -695,7 +1009,82 @@
         "online-media-player",
         "radio",
         "streaming-app",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1430783275,
+      "name": "israel-tv-plus",
+      "fullName": "dor2500/israel-tv-plus",
+      "owner": {
+        "login": "dor2500",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50528935?v=4"
+      },
+      "description": "ישראל TV+ – ערוצי טלוויזיה ורדיו ישראליים בשידור חי ללוח LG/סמסונג/Android TV, אנדרואיד, Windows, Mac/Linux, דפדפן ו-Stremio, עם דיבוב לעברית",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/dor2500/israel-tv-plus",
+      "stargazersCount": 21,
+      "forksCount": 7,
+      "language": "JavaScript",
+      "topics": [
+        "android-tv",
+        "hebrew",
+        "iptv",
+        "israel",
+        "lg-webos",
+        "live-tv",
+        "radio",
+        "stremio-addon",
+        "tizen",
+        "webos"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dor2500/israel-tv-plus/releases{/id}",
+      "updatedAt": "2026-12-20T06:43:23Z",
+      "createdAt": "2026-10-23T08:32:40Z",
+      "pushedAt": "2026-12-15T22:02:02Z",
+      "downloadCount": 4958,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.9.8",
+          "publishedAt": "2026-12-15T22:02:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.9.8",
+        "fileName": "IsraelTVPlus-android.apk",
+        "apkUrl": "https://github.com/dor2500/israel-tv-plus/releases/download/v4.9.8/IsraelTVPlus-android.apk",
+        "size": 36850272,
+        "publishedAt": "2026-12-15T22:02:34Z"
+      },
+      "latestReleaseDate": "2026-12-15T22:02:34Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "video-players",
+        "online-media-player",
+        "radio",
+        "streaming-app",
+        "new-releases"
       ]
     },
     {
@@ -709,8 +1098,8 @@
       "description": "Ücretsiz ve açık kaynaklı IPTV oynatıcı · tüm özelliklerin ücretsiz olduğu bir TiviMate alternatifi. A fast, modern live-TV player for Android TV, Fire TV, phones and tablets — for your own IPTV subscription.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ozdek/dayi-player",
-      "stargazersCount": 15,
-      "forksCount": 0,
+      "stargazersCount": 16,
+      "forksCount": 1,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -733,30 +1122,29 @@
         "xtreamcode"
       ],
       "releasesUrl": "https://api.github.com/repos/ozdek/dayi-player/releases{/id}",
-      "updatedAt": "2026-12-20T14:07:44Z",
+      "updatedAt": "2026-12-22T05:15:35Z",
       "createdAt": "2026-12-11T08:43:15Z",
-      "pushedAt": "2026-12-21T11:13:56Z",
-      "downloadCount": 1049,
+      "pushedAt": "2026-12-21T23:55:04Z",
+      "downloadCount": 1140,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.9.62",
-          "publishedAt": "2026-12-20T21:21:36Z"
+          "tag": "v0.9.67",
+          "publishedAt": "2026-12-21T20:34:58Z"
         }
       },
       "androidApk": {
-        "tag": "v0.9.62",
-        "fileName": "Dayi-Legacy-0.9.62.apk",
-        "apkUrl": "https://github.com/ozdek/dayi-player/releases/download/v0.9.62/Dayi-Legacy-0.9.62.apk",
-        "size": 10844184,
-        "publishedAt": "2026-12-20T21:21:36Z"
+        "tag": "v0.9.67",
+        "fileName": "Dayi-Legacy-0.9.67.apk",
+        "apkUrl": "https://github.com/ozdek/dayi-player/releases/download/v0.9.67/Dayi-Legacy-0.9.67.apk",
+        "size": 10878103,
+        "publishedAt": "2026-12-21T20:34:58Z"
       },
-      "latestReleaseDate": "2026-12-20T21:21:36Z",
+      "latestReleaseDate": "2026-12-21T20:34:58Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 70.0,
       "iconUrl": "https://raw.githubusercontent.com/ozdek/dayi-player/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -778,7 +1166,255 @@
         "online-media-player",
         "radio",
         "streaming-app",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1330055672,
+      "name": "caimack",
+      "fullName": "BulatRuslanovich/caimack",
+      "owner": {
+        "login": "BulatRuslanovich",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/113189826?v=4"
+      },
+      "description": " Self-hosted music streaming with personal radio, recommendations, synced lyrics, and offline listening. Web and native Android clients. Your music, your server.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/BulatRuslanovich/caimack",
+      "stargazersCount": 14,
+      "forksCount": 3,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "android-app",
+        "docker",
+        "kotlin",
+        "kotlin-android",
+        "kotlin-language",
+        "kotlin-native",
+        "music-library",
+        "music-player-app",
+        "music-player-application",
+        "music-player-ui",
+        "music-server",
+        "music-streaming",
+        "nextjs",
+        "recommendation-system",
+        "rust",
+        "rust-lang",
+        "self-hosted",
+        "typescript"
+      ],
+      "releasesUrl": "https://api.github.com/repos/BulatRuslanovich/caimack/releases{/id}",
+      "updatedAt": "2026-12-14T09:51:11Z",
+      "createdAt": "2026-08-10T16:57:17Z",
+      "pushedAt": "2026-12-22T08:12:32Z",
+      "downloadCount": 272,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.0",
+          "publishedAt": "2026-12-14T11:57:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.0",
+        "fileName": "caimack-v1.4.0-arm64.apk",
+        "apkUrl": "https://github.com/BulatRuslanovich/caimack/releases/download/v1.4.0/caimack-v1.4.0-arm64.apk",
+        "size": 7419040,
+        "publishedAt": "2026-12-14T11:57:49Z"
+      },
+      "latestReleaseDate": "2026-12-14T11:57:49Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "music-audio",
+        "online-media-player",
+        "radio",
+        "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1332070993,
+      "name": "Kanarek",
+      "fullName": "travnie/Kanarek",
+      "owner": {
+        "login": "travnie",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/322703530?v=4"
+      },
+      "description": "🐤 Kanarek aplikacja na Android z workerem Cloudflare",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/travnie/Kanarek",
+      "stargazersCount": 3,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "apk",
+        "atom-feed",
+        "compose",
+        "fdroid",
+        "iptv",
+        "kotlin",
+        "pl",
+        "player",
+        "playlist",
+        "radio",
+        "reader",
+        "rss",
+        "rss-feed",
+        "streams",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/travnie/Kanarek/releases{/id}",
+      "updatedAt": "2026-11-12T03:27:33Z",
+      "createdAt": "2026-08-12T13:39:36Z",
+      "pushedAt": "2026-12-22T07:31:22Z",
+      "downloadCount": 18,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "kanarek-latest",
+          "publishedAt": "2026-12-22T07:31:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "kanarek-latest",
+        "fileName": "kanarek-foss.apk",
+        "apkUrl": "https://github.com/travnie/Kanarek/releases/download/kanarek-latest/kanarek-foss.apk",
+        "size": 11714851,
+        "publishedAt": "2026-12-22T07:31:22Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:31:22Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "internet",
+        "video-players",
+        "news",
+        "online-media-player",
+        "radio",
+        "reading",
+        "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1418227699,
+      "name": "RP-Android-Apps",
+      "fullName": "universalrp2003/RP-Android-Apps",
+      "owner": {
+        "login": "universalrp2003",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/214223127?v=4"
+      },
+      "description": "25 free open-source Tamil & English Android apps — Tamilan Keyboard & Store, SMS/Live Guard, Ramesh Radio, Oor Arivippu, PulseEQ, TV Guard, Elderly Launcher, finance, voice & more. Offline-first, no backend, GPL-3.0.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/universalrp2003/RP-Android-Apps",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "android",
+        "android-apps",
+        "android-tv",
+        "elderly",
+        "india",
+        "jetpack-compose",
+        "kotlin",
+        "offline-first",
+        "open-source",
+        "privacy-focused",
+        "tamil",
+        "tamil-app",
+        "tamil-language"
+      ],
+      "releasesUrl": "https://api.github.com/repos/universalrp2003/RP-Android-Apps/releases{/id}",
+      "updatedAt": "2026-12-21T09:18:33Z",
+      "createdAt": "2026-10-14T01:50:19Z",
+      "pushedAt": "2026-12-22T08:39:30Z",
+      "downloadCount": 28935,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "tvguard-v1.5.12",
+          "publishedAt": "2026-12-21T04:53:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "tvguard-v1.5.12",
+        "fileName": "Android-TV-Guard-v1.5.12.apk",
+        "apkUrl": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/tvguard-v1.5.12/Android-TV-Guard-v1.5.12.apk",
+        "size": 12086119,
+        "publishedAt": "2026-12-21T04:53:49Z"
+      },
+      "latestReleaseDate": "2026-12-21T04:53:49Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "keyboard-ime",
+        "launcher",
+        "phone-sms",
+        "radio",
+        "system",
+        "productivity",
+        "new-releases"
       ]
     }
   ]

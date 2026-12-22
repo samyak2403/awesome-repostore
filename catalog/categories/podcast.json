@@ -4,8 +4,8 @@
   "name": "Podcast",
   "stringKey": "cat_name_podcast",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 21,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 25,
   "repositories": [
     {
       "id": 754217830,
@@ -105,7 +105,7 @@
       "description": "📺 Highly customizable, privacy-focused YouTube client for power users. Also follows Twitch, SoundCloud, PeerTube, podcasts, RSS, and anything yt-dlp can play.",
       "defaultBranch": "development",
       "htmlUrl": "https://github.com/OpenTubeX/OpenTubeX",
-      "stargazersCount": 890,
+      "stargazersCount": 908,
       "forksCount": 57,
       "language": "JavaScript",
       "topics": [
@@ -131,11 +131,11 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/OpenTubeX/OpenTubeX/releases{/id}",
-      "updatedAt": "2026-12-21T11:31:20Z",
+      "updatedAt": "2026-12-22T08:20:26Z",
       "createdAt": "2025-12-29T23:15:50Z",
-      "pushedAt": "2026-12-21T11:13:15Z",
-      "downloadCount": 151692,
-      "openIssuesCount": 79,
+      "pushedAt": "2026-12-22T08:28:25Z",
+      "downloadCount": 155365,
+      "openIssuesCount": 76,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -152,9 +152,8 @@
         "publishedAt": "2026-12-17T23:31:48Z"
       },
       "latestReleaseDate": "2026-12-17T23:31:48Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 65.0,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
       "iconUrl": "https://raw.githubusercontent.com/OpenTubeX/OpenTubeX/development/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -181,7 +180,8 @@
         "podcast",
         "security",
         "streaming-app",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -232,7 +232,7 @@
       "releaseRecency": 333,
       "releaseRecencyText": "Released 333 days ago",
       "trendingScore": 22.27,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/amugofjava/anytime_podcast_player/master/metadata/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -302,7 +302,7 @@
       "releaseRecency": 53,
       "releaseRecencyText": "Released 53 days ago",
       "trendingScore": 20.18,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/tsacdop/tsacdop/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -446,7 +446,7 @@
       "releaseRecency": 63,
       "releaseRecencyText": "Released 63 days ago",
       "trendingScore": 41.77,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/flackbash/AudioAnchor/master/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -772,7 +772,7 @@
       "releaseRecency": 196,
       "releaseRecencyText": "Released 196 days ago",
       "trendingScore": 26.83,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/XilinJia/Podcini.X/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -929,7 +929,7 @@
       "releaseRecency": 33,
       "releaseRecencyText": "Released 33 days ago",
       "trendingScore": 32.69,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Azare77/sound_center/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1030,6 +1030,81 @@
       ]
     },
     {
+      "id": 1218962273,
+      "name": "audio-research-workbench",
+      "fullName": "nanless/audio-research-workbench",
+      "owner": {
+        "login": "nanless",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/107188838?v=4"
+      },
+      "description": "音频研究工作台（Audio Research Workbench）：面向语音、音频与音乐 AI 的全栈论文研究引擎与 macOS/Android 原生离线工作台（arXiv 日更、顶会全量解析、历史重写、每日播客与严格来源核验）",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nanless/audio-research-workbench",
+      "stargazersCount": 53,
+      "forksCount": 6,
+      "language": "JavaScript",
+      "topics": [
+        "android-app",
+        "arxiv",
+        "audio-ai",
+        "kotlin",
+        "llm",
+        "macos-app",
+        "music-ai",
+        "paper-digest",
+        "podcast",
+        "research-workbench",
+        "speech-ai",
+        "swift"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nanless/audio-research-workbench/releases{/id}",
+      "updatedAt": "2026-12-09T16:15:57Z",
+      "createdAt": "2026-04-23T11:46:31Z",
+      "pushedAt": "2026-12-22T08:14:19Z",
+      "downloadCount": 960,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.3",
+          "publishedAt": "2026-12-13T09:29:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.3",
+        "fileName": "paperdigest-android-1.5.3-27-universal.apk",
+        "apkUrl": "https://github.com/nanless/audio-research-workbench/releases/download/v1.5.3/paperdigest-android-1.5.3-27-universal.apk",
+        "size": 76777030,
+        "publishedAt": "2026-12-13T09:29:17Z"
+      },
+      "latestReleaseDate": "2026-12-13T09:29:17Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "music-audio",
+        "podcast",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1253295694,
       "name": "Podcini.A",
       "fullName": "XilinJia/Podcini.A",
@@ -1069,7 +1144,7 @@
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
       "trendingScore": 29.37,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/XilinJia/Podcini.A/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1131,7 +1206,7 @@
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
       "trendingScore": 29.06,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/w1lli4m666-droid/PodBox/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1353,7 +1428,7 @@
       "releaseRecency": 11,
       "releaseRecencyText": "Released 11 days ago",
       "trendingScore": 43.75,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/joeseesun/subcast-mobile/main/assets/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1599,6 +1674,232 @@
         "podcast",
         "remote-controller",
         "trending"
+      ]
+    },
+    {
+      "id": 1467454516,
+      "name": "app",
+      "fullName": "listenjar/app",
+      "owner": {
+        "login": "listenjar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/359576820?v=4"
+      },
+      "description": "Podcast app for YouTube listeners",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/listenjar/app",
+      "stargazersCount": 13,
+      "forksCount": 0,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "audiobooks",
+        "flutter",
+        "ios",
+        "linux",
+        "macos",
+        "open-source",
+        "podcast-player",
+        "rss-feed",
+        "windows",
+        "youtube"
+      ],
+      "releasesUrl": "https://api.github.com/repos/listenjar/app/releases{/id}",
+      "updatedAt": "2026-12-18T20:40:07Z",
+      "createdAt": "2026-11-22T10:44:12Z",
+      "pushedAt": "2026-12-21T12:35:54Z",
+      "downloadCount": 8869,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.31",
+          "publishedAt": "2026-12-21T12:59:52Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.31",
+        "fileName": "Listenjar-0.3.31-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/listenjar/app/releases/download/v0.3.31/Listenjar-0.3.31-android-arm64-v8a.apk",
+        "size": 20751202,
+        "publishedAt": "2026-12-21T12:59:52Z"
+      },
+      "latestReleaseDate": "2026-12-21T12:59:52Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "podcast",
+        "reading",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1446863301,
+      "name": "xyzcar",
+      "fullName": "xiayu1996/xyzcar",
+      "owner": {
+        "login": "xiayu1996",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/29565117?v=4"
+      },
+      "description": "小宇宙 FM 车机版第三方客户端",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/xiayu1996/xyzcar",
+      "stargazersCount": 12,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "byd",
+        "dilink",
+        "jetpack-compose",
+        "kotlin",
+        "media3",
+        "podcast",
+        "podcast-player",
+        "xiaoyuzhou",
+        "xiaoyuzhoufm"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xiayu1996/xyzcar/releases{/id}",
+      "updatedAt": "2026-12-22T01:07:58Z",
+      "createdAt": "2026-11-05T10:38:08Z",
+      "pushedAt": "2026-12-22T06:43:47Z",
+      "downloadCount": 197,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.8",
+          "publishedAt": "2026-12-22T06:49:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.8",
+        "fileName": "xyzcar-0.1.8.apk",
+        "apkUrl": "https://github.com/xiayu1996/xyzcar/releases/download/v0.1.8/xyzcar-0.1.8.apk",
+        "size": 16272668,
+        "publishedAt": "2026-12-22T06:49:02Z"
+      },
+      "latestReleaseDate": "2026-12-22T06:49:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/xiayu1996/xyzcar/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "podcast",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1451378700,
+      "name": "shelf",
+      "fullName": "Spinjitsudoom/shelf",
+      "owner": {
+        "login": "Spinjitsudoom",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/229893545?v=4"
+      },
+      "description": "A self-hosted music server and player for your own CD rips: web, Android, Windows and Linux",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Spinjitsudoom/shelf",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Python",
+      "topics": [
+        "android",
+        "electron",
+        "fastapi",
+        "flatpak",
+        "music-player",
+        "music-server",
+        "music-streaming",
+        "podcasts",
+        "python",
+        "self-hosted",
+        "selfhosted",
+        "subsonic"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Spinjitsudoom/shelf/releases{/id}",
+      "updatedAt": "2026-12-14T07:56:28Z",
+      "createdAt": "2026-11-09T13:06:08Z",
+      "pushedAt": "2026-12-22T08:30:42Z",
+      "downloadCount": 554,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.6",
+          "publishedAt": "2026-12-14T21:55:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.6",
+        "fileName": "Shelf-2.1.6-Lite.apk",
+        "apkUrl": "https://github.com/Spinjitsudoom/shelf/releases/download/v2.1.6/Shelf-2.1.6-Lite.apk",
+        "size": 79811,
+        "publishedAt": "2026-12-14T21:55:00Z"
+      },
+      "latestReleaseDate": "2026-12-14T21:55:00Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "36ff746a67ab70908a11cc531bec8c6f6d2c81732c02219d12f90491069a8a98",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:34Z"
+      },
+      "categories": [
+        "local-media-player",
+        "music-audio",
+        "online-media-player",
+        "podcast",
+        "new-releases"
       ]
     }
   ]

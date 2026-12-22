@@ -4,8 +4,8 @@
   "name": "Location Tracker & Sharing",
   "stringKey": "cat_name_location_tracker",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 16,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 23,
   "repositories": [
     {
       "id": 200468551,
@@ -233,7 +233,8 @@
       },
       "categories": [
         "location-tracker",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -348,7 +349,7 @@
       "releaseRecency": 23,
       "releaseRecencyText": "Released 23 days ago",
       "trendingScore": 29.59,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/barbeau/gpstest/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -369,6 +370,77 @@
       "categories": [
         "location-tracker",
         "trending"
+      ]
+    },
+    {
+      "id": 946608095,
+      "name": "ChaoxingSignFaker",
+      "fullName": "aquamarine5/ChaoxingSignFaker",
+      "owner": {
+        "login": "aquamarine5",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50990424?v=4"
+      },
+      "description": "伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/aquamarine5/ChaoxingSignFaker",
+      "stargazersCount": 2001,
+      "forksCount": 139,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "chaoxing",
+        "chaoxingmooc",
+        "compose",
+        "faker",
+        "kotlin",
+        "signer",
+        "xuexitong"
+      ],
+      "releasesUrl": "https://api.github.com/repos/aquamarine5/ChaoxingSignFaker/releases{/id}",
+      "updatedAt": "2026-12-22T07:13:02Z",
+      "createdAt": "2025-03-11T12:03:37Z",
+      "pushedAt": "2026-12-22T06:31:54Z",
+      "downloadCount": 11147,
+      "openIssuesCount": 35,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.21.0-stable",
+          "publishedAt": "2026-12-21T13:04:52Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.21.0-stable",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/aquamarine5/ChaoxingSignFaker/releases/download/1.21.0-stable/app-release.apk",
+        "size": 55780515,
+        "publishedAt": "2026-12-21T13:04:52Z"
+      },
+      "latestReleaseDate": "2026-12-21T13:04:52Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/aquamarine5/ChaoxingSignFaker/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "gallery",
+        "location-tracker",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -452,77 +524,6 @@
       ]
     },
     {
-      "id": 946608095,
-      "name": "ChaoxingSignFaker",
-      "fullName": "aquamarine5/ChaoxingSignFaker",
-      "owner": {
-        "login": "aquamarine5",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/50990424?v=4"
-      },
-      "description": "伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/aquamarine5/ChaoxingSignFaker",
-      "stargazersCount": 1990,
-      "forksCount": 137,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "chaoxing",
-        "chaoxingmooc",
-        "compose",
-        "faker",
-        "kotlin",
-        "signer",
-        "xuexitong"
-      ],
-      "releasesUrl": "https://api.github.com/repos/aquamarine5/ChaoxingSignFaker/releases{/id}",
-      "updatedAt": "2026-12-21T10:01:05Z",
-      "createdAt": "2025-03-11T12:03:37Z",
-      "pushedAt": "2026-12-21T05:16:04Z",
-      "downloadCount": 10895,
-      "openIssuesCount": 35,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "1.20.2-stable",
-          "publishedAt": "2026-12-16T09:31:06Z"
-        }
-      },
-      "androidApk": {
-        "tag": "1.20.2-stable",
-        "fileName": "app-release.apk",
-        "apkUrl": "https://github.com/aquamarine5/ChaoxingSignFaker/releases/download/1.20.2-stable/app-release.apk",
-        "size": 55781887,
-        "publishedAt": "2026-12-16T09:31:06Z"
-      },
-      "latestReleaseDate": "2026-12-16T09:31:06Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 95.33,
-      "iconUrl": "https://raw.githubusercontent.com/aquamarine5/ChaoxingSignFaker/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "gallery",
-        "location-tracker",
-        "trending"
-      ]
-    },
-    {
       "id": 16479425,
       "name": "android",
       "fullName": "owntracks/android",
@@ -571,7 +572,7 @@
       "releaseRecency": 24,
       "releaseRecencyText": "Released 24 days ago",
       "trendingScore": 41.68,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/owntracks/android/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -655,7 +656,7 @@
       "releaseRecency": 211,
       "releaseRecencyText": "Released 211 days ago",
       "trendingScore": 36.86,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/UmerCodez/SensorServer/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -737,7 +738,7 @@
       "releaseRecency": 537,
       "releaseRecencyText": "Released 537 days ago",
       "trendingScore": 41.98,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Hamza417/Positional/master/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -821,7 +822,7 @@
       "releaseRecency": 10,
       "releaseRecencyText": "Released 10 days ago",
       "trendingScore": 41.98,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Rares-Muntean/TruckNav-Sim/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -843,6 +844,75 @@
         "navigation",
         "time",
         "trending"
+      ]
+    },
+    {
+      "id": 987066497,
+      "name": "traccar-client",
+      "fullName": "traccar/traccar-client",
+      "owner": {
+        "login": "traccar",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/37892282?v=4"
+      },
+      "description": "Mobile app that sends your device's GPS location to your own Traccar server",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/traccar/traccar-client",
+      "stargazersCount": 223,
+      "forksCount": 179,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "flutter",
+        "gps",
+        "gps-tracker",
+        "gps-tracking",
+        "ios",
+        "location-tracking",
+        "traccar-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/traccar/traccar-client/releases{/id}",
+      "updatedAt": "2026-12-09T09:57:09Z",
+      "createdAt": "2025-05-20T14:22:19Z",
+      "pushedAt": "2026-12-20T23:23:57Z",
+      "downloadCount": 36280,
+      "openIssuesCount": 35,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v10.3.1",
+          "publishedAt": "2026-12-20T23:36:07Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v10.3.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/traccar/traccar-client/releases/download/v10.3.1/app-release.apk",
+        "size": 71205945,
+        "publishedAt": "2026-12-20T23:36:07Z"
+      },
+      "latestReleaseDate": "2026-12-20T23:36:07Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/traccar/traccar-client/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "location-tracker",
+        "new-releases"
       ]
     },
     {
@@ -1143,6 +1213,81 @@
       ]
     },
     {
+      "id": 1354773174,
+      "name": "droidputer",
+      "fullName": "fcavalcantirj/droidputer",
+      "owner": {
+        "login": "fcavalcantirj",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7119341?v=4"
+      },
+      "description": "Run open-source Cardputer apps on Android: plug an ESP32-S3 over USB-OTG and the phone is the screen, keyboard, GPS and flasher. Apps are rebuilt on demand from GitHub against a display/keyboard shim.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/fcavalcantirj/droidputer",
+      "stargazersCount": 70,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "cardputer",
+        "cardputer-adv",
+        "cardputeradv",
+        "cardputter",
+        "esp32",
+        "esp32-s3",
+        "espressif",
+        "m5stack",
+        "platformio",
+        "usb-otg"
+      ],
+      "releasesUrl": "https://api.github.com/repos/fcavalcantirj/droidputer/releases{/id}",
+      "updatedAt": "2026-12-20T03:37:11Z",
+      "createdAt": "2026-09-02T13:03:03Z",
+      "pushedAt": "2026-12-22T03:43:28Z",
+      "downloadCount": 495,
+      "openIssuesCount": 19,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.0.9",
+          "publishedAt": "2026-12-11T21:05:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.0.9",
+        "fileName": "droidputer-v0.0.9.apk",
+        "apkUrl": "https://github.com/fcavalcantirj/droidputer/releases/download/v0.0.9/droidputer-v0.0.9.apk",
+        "size": 1801585,
+        "publishedAt": "2026-12-11T21:05:08Z"
+      },
+      "latestReleaseDate": "2026-12-11T21:05:08Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "connectivity",
+        "keyboard-ime",
+        "location-tracker",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1135683881,
       "name": "DresSecureComms",
       "fullName": "The-DresOS-Foundation/DresSecureComms",
@@ -1197,7 +1342,7 @@
       "releaseRecency": 75,
       "releaseRecencyText": "Released 75 days ago",
       "trendingScore": 43.73,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/The-DresOS-Foundation/DresSecureComms/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1220,6 +1365,393 @@
         "location-tracker",
         "messaging",
         "trending"
+      ]
+    },
+    {
+      "id": 1314326844,
+      "name": "sprawlrun",
+      "fullName": "jbinder/sprawlrun",
+      "owner": {
+        "login": "jbinder",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/207860?v=4"
+      },
+      "description": "A running and walking tracker wrapped in a cyberpunk story that chases you. Fully offline, with no accounts and no Google Play Services.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jbinder/sprawlrun",
+      "stargazersCount": 16,
+      "forksCount": 1,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "audio-drama",
+        "cyberpunk",
+        "dart",
+        "fitness",
+        "fitness-tracker",
+        "flutter",
+        "gamification",
+        "gps",
+        "gps-tracking",
+        "interactive-fiction",
+        "motivational",
+        "offine",
+        "offline-firs",
+        "privacy",
+        "running",
+        "running-app",
+        "text-to-speech",
+        "workout-app",
+        "workout-tracker"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jbinder/sprawlrun/releases{/id}",
+      "updatedAt": "2026-12-10T23:01:06Z",
+      "createdAt": "2026-07-27T22:30:12Z",
+      "pushedAt": "2026-12-22T07:00:47Z",
+      "downloadCount": 397,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.11.0",
+          "publishedAt": "2026-12-11T15:01:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.11.0",
+        "fileName": "sprawlrun-0.11.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/jbinder/sprawlrun/releases/download/v0.11.0/sprawlrun-0.11.0-arm64-v8a.apk",
+        "size": 27787299,
+        "publishedAt": "2026-12-11T15:01:09Z"
+      },
+      "latestReleaseDate": "2026-12-11T15:01:09Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "location-tracker",
+        "security",
+        "sports-health",
+        "workout",
+        "writing",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1367505544,
+      "name": "velorki",
+      "fullName": "orkitec/velorki",
+      "owner": {
+        "login": "orkitec",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/59897475?v=4"
+      },
+      "description": "Free, open-source bike route planner and navigator for iOS and Android: offline turn-by-turn routing, maps and place search run on the phone from OpenStreetMap data. Ride recording with sensors, GPX/FIT/TCX, no account. Flutter, with BRouter ported to Dart.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/orkitec/velorki",
+      "stargazersCount": 13,
+      "forksCount": 1,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "bicycle",
+        "bike",
+        "brouter",
+        "cycling",
+        "dart",
+        "flutter",
+        "gps",
+        "gpx",
+        "ios",
+        "maplibre",
+        "navigation",
+        "offline-map",
+        "offline-maps",
+        "openstreetmap",
+        "osm",
+        "routing",
+        "strava",
+        "turn-by-turn"
+      ],
+      "releasesUrl": "https://api.github.com/repos/orkitec/velorki/releases{/id}",
+      "updatedAt": "2026-12-14T01:10:18Z",
+      "createdAt": "2026-09-12T16:56:33Z",
+      "pushedAt": "2026-12-21T15:47:01Z",
+      "downloadCount": 60,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.0",
+          "publishedAt": "2026-12-15T22:44:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/orkitec/velorki/releases/download/v1.3.0/app-release.apk",
+        "size": 128657013,
+        "publishedAt": "2026-12-15T22:44:50Z"
+      },
+      "latestReleaseDate": "2026-12-15T22:44:50Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "location-tracker",
+        "navigation",
+        "workout",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1332074577,
+      "name": "sommet",
+      "fullName": "skinnie/sommet",
+      "owner": {
+        "login": "skinnie",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5618623?v=4"
+      },
+      "description": "Desktop (Linux, macOS, Windows) and Android app for Suunto Ambit, Traverse and Kailash watches: download activities, export GPX/FIT, send routes and POIs, plan workouts.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/skinnie/sommet",
+      "stargazersCount": 11,
+      "forksCount": 3,
+      "language": "Python",
+      "topics": [
+        "android",
+        "appimage",
+        "fit",
+        "garmin",
+        "gps-watch",
+        "gpx",
+        "linux",
+        "macos",
+        "movescount",
+        "openambit",
+        "qt6",
+        "react-native",
+        "sports-watch",
+        "suunto",
+        "suunto-ambit",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/skinnie/sommet/releases{/id}",
+      "updatedAt": "2026-12-17T11:35:40Z",
+      "createdAt": "2026-08-12T13:43:15Z",
+      "pushedAt": "2026-12-21T02:09:45Z",
+      "downloadCount": 705,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.74",
+          "publishedAt": "2026-12-17T21:43:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.74",
+        "fileName": "Sommet_v0.2.74.apk",
+        "apkUrl": "https://github.com/skinnie/sommet/releases/download/v0.2.74/Sommet_v0.2.74.apk",
+        "size": 93292259,
+        "publishedAt": "2026-12-17T21:43:17Z"
+      },
+      "latestReleaseDate": "2026-12-17T21:43:17Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "location-tracker",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1439624373,
+      "name": "Mi5G-prayer-2.0",
+      "fullName": "al3nkboot/Mi5G-prayer-2.0",
+      "owner": {
+        "login": "al3nkboot",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/8015314?v=4"
+      },
+      "description": "مواقيتي 2.0 · Mi5G Prayer — مواقيت صلاة بدون إنترنت: GPS، طرق حساب، قبلة، أذكار، شريط الصلاة، منتصف الليل، الثلث الأخير، تسبيح وزكاة. بلا إعلانات ولا تتبع.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/al3nkboot/Mi5G-prayer-2.0",
+      "stargazersCount": 3,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "adhan",
+        "adhkar",
+        "android",
+        "android-app",
+        "arabic",
+        "islamic",
+        "jetpack-compose",
+        "kotlin",
+        "no-ads",
+        "offline",
+        "prayer-times",
+        "qibla"
+      ],
+      "releasesUrl": "https://api.github.com/repos/al3nkboot/Mi5G-prayer-2.0/releases{/id}",
+      "updatedAt": "2026-12-16T18:03:13Z",
+      "createdAt": "2026-10-30T11:13:07Z",
+      "pushedAt": "2026-12-21T19:04:59Z",
+      "downloadCount": 1560,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.0",
+          "publishedAt": "2026-12-12T12:39:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.0",
+        "fileName": "Mi5G-prayer-2.4.0.apk",
+        "apkUrl": "https://github.com/al3nkboot/Mi5G-prayer-2.0/releases/download/v2.4.0/Mi5G-prayer-2.4.0.apk",
+        "size": 5682938,
+        "publishedAt": "2026-12-12T12:39:34Z"
+      },
+      "latestReleaseDate": "2026-12-12T12:39:34Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "location-tracker",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1505775361,
+      "name": "Vyro",
+      "fullName": "ImGwpv/Vyro",
+      "owner": {
+        "login": "ImGwpv",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/110911512?v=4"
+      },
+      "description": "Closed-source Android GPS simulator with a dark, map-first interface: teleport, routing, flights, roaming, schedules and mock-location API docs.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ImGwpv/Vyro",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": null,
+      "topics": [
+        "android",
+        "android-app",
+        "api-documentation",
+        "closed-source",
+        "gps",
+        "gps-spoofer",
+        "location-spoofer",
+        "mock-location"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ImGwpv/Vyro/releases{/id}",
+      "updatedAt": "2026-12-21T15:40:39Z",
+      "createdAt": "2026-12-21T14:42:02Z",
+      "pushedAt": "2026-12-21T17:03:44Z",
+      "downloadCount": 4,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.0",
+          "publishedAt": "2026-12-21T17:03:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.0",
+        "fileName": "Vyro-1.5.0.apk",
+        "apkUrl": "https://github.com/ImGwpv/Vyro/releases/download/v1.5.0/Vyro-1.5.0.apk",
+        "size": 51757632,
+        "publishedAt": "2026-12-21T17:03:55Z"
+      },
+      "latestReleaseDate": "2026-12-21T17:03:55Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "location-tracker",
+        "navigation",
+        "new-releases"
       ]
     }
   ]

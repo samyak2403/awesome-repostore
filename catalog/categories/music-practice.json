@@ -4,8 +4,8 @@
   "name": "Music Practice Tool",
   "stringKey": "cat_name_music_practice",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 3,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 5,
   "repositories": [
     {
       "id": 47648456,
@@ -145,6 +145,70 @@
       ]
     },
     {
+      "id": 249057023,
+      "name": "Tabs-Lite",
+      "fullName": "More-Than-Solitaire/Tabs-Lite",
+      "owner": {
+        "login": "More-Than-Solitaire",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/118833990?v=4"
+      },
+      "description": "An ad-free open source guitar chords and tablature application.  Built for speed and simplicity.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/More-Than-Solitaire/Tabs-Lite",
+      "stargazersCount": 176,
+      "forksCount": 20,
+      "language": "Kotlin",
+      "topics": [
+        "guitar-chords",
+        "music"
+      ],
+      "releasesUrl": "https://api.github.com/repos/More-Than-Solitaire/Tabs-Lite/releases{/id}",
+      "updatedAt": "2026-12-18T09:53:10Z",
+      "createdAt": "2020-03-21T20:39:39Z",
+      "pushedAt": "2026-12-22T05:07:26Z",
+      "downloadCount": 3246,
+      "openIssuesCount": 76,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.2.0",
+          "publishedAt": "2026-12-07T20:18:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.2.0",
+        "fileName": "TabsLite.v4.2.0.apk",
+        "apkUrl": "https://github.com/More-Than-Solitaire/Tabs-Lite/releases/download/v4.2.0/TabsLite.v4.2.0.apk",
+        "size": 7338568,
+        "publishedAt": "2026-12-07T20:18:01Z"
+      },
+      "latestReleaseDate": "2026-12-07T20:18:01Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "music-audio",
+        "music-practice",
+        "new-releases"
+      ]
+    },
+    {
       "id": 611134598,
       "name": "Choona",
       "fullName": "rohankhayech/Choona",
@@ -193,7 +257,7 @@
       "releaseRecency": 264,
       "releaseRecencyText": "Released 264 days ago",
       "trendingScore": 47.27,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/rohankhayech/Choona/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -212,6 +276,89 @@
       "categories": [
         "music-practice",
         "trending"
+      ]
+    },
+    {
+      "id": 1493616699,
+      "name": "termon-android",
+      "fullName": "dzul019/termon-android",
+      "owner": {
+        "login": "dzul019",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/271845277?v=4"
+      },
+      "description": "Open-source Android Root, Shizuku & Non-Root utility: performance tuner, Game Space, floating FPS HUD, device security, and local BYOK AI Agent.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dzul019/termon-android",
+      "stargazersCount": 4,
+      "forksCount": 1,
+      "language": "Java",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "android-root",
+        "byok",
+        "floating-hud",
+        "fps-monitor",
+        "game-booster",
+        "game-space",
+        "kernelsu",
+        "magisk",
+        "open-source",
+        "performance",
+        "performance-monitor",
+        "root",
+        "shizuku"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dzul019/termon-android/releases{/id}",
+      "updatedAt": "2026-12-18T03:57:00Z",
+      "createdAt": "2026-12-12T07:08:29Z",
+      "pushedAt": "2026-12-22T03:21:45Z",
+      "downloadCount": 327,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.3",
+          "publishedAt": "2026-12-21T17:42:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.3",
+        "fileName": "Termon-v1.0.3-release.apk",
+        "apkUrl": "https://github.com/dzul019/termon-android/releases/download/v1.0.3/Termon-v1.0.3-release.apk",
+        "size": 4482585,
+        "publishedAt": "2026-12-21T17:42:30Z"
+      },
+      "latestReleaseDate": "2026-12-21T17:42:30Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/dzul019/termon-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "app-manager",
+        "games",
+        "music-practice",
+        "security",
+        "system",
+        "tools",
+        "new-releases"
       ]
     }
   ]

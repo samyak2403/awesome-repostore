@@ -4,8 +4,8 @@
   "name": "Weather",
   "stringKey": "cat_name_weather",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 12,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 20,
   "repositories": [
     {
       "id": 482265185,
@@ -287,7 +287,7 @@
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
       "trendingScore": 38.44,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/darkmoonight/Rain/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -306,7 +306,8 @@
       "categories": [
         "navigation",
         "weather",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -364,7 +365,7 @@
       "releaseRecency": 121,
       "releaseRecencyText": "Released 121 days ago",
       "trendingScore": 21.0,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/bmaroti9/Overmorrow/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -909,6 +910,616 @@
         "system",
         "weather",
         "trending"
+      ]
+    },
+    {
+      "id": 1163702414,
+      "name": "ZeusWatch",
+      "fullName": "SysAdminDoc/ZeusWatch",
+      "owner": {
+        "login": "SysAdminDoc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/54586742?v=4"
+      },
+      "description": "Weather with a second opinion. Compare forecast models and radar sources on Android and Wear OS. Private core use, no account.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SysAdminDoc/ZeusWatch",
+      "stargazersCount": 21,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "fdroid",
+        "forecast",
+        "jetpack-compose",
+        "kotlin",
+        "maplibre",
+        "material3",
+        "nws",
+        "open-meteo",
+        "open-source",
+        "privacy",
+        "radar",
+        "severe-weather",
+        "wear-os",
+        "weather",
+        "weather-app",
+        "weather-radar",
+        "widgets",
+        "windy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SysAdminDoc/ZeusWatch/releases{/id}",
+      "updatedAt": "2026-12-17T02:59:58Z",
+      "createdAt": "2026-02-22T02:23:49Z",
+      "pushedAt": "2026-12-16T17:33:52Z",
+      "downloadCount": 1825,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.31.0",
+          "publishedAt": "2026-12-07T21:13:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.31.0",
+        "fileName": "ZeusWatch-v1.31.0-standard-universal.apk",
+        "apkUrl": "https://github.com/SysAdminDoc/ZeusWatch/releases/download/v1.31.0/ZeusWatch-v1.31.0-standard-universal.apk",
+        "size": 59305060,
+        "publishedAt": "2026-12-07T21:13:23Z"
+      },
+      "latestReleaseDate": "2026-12-07T21:13:23Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/SysAdminDoc/ZeusWatch/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "security",
+        "weather",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1454927373,
+      "name": "flowlist",
+      "fullName": "Vulkan1125/flowlist",
+      "owner": {
+        "login": "Vulkan1125",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/158831922?v=4"
+      },
+      "description": "Local-first task management for macOS. Native Rust/GPUI app with nested projects, saved perspectives, Forecast calendar, full-screen reminders, CLI + MCP automation, and an Android companion that syncs over your own network.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Vulkan1125/flowlist",
+      "stargazersCount": 14,
+      "forksCount": 1,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "cli",
+        "gpui",
+        "keyboard-first",
+        "local-first",
+        "macos",
+        "mcp",
+        "privacy",
+        "productivity",
+        "rust",
+        "task-manager",
+        "todo"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Vulkan1125/flowlist/releases{/id}",
+      "updatedAt": "2026-12-12T23:15:59Z",
+      "createdAt": "2026-11-12T06:41:24Z",
+      "pushedAt": "2026-12-22T08:14:50Z",
+      "downloadCount": 123,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.16.0",
+          "publishedAt": "2026-12-19T16:50:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.16.0",
+        "fileName": "Flowlist-Android-0.16.0.apk",
+        "apkUrl": "https://github.com/Vulkan1125/flowlist/releases/download/v0.16.0/Flowlist-Android-0.16.0.apk",
+        "size": 59799987,
+        "publishedAt": "2026-12-19T16:50:32Z"
+      },
+      "latestReleaseDate": "2026-12-19T16:50:32Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "network-analyzer",
+        "security",
+        "system",
+        "task",
+        "tools",
+        "weather",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1485949396,
+      "name": "WidgetsHub",
+      "fullName": "abdulw2840/WidgetsHub",
+      "owner": {
+        "login": "abdulw2840",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/326071041?v=4"
+      },
+      "description": "30 Material You, Liquid Glass, Monochrome & Classic Android home screen widgets — Ringer, Weather, System Info, Boost, Toggles, Focus & Clocks. Root-optional, privacy-first.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/abdulw2840/WidgetsHub",
+      "stargazersCount": 6,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "appwidget",
+        "homescreen",
+        "kotlin",
+        "liquid-glass",
+        "material-3",
+        "material-you",
+        "pixel-launcher",
+        "widgets"
+      ],
+      "releasesUrl": "https://api.github.com/repos/abdulw2840/WidgetsHub/releases{/id}",
+      "updatedAt": "2026-12-19T14:38:24Z",
+      "createdAt": "2026-12-06T16:01:23Z",
+      "pushedAt": "2026-12-22T07:25:44Z",
+      "downloadCount": 1446,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.4",
+          "publishedAt": "2026-12-22T07:23:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.4",
+        "fileName": "WidgetsHub-v2.0.4-release.apk",
+        "apkUrl": "https://github.com/abdulw2840/WidgetsHub/releases/download/v2.0.4/WidgetsHub-v2.0.4-release.apk",
+        "size": 6130604,
+        "publishedAt": "2026-12-22T07:23:38Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:23:38Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "launcher",
+        "security",
+        "system",
+        "theming",
+        "weather",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1355017758,
+      "name": "chiaro",
+      "fullName": "fiorenzobrioni/chiaro",
+      "owner": {
+        "login": "fiorenzobrioni",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/19690483?v=4"
+      },
+      "description": "☀️ Weather app that tells you what the sky will do: computed sky canvas, one-sentence forecasts, and sky moments with a verdict.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/fiorenzobrioni/chiaro",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "astronomy",
+        "glance",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "open-meteo",
+        "weather",
+        "weather-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/fiorenzobrioni/chiaro/releases{/id}",
+      "updatedAt": "2026-11-12T14:01:19Z",
+      "createdAt": "2026-09-02T17:00:10Z",
+      "pushedAt": "2026-12-21T21:21:07Z",
+      "downloadCount": 124,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.1.0",
+          "publishedAt": "2026-12-15T11:01:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.1.0",
+        "fileName": "chiaro-v2.1.0.apk",
+        "apkUrl": "https://github.com/fiorenzobrioni/chiaro/releases/download/v2.1.0/chiaro-v2.1.0.apk",
+        "size": 8516308,
+        "publishedAt": "2026-12-15T11:01:32Z"
+      },
+      "latestReleaseDate": "2026-12-15T11:01:32Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "draw",
+        "science-education",
+        "weather",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1497577278,
+      "name": "VALStudioTV",
+      "fullName": "rawiqa/VALStudioTV",
+      "owner": {
+        "login": "rawiqa",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/205626459?v=4"
+      },
+      "description": "VAL STUDIO TV — нативный лаунчер для Android TV / Google TV на Kotlin + Jetpack Compose (часы, погода, панель приложений, обои) | Glass-style Android TV launcher: clock, weather, app dock, season wallpapers, self-update",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/rawiqa/VALStudioTV",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-tv",
+        "android-tv-launcher",
+        "apk",
+        "compose-for-tv",
+        "custom-launcher",
+        "glassmorphism",
+        "google-tv",
+        "home-screen",
+        "jetpack-compose",
+        "kotlin",
+        "launcher",
+        "leanback",
+        "mi-tv",
+        "open-source",
+        "russian",
+        "self-update",
+        "smart-tv",
+        "tv-launcher",
+        "xiaomi-tv"
+      ],
+      "releasesUrl": "https://api.github.com/repos/rawiqa/VALStudioTV/releases{/id}",
+      "updatedAt": "2026-12-22T08:29:42Z",
+      "createdAt": "2026-12-15T09:50:55Z",
+      "pushedAt": "2026-12-22T08:15:15Z",
+      "downloadCount": 106,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.33",
+          "publishedAt": "2026-12-22T08:15:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.33",
+        "fileName": "VALStudioTV-1.0.33.apk",
+        "apkUrl": "https://github.com/rawiqa/VALStudioTV/releases/download/v1.0.33/VALStudioTV-1.0.33.apk",
+        "size": 3597720,
+        "publishedAt": "2026-12-22T08:15:16Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:15:16Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "clock",
+        "launcher",
+        "wallpaper",
+        "weather",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1485626759,
+      "name": "Meteo-Charly",
+      "fullName": "sbsmpc/Meteo-Charly",
+      "owner": {
+        "login": "sbsmpc",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/203324626?v=4"
+      },
+      "description": "La météo qui suit ton van : où dormir ce soir, faut-il bouger demain. Application Android libre, sans compte ni pub, pour vanlifers et camping-caristes.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sbsmpc/Meteo-Charly",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "camping",
+        "openstreetmap",
+        "vanlife",
+        "weather"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sbsmpc/Meteo-Charly/releases{/id}",
+      "updatedAt": "2026-12-17T11:14:30Z",
+      "createdAt": "2026-12-06T10:09:25Z",
+      "pushedAt": "2026-12-22T07:17:02Z",
+      "downloadCount": 105,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.8.7",
+          "publishedAt": "2026-12-22T07:17:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.8.7",
+        "fileName": "Meteo-Charly-4.8.7.apk",
+        "apkUrl": "https://github.com/sbsmpc/Meteo-Charly/releases/download/v4.8.7/Meteo-Charly-4.8.7.apk",
+        "size": 1885527,
+        "publishedAt": "2026-12-22T07:17:02Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:17:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "navigation",
+        "weather",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1505032953,
+      "name": "Weather-by-Legitti",
+      "fullName": "Legitti/Weather-by-Legitti",
+      "owner": {
+        "login": "Legitti",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/41343618?v=4"
+      },
+      "description": "A beautifully minimalist AMOLED weather app for Android with gold accents, animated backgrounds, hourly and weekly forecasts, multiple weather providers, and a transparent home screen widget. Built with Rust and Java. Available in English and Finnish. No ads or tracking.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Legitti/Weather-by-Legitti",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "android-development",
+        "weather-api",
+        "weather-app",
+        "weather-forecast",
+        "weather-station",
+        "weatherapp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Legitti/Weather-by-Legitti/releases{/id}",
+      "updatedAt": "2026-12-21T03:02:52Z",
+      "createdAt": "2026-12-21T02:09:36Z",
+      "pushedAt": "2026-12-22T04:09:39Z",
+      "downloadCount": 35,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.47",
+          "publishedAt": "2026-12-22T04:09:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.47",
+        "fileName": "Weather-by-Legitti-2.47.apk",
+        "apkUrl": "https://github.com/Legitti/Weather-by-Legitti/releases/download/v2.47/Weather-by-Legitti-2.47.apk",
+        "size": 371714,
+        "publishedAt": "2026-12-22T04:09:38Z"
+      },
+      "latestReleaseDate": "2026-12-22T04:09:38Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "c2e0922e59aa38f1746a875cea6b37c57723e3102409788a8e993bace812c11c",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:35Z"
+      },
+      "categories": [
+        "wallpaper",
+        "weather",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1015896825,
+      "name": "weather_android",
+      "fullName": "untried-duck61/weather_android",
+      "owner": {
+        "login": "untried-duck61",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/118288411?v=4"
+      },
+      "description": "App to check weather forecast",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/untried-duck61/weather_android",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "airport-weather",
+        "android",
+        "kotlin",
+        "kotlin-android",
+        "material3-android",
+        "material3-expressive",
+        "metar",
+        "open-source",
+        "openweathermap",
+        "openweathermap-api",
+        "taf",
+        "weather",
+        "weather-api",
+        "weather-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/untried-duck61/weather_android/releases{/id}",
+      "updatedAt": "2026-12-03T14:28:33Z",
+      "createdAt": "2025-07-08T07:39:11Z",
+      "pushedAt": "2026-12-16T11:30:14Z",
+      "downloadCount": 84,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.12.261213.499",
+          "publishedAt": "2026-12-13T09:34:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.12.261213.499",
+        "fileName": "Weather-Forecast-0.12.261213.499-arm64-v8a.apk",
+        "apkUrl": "https://github.com/untried-duck61/weather_android/releases/download/0.12.261213.499/Weather-Forecast-0.12.261213.499-arm64-v8a.apk",
+        "size": 5300849,
+        "publishedAt": "2026-12-13T09:34:09Z"
+      },
+      "latestReleaseDate": "2026-12-13T09:34:09Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/untried-duck61/weather_android/master/app/src/main/res/mipmap-hdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "weather",
+        "new-releases"
       ]
     }
   ]

@@ -4,8 +4,8 @@
   "name": "Recipe Manager",
   "stringKey": "cat_name_recipe_manager",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 3,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 5,
   "repositories": [
     {
       "id": 335558932,
@@ -154,6 +154,80 @@
       ]
     },
     {
+      "id": 1236846838,
+      "name": "AvoCook",
+      "fullName": "Logarex/AvoCook",
+      "owner": {
+        "login": "Logarex",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/95475400?v=4"
+      },
+      "description": "A privacy-first, offline mobile recipe notebook with Nextcloud Cookbook sync, cooking timers, and AI recipe import.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Logarex/AvoCook",
+      "stargazersCount": 46,
+      "forksCount": 4,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "cooking",
+        "expo",
+        "ios",
+        "nextcloud-cookbook",
+        "offline-first",
+        "react-native",
+        "recipe-manager",
+        "typescript"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Logarex/AvoCook/releases{/id}",
+      "updatedAt": "2026-12-12T16:24:51Z",
+      "createdAt": "2026-05-12T16:19:48Z",
+      "pushedAt": "2026-12-22T04:33:04Z",
+      "downloadCount": 2242,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.1.0",
+          "publishedAt": "2026-12-20T11:56:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.1.0",
+        "fileName": "AvoCook.apk",
+        "apkUrl": "https://github.com/Logarex/AvoCook/releases/download/v6.1.0/AvoCook.apk",
+        "size": 178553963,
+        "publishedAt": "2026-12-20T11:56:04Z"
+      },
+      "latestReleaseDate": "2026-12-20T11:56:04Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/Logarex/AvoCook/main/assets/icon.png",
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "cloud-storage",
+        "note",
+        "recipe-manager",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1470437988,
       "name": "ToqueCompagnon",
       "fullName": "Wuki60/ToqueCompagnon",
@@ -227,6 +301,88 @@
         "recipe-manager",
         "shopping-list",
         "trending"
+      ]
+    },
+    {
+      "id": 1502147085,
+      "name": "zhangshao",
+      "fullName": "hanlaisheng/zhangshao",
+      "owner": {
+        "login": "hanlaisheng",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/264203067?v=4"
+      },
+      "description": "掌勺（Zhangshao）是一个免费开源、完全离线的中文家常菜谱 App：60 道家常菜一步一图一语音，含蒸米饭/煮面条/熬粥与早午晚饭指南，支持离线朗读、微软 Edge 神经语音、成果打卡、三语言和在线内容包；Android 安装包可直接下载，也可当网页版/PWA 使用。作者：韩赉圣（hanlaisheng）。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/hanlaisheng/zhangshao",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "HTML",
+      "topics": [
+        "android",
+        "android-app",
+        "chinese-food",
+        "chinese-recipes",
+        "cooking",
+        "cooking-app",
+        "edge-tts",
+        "home-cooking",
+        "java",
+        "javascript",
+        "offline-first",
+        "open-source",
+        "pwa",
+        "recipe",
+        "recipe-app",
+        "recipes",
+        "text-to-speech",
+        "tts",
+        "webview",
+        "zh-cn"
+      ],
+      "releasesUrl": "https://api.github.com/repos/hanlaisheng/zhangshao/releases{/id}",
+      "updatedAt": "2026-12-21T12:41:27Z",
+      "createdAt": "2026-12-18T14:35:40Z",
+      "pushedAt": "2026-12-21T15:41:58Z",
+      "downloadCount": 53,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.2",
+          "publishedAt": "2026-12-21T15:38:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.2",
+        "fileName": "zhangshao-2.4.2.apk",
+        "apkUrl": "https://github.com/hanlaisheng/zhangshao/releases/download/v2.4.2/zhangshao-2.4.2.apk",
+        "size": 173314013,
+        "publishedAt": "2026-12-21T15:38:44Z"
+      },
+      "latestReleaseDate": "2026-12-21T15:38:44Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "recipe-manager",
+        "new-releases"
       ]
     }
   ]

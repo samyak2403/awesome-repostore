@@ -4,8 +4,8 @@
   "name": "Voice & Video Chat",
   "stringKey": "cat_name_voice_video_chat",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 13,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 21,
   "repositories": [
     {
       "id": 440314715,
@@ -216,7 +216,7 @@
       "releaseRecency": 4,
       "releaseRecencyText": "Released 4 days ago",
       "trendingScore": 44.48,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/nextcloud/talk-android/master/app/src/main/ic_launcher-web.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -237,7 +237,8 @@
         "music-audio",
         "video-players",
         "voice-video-chat",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -361,7 +362,7 @@
       "releaseRecency": 28,
       "releaseRecencyText": "Released 28 days ago",
       "trendingScore": 30.05,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/mesibo/messenger-app-android/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -430,7 +431,7 @@
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
       "trendingScore": 27.78,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/juha-h/baresip-studio/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -539,6 +540,81 @@
       ]
     },
     {
+      "id": 573192097,
+      "name": "Uplink",
+      "fullName": "UplinkMessenger/Uplink",
+      "owner": {
+        "login": "UplinkMessenger",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/77702903?v=4"
+      },
+      "description": "Secure, end-to-end encrypted text, voice and video in one app, written atop Flutter, Dart, WebRTC, iroh and many more awesome projects and protocols.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/UplinkMessenger/Uplink",
+      "stargazersCount": 238,
+      "forksCount": 29,
+      "language": "Dart",
+      "topics": [
+        "chat-application",
+        "dart",
+        "end-to-end-encryption",
+        "flutter",
+        "iroh",
+        "messenger",
+        "self-hosted",
+        "sms",
+        "video-chat",
+        "voice-chat",
+        "webrtc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/UplinkMessenger/Uplink/releases{/id}",
+      "updatedAt": "2026-12-19T17:02:15Z",
+      "createdAt": "2022-12-01T22:34:18Z",
+      "pushedAt": "2026-12-22T07:48:01Z",
+      "downloadCount": 13711,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.15.15",
+          "publishedAt": "2026-12-21T23:46:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.15.15",
+        "fileName": "Uplink-0.15.15-android.apk",
+        "apkUrl": "https://github.com/UplinkMessenger/Uplink/releases/download/v0.15.15/Uplink-0.15.15-android.apk",
+        "size": 129666484,
+        "publishedAt": "2026-12-21T23:46:39Z"
+      },
+      "latestReleaseDate": "2026-12-21T23:46:39Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "messaging",
+        "video-players",
+        "phone-sms",
+        "voice-video-chat",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1360191929,
       "name": "AiPBX",
       "fullName": "mahirgul/AiPBX",
@@ -597,7 +673,7 @@
       "releaseRecency": 75,
       "releaseRecencyText": "Released 75 days ago",
       "trendingScore": 40.38,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/mahirgul/AiPBX/main/docs/logo.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -634,7 +710,7 @@
       "description": "A VPN client that hides the tunnel inside a WebRTC video call. olcRTC, plus Reality, Hysteria2 and XHTTP. Kotlin Multiplatform — Android, iOS, macOS, Windows, Linux.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ghostlane-project/ghostlane",
-      "stargazersCount": 98,
+      "stargazersCount": 99,
       "forksCount": 8,
       "language": "Kotlin",
       "topics": [
@@ -649,11 +725,11 @@
         "xray-rust"
       ],
       "releasesUrl": "https://api.github.com/repos/ghostlane-project/ghostlane/releases{/id}",
-      "updatedAt": "2026-12-21T08:57:58Z",
+      "updatedAt": "2026-12-22T07:12:54Z",
       "createdAt": "2026-07-17T19:06:37Z",
-      "pushedAt": "2026-12-21T08:50:47Z",
-      "downloadCount": 15843,
-      "openIssuesCount": 10,
+      "pushedAt": "2026-12-22T07:52:57Z",
+      "downloadCount": 16431,
+      "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -670,9 +746,8 @@
         "publishedAt": "2026-12-20T18:27:38Z"
       },
       "latestReleaseDate": "2026-12-20T18:27:38Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 55.56,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
       "iconUrl": "https://raw.githubusercontent.com/ghostlane-project/ghostlane/main/androidApp/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -693,7 +768,93 @@
         "video-players",
         "voice-video-chat",
         "vpn",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1415531804,
+      "name": "MaiCord",
+      "fullName": "maj113/MaiCord",
+      "owner": {
+        "login": "maj113",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/36992813?v=4"
+      },
+      "description": "Lightweight native Discord client for Windows, Linux and Android (experimental). Written from scratch in C++ and drawn on the GPU with Direct3D 11 and OpenGL ES: no Electron, one ~6 MB program. Voice and video with end-to-end encryption, Go Live, themes, GPU effects and plugins. Unofficial.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/maj113/MaiCord",
+      "stargazersCount": 52,
+      "forksCount": 5,
+      "language": "C++",
+      "topics": [
+        "android",
+        "chat",
+        "cpp",
+        "cpp23",
+        "cross-platform",
+        "desktop-app",
+        "directx",
+        "discord",
+        "discord-client",
+        "end-to-end-encryption",
+        "lightweight",
+        "linux",
+        "native",
+        "opengl",
+        "plugin",
+        "theme",
+        "voip",
+        "wayland",
+        "win32",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/maj113/MaiCord/releases{/id}",
+      "updatedAt": "2026-12-18T18:09:45Z",
+      "createdAt": "2026-10-12T11:53:28Z",
+      "pushedAt": "2026-12-22T07:21:01Z",
+      "downloadCount": 5219,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.1",
+          "publishedAt": "2026-12-16T13:30:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.1",
+        "fileName": "MaiCord-0.9.1-android-arm64.apk",
+        "apkUrl": "https://github.com/maj113/MaiCord/releases/download/v0.9.1/MaiCord-0.9.1-android-arm64.apk",
+        "size": 5530610,
+        "publishedAt": "2026-12-16T13:30:51Z"
+      },
+      "latestReleaseDate": "2026-12-16T13:30:51Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-encryption",
+        "messaging",
+        "video-players",
+        "theming",
+        "voice-video-chat",
+        "new-releases"
       ]
     },
     {
@@ -779,6 +940,92 @@
       ]
     },
     {
+      "id": 647973016,
+      "name": "telepathy",
+      "fullName": "chanderlud/telepathy",
+      "owner": {
+        "login": "chanderlud",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/109788326?v=4"
+      },
+      "description": "Cross-platform real time communication",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/chanderlud/telepathy",
+      "stargazersCount": 39,
+      "forksCount": 5,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "audio",
+        "cross-platform",
+        "encryption",
+        "flutter",
+        "ios",
+        "iroh",
+        "linux",
+        "macos",
+        "messaging",
+        "p2p",
+        "p2p-chat",
+        "privacy",
+        "quic",
+        "real-time",
+        "rust",
+        "voice-chat",
+        "voip",
+        "web",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/chanderlud/telepathy/releases{/id}",
+      "updatedAt": "2026-12-21T22:49:17Z",
+      "createdAt": "2023-05-31T23:46:38Z",
+      "pushedAt": "2026-12-21T23:37:40Z",
+      "downloadCount": 1552,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.10.0",
+          "publishedAt": "2026-12-11T22:48:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.10.0",
+        "fileName": "telepathy-2.10.0-android.apk",
+        "apkUrl": "https://github.com/chanderlud/telepathy/releases/download/v2.10.0/telepathy-2.10.0-android.apk",
+        "size": 109242420,
+        "publishedAt": "2026-12-11T22:48:17Z"
+      },
+      "latestReleaseDate": "2026-12-11T22:48:17Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-encryption",
+        "messaging",
+        "music-audio",
+        "security",
+        "time",
+        "voice-video-chat",
+        "new-releases"
+      ]
+    },
+    {
       "id": 248900671,
       "name": "messenger-app-android-kotlin",
       "fullName": "mesibo/messenger-app-android-kotlin",
@@ -818,7 +1065,7 @@
       "releaseRecency": 28,
       "releaseRecencyText": "Released 28 days ago",
       "trendingScore": 20.18,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/mesibo/messenger-app-android-kotlin/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -840,6 +1087,83 @@
         "time",
         "voice-video-chat",
         "trending"
+      ]
+    },
+    {
+      "id": 1164221746,
+      "name": "HOLLOW",
+      "fullName": "VitalikPro13/HOLLOW",
+      "owner": {
+        "login": "VitalikPro13",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/80096555?v=4"
+      },
+      "description": "End-to-end encrypted chat, voice and video with no central servers. Native apps for Windows, macOS, Linux, Android and iOS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/VitalikPro13/HOLLOW",
+      "stargazersCount": 36,
+      "forksCount": 4,
+      "language": "Rust",
+      "topics": [
+        "discord-alternative",
+        "e2ee",
+        "encryption",
+        "flutter",
+        "messenger",
+        "mls",
+        "peer-to-peer",
+        "privacy",
+        "rust",
+        "self-hosted",
+        "voice-chat",
+        "webrtc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/VitalikPro13/HOLLOW/releases{/id}",
+      "updatedAt": "2026-12-15T14:08:36Z",
+      "createdAt": "2026-02-22T20:17:26Z",
+      "pushedAt": "2026-12-20T13:04:05Z",
+      "downloadCount": 671,
+      "openIssuesCount": 22,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.15.2-beta",
+          "publishedAt": "2026-12-17T21:56:17Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.15.2-beta",
+        "fileName": "hollow-0.15.2-android.apk",
+        "apkUrl": "https://github.com/VitalikPro13/HOLLOW/releases/download/v0.15.2-beta/hollow-0.15.2-android.apk",
+        "size": 335210144,
+        "publishedAt": "2026-12-17T21:56:17Z"
+      },
+      "latestReleaseDate": "2026-12-17T21:56:17Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "file-encryption",
+        "messaging",
+        "video-players",
+        "security",
+        "voice-video-chat",
+        "new-releases"
       ]
     },
     {
@@ -958,7 +1282,7 @@
       "releaseRecency": 10,
       "releaseRecencyText": "Released 10 days ago",
       "trendingScore": 21.97,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/librats/ratcast/main/docs/logo.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -984,6 +1308,339 @@
         "streaming-app",
         "voice-video-chat",
         "trending"
+      ]
+    },
+    {
+      "id": 1474589904,
+      "name": "JioCall",
+      "fullName": "ap415274-cmyk/JioCall",
+      "owner": {
+        "login": "ap415274-cmyk",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/298102599?v=4"
+      },
+      "description": "Open-source JioJoin alternative for Android — JioFiber & JioAirFiber SIP/VoIP dialer with native PJSIP 2.17, auto-provisioning, HD Voice (AMR-WB), video calling, and call recording.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ap415274-cmyk/JioCall",
+      "stargazersCount": 10,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "amr-wb",
+        "android",
+        "android-app",
+        "call-recording",
+        "dialer",
+        "jetpack-compose",
+        "jioairfiber",
+        "jiocall",
+        "jiofiber",
+        "jiojoin",
+        "kotlin",
+        "landline",
+        "material3",
+        "open-source",
+        "pjsip",
+        "pjsua2",
+        "sip",
+        "sip-client",
+        "video-calling",
+        "voip"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ap415274-cmyk/JioCall/releases{/id}",
+      "updatedAt": "2026-12-22T08:10:43Z",
+      "createdAt": "2026-11-27T15:19:17Z",
+      "pushedAt": "2026-12-22T08:25:14Z",
+      "downloadCount": 141,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.17",
+          "publishedAt": "2026-12-22T08:07:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.17",
+        "fileName": "JioCall-v1.17-release.apk",
+        "apkUrl": "https://github.com/ap415274-cmyk/JioCall/releases/download/v1.17/JioCall-v1.17-release.apk",
+        "size": 16441282,
+        "publishedAt": "2026-12-22T08:07:46Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:07:46Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/ap415274-cmyk/JioCall/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "video-players",
+        "phone-sms",
+        "voice-video-chat",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1480515510,
+      "name": "Ringiva",
+      "fullName": "TheSMandal/Ringiva",
+      "owner": {
+        "login": "TheSMandal",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/315733318?v=4"
+      },
+      "description": "Ringiva — a premium modern SIP/VoIP softphone for Android. Native Kotlin + Jetpack Compose + PJSIP. 20 call-screen designs, echo cancellation, full-screen incoming calls.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TheSMandal/Ringiva",
+      "stargazersCount": 4,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "apk",
+        "call-recording",
+        "calling",
+        "dialer",
+        "echo-cancellation",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "material-design",
+        "mobile",
+        "open-source",
+        "pjsip",
+        "ringiva",
+        "sip",
+        "sip-client",
+        "softphone",
+        "voip",
+        "voip-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TheSMandal/Ringiva/releases{/id}",
+      "updatedAt": "2026-12-22T04:25:31Z",
+      "createdAt": "2026-12-02T09:36:44Z",
+      "pushedAt": "2026-12-22T06:42:26Z",
+      "downloadCount": 239,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.26",
+          "publishedAt": "2026-12-22T06:42:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.26",
+        "fileName": "Ringiva-1.1.26-universal.apk",
+        "apkUrl": "https://github.com/TheSMandal/Ringiva/releases/download/v1.1.26/Ringiva-1.1.26-universal.apk",
+        "size": 15133458,
+        "publishedAt": "2026-12-22T06:42:26Z"
+      },
+      "latestReleaseDate": "2026-12-22T06:42:26Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/TheSMandal/Ringiva/main/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "phone-sms",
+        "voice-video-chat",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1483755349,
+      "name": "OmniTor-Releases",
+      "fullName": "1tordroid/OmniTor-Releases",
+      "owner": {
+        "login": "1tordroid",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/20898762?v=4"
+      },
+      "description": "OmniTor: Claude, ChatGPT, Gemini, Grok and 390+ AIs in one free Android app. AI gateway on your phone (OmniRoute), Merge all, an Assistant that acts, voice call, photo and video edits.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/1tordroid/OmniTor-Releases",
+      "stargazersCount": 3,
+      "forksCount": 1,
+      "language": null,
+      "topics": [
+        "ai-assistant",
+        "ai-gateway",
+        "ai-router",
+        "android",
+        "android-app",
+        "apk",
+        "chatgpt",
+        "claude",
+        "free-ai",
+        "gemini",
+        "grok",
+        "llm",
+        "llm-gateway",
+        "llm-router",
+        "local-ai",
+        "omniroute",
+        "omnirouter",
+        "on-device-ai",
+        "openai-compatible",
+        "self-hosted"
+      ],
+      "releasesUrl": "https://api.github.com/repos/1tordroid/OmniTor-Releases/releases{/id}",
+      "updatedAt": "2026-12-15T15:59:35Z",
+      "createdAt": "2026-12-04T16:38:52Z",
+      "pushedAt": "2026-12-22T02:45:40Z",
+      "downloadCount": 104,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.4",
+          "publishedAt": "2026-12-21T19:02:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.4",
+        "fileName": "OmniTor-2.2.4.apk",
+        "apkUrl": "https://github.com/1tordroid/OmniTor-Releases/releases/download/v2.2.4/OmniTor-2.2.4.apk",
+        "size": 162550517,
+        "publishedAt": "2026-12-21T19:02:53Z"
+      },
+      "latestReleaseDate": "2026-12-21T19:02:53Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "video-players",
+        "voice-video-chat",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1465932062,
+      "name": "FluidMessages",
+      "fullName": "Lin8x/FluidMessages",
+      "owner": {
+        "login": "Lin8x",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/40849996?v=4"
+      },
+      "description": "An easy open-source messanger for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Lin8x/FluidMessages",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "docker",
+        "email",
+        "end-to-end-encryption",
+        "irc",
+        "jetpack-compose",
+        "kotlin",
+        "matrix",
+        "messaging",
+        "messenger",
+        "mms",
+        "open-source",
+        "privacy",
+        "pwa",
+        "self-hosted",
+        "sip",
+        "sms",
+        "voip",
+        "xmpp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Lin8x/FluidMessages/releases{/id}",
+      "updatedAt": "2026-12-15T14:28:05Z",
+      "createdAt": "2026-11-20T21:45:45Z",
+      "pushedAt": "2026-12-21T09:33:00Z",
+      "downloadCount": 1271,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.76.0",
+          "publishedAt": "2026-12-21T09:05:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.76.0",
+        "fileName": "FluidMessages-0.76.0-armeabi-v7a.apk",
+        "apkUrl": "https://github.com/Lin8x/FluidMessages/releases/download/v0.76.0/FluidMessages-0.76.0-armeabi-v7a.apk",
+        "size": 57438768,
+        "publishedAt": "2026-12-21T09:05:02Z"
+      },
+      "latestReleaseDate": "2026-12-21T09:05:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "email",
+        "messaging",
+        "phone-sms",
+        "security",
+        "voice-video-chat",
+        "new-releases"
       ]
     }
   ]

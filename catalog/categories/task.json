@@ -4,8 +4,8 @@
   "name": "Task",
   "stringKey": "cat_name_task",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 24,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 44,
   "repositories": [
     {
       "id": 78243781,
@@ -18,8 +18,8 @@
       "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/super-productivity/super-productivity",
-      "stargazersCount": 24821,
-      "forksCount": 2515,
+      "stargazersCount": 24843,
+      "forksCount": 2493,
       "language": "TypeScript",
       "topics": [
         "android",
@@ -44,11 +44,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/super-productivity/super-productivity/releases{/id}",
-      "updatedAt": "2026-12-21T10:13:07Z",
+      "updatedAt": "2026-12-22T08:33:56Z",
       "createdAt": "2017-01-06T22:30:58Z",
-      "pushedAt": "2026-12-21T11:08:37Z",
-      "downloadCount": 1869072,
-      "openIssuesCount": 1346,
+      "pushedAt": "2026-12-22T08:38:09Z",
+      "downloadCount": 1872533,
+      "openIssuesCount": 1367,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -65,9 +65,8 @@
         "publishedAt": "2026-12-18T18:39:45Z"
       },
       "latestReleaseDate": "2026-12-18T18:39:45Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 158.57,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
       "iconUrl": "https://raw.githubusercontent.com/super-productivity/super-productivity/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -91,7 +90,8 @@
         "task",
         "time",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -573,15 +573,15 @@
       "description": "《明日方舟》小助手 Android 版，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Aliothmoon/MAA-Meow",
-      "stargazersCount": 2055,
-      "forksCount": 98,
+      "stargazersCount": 2057,
+      "forksCount": 99,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/Aliothmoon/MAA-Meow/releases{/id}",
-      "updatedAt": "2026-12-21T06:21:50Z",
+      "updatedAt": "2026-12-21T19:09:02Z",
       "createdAt": "2026-02-10T02:19:18Z",
-      "pushedAt": "2026-12-20T12:44:00Z",
-      "downloadCount": 1082274,
+      "pushedAt": "2026-12-22T06:53:41Z",
+      "downloadCount": 1086324,
       "openIssuesCount": 27,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -599,9 +599,8 @@
         "publishedAt": "2026-12-18T17:30:49Z"
       },
       "latestReleaseDate": "2026-12-18T17:30:49Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 150.89,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
       "iconUrl": "https://raw.githubusercontent.com/Aliothmoon/MAA-Meow/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -621,7 +620,166 @@
       "categories": [
         "task",
         "tools",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1412617976,
+      "name": "OpenTodo",
+      "fullName": "OpenTodoApp/OpenTodo",
+      "owner": {
+        "login": "OpenTodoApp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/348410951?v=4"
+      },
+      "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/OpenTodoApp/OpenTodo",
+      "stargazersCount": 1887,
+      "forksCount": 183,
+      "language": "TypeScript",
+      "topics": [
+        "caldav",
+        "end-to-end-encryption",
+        "golang",
+        "gtd",
+        "kanban",
+        "local-first",
+        "mcp",
+        "offline-first",
+        "productivity",
+        "pwa",
+        "react",
+        "self-hosted",
+        "selfhosted",
+        "sqlite",
+        "task",
+        "task-manager",
+        "todo",
+        "todo-app",
+        "todoist-alternative"
+      ],
+      "releasesUrl": "https://api.github.com/repos/OpenTodoApp/OpenTodo/releases{/id}",
+      "updatedAt": "2026-12-22T08:29:37Z",
+      "createdAt": "2026-10-10T01:19:28Z",
+      "pushedAt": "2026-12-22T08:29:18Z",
+      "downloadCount": 24225,
+      "openIssuesCount": 125,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.25.2",
+          "publishedAt": "2026-12-21T16:47:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.25.2",
+        "fileName": "opentodo-android-1.25.2.apk",
+        "apkUrl": "https://github.com/OpenTodoApp/OpenTodo/releases/download/v1.25.2/opentodo-android-1.25.2.apk",
+        "size": 2452948,
+        "publishedAt": "2026-12-21T16:47:22Z"
+      },
+      "latestReleaseDate": "2026-12-21T16:47:22Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "task",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1387088139,
+      "name": "antumi",
+      "fullName": "flyhero/antumi",
+      "owner": {
+        "login": "flyhero",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/18030804?v=4"
+      },
+      "description": "多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/flyhero/antumi",
+      "stargazersCount": 1367,
+      "forksCount": 209,
+      "language": "TypeScript",
+      "topics": [
+        "acp",
+        "agent-orchestration",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-assistant",
+        "cursor",
+        "desktop-app",
+        "developer-tools",
+        "electron",
+        "git-worktree",
+        "mcp",
+        "multi-agent"
+      ],
+      "releasesUrl": "https://api.github.com/repos/flyhero/antumi/releases{/id}",
+      "updatedAt": "2026-12-22T08:16:38Z",
+      "createdAt": "2026-09-25T08:18:28Z",
+      "pushedAt": "2026-12-22T08:08:56Z",
+      "downloadCount": 34263,
+      "openIssuesCount": 52,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "mobile-v0.2.4",
+          "publishedAt": "2026-12-18T05:13:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "mobile-v0.2.4",
+        "fileName": "Antumi-0.2.4-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/flyhero/antumi/releases/download/mobile-v0.2.4/Antumi-0.2.4-android-arm64-v8a.apk",
+        "size": 50150791,
+        "publishedAt": "2026-12-18T05:13:45Z"
+      },
+      "latestReleaseDate": "2026-12-18T05:13:45Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "development",
+        "task",
+        "new-releases"
       ]
     },
     {
@@ -635,7 +793,7 @@
       "description": "🔨 A Simple todo list and habit tracker for Android ",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/shub39/Grit",
-      "stargazersCount": 1267,
+      "stargazersCount": 1268,
       "forksCount": 83,
       "language": "Kotlin",
       "topics": [
@@ -651,10 +809,10 @@
         "todolist"
       ],
       "releasesUrl": "https://api.github.com/repos/shub39/Grit/releases{/id}",
-      "updatedAt": "2026-12-18T09:15:06Z",
+      "updatedAt": "2026-12-21T15:49:56Z",
       "createdAt": "2024-06-06T12:37:31Z",
       "pushedAt": "2026-12-20T04:24:54Z",
-      "downloadCount": 39895,
+      "downloadCount": 40032,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -672,9 +830,8 @@
         "publishedAt": "2026-12-20T04:24:55Z"
       },
       "latestReleaseDate": "2026-12-20T04:24:55Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 114.34,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
       "iconUrl": "https://raw.githubusercontent.com/shub39/Grit/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -695,7 +852,8 @@
         "habit-tracker",
         "task",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -752,7 +910,7 @@
       "releaseRecency": 312,
       "releaseRecencyText": "Released 312 days ago",
       "trendingScore": 29.01,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/darkmoonight/Zest/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -822,7 +980,7 @@
       "releaseRecency": 77,
       "releaseRecencyText": "Released 77 days ago",
       "trendingScore": 24.66,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/ahmet-cetinkaya/whph/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -972,7 +1130,7 @@
       "releaseRecency": 231,
       "releaseRecencyText": "Released 231 days ago",
       "trendingScore": 20.77,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/dominikmuellr/trudido/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -995,6 +1153,77 @@
         "writing",
         "productivity",
         "trending"
+      ]
+    },
+    {
+      "id": 1269218058,
+      "name": "meron",
+      "fullName": "nonbili/meron",
+      "owner": {
+        "login": "nonbili",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/38356069?v=4"
+      },
+      "description": "Fast, secure email client with chat and kanban views.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nonbili/meron",
+      "stargazersCount": 179,
+      "forksCount": 24,
+      "language": "Rust",
+      "topics": [
+        "android-app",
+        "email",
+        "ios-app",
+        "kanban",
+        "linux-app",
+        "macos-app",
+        "windows-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nonbili/meron/releases{/id}",
+      "updatedAt": "2026-12-22T07:40:44Z",
+      "createdAt": "2026-06-14T12:54:25Z",
+      "pushedAt": "2026-12-22T07:59:49Z",
+      "downloadCount": 22783,
+      "openIssuesCount": 17,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android/v0.6.8",
+          "publishedAt": "2026-12-19T06:46:21Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android/v0.6.8",
+        "fileName": "meron-0.6.8-arm64-v8a.apk",
+        "apkUrl": "https://github.com/nonbili/meron/releases/download/android/v0.6.8/meron-0.6.8-arm64-v8a.apk",
+        "size": 73342268,
+        "publishedAt": "2026-12-19T06:46:21Z"
+      },
+      "latestReleaseDate": "2026-12-19T06:46:21Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "email",
+        "messaging",
+        "task",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -1058,7 +1287,7 @@
       "releaseRecency": 31,
       "releaseRecencyText": "Released 31 days ago",
       "trendingScore": 32.07,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/ronynn/karui/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1299,7 +1528,7 @@
       "releaseRecency": 167,
       "releaseRecencyText": "Released 167 days ago",
       "trendingScore": 29.89,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Young-Lord/hideRecent/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1400,6 +1629,82 @@
       ]
     },
     {
+      "id": 1469542750,
+      "name": "MacroHardTodo",
+      "fullName": "lei-ctyh/MacroHardTodo",
+      "owner": {
+        "login": "lei-ctyh",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/63233792?v=4"
+      },
+      "description": "An open-source, local-first alternative to Microsoft To Do — one-click migration, desktop & mobile WebDAV sync, and AI agent (MCP/CLI) integration.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/lei-ctyh/MacroHardTodo",
+      "stargazersCount": 78,
+      "forksCount": 7,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "appimage",
+        "cross-platform",
+        "expo",
+        "local-first",
+        "mcp",
+        "microsoft-todo",
+        "react-native",
+        "task-manager",
+        "tauri",
+        "todo",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/lei-ctyh/MacroHardTodo/releases{/id}",
+      "updatedAt": "2026-12-22T07:52:46Z",
+      "createdAt": "2026-11-24T02:11:48Z",
+      "pushedAt": "2026-12-21T13:18:28Z",
+      "downloadCount": 1255,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.4.2",
+          "publishedAt": "2026-12-21T10:04:31Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.4.2",
+        "fileName": "MacroHard-Todo_0.4.2_android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/lei-ctyh/MacroHardTodo/releases/download/v0.4.2/MacroHard-Todo_0.4.2_android-arm64-v8a.apk",
+        "size": 15895163,
+        "publishedAt": "2026-12-21T10:04:31Z"
+      },
+      "latestReleaseDate": "2026-12-21T10:04:31Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "cloud-storage",
+        "task",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1111778676,
       "name": "FlowState",
       "fullName": "Markel15/FlowState",
@@ -1469,7 +1774,8 @@
         "note",
         "task",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1520,7 +1826,7 @@
       "releaseRecency": 180,
       "releaseRecencyText": "Released 180 days ago",
       "trendingScore": 21.99,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/gtxPrime/Mind-Mint/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1541,6 +1847,161 @@
         "task",
         "productivity",
         "trending"
+      ]
+    },
+    {
+      "id": 1257856162,
+      "name": "pinned-calendar",
+      "fullName": "ahnafnafee/pinned-calendar",
+      "owner": {
+        "login": "ahnafnafee",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/48362866?v=4"
+      },
+      "description": "📌 Pin this week's Google Calendar events + to-dos to your Android notification shade — self-healing, 100% on-device, Material You. Kotlin · Jetpack Compose.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ahnafnafee/pinned-calendar",
+      "stargazersCount": 61,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "agenda",
+        "android",
+        "android-app",
+        "calendar",
+        "dynamic-color",
+        "foss",
+        "google-calendar",
+        "jetpack-compose",
+        "kotlin",
+        "material-you",
+        "material3",
+        "notification",
+        "offline",
+        "privacy",
+        "productivity",
+        "todo",
+        "workmanager"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ahnafnafee/pinned-calendar/releases{/id}",
+      "updatedAt": "2026-12-19T11:57:23Z",
+      "createdAt": "2026-06-03T04:18:46Z",
+      "pushedAt": "2026-12-18T06:52:54Z",
+      "downloadCount": 2830,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.4.1",
+          "publishedAt": "2026-12-18T06:52:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.4.1",
+        "fileName": "PinnedCalendar-4.4.1.apk",
+        "apkUrl": "https://github.com/ahnafnafee/pinned-calendar/releases/download/v4.4.1/PinnedCalendar-4.4.1.apk",
+        "size": 5233351,
+        "publishedAt": "2026-12-18T06:52:55Z"
+      },
+      "latestReleaseDate": "2026-12-18T06:52:55Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "security",
+        "task",
+        "theming",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1260925799,
+      "name": "trayzero",
+      "fullName": "roman10/trayzero",
+      "owner": {
+        "login": "roman10",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/720042?v=4"
+      },
+      "description": "Free, private, local-first GTD task manager for iOS & Android. No account, on-device, GPLv3.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/roman10/trayzero",
+      "stargazersCount": 54,
+      "forksCount": 4,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "dart",
+        "flutter",
+        "getting-things-done",
+        "gtd",
+        "ios",
+        "local-first",
+        "privacy",
+        "productivity",
+        "task-manager"
+      ],
+      "releasesUrl": "https://api.github.com/repos/roman10/trayzero/releases{/id}",
+      "updatedAt": "2026-12-21T05:06:08Z",
+      "createdAt": "2026-06-06T03:12:50Z",
+      "pushedAt": "2026-12-21T02:31:24Z",
+      "downloadCount": 664,
+      "openIssuesCount": 16,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.13",
+          "publishedAt": "2026-12-21T02:50:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.13",
+        "fileName": "trayzero-v1.0.13-foss.apk",
+        "apkUrl": "https://github.com/roman10/trayzero/releases/download/v1.0.13/trayzero-v1.0.13-foss.apk",
+        "size": 109299556,
+        "publishedAt": "2026-12-21T02:50:23Z"
+      },
+      "latestReleaseDate": "2026-12-21T02:50:23Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "security",
+        "task",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -1589,7 +2050,7 @@
       "releaseRecency": 7,
       "releaseRecencyText": "Released 7 days ago",
       "trendingScore": 42.92,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Benji377/Timety/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1612,6 +2073,143 @@
         "task",
         "productivity",
         "trending"
+      ]
+    },
+    {
+      "id": 491020799,
+      "name": "a-personal-stuff",
+      "fullName": "rh-id/a-personal-stuff",
+      "owner": {
+        "login": "rh-id",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/58564005?v=4"
+      },
+      "description": "Android app to manage and track your own stuff",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/rh-id/a-personal-stuff",
+      "stargazersCount": 49,
+      "forksCount": 7,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "application",
+        "applications",
+        "apps",
+        "reminder",
+        "reminder-application",
+        "reminders"
+      ],
+      "releasesUrl": "https://api.github.com/repos/rh-id/a-personal-stuff/releases{/id}",
+      "updatedAt": "2026-12-20T15:08:42Z",
+      "createdAt": "2022-05-11T08:24:37Z",
+      "pushedAt": "2026-12-20T03:27:42Z",
+      "downloadCount": 2366,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.7.0",
+          "publishedAt": "2026-12-20T03:33:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.7.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/rh-id/a-personal-stuff/releases/download/v2.7.0/app-release.apk",
+        "size": 22989259,
+        "publishedAt": "2026-12-20T03:33:22Z"
+      },
+      "latestReleaseDate": "2026-12-20T03:33:22Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/rh-id/a-personal-stuff/master/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "task",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1458538581,
+      "name": "opentodo",
+      "fullName": "kadaliao/opentodo",
+      "owner": {
+        "login": "kadaliao",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7401626?v=4"
+      },
+      "description": "开源的多端待办清单：Flutter 客户端 + 可自部署的 Go 同步服务",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/kadaliao/opentodo",
+      "stargazersCount": 41,
+      "forksCount": 3,
+      "language": "Go",
+      "topics": [
+        "flutter",
+        "go",
+        "local-first",
+        "sync",
+        "todo"
+      ],
+      "releasesUrl": "https://api.github.com/repos/kadaliao/opentodo/releases{/id}",
+      "updatedAt": "2026-12-22T05:08:14Z",
+      "createdAt": "2026-11-15T07:06:20Z",
+      "pushedAt": "2026-12-20T13:42:51Z",
+      "downloadCount": 1222,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.0",
+          "publishedAt": "2026-12-18T09:20:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.0",
+        "fileName": "opentodo-0.9.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/kadaliao/opentodo/releases/download/v0.9.0/opentodo-0.9.0-arm64-v8a.apk",
+        "size": 34577067,
+        "publishedAt": "2026-12-18T09:20:02Z"
+      },
+      "latestReleaseDate": "2026-12-18T09:20:02Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "task",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -1750,7 +2348,7 @@
       "releaseRecency": 7,
       "releaseRecencyText": "Released 7 days ago",
       "trendingScore": 41.24,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Veevek1/DayCalcy/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1772,6 +2370,331 @@
         "calculator",
         "task",
         "trending"
+      ]
+    },
+    {
+      "id": 1423645451,
+      "name": "Zomello",
+      "fullName": "ZomBeatz/Zomello",
+      "owner": {
+        "login": "ZomBeatz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/77365212?v=4"
+      },
+      "description": "Your planner, on your own computer. Free kanban boards like Trello and Microsoft Planner, with calendar, timeline, charts and auto-assign built in. No account, no cloud, works offline.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ZomBeatz/Zomello",
+      "stargazersCount": 23,
+      "forksCount": 4,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "ios",
+        "kanban",
+        "kanban-board",
+        "kanban-board-application",
+        "offline",
+        "planner",
+        "privacy",
+        "privacy-friendly",
+        "project-management",
+        "self-hosted",
+        "selfhosted",
+        "task-manager",
+        "to-do",
+        "to-do-app",
+        "to-do-list",
+        "todo",
+        "todolist",
+        "trello",
+        "trello-alternative"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ZomBeatz/Zomello/releases{/id}",
+      "updatedAt": "2026-12-16T11:07:52Z",
+      "createdAt": "2026-10-17T18:53:30Z",
+      "pushedAt": "2026-12-22T08:20:47Z",
+      "downloadCount": 822,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.7.15",
+          "publishedAt": "2026-12-22T06:34:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.7.15",
+        "fileName": "Zomello-fdroid-arm64.apk",
+        "apkUrl": "https://github.com/ZomBeatz/Zomello/releases/download/v0.7.15/Zomello-fdroid-arm64.apk",
+        "size": 12735138,
+        "publishedAt": "2026-12-22T06:34:12Z"
+      },
+      "latestReleaseDate": "2026-12-22T06:34:12Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "security",
+        "task",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1482005328,
+      "name": "Bill_Reminder",
+      "fullName": "suryadeepbanerjeein/Bill_Reminder",
+      "owner": {
+        "login": "suryadeepbanerjeein",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/231277065?v=4"
+      },
+      "description": "Open-source Android app and web dashboard to track recurring bills, manage bills with your household, and get daily push and email reminders for upcoming, due, and overdue payments.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/suryadeepbanerjeein/Bill_Reminder",
+      "stargazersCount": 17,
+      "forksCount": 4,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "bill-reminder",
+        "bill-tracker",
+        "expo",
+        "household-finance",
+        "personal-finance",
+        "push-notifications",
+        "react-native",
+        "reccuring-expenses-tracker",
+        "supabase",
+        "typescript"
+      ],
+      "releasesUrl": "https://api.github.com/repos/suryadeepbanerjeein/Bill_Reminder/releases{/id}",
+      "updatedAt": "2026-12-19T19:11:39Z",
+      "createdAt": "2026-12-03T10:50:51Z",
+      "pushedAt": "2026-12-17T21:28:42Z",
+      "downloadCount": 15,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-12-07T09:46:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "Bill-Reminder-Universal.apk",
+        "apkUrl": "https://github.com/suryadeepbanerjeein/Bill_Reminder/releases/download/v1.0.0/Bill-Reminder-Universal.apk",
+        "size": 91154657,
+        "publishedAt": "2026-12-07T09:46:22Z"
+      },
+      "latestReleaseDate": "2026-12-07T09:46:22Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "email",
+        "finance-manager",
+        "task",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1480956473,
+      "name": "folven-day",
+      "fullName": "jzhoucdt/folven-day",
+      "owner": {
+        "login": "jzhoucdt",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/361943157?v=4"
+      },
+      "description": "Folven Day · 行板 | Local-first calendar, tasks, habits & focus timer. Optional self-hosted sync. 42 MCP tools for AI · 日程、待办、习惯与专注，支持 Windows、Android、Web。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jzhoucdt/folven-day",
+      "stargazersCount": 16,
+      "forksCount": 1,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "android",
+        "calendar",
+        "docker",
+        "focus-timer",
+        "habit-tracker",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "offline-first",
+        "productivity",
+        "rust",
+        "self-hosted",
+        "task-management",
+        "tauri",
+        "ticktick-alternative",
+        "time-management",
+        "todo",
+        "typescript"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jzhoucdt/folven-day/releases{/id}",
+      "updatedAt": "2026-12-21T18:39:37Z",
+      "createdAt": "2026-12-02T15:54:51Z",
+      "pushedAt": "2026-12-22T08:38:05Z",
+      "downloadCount": 457,
+      "openIssuesCount": 27,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-12-22T08:27:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "FolvenDay-v1.0.0-android.apk",
+        "apkUrl": "https://github.com/jzhoucdt/folven-day/releases/download/v1.0.0/FolvenDay-v1.0.0-android.apk",
+        "size": 4697985,
+        "publishedAt": "2026-12-22T08:27:48Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:27:48Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "calendar-agenda",
+        "clock",
+        "habit-tracker",
+        "task",
+        "tools",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1454927373,
+      "name": "flowlist",
+      "fullName": "Vulkan1125/flowlist",
+      "owner": {
+        "login": "Vulkan1125",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/158831922?v=4"
+      },
+      "description": "Local-first task management for macOS. Native Rust/GPUI app with nested projects, saved perspectives, Forecast calendar, full-screen reminders, CLI + MCP automation, and an Android companion that syncs over your own network.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Vulkan1125/flowlist",
+      "stargazersCount": 14,
+      "forksCount": 1,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "cli",
+        "gpui",
+        "keyboard-first",
+        "local-first",
+        "macos",
+        "mcp",
+        "privacy",
+        "productivity",
+        "rust",
+        "task-manager",
+        "todo"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Vulkan1125/flowlist/releases{/id}",
+      "updatedAt": "2026-12-12T23:15:59Z",
+      "createdAt": "2026-11-12T06:41:24Z",
+      "pushedAt": "2026-12-22T08:14:50Z",
+      "downloadCount": 123,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.16.0",
+          "publishedAt": "2026-12-19T16:50:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.16.0",
+        "fileName": "Flowlist-Android-0.16.0.apk",
+        "apkUrl": "https://github.com/Vulkan1125/flowlist/releases/download/v0.16.0/Flowlist-Android-0.16.0.apk",
+        "size": 59799987,
+        "publishedAt": "2026-12-19T16:50:32Z"
+      },
+      "latestReleaseDate": "2026-12-19T16:50:32Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "network-analyzer",
+        "security",
+        "system",
+        "task",
+        "tools",
+        "weather",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -1862,6 +2785,606 @@
         "task",
         "productivity",
         "trending"
+      ]
+    },
+    {
+      "id": 1210807630,
+      "name": "OnlyFlows",
+      "fullName": "Iurika-N-T-R/OnlyFlows",
+      "owner": {
+        "login": "Iurika-N-T-R",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/158810892?v=4"
+      },
+      "description": "OnlyFlows — offline-first Android task & project manager with LAN sync, goals, recurring tasks, and no cloud/account required. Inspired by Things 3.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Iurika-N-T-R/OnlyFlows",
+      "stargazersCount": 6,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "gplv3",
+        "jetpack-compose",
+        "kotlin",
+        "lan-sync",
+        "offline-first",
+        "productivity",
+        "project-management",
+        "room-database",
+        "task-manager",
+        "things3-alternative",
+        "todo-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Iurika-N-T-R/OnlyFlows/releases{/id}",
+      "updatedAt": "2026-12-06T16:44:31Z",
+      "createdAt": "2026-04-14T19:22:50Z",
+      "pushedAt": "2026-12-18T11:47:52Z",
+      "downloadCount": 277,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.89.0",
+          "publishedAt": "2026-12-18T11:47:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.89.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/Iurika-N-T-R/OnlyFlows/releases/download/v0.89.0/app-release.apk",
+        "size": 3866370,
+        "publishedAt": "2026-12-18T11:47:58Z"
+      },
+      "latestReleaseDate": "2026-12-18T11:47:58Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Iurika-N-T-R/OnlyFlows/main/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "task",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1475605818,
+      "name": "Yike",
+      "fullName": "AABCD233/Yike",
+      "owner": {
+        "login": "AABCD233",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/196596897?v=4"
+      },
+      "description": "一个番茄类学习app，有待办、专注计时、锁机、统计等功能，离线不联网。   A Pomodoro-style study app featuring to-do lists, focus timer, app blocking, and statistics. Fully offline.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AABCD233/Yike",
+      "stargazersCount": 3,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "lerning",
+        "pomodoro",
+        "productivity",
+        "time-management"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AABCD233/Yike/releases{/id}",
+      "updatedAt": "2026-12-11T05:41:24Z",
+      "createdAt": "2026-11-28T13:26:50Z",
+      "pushedAt": "2026-12-21T10:12:04Z",
+      "downloadCount": 248,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.0",
+          "publishedAt": "2026-12-18T11:09:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.0",
+        "fileName": "yike-2.2.0.apk",
+        "apkUrl": "https://github.com/AABCD233/Yike/releases/download/v2.2.0/yike-2.2.0.apk",
+        "size": 4058300,
+        "publishedAt": "2026-12-18T11:09:43Z"
+      },
+      "latestReleaseDate": "2026-12-18T11:09:43Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "clock",
+        "science-education",
+        "task",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1441281222,
+      "name": "Pin",
+      "fullName": "Sonnik73/Pin",
+      "owner": {
+        "login": "Sonnik73",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/32054894?v=4"
+      },
+      "description": "Personal productivity app for Android and Windows: tasks, habits, focus timer and plans. Offline-first, stored as Markdown files you own, with optional sync through Google Drive or a shared folder. Kotlin, Jetpack Compose, Compose Desktop.",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/Sonnik73/Pin",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "compose-desktop",
+        "cross-platform",
+        "google-drive",
+        "habit-tracker",
+        "jetpack-compose",
+        "kotlin",
+        "markdown",
+        "offline-first",
+        "personal-organizer",
+        "planner",
+        "pomodoro",
+        "productivity",
+        "task-manager",
+        "task-tracker",
+        "todo",
+        "todo-app",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Sonnik73/Pin/releases{/id}",
+      "updatedAt": "2026-12-21T20:09:26Z",
+      "createdAt": "2026-10-31T21:49:07Z",
+      "pushedAt": "2026-12-22T08:21:57Z",
+      "downloadCount": 829,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.28.1",
+          "publishedAt": "2026-12-22T08:15:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.28.1",
+        "fileName": "Pin-1.28.1.apk",
+        "apkUrl": "https://github.com/Sonnik73/Pin/releases/download/v1.28.1/Pin-1.28.1.apk",
+        "size": 2878072,
+        "publishedAt": "2026-12-22T08:15:30Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:15:30Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/Sonnik73/Pin/dev/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "clock",
+        "cloud-storage",
+        "habit-tracker",
+        "task",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1490215589,
+      "name": "Neva",
+      "fullName": "jvqtil/Neva",
+      "owner": {
+        "login": "jvqtil",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/109822937?v=4"
+      },
+      "description": "Simple, yet effective notes & tasks app for Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/jvqtil/Neva",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "compose",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jvqtil/Neva/releases{/id}",
+      "updatedAt": "2026-12-12T07:33:40Z",
+      "createdAt": "2026-12-09T17:15:35Z",
+      "pushedAt": "2026-12-16T22:09:22Z",
+      "downloadCount": 21,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.0",
+          "publishedAt": "2026-12-11T19:34:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.0",
+        "fileName": "neva-v1.2.0.apk",
+        "apkUrl": "https://github.com/jvqtil/Neva/releases/download/v1.2.0/neva-v1.2.0.apk",
+        "size": 2395036,
+        "publishedAt": "2026-12-11T19:34:28Z"
+      },
+      "latestReleaseDate": "2026-12-11T19:34:28Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/jvqtil/Neva/master/app/src/main/res/mipmap-xhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "note",
+        "task",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1475370492,
+      "name": "GlassTodo",
+      "fullName": "abdullah4xx/GlassTodo",
+      "owner": {
+        "login": "abdullah4xx",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/239299518?v=4"
+      },
+      "description": "A quiet task list for Android. Jetpack Compose, home-screen widget, and optional Cloudflare sync.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/abdullah4xx/GlassTodo",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "arabic",
+        "cloudflare-workers",
+        "d1",
+        "jetpack-compose",
+        "kotlin",
+        "local-first",
+        "material3",
+        "rtl",
+        "sqlite",
+        "todo-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/abdullah4xx/GlassTodo/releases{/id}",
+      "updatedAt": "2026-12-19T02:28:33Z",
+      "createdAt": "2026-11-28T08:34:12Z",
+      "pushedAt": "2026-12-22T08:37:35Z",
+      "downloadCount": 53,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.9.4",
+          "publishedAt": "2026-12-22T03:08:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.9.4",
+        "fileName": "GlassTodo-v1.9.4.apk",
+        "apkUrl": "https://github.com/abdullah4xx/GlassTodo/releases/download/v1.9.4/GlassTodo-v1.9.4.apk",
+        "size": 12781287,
+        "publishedAt": "2026-12-22T03:08:00Z"
+      },
+      "latestReleaseDate": "2026-12-22T03:08:00Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "launcher",
+        "task",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1493956104,
+      "name": "yoio-bot",
+      "fullName": "bitchballout/yoio-bot",
+      "owner": {
+        "login": "bitchballout",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/331751656?v=4"
+      },
+      "description": "yoio — chatbot brasileiro, open source, de regras e sem IA, tentando ser comunicativo para o mundo todo. Yoio 3.0 Hummingbird, motor YIO-3.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/bitchballout/yoio-bot",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Java",
+      "topics": [
+        "aiml",
+        "android",
+        "android-app",
+        "apk",
+        "brazil",
+        "brazilian-portuguese",
+        "chatbot",
+        "dictionary",
+        "foss",
+        "java",
+        "markov",
+        "mobile",
+        "no-ai",
+        "open-source",
+        "portugues",
+        "portuguese",
+        "rule-based",
+        "slang"
+      ],
+      "releasesUrl": "https://api.github.com/repos/bitchballout/yoio-bot/releases{/id}",
+      "updatedAt": "2026-12-17T00:18:48Z",
+      "createdAt": "2026-12-12T13:50:34Z",
+      "pushedAt": "2026-12-21T01:43:10Z",
+      "downloadCount": 249,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v13.32",
+          "publishedAt": "2026-12-21T01:43:11Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v13.32",
+        "fileName": "yoio-13.32.apk",
+        "apkUrl": "https://github.com/bitchballout/yoio-bot/releases/download/v13.32/yoio-13.32.apk",
+        "size": 3675912,
+        "publishedAt": "2026-12-21T01:43:11Z"
+      },
+      "latestReleaseDate": "2026-12-21T01:43:11Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "task",
+        "translation-dictionary",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1227316554,
+      "name": "jhappto",
+      "fullName": "KashifKhn/jhappto",
+      "owner": {
+        "login": "KashifKhn",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/120031252?v=4"
+      },
+      "description": "Android food-delivery app interceptor with a full-screen reminder to cook. Offline, private, and slightly embarrassing. Live at jhappto.kashifkhan.dev",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/KashifKhn/jhappto",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "HTML",
+      "topics": [
+        "accessibility-service",
+        "android",
+        "android-app",
+        "behavior-change",
+        "flutter",
+        "food-delivery",
+        "habit-building",
+        "kotlin",
+        "offline-first",
+        "productivity",
+        "self-control",
+        "vercel"
+      ],
+      "releasesUrl": "https://api.github.com/repos/KashifKhn/jhappto/releases{/id}",
+      "updatedAt": "2026-12-22T07:59:50Z",
+      "createdAt": "2026-05-02T14:12:30Z",
+      "pushedAt": "2026-12-22T08:00:33Z",
+      "downloadCount": 25,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-12-20T02:53:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "jhappto-1.0.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/KashifKhn/jhappto/releases/download/v1.0.0/jhappto-1.0.0-arm64-v8a.apk",
+        "size": 20054367,
+        "publishedAt": "2026-12-20T02:53:46Z"
+      },
+      "latestReleaseDate": "2026-12-20T02:53:46Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/KashifKhn/jhappto/main/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "task",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1447352749,
+      "name": "Jarvis3",
+      "fullName": "elon15478-rgb/Jarvis3",
+      "owner": {
+        "login": "elon15478-rgb",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/324635438?v=4"
+      },
+      "description": "Jarvis Ai- An intelligent Android voice assistant designed to simplify everyday task through AI conversations voice commands smart automation and device integration ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/elon15478-rgb/Jarvis3",
+      "stargazersCount": 1,
+      "forksCount": 1,
+      "language": "Python",
+      "topics": [
+        "ai-assistants",
+        "android",
+        "android-app",
+        "artificial-intelligence",
+        "automation",
+        "jarvis-ai",
+        "python",
+        "speech-recognition",
+        "voice-assistant"
+      ],
+      "releasesUrl": "https://api.github.com/repos/elon15478-rgb/Jarvis3/releases{/id}",
+      "updatedAt": "2026-12-15T09:06:00Z",
+      "createdAt": "2026-11-05T18:14:10Z",
+      "pushedAt": "2026-12-21T23:52:49Z",
+      "downloadCount": 92,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "build-35",
+          "publishedAt": "2026-12-15T14:11:25Z"
+        }
+      },
+      "androidApk": {
+        "tag": "build-35",
+        "fileName": "JARVIS.apk",
+        "apkUrl": "https://github.com/elon15478-rgb/Jarvis3/releases/download/build-35/JARVIS.apk",
+        "size": 58668832,
+        "publishedAt": "2026-12-15T14:11:25Z"
+      },
+      "latestReleaseDate": "2026-12-15T14:11:25Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "system",
+        "task",
+        "tools",
+        "new-releases"
       ]
     }
   ]

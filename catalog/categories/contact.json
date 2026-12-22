@@ -4,8 +4,8 @@
   "name": "Contact",
   "stringKey": "cat_name_contact",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 7,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 13,
   "repositories": [
     {
       "id": 418086942,
@@ -18,8 +18,8 @@
       "description": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/plainhub/plain-app",
-      "stargazersCount": 7436,
-      "forksCount": 470,
+      "stargazersCount": 7441,
+      "forksCount": 471,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -44,30 +44,29 @@
         "web"
       ],
       "releasesUrl": "https://api.github.com/repos/plainhub/plain-app/releases{/id}",
-      "updatedAt": "2026-12-21T07:03:39Z",
+      "updatedAt": "2026-12-22T05:36:12Z",
       "createdAt": "2021-10-17T10:03:14Z",
-      "pushedAt": "2026-12-21T07:51:54Z",
-      "downloadCount": 112385,
+      "pushedAt": "2026-12-22T02:46:36Z",
+      "downloadCount": 113489,
       "openIssuesCount": 66,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v4.0.13",
-          "publishedAt": "2026-12-21T02:17:03Z"
+          "tag": "v4.0.14",
+          "publishedAt": "2026-12-22T01:11:20Z"
         }
       },
       "androidApk": {
-        "tag": "v4.0.13",
-        "fileName": "PlainApp-4.0.13-64bit-Recommended.apk",
-        "apkUrl": "https://github.com/plainhub/plain-app/releases/download/v4.0.13/PlainApp-4.0.13-64bit-Recommended.apk",
-        "size": 79957683,
-        "publishedAt": "2026-12-21T02:17:03Z"
+        "tag": "v4.0.14",
+        "fileName": "PlainApp-4.0.14-64bit-Recommended.apk",
+        "apkUrl": "https://github.com/plainhub/plain-app/releases/download/v4.0.14/PlainApp-4.0.14-64bit-Recommended.apk",
+        "size": 79958195,
+        "publishedAt": "2026-12-22T01:11:20Z"
       },
-      "latestReleaseDate": "2026-12-21T02:17:03Z",
+      "latestReleaseDate": "2026-12-22T01:11:20Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 157.65,
       "iconUrl": "https://raw.githubusercontent.com/plainhub/plain-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -96,7 +95,8 @@
         "science-education",
         "theming",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -263,6 +263,70 @@
       ]
     },
     {
+      "id": 1102719615,
+      "name": "quick-search",
+      "fullName": "teja2495/quick-search",
+      "owner": {
+        "login": "teja2495",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/28596758?v=4"
+      },
+      "description": "Universal search app for Android which can search apps, shortcuts, contacts, files, calendar events, notes, settings and the internet.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/teja2495/quick-search",
+      "stargazersCount": 717,
+      "forksCount": 64,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/teja2495/quick-search/releases{/id}",
+      "updatedAt": "2026-12-21T20:54:19Z",
+      "createdAt": "2025-11-24T00:17:23Z",
+      "pushedAt": "2026-12-22T06:01:33Z",
+      "downloadCount": 23542,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.6-122",
+          "publishedAt": "2026-12-21T20:03:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.6-122",
+        "fileName": "quick-search-v5.6-122.apk",
+        "apkUrl": "https://github.com/teja2495/quick-search/releases/download/v5.6-122/quick-search-v5.6-122.apk",
+        "size": 10939518,
+        "publishedAt": "2026-12-21T20:03:02Z"
+      },
+      "latestReleaseDate": "2026-12-21T20:03:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/teja2495/quick-search/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "contact",
+        "internet",
+        "note",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
       "id": 993752633,
       "name": "Alternate",
       "fullName": "BioHazard786/Alternate",
@@ -341,6 +405,79 @@
         "phone-sms",
         "security",
         "trending"
+      ]
+    },
+    {
+      "id": 1215437927,
+      "name": "native",
+      "fullName": "bulwarkmail/native",
+      "owner": {
+        "login": "bulwarkmail",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/266882946?v=4"
+      },
+      "description": "Bulwark Mobile: React Native client for iOS and Android. Mail, calendar and contacts over JMAP. Beta.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/bulwarkmail/native",
+      "stargazersCount": 202,
+      "forksCount": 34,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "bulwark",
+        "email-client",
+        "expo",
+        "ios",
+        "jmap",
+        "mobile",
+        "react-native",
+        "stalwart"
+      ],
+      "releasesUrl": "https://api.github.com/repos/bulwarkmail/native/releases{/id}",
+      "updatedAt": "2026-12-22T01:51:24Z",
+      "createdAt": "2026-04-19T22:56:51Z",
+      "pushedAt": "2026-12-21T10:40:59Z",
+      "downloadCount": 26565,
+      "openIssuesCount": 19,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.1.100",
+          "publishedAt": "2026-12-21T10:41:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.1.100",
+        "fileName": "bulwark-mobile-0.1.100-70a4108.apk",
+        "apkUrl": "https://github.com/bulwarkmail/native/releases/download/0.1.100/bulwark-mobile-0.1.100-70a4108.apk",
+        "size": 74047673,
+        "publishedAt": "2026-12-21T10:41:01Z"
+      },
+      "latestReleaseDate": "2026-12-21T10:41:01Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/bulwarkmail/native/main/assets/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "contact",
+        "email",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -423,7 +560,8 @@
       "categories": [
         "contact",
         "phone-sms",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -553,7 +691,7 @@
       "releaseRecency": 75,
       "releaseRecencyText": "Released 75 days ago",
       "trendingScore": 43.73,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/The-DresOS-Foundation/DresSecureComms/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -576,6 +714,304 @@
         "location-tracker",
         "messaging",
         "trending"
+      ]
+    },
+    {
+      "id": 1204073151,
+      "name": "ShortMessageSecure",
+      "fullName": "jimvixx/ShortMessageSecure",
+      "owner": {
+        "login": "jimvixx",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/86015747?v=4"
+      },
+      "description": "Short Message Secure (SMSecure) is a privacy-focused SMS application that lets you communicate securely with your contacts using encrypted text messages.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jimvixx/ShortMessageSecure",
+      "stargazersCount": 40,
+      "forksCount": 7,
+      "language": "Java",
+      "topics": [
+        "android-app",
+        "android-application",
+        "cypher",
+        "message",
+        "messaging",
+        "messenger",
+        "secure",
+        "signal-protocol",
+        "sms",
+        "sms-client",
+        "sms-messages"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jimvixx/ShortMessageSecure/releases{/id}",
+      "updatedAt": "2026-12-21T21:42:41Z",
+      "createdAt": "2026-04-07T17:01:49Z",
+      "pushedAt": "2026-12-19T12:26:36Z",
+      "downloadCount": 1514,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.2",
+          "publishedAt": "2026-12-18T11:12:27Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.2",
+        "fileName": "SMSecure-v1.5.2.apk",
+        "apkUrl": "https://github.com/jimvixx/ShortMessageSecure/releases/download/v1.5.2/SMSecure-v1.5.2.apk",
+        "size": 11364419,
+        "publishedAt": "2026-12-18T11:12:27Z"
+      },
+      "latestReleaseDate": "2026-12-18T11:12:27Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "contact",
+        "messaging",
+        "phone-sms",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1476256339,
+      "name": "taprofind",
+      "fullName": "senitheknath/taprofind",
+      "owner": {
+        "login": "senitheknath",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/305518951?v=4"
+      },
+      "description": "taprofind a guide to Sri Lankan government services, with interactive steps, document and official booking and contact links.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/senitheknath/taprofind",
+      "stargazersCount": 19,
+      "forksCount": 0,
+      "language": "TypeScript",
+      "topics": [
+        "admin-dashboard",
+        "government-app",
+        "react-native",
+        "web-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/senitheknath/taprofind/releases{/id}",
+      "updatedAt": "2026-12-21T04:49:55Z",
+      "createdAt": "2026-11-29T04:30:05Z",
+      "pushedAt": "2026-12-20T05:28:22Z",
+      "downloadCount": 19,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.2",
+          "publishedAt": "2026-12-10T19:51:33Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.2",
+        "fileName": "taprofind-v1.0.2.apk",
+        "apkUrl": "https://github.com/senitheknath/taprofind/releases/download/v1.0.2/taprofind-v1.0.2.apk",
+        "size": 64644059,
+        "publishedAt": "2026-12-10T19:51:33Z"
+      },
+      "latestReleaseDate": "2026-12-10T19:51:33Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "contact",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1490519568,
+      "name": "NotchGlow",
+      "fullName": "AriyanD/NotchGlow",
+      "owner": {
+        "login": "AriyanD",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/284143773?v=4"
+      },
+      "description": "Customizable Android notification light for punch-hole displays, featuring glowing camera rings, per-app and per-contact colors, visual effects, animations, and Pixel Art.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AriyanD/NotchGlow",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "amoled",
+        "android",
+        "android-app",
+        "camera-cutout",
+        "hyperos",
+        "kotlin",
+        "miui",
+        "notch",
+        "notification-customization",
+        "notification-effects",
+        "notification-led",
+        "notification-light",
+        "notification-ring",
+        "notifications",
+        "oled",
+        "pixel-art",
+        "pixel-art-maker",
+        "punch-hole"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AriyanD/NotchGlow/releases{/id}",
+      "updatedAt": "2026-12-21T00:34:02Z",
+      "createdAt": "2026-12-09T22:26:06Z",
+      "pushedAt": "2026-12-22T01:41:54Z",
+      "downloadCount": 38,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.1",
+          "publishedAt": "2026-12-21T00:31:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.1",
+        "fileName": "NotchGlow-v1.3.1.apk",
+        "apkUrl": "https://github.com/AriyanD/NotchGlow/releases/download/v1.3.1/NotchGlow-v1.3.1.apk",
+        "size": 19554793,
+        "publishedAt": "2026-12-21T00:31:03Z"
+      },
+      "latestReleaseDate": "2026-12-21T00:31:03Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "contact",
+        "graphics",
+        "multimedia",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1419846073,
+      "name": "Contact-Explorer",
+      "fullName": "C-T-Y-V/Contact-Explorer",
+      "owner": {
+        "login": "C-T-Y-V",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/271267884?v=4"
+      },
+      "description": "100% offline, privacy-first Android dialer, call recorder, and intelligent contact manager built with Kotlin, Jetpack Compose, Material 3 (Royal Haveli & Marble Courtyard), and Clean Architecture.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/C-T-Y-V/Contact-Explorer",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "call-recorder",
+        "clean-architecture",
+        "contacts",
+        "dialer",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "offline-first",
+        "privacy-first",
+        "room-database"
+      ],
+      "releasesUrl": "https://api.github.com/repos/C-T-Y-V/Contact-Explorer/releases{/id}",
+      "updatedAt": "2026-12-17T21:54:04Z",
+      "createdAt": "2026-10-14T20:59:29Z",
+      "pushedAt": "2026-12-21T23:10:32Z",
+      "downloadCount": 8,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v7.0.0",
+          "publishedAt": "2026-12-17T22:01:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v7.0.0",
+        "fileName": "ContactExplorer_v7.0.0_CTYV.apk",
+        "apkUrl": "https://github.com/C-T-Y-V/Contact-Explorer/releases/download/v7.0.0/ContactExplorer_v7.0.0_CTYV.apk",
+        "size": 5514459,
+        "publishedAt": "2026-12-17T22:01:08Z"
+      },
+      "latestReleaseDate": "2026-12-17T22:01:08Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/C-T-Y-V/Contact-Explorer/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "contact",
+        "file-transfer",
+        "music-audio",
+        "phone-sms",
+        "security",
+        "new-releases"
       ]
     }
   ]

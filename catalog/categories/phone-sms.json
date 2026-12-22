@@ -4,8 +4,8 @@
   "name": "Phone & SMS",
   "stringKey": "cat_name_phone_sms",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 14,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 28,
   "repositories": [
     {
       "id": 337594329,
@@ -101,8 +101,8 @@
       "description": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/plainhub/plain-app",
-      "stargazersCount": 7436,
-      "forksCount": 470,
+      "stargazersCount": 7441,
+      "forksCount": 471,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -127,30 +127,29 @@
         "web"
       ],
       "releasesUrl": "https://api.github.com/repos/plainhub/plain-app/releases{/id}",
-      "updatedAt": "2026-12-21T07:03:39Z",
+      "updatedAt": "2026-12-22T05:36:12Z",
       "createdAt": "2021-10-17T10:03:14Z",
-      "pushedAt": "2026-12-21T07:51:54Z",
-      "downloadCount": 112385,
+      "pushedAt": "2026-12-22T02:46:36Z",
+      "downloadCount": 113489,
       "openIssuesCount": 66,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v4.0.13",
-          "publishedAt": "2026-12-21T02:17:03Z"
+          "tag": "v4.0.14",
+          "publishedAt": "2026-12-22T01:11:20Z"
         }
       },
       "androidApk": {
-        "tag": "v4.0.13",
-        "fileName": "PlainApp-4.0.13-64bit-Recommended.apk",
-        "apkUrl": "https://github.com/plainhub/plain-app/releases/download/v4.0.13/PlainApp-4.0.13-64bit-Recommended.apk",
-        "size": 79957683,
-        "publishedAt": "2026-12-21T02:17:03Z"
+        "tag": "v4.0.14",
+        "fileName": "PlainApp-4.0.14-64bit-Recommended.apk",
+        "apkUrl": "https://github.com/plainhub/plain-app/releases/download/v4.0.14/PlainApp-4.0.14-64bit-Recommended.apk",
+        "size": 79958195,
+        "publishedAt": "2026-12-22T01:11:20Z"
       },
-      "latestReleaseDate": "2026-12-21T02:17:03Z",
+      "latestReleaseDate": "2026-12-22T01:11:20Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 157.65,
       "iconUrl": "https://raw.githubusercontent.com/plainhub/plain-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -179,7 +178,8 @@
         "science-education",
         "theming",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -193,8 +193,8 @@
       "description": "The SMS Gateway for Android™ app enables sending and receiving SMS messages through an API that can be accessed directly on the device or via a cloud server when direct device access is not possible.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/capcom6/android-sms-gateway",
-      "stargazersCount": 6145,
-      "forksCount": 1113,
+      "stargazersCount": 6158,
+      "forksCount": 1116,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -211,11 +211,11 @@
         "ttl"
       ],
       "releasesUrl": "https://api.github.com/repos/capcom6/android-sms-gateway/releases{/id}",
-      "updatedAt": "2026-12-21T10:35:37Z",
+      "updatedAt": "2026-12-22T08:39:37Z",
       "createdAt": "2022-06-15T15:41:39Z",
-      "pushedAt": "2026-12-21T05:01:21Z",
-      "downloadCount": 121407,
-      "openIssuesCount": 28,
+      "pushedAt": "2026-12-22T06:58:44Z",
+      "downloadCount": 122110,
+      "openIssuesCount": 27,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -232,9 +232,8 @@
         "publishedAt": "2026-12-16T05:24:12Z"
       },
       "latestReleaseDate": "2026-12-16T05:24:12Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 134.53,
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
       "iconUrl": "https://raw.githubusercontent.com/capcom6/android-sms-gateway/master/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
@@ -254,7 +253,8 @@
       "categories": [
         "file-encryption",
         "phone-sms",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -521,7 +521,7 @@
       "releaseRecency": 2163,
       "releaseRecencyText": "Released 2163 days ago",
       "trendingScore": 45.17,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/telegram-sms/telegram-sms/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -542,6 +542,156 @@
         "phone-sms",
         "workout",
         "trending"
+      ]
+    },
+    {
+      "id": 1022165857,
+      "name": "pennywiseai-tracker",
+      "fullName": "sarim2000/pennywiseai-tracker",
+      "owner": {
+        "login": "sarim2000",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50093514?v=4"
+      },
+      "description": "PennyWise automatically reads transaction SMS messages and transforms them    into organized financial data with on-device AI assistance. No manual   entry, no cloud processing, complete privacy.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sarim2000/pennywiseai-tracker",
+      "stargazersCount": 652,
+      "forksCount": 194,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "budget-manager",
+        "budget-tracker",
+        "expense-tracker",
+        "finance-management",
+        "finance-tracker",
+        "kotlin",
+        "mediapipe",
+        "on-device-ai",
+        "sms-parser",
+        "sms-parsing"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sarim2000/pennywiseai-tracker/releases{/id}",
+      "updatedAt": "2026-12-21T08:51:59Z",
+      "createdAt": "2025-07-18T15:07:31Z",
+      "pushedAt": "2026-12-22T05:34:30Z",
+      "downloadCount": 12120,
+      "openIssuesCount": 22,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.29.0",
+          "publishedAt": "2026-12-22T02:54:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.29.0",
+        "fileName": "PennyWise-v2.29.0-universal.apk",
+        "apkUrl": "https://github.com/sarim2000/pennywiseai-tracker/releases/download/v2.29.0/PennyWise-v2.29.0-universal.apk",
+        "size": 99022827,
+        "publishedAt": "2026-12-22T02:54:16Z"
+      },
+      "latestReleaseDate": "2026-12-22T02:54:16Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/sarim2000/pennywiseai-tracker/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "finance-manager",
+        "phone-sms",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 573192097,
+      "name": "Uplink",
+      "fullName": "UplinkMessenger/Uplink",
+      "owner": {
+        "login": "UplinkMessenger",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/77702903?v=4"
+      },
+      "description": "Secure, end-to-end encrypted text, voice and video in one app, written atop Flutter, Dart, WebRTC, iroh and many more awesome projects and protocols.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/UplinkMessenger/Uplink",
+      "stargazersCount": 238,
+      "forksCount": 29,
+      "language": "Dart",
+      "topics": [
+        "chat-application",
+        "dart",
+        "end-to-end-encryption",
+        "flutter",
+        "iroh",
+        "messenger",
+        "self-hosted",
+        "sms",
+        "video-chat",
+        "voice-chat",
+        "webrtc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/UplinkMessenger/Uplink/releases{/id}",
+      "updatedAt": "2026-12-19T17:02:15Z",
+      "createdAt": "2022-12-01T22:34:18Z",
+      "pushedAt": "2026-12-22T07:48:01Z",
+      "downloadCount": 13711,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.15.15",
+          "publishedAt": "2026-12-21T23:46:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.15.15",
+        "fileName": "Uplink-0.15.15-android.apk",
+        "apkUrl": "https://github.com/UplinkMessenger/Uplink/releases/download/v0.15.15/Uplink-0.15.15-android.apk",
+        "size": 129666484,
+        "publishedAt": "2026-12-21T23:46:39Z"
+      },
+      "latestReleaseDate": "2026-12-21T23:46:39Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "messaging",
+        "video-players",
+        "phone-sms",
+        "voice-video-chat",
+        "new-releases"
       ]
     },
     {
@@ -712,7 +862,7 @@
       "description": "Call recorder for unrooted Android: phone calls and calls in WhatsApp, Telegram, Viber, Google Meet, Zoom, Messenger, imo, WeChat and Google Voice (Android 14+), both sides, and an answering machine that takes a message when you can’t answer a phone call. No root, no Shizuku, no computer.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/jemcik/JemRec",
-      "stargazersCount": 174,
+      "stargazersCount": 175,
       "forksCount": 34,
       "language": "Kotlin",
       "topics": [
@@ -734,30 +884,29 @@
         "wireless-debugging"
       ],
       "releasesUrl": "https://api.github.com/repos/jemcik/JemRec/releases{/id}",
-      "updatedAt": "2026-12-20T19:41:46Z",
+      "updatedAt": "2026-12-21T13:42:30Z",
       "createdAt": "2026-09-10T19:08:34Z",
-      "pushedAt": "2026-12-20T16:59:51Z",
-      "downloadCount": 10457,
+      "pushedAt": "2026-12-21T14:44:44Z",
+      "downloadCount": 10756,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "1.20",
-          "publishedAt": "2026-12-20T16:29:09Z"
+          "tag": "1.21",
+          "publishedAt": "2026-12-21T14:24:25Z"
         }
       },
       "androidApk": {
-        "tag": "1.20",
-        "fileName": "jemrec-1.20.apk",
-        "apkUrl": "https://github.com/jemcik/JemRec/releases/download/1.20/jemrec-1.20.apk",
-        "size": 11760291,
-        "publishedAt": "2026-12-20T16:29:09Z"
+        "tag": "1.21",
+        "fileName": "jemrec-1.21.apk",
+        "apkUrl": "https://github.com/jemcik/JemRec/releases/download/1.21/jemrec-1.21.apk",
+        "size": 11776675,
+        "publishedAt": "2026-12-21T14:24:25Z"
       },
-      "latestReleaseDate": "2026-12-20T16:29:09Z",
+      "latestReleaseDate": "2026-12-21T14:24:25Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 133.46,
       "iconUrl": "https://raw.githubusercontent.com/jemcik/JemRec/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -781,7 +930,8 @@
         "music-audio",
         "phone-sms",
         "security",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -795,7 +945,7 @@
       "description": "Open-source spam call and text blocker for Android. GitHub-hosted spam database, no subscriptions.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/SysAdminDoc/CallShield",
-      "stargazersCount": 121,
+      "stargazersCount": 122,
       "forksCount": 15,
       "language": "Kotlin",
       "topics": [
@@ -809,10 +959,10 @@
         "spam-blocker"
       ],
       "releasesUrl": "https://api.github.com/repos/SysAdminDoc/CallShield/releases{/id}",
-      "updatedAt": "2026-12-21T00:53:39Z",
+      "updatedAt": "2026-12-22T07:26:28Z",
       "createdAt": "2026-03-22T21:14:22Z",
-      "pushedAt": "2026-12-21T11:24:53Z",
-      "downloadCount": 7199,
+      "pushedAt": "2026-12-22T07:05:26Z",
+      "downloadCount": 7247,
       "openIssuesCount": 26,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -830,9 +980,8 @@
         "publishedAt": "2026-12-13T01:40:38Z"
       },
       "latestReleaseDate": "2026-12-13T01:40:38Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 80.86,
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
       "iconUrl": "https://raw.githubusercontent.com/SysAdminDoc/CallShield/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -851,7 +1000,8 @@
       },
       "categories": [
         "phone-sms",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -934,7 +1084,80 @@
       "categories": [
         "contact",
         "phone-sms",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1451024425,
+      "name": "one-dialer",
+      "fullName": "syedarhamraza/one-dialer",
+      "owner": {
+        "login": "syedarhamraza",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/125913470?v=4"
+      },
+      "description": "A ColorOS17 like dialer app for Android, with a frosted-glass design. Built with Flutter on top of Android's own Telecom framework.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/syedarhamraza/one-dialer",
+      "stargazersCount": 48,
+      "forksCount": 5,
+      "language": "Dart",
+      "topics": [
+        "andriod",
+        "andriod-app",
+        "callrecorder",
+        "callrecorderandroid",
+        "callrecording",
+        "coloros-17",
+        "dailer",
+        "flutter",
+        "flutter-app",
+        "frosted-glass",
+        "liquid-glass"
+      ],
+      "releasesUrl": "https://api.github.com/repos/syedarhamraza/one-dialer/releases{/id}",
+      "updatedAt": "2026-12-21T09:30:55Z",
+      "createdAt": "2026-11-09T06:44:34Z",
+      "pushedAt": "2026-12-21T16:16:24Z",
+      "downloadCount": 3432,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "recorder-v1.4.2",
+          "publishedAt": "2026-12-19T06:16:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "recorder-v1.4.2",
+        "fileName": "one-dialer-recorder.apk",
+        "apkUrl": "https://github.com/syedarhamraza/one-dialer/releases/download/recorder-v1.4.2/one-dialer-recorder.apk",
+        "size": 15588454,
+        "publishedAt": "2026-12-19T06:16:01Z"
+      },
+      "latestReleaseDate": "2026-12-19T06:16:01Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "phone-sms",
+        "new-releases"
       ]
     },
     {
@@ -1020,6 +1243,81 @@
       ]
     },
     {
+      "id": 1204073151,
+      "name": "ShortMessageSecure",
+      "fullName": "jimvixx/ShortMessageSecure",
+      "owner": {
+        "login": "jimvixx",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/86015747?v=4"
+      },
+      "description": "Short Message Secure (SMSecure) is a privacy-focused SMS application that lets you communicate securely with your contacts using encrypted text messages.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jimvixx/ShortMessageSecure",
+      "stargazersCount": 40,
+      "forksCount": 7,
+      "language": "Java",
+      "topics": [
+        "android-app",
+        "android-application",
+        "cypher",
+        "message",
+        "messaging",
+        "messenger",
+        "secure",
+        "signal-protocol",
+        "sms",
+        "sms-client",
+        "sms-messages"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jimvixx/ShortMessageSecure/releases{/id}",
+      "updatedAt": "2026-12-21T21:42:41Z",
+      "createdAt": "2026-04-07T17:01:49Z",
+      "pushedAt": "2026-12-19T12:26:36Z",
+      "downloadCount": 1514,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.2",
+          "publishedAt": "2026-12-18T11:12:27Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.2",
+        "fileName": "SMSecure-v1.5.2.apk",
+        "apkUrl": "https://github.com/jimvixx/ShortMessageSecure/releases/download/v1.5.2/SMSecure-v1.5.2.apk",
+        "size": 11364419,
+        "publishedAt": "2026-12-18T11:12:27Z"
+      },
+      "latestReleaseDate": "2026-12-18T11:12:27Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "contact",
+        "messaging",
+        "phone-sms",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1466605181,
       "name": "CallReel",
       "fullName": "fluxism/CallReel",
@@ -1087,6 +1385,798 @@
         "video-players",
         "phone-sms",
         "trending"
+      ]
+    },
+    {
+      "id": 1015458951,
+      "name": "qrypt",
+      "fullName": "bardiakz/qrypt",
+      "owner": {
+        "login": "bardiakz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/44340038?v=4"
+      },
+      "description": "Qrypt is a flexible and privacy-first app that allows users to manually encrypt, compress, and obfuscate text — designed for use cases when encryption doesn't exist, restricted or unavailable. Qrypt puts full control in the hands of the user, enabling secure message sharing across any medium (e.g., SMS, chat, email).",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/bardiakz/qrypt",
+      "stargazersCount": 13,
+      "forksCount": 1,
+      "language": "C",
+      "topics": [
+        "aes",
+        "aes-cbc",
+        "aes-gcm",
+        "brotli",
+        "compression",
+        "dart",
+        "encryption",
+        "flutter",
+        "gzip",
+        "kyber",
+        "liboqs",
+        "lz4",
+        "ml-kem",
+        "obfuscation",
+        "oqs",
+        "rsa",
+        "rsa-key-pair",
+        "zstd"
+      ],
+      "releasesUrl": "https://api.github.com/repos/bardiakz/qrypt/releases{/id}",
+      "updatedAt": "2026-12-21T12:48:43Z",
+      "createdAt": "2025-07-07T14:30:17Z",
+      "pushedAt": "2026-12-20T23:29:02Z",
+      "downloadCount": 344,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.14.0",
+          "publishedAt": "2026-12-20T21:58:27Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.14.0",
+        "fileName": "qrypt-v5.14.0-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/bardiakz/qrypt/releases/download/v5.14.0/qrypt-v5.14.0-android-arm64-v8a.apk",
+        "size": 32770298,
+        "publishedAt": "2026-12-20T21:58:27Z"
+      },
+      "latestReleaseDate": "2026-12-20T21:58:27Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "email",
+        "file-encryption",
+        "messaging",
+        "phone-sms",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1474589904,
+      "name": "JioCall",
+      "fullName": "ap415274-cmyk/JioCall",
+      "owner": {
+        "login": "ap415274-cmyk",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/298102599?v=4"
+      },
+      "description": "Open-source JioJoin alternative for Android — JioFiber & JioAirFiber SIP/VoIP dialer with native PJSIP 2.17, auto-provisioning, HD Voice (AMR-WB), video calling, and call recording.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ap415274-cmyk/JioCall",
+      "stargazersCount": 10,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "amr-wb",
+        "android",
+        "android-app",
+        "call-recording",
+        "dialer",
+        "jetpack-compose",
+        "jioairfiber",
+        "jiocall",
+        "jiofiber",
+        "jiojoin",
+        "kotlin",
+        "landline",
+        "material3",
+        "open-source",
+        "pjsip",
+        "pjsua2",
+        "sip",
+        "sip-client",
+        "video-calling",
+        "voip"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ap415274-cmyk/JioCall/releases{/id}",
+      "updatedAt": "2026-12-22T08:10:43Z",
+      "createdAt": "2026-11-27T15:19:17Z",
+      "pushedAt": "2026-12-22T08:25:14Z",
+      "downloadCount": 141,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.17",
+          "publishedAt": "2026-12-22T08:07:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.17",
+        "fileName": "JioCall-v1.17-release.apk",
+        "apkUrl": "https://github.com/ap415274-cmyk/JioCall/releases/download/v1.17/JioCall-v1.17-release.apk",
+        "size": 16441282,
+        "publishedAt": "2026-12-22T08:07:46Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:07:46Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/ap415274-cmyk/JioCall/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "video-players",
+        "phone-sms",
+        "voice-video-chat",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1484979134,
+      "name": "profess0rpay-app",
+      "fullName": "profess0r-null/profess0rpay-app",
+      "owner": {
+        "login": "profess0r-null",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/151418201?v=4"
+      },
+      "description": "Official Android Companion App for Self-Hosted Profess0rPay Gateways — Real-time MFS & Bank SMS payment verification.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/profess0r-null/profess0rpay-app",
+      "stargazersCount": 8,
+      "forksCount": 4,
+      "language": "Java",
+      "topics": [
+        "android-app",
+        "androidapplication",
+        "banglaqr",
+        "bkash",
+        "java",
+        "nagad",
+        "payment",
+        "self-hosted",
+        "sms-automation"
+      ],
+      "releasesUrl": "https://api.github.com/repos/profess0r-null/profess0rpay-app/releases{/id}",
+      "updatedAt": "2026-12-19T11:52:43Z",
+      "createdAt": "2026-12-05T18:17:50Z",
+      "pushedAt": "2026-12-21T23:55:25Z",
+      "downloadCount": 83,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.3",
+          "publishedAt": "2026-12-16T20:29:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.3",
+        "fileName": "Profess0rPay-v2.0.3.apk",
+        "apkUrl": "https://github.com/profess0r-null/profess0rpay-app/releases/download/v2.0.3/Profess0rPay-v2.0.3.apk",
+        "size": 4299329,
+        "publishedAt": "2026-12-16T20:29:45Z"
+      },
+      "latestReleaseDate": "2026-12-16T20:29:45Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/profess0r-null/profess0rpay-app/main/app/src/main/ic_launcher-playstore.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "phone-sms",
+        "time",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1480515510,
+      "name": "Ringiva",
+      "fullName": "TheSMandal/Ringiva",
+      "owner": {
+        "login": "TheSMandal",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/315733318?v=4"
+      },
+      "description": "Ringiva — a premium modern SIP/VoIP softphone for Android. Native Kotlin + Jetpack Compose + PJSIP. 20 call-screen designs, echo cancellation, full-screen incoming calls.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TheSMandal/Ringiva",
+      "stargazersCount": 4,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "apk",
+        "call-recording",
+        "calling",
+        "dialer",
+        "echo-cancellation",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "material-design",
+        "mobile",
+        "open-source",
+        "pjsip",
+        "ringiva",
+        "sip",
+        "sip-client",
+        "softphone",
+        "voip",
+        "voip-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TheSMandal/Ringiva/releases{/id}",
+      "updatedAt": "2026-12-22T04:25:31Z",
+      "createdAt": "2026-12-02T09:36:44Z",
+      "pushedAt": "2026-12-22T06:42:26Z",
+      "downloadCount": 239,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.26",
+          "publishedAt": "2026-12-22T06:42:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.26",
+        "fileName": "Ringiva-1.1.26-universal.apk",
+        "apkUrl": "https://github.com/TheSMandal/Ringiva/releases/download/v1.1.26/Ringiva-1.1.26-universal.apk",
+        "size": 15133458,
+        "publishedAt": "2026-12-22T06:42:26Z"
+      },
+      "latestReleaseDate": "2026-12-22T06:42:26Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/TheSMandal/Ringiva/main/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "phone-sms",
+        "voice-video-chat",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1467469356,
+      "name": "dot-island",
+      "fullName": "isumitjatav/dot-island",
+      "owner": {
+        "login": "isumitjatav",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/334241730?v=4"
+      },
+      "description": "Dynamic Island & interactive punch-hole overlay for Android — 100% offline, zero internet permissions.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/isumitjatav/dot-island",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "dialer",
+        "dynamic-capsule",
+        "dynamic-island",
+        "jetpack-compose",
+        "kotlin",
+        "nothing-os",
+        "nothing-phone",
+        "offline",
+        "privacy",
+        "punch-hole"
+      ],
+      "releasesUrl": "https://api.github.com/repos/isumitjatav/dot-island/releases{/id}",
+      "updatedAt": "2026-12-22T00:33:27Z",
+      "createdAt": "2026-11-22T11:03:41Z",
+      "pushedAt": "2026-12-21T17:28:34Z",
+      "downloadCount": 163,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.0",
+          "publishedAt": "2026-12-21T17:12:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.0",
+        "fileName": "DotIsland-v1.4.0.apk",
+        "apkUrl": "https://github.com/isumitjatav/dot-island/releases/download/v1.4.0/DotIsland-v1.4.0.apk",
+        "size": 5044835,
+        "publishedAt": "2026-12-21T17:12:41Z"
+      },
+      "latestReleaseDate": "2026-12-21T17:12:41Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "dns-hosts",
+        "internet",
+        "phone-sms",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1490100782,
+      "name": "Offline-SMS-Forwarder",
+      "fullName": "MrManiesh/Offline-SMS-Forwarder",
+      "owner": {
+        "login": "MrManiesh",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/55354313?v=4"
+      },
+      "description": "Offline Java Android app that forwards incoming SMS, OTPs, and alerts to another phone using only SMS—ideal for two-phone setups, travel, and zero-internet areas.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MrManiesh/Offline-SMS-Forwarder",
+      "stargazersCount": 1,
+      "forksCount": 2,
+      "language": "Java",
+      "topics": [
+        "android",
+        "java",
+        "offline",
+        "otp-forwarder",
+        "sms-forwarder"
+      ],
+      "releasesUrl": "https://api.github.com/repos/MrManiesh/Offline-SMS-Forwarder/releases{/id}",
+      "updatedAt": "2026-12-10T07:30:38Z",
+      "createdAt": "2026-12-09T15:41:18Z",
+      "pushedAt": "2026-12-22T07:25:37Z",
+      "downloadCount": 261,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.0",
+          "publishedAt": "2026-12-22T07:25:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.0",
+        "fileName": "Offline-SMS-Forwarder.apk",
+        "apkUrl": "https://github.com/MrManiesh/Offline-SMS-Forwarder/releases/download/v3.0/Offline-SMS-Forwarder.apk",
+        "size": 994333,
+        "publishedAt": "2026-12-22T07:25:41Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:25:41Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/MrManiesh/Offline-SMS-Forwarder/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "d42648cc9bea52421e0c00501c11053d7ff54314c710ab2c9a2cca0d9728db34",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:36Z"
+      },
+      "categories": [
+        "internet",
+        "phone-sms",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1504806484,
+      "name": "MoneyLog",
+      "fullName": "moh-sd2/MoneyLog",
+      "owner": {
+        "login": "moh-sd2",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/10480220?v=4"
+      },
+      "description": "Offline budgeting from bank SMS · Zakat · Wealth tracker",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/moh-sd2/MoneyLog",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "HTML",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "budget",
+        "budget-analysis",
+        "budget-app",
+        "budget-management",
+        "budget-manager",
+        "budget-optimization",
+        "budget-planner",
+        "budget-tracker",
+        "budgeting",
+        "budgets",
+        "sms",
+        "zakat",
+        "zakat-app-android",
+        "zakat-calculator",
+        "zakat-management",
+        "zakath"
+      ],
+      "releasesUrl": "https://api.github.com/repos/moh-sd2/MoneyLog/releases{/id}",
+      "updatedAt": "2026-12-21T21:29:29Z",
+      "createdAt": "2026-12-20T20:35:44Z",
+      "pushedAt": "2026-12-21T21:31:09Z",
+      "downloadCount": 11,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.2",
+          "publishedAt": "2026-12-21T21:31:10Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.2",
+        "fileName": "MoneyLog-3.2.apk",
+        "apkUrl": "https://github.com/moh-sd2/MoneyLog/releases/download/v3.2/MoneyLog-3.2.apk",
+        "size": 1311971,
+        "publishedAt": "2026-12-21T21:31:10Z"
+      },
+      "latestReleaseDate": "2026-12-21T21:31:10Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "7202cc58f239ade8e319e4a2cb01fce0d55f273999f149a8538ed08ddf51d0dc",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:36Z"
+      },
+      "categories": [
+        "finance-manager",
+        "phone-sms",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1465932062,
+      "name": "FluidMessages",
+      "fullName": "Lin8x/FluidMessages",
+      "owner": {
+        "login": "Lin8x",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/40849996?v=4"
+      },
+      "description": "An easy open-source messanger for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Lin8x/FluidMessages",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "docker",
+        "email",
+        "end-to-end-encryption",
+        "irc",
+        "jetpack-compose",
+        "kotlin",
+        "matrix",
+        "messaging",
+        "messenger",
+        "mms",
+        "open-source",
+        "privacy",
+        "pwa",
+        "self-hosted",
+        "sip",
+        "sms",
+        "voip",
+        "xmpp"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Lin8x/FluidMessages/releases{/id}",
+      "updatedAt": "2026-12-15T14:28:05Z",
+      "createdAt": "2026-11-20T21:45:45Z",
+      "pushedAt": "2026-12-21T09:33:00Z",
+      "downloadCount": 1271,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.76.0",
+          "publishedAt": "2026-12-21T09:05:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.76.0",
+        "fileName": "FluidMessages-0.76.0-armeabi-v7a.apk",
+        "apkUrl": "https://github.com/Lin8x/FluidMessages/releases/download/v0.76.0/FluidMessages-0.76.0-armeabi-v7a.apk",
+        "size": 57438768,
+        "publishedAt": "2026-12-21T09:05:02Z"
+      },
+      "latestReleaseDate": "2026-12-21T09:05:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "email",
+        "messaging",
+        "phone-sms",
+        "security",
+        "voice-video-chat",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1418227699,
+      "name": "RP-Android-Apps",
+      "fullName": "universalrp2003/RP-Android-Apps",
+      "owner": {
+        "login": "universalrp2003",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/214223127?v=4"
+      },
+      "description": "25 free open-source Tamil & English Android apps — Tamilan Keyboard & Store, SMS/Live Guard, Ramesh Radio, Oor Arivippu, PulseEQ, TV Guard, Elderly Launcher, finance, voice & more. Offline-first, no backend, GPL-3.0.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/universalrp2003/RP-Android-Apps",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "android",
+        "android-apps",
+        "android-tv",
+        "elderly",
+        "india",
+        "jetpack-compose",
+        "kotlin",
+        "offline-first",
+        "open-source",
+        "privacy-focused",
+        "tamil",
+        "tamil-app",
+        "tamil-language"
+      ],
+      "releasesUrl": "https://api.github.com/repos/universalrp2003/RP-Android-Apps/releases{/id}",
+      "updatedAt": "2026-12-21T09:18:33Z",
+      "createdAt": "2026-10-14T01:50:19Z",
+      "pushedAt": "2026-12-22T08:39:30Z",
+      "downloadCount": 28935,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "tvguard-v1.5.12",
+          "publishedAt": "2026-12-21T04:53:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "tvguard-v1.5.12",
+        "fileName": "Android-TV-Guard-v1.5.12.apk",
+        "apkUrl": "https://github.com/universalrp2003/RP-Android-Apps/releases/download/tvguard-v1.5.12/Android-TV-Guard-v1.5.12.apk",
+        "size": 12086119,
+        "publishedAt": "2026-12-21T04:53:49Z"
+      },
+      "latestReleaseDate": "2026-12-21T04:53:49Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "keyboard-ime",
+        "launcher",
+        "phone-sms",
+        "radio",
+        "system",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1419846073,
+      "name": "Contact-Explorer",
+      "fullName": "C-T-Y-V/Contact-Explorer",
+      "owner": {
+        "login": "C-T-Y-V",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/271267884?v=4"
+      },
+      "description": "100% offline, privacy-first Android dialer, call recorder, and intelligent contact manager built with Kotlin, Jetpack Compose, Material 3 (Royal Haveli & Marble Courtyard), and Clean Architecture.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/C-T-Y-V/Contact-Explorer",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "call-recorder",
+        "clean-architecture",
+        "contacts",
+        "dialer",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "offline-first",
+        "privacy-first",
+        "room-database"
+      ],
+      "releasesUrl": "https://api.github.com/repos/C-T-Y-V/Contact-Explorer/releases{/id}",
+      "updatedAt": "2026-12-17T21:54:04Z",
+      "createdAt": "2026-10-14T20:59:29Z",
+      "pushedAt": "2026-12-21T23:10:32Z",
+      "downloadCount": 8,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v7.0.0",
+          "publishedAt": "2026-12-17T22:01:08Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v7.0.0",
+        "fileName": "ContactExplorer_v7.0.0_CTYV.apk",
+        "apkUrl": "https://github.com/C-T-Y-V/Contact-Explorer/releases/download/v7.0.0/ContactExplorer_v7.0.0_CTYV.apk",
+        "size": 5514459,
+        "publishedAt": "2026-12-17T22:01:08Z"
+      },
+      "latestReleaseDate": "2026-12-17T22:01:08Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/C-T-Y-V/Contact-Explorer/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "contact",
+        "file-transfer",
+        "music-audio",
+        "phone-sms",
+        "security",
+        "new-releases"
       ]
     }
   ]

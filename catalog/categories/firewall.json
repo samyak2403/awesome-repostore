@@ -4,8 +4,8 @@
   "name": "Firewall",
   "stringKey": "cat_name_firewall",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 9,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 10,
   "repositories": [
     {
       "id": 270683546,
@@ -202,7 +202,7 @@
       "releaseRecency": 141,
       "releaseRecencyText": "Released 141 days ago",
       "trendingScore": 36.1,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/M66B/NetGuard/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -679,6 +679,87 @@
         "system",
         "vpn",
         "trending"
+      ]
+    },
+    {
+      "id": 1458295134,
+      "name": "NetGate",
+      "fullName": "RanaGzzz/NetGate",
+      "owner": {
+        "login": "RanaGzzz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/19654821?v=4"
+      },
+      "description": "Root-free Android firewall: per-app Wi-Fi & mobile-data rules, system-wide ad/tracker blocking, DNS filtering with SafeSearch, no-root DPI bypass, hotspot filtering and live network monitoring — all on-device, no remote VPN server.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/RanaGzzz/NetGate",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "adblock",
+        "android",
+        "android-app",
+        "dns",
+        "dpi-bypass",
+        "firewall",
+        "hotspot",
+        "jetpack-compose",
+        "kotlin",
+        "network-monitor",
+        "no-root",
+        "privacy",
+        "vpnservice",
+        "wireguard"
+      ],
+      "releasesUrl": "https://api.github.com/repos/RanaGzzz/NetGate/releases{/id}",
+      "updatedAt": "2026-12-15T21:28:01Z",
+      "createdAt": "2026-11-15T00:01:29Z",
+      "pushedAt": "2026-12-22T08:11:21Z",
+      "downloadCount": 440,
+      "openIssuesCount": 3,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.11.0",
+          "publishedAt": "2026-12-13T19:52:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.11.0",
+        "fileName": "netgate-release-3.11.0-universal.apk",
+        "apkUrl": "https://github.com/RanaGzzz/NetGate/releases/download/v3.11.0/netgate-release-3.11.0-universal.apk",
+        "size": 55076112,
+        "publishedAt": "2026-12-13T19:52:00Z"
+      },
+      "latestReleaseDate": "2026-12-13T19:52:00Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/RanaGzzz/NetGate/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "connectivity",
+        "dns-hosts",
+        "firewall",
+        "network-analyzer",
+        "security",
+        "system",
+        "vpn",
+        "new-releases"
       ]
     }
   ]

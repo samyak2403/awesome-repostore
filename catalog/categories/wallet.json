@@ -4,8 +4,8 @@
   "name": "Wallet",
   "stringKey": "cat_name_wallet",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 4,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 15,
   "repositories": [
     {
       "id": 117463191,
@@ -54,7 +54,7 @@
       "releaseRecency": 21,
       "releaseRecencyText": "Released 21 days ago",
       "trendingScore": 23.77,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/BlueWallet/BlueWallet/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -73,7 +73,8 @@
       "categories": [
         "money",
         "wallet",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -87,7 +88,7 @@
       "description": "Mobile web browser providing access to websites that use the Ethereum blockchain",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/MetaMask/metamask-mobile",
-      "stargazersCount": 3106,
+      "stargazersCount": 3108,
       "forksCount": 1707,
       "language": "TypeScript",
       "topics": [
@@ -100,11 +101,11 @@
         "web3"
       ],
       "releasesUrl": "https://api.github.com/repos/MetaMask/metamask-mobile/releases{/id}",
-      "updatedAt": "2026-12-20T16:05:53Z",
+      "updatedAt": "2026-12-21T16:05:43Z",
       "createdAt": "2018-07-18T11:47:08Z",
-      "pushedAt": "2026-12-21T11:28:05Z",
-      "downloadCount": 791220,
-      "openIssuesCount": 2086,
+      "pushedAt": "2026-12-22T06:11:46Z",
+      "downloadCount": 791291,
+      "openIssuesCount": 2092,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -121,10 +122,9 @@
         "publishedAt": "2026-12-08T14:35:22Z"
       },
       "latestReleaseDate": "2026-12-08T14:35:22Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago",
-      "trendingScore": 47.19,
-      "iconUrl": null,
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/MetaMask/metamask-mobile/main/android/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "skipped_oversize",
         "verified": null,
@@ -143,7 +143,8 @@
       "categories": [
         "browser",
         "wallet",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -239,7 +240,7 @@
       "description": "A mobile Bitcoin wallet fit for the gods. ⚡️ Est. 563345",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/ZeusLN/zeus",
-      "stargazersCount": 1411,
+      "stargazersCount": 1412,
       "forksCount": 274,
       "language": "TypeScript",
       "topics": [
@@ -263,31 +264,30 @@
         "typescript"
       ],
       "releasesUrl": "https://api.github.com/repos/ZeusLN/zeus/releases{/id}",
-      "updatedAt": "2026-12-18T21:13:31Z",
+      "updatedAt": "2026-12-22T04:37:19Z",
       "createdAt": "2019-02-16T20:58:09Z",
-      "pushedAt": "2026-12-21T07:23:11Z",
-      "downloadCount": 111056,
-      "openIssuesCount": 650,
+      "pushedAt": "2026-12-22T06:49:29Z",
+      "downloadCount": 112839,
+      "openIssuesCount": 652,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v13.2.5",
-          "publishedAt": "2026-11-16T15:01:11Z"
+          "tag": "v13.2.6",
+          "publishedAt": "2026-12-21T15:18:52Z"
         }
       },
       "androidApk": {
-        "tag": "v13.2.5",
-        "fileName": "zeus-v13.2.5-universal.apk",
-        "apkUrl": "https://github.com/ZeusLN/zeus/releases/download/v13.2.5/zeus-v13.2.5-universal.apk",
-        "size": 206807143,
-        "publishedAt": "2026-11-16T15:01:11Z"
+        "tag": "v13.2.6",
+        "fileName": "zeus-v13.2.6-universal.apk",
+        "apkUrl": "https://github.com/ZeusLN/zeus/releases/download/v13.2.6/zeus-v13.2.6-universal.apk",
+        "size": 208384516,
+        "publishedAt": "2026-12-21T15:18:52Z"
       },
-      "latestReleaseDate": "2026-11-16T15:01:11Z",
-      "releaseRecency": 34,
-      "releaseRecencyText": "Released 34 days ago",
-      "trendingScore": 21.85,
-      "iconUrl": null,
+      "latestReleaseDate": "2026-12-21T15:18:52Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/ZeusLN/zeus/master/metadata/en-US/images/icon.png",
       "apkSecurity": {
         "status": "skipped_oversize",
         "verified": null,
@@ -307,7 +307,825 @@
         "money",
         "social-network",
         "wallet",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 142825178,
+      "name": "unstoppable-wallet-android",
+      "fullName": "horizontalsystems/unstoppable-wallet-android",
+      "owner": {
+        "login": "horizontalsystems",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/40654219?v=4"
+      },
+      "description": "A powerful non-custodial multi-wallet for Bitcoin, Ethereum, Binance Smart Chain, Avalanche, Solana and other blockchains. Non-custodial crypto and NFT storage, onchain decentralized exchange, institutional grade analytics for cryptcurrency and NFT markets, extensive privacy controls and human oriented design. Implemented on Kotlin.",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/horizontalsystems/unstoppable-wallet-android",
+      "stargazersCount": 1287,
+      "forksCount": 517,
+      "language": "Kotlin",
+      "topics": [
+        "avalanche",
+        "bitcoin",
+        "bitcoin-core",
+        "bitcoin-wallet",
+        "crypto-exchange",
+        "crypto-sdk",
+        "crypto-toolkit",
+        "crypto-wallet",
+        "cryptocurrency-portfolio",
+        "cryptocurrency-wallet",
+        "defi",
+        "defi-sdk",
+        "ethereum",
+        "ethereum-sdk",
+        "ethereum-wallet",
+        "evm-chains",
+        "hd-wallets",
+        "multi-wallet",
+        "nft",
+        "solana"
+      ],
+      "releasesUrl": "https://api.github.com/repos/horizontalsystems/unstoppable-wallet-android/releases{/id}",
+      "updatedAt": "2026-12-19T22:48:37Z",
+      "createdAt": "2018-07-30T04:34:02Z",
+      "pushedAt": "2026-12-22T08:10:44Z",
+      "downloadCount": 46018,
+      "openIssuesCount": 49,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.53.4",
+          "publishedAt": "2026-12-17T11:25:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.53.4",
+        "fileName": "unstoppable_wallet_github_0.53.4.apk",
+        "apkUrl": "https://github.com/horizontalsystems/unstoppable-wallet-android/releases/download/0.53.4/unstoppable_wallet_github_0.53.4.apk",
+        "size": 98918624,
+        "publishedAt": "2026-12-17T11:25:48Z"
+      },
+      "latestReleaseDate": "2026-12-17T11:25:48Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "money",
+        "security",
+        "wallet",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 74451355,
+      "name": "edge-react-gui",
+      "fullName": "EdgeApp/edge-react-gui",
+      "owner": {
+        "login": "EdgeApp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6613230?v=4"
+      },
+      "description": "Edge React Native GUI for iOS and Android",
+      "defaultBranch": "develop",
+      "htmlUrl": "https://github.com/EdgeApp/edge-react-gui",
+      "stargazersCount": 520,
+      "forksCount": 298,
+      "language": "TypeScript",
+      "topics": [
+        "bitcoin",
+        "bitcoin-cash",
+        "dash",
+        "ethereum",
+        "gui",
+        "litecoin",
+        "react-native",
+        "wallet"
+      ],
+      "releasesUrl": "https://api.github.com/repos/EdgeApp/edge-react-gui/releases{/id}",
+      "updatedAt": "2026-12-17T15:50:32Z",
+      "createdAt": "2016-11-22T08:34:36Z",
+      "pushedAt": "2026-12-22T08:35:32Z",
+      "downloadCount": 7579,
+      "openIssuesCount": 259,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.53.2",
+          "publishedAt": "2026-12-17T15:15:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.53.2",
+        "fileName": "build-347.apk",
+        "apkUrl": "https://github.com/EdgeApp/edge-react-gui/releases/download/v4.53.2/build-347.apk",
+        "size": 83007082,
+        "publishedAt": "2026-12-17T15:15:30Z"
+      },
+      "latestReleaseDate": "2026-12-17T15:15:30Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "money",
+        "wallet",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 20371637,
+      "name": "dash-wallet",
+      "fullName": "dashpay/dash-wallet",
+      "owner": {
+        "login": "dashpay",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/11511719?v=4"
+      },
+      "description": "DashPay Wallet for Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/dashpay/dash-wallet",
+      "stargazersCount": 224,
+      "forksCount": 181,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "dash",
+        "wallet"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dashpay/dash-wallet/releases{/id}",
+      "updatedAt": "2026-12-09T09:49:24Z",
+      "createdAt": "2014-06-01T05:43:00Z",
+      "pushedAt": "2026-12-22T06:08:24Z",
+      "downloadCount": 30554,
+      "openIssuesCount": 147,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v12.1.1",
+          "publishedAt": "2026-12-14T23:57:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v12.1.1",
+        "fileName": "dashpay-wallet-12.1.1-testnet.apk",
+        "apkUrl": "https://github.com/dashpay/dash-wallet/releases/download/v12.1.1/dashpay-wallet-12.1.1-testnet.apk",
+        "size": 409263877,
+        "publishedAt": "2026-12-14T23:57:28Z"
+      },
+      "latestReleaseDate": "2026-12-14T23:57:28Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "wallet",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 935935230,
+      "name": "extension",
+      "fullName": "AmbireTech/extension",
+      "owner": {
+        "login": "AmbireTech",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/29143470?v=4"
+      },
+      "description": "Your Web3 wallet that just works, on browser and mobile.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AmbireTech/extension",
+      "stargazersCount": 76,
+      "forksCount": 35,
+      "language": "TypeScript",
+      "topics": [
+        "account-abstraction",
+        "browser-extension",
+        "chrome-extension",
+        "defi",
+        "eip-7702",
+        "erc-4337",
+        "ethereum",
+        "ethereum-wallet",
+        "evm-wallet",
+        "firefox-addon",
+        "hardware-wallet",
+        "mobile-wallet",
+        "multisig",
+        "open-source",
+        "privacy",
+        "react-native",
+        "self-custody",
+        "smart-accounts",
+        "smart-wallet",
+        "web3-wallet"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AmbireTech/extension/releases{/id}",
+      "updatedAt": "2026-12-11T06:22:42Z",
+      "createdAt": "2025-02-20T09:03:39Z",
+      "pushedAt": "2026-12-17T15:13:47Z",
+      "downloadCount": 11835,
+      "openIssuesCount": 11,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v7.2.1",
+          "publishedAt": "2026-12-16T09:34:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v7.2.1",
+        "fileName": "Ambire-v7.2.1.apk",
+        "apkUrl": "https://github.com/AmbireTech/extension/releases/download/v7.2.1/Ambire-v7.2.1.apk",
+        "size": 141779900,
+        "publishedAt": "2026-12-16T09:34:44Z"
+      },
+      "latestReleaseDate": "2026-12-16T09:34:44Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/AmbireTech/extension/main/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "security",
+        "wallet",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1151068359,
+      "name": "IbisWallet",
+      "fullName": "aeonBTC/IbisWallet",
+      "owner": {
+        "login": "aeonBTC",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7865680?v=4"
+      },
+      "description": "A self-custody Bitcoin wallet for Android with a focus on customizability, security, and privacy.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/aeonBTC/IbisWallet",
+      "stargazersCount": 75,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "ark",
+        "bitcoin",
+        "layer2",
+        "lightning",
+        "liquid",
+        "on-chain",
+        "spark",
+        "swap"
+      ],
+      "releasesUrl": "https://api.github.com/repos/aeonBTC/IbisWallet/releases{/id}",
+      "updatedAt": "2026-12-18T20:59:29Z",
+      "createdAt": "2026-02-06T02:37:28Z",
+      "pushedAt": "2026-12-22T06:16:32Z",
+      "downloadCount": 4024,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.1",
+          "publishedAt": "2026-12-22T06:16:33Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.1",
+        "fileName": "IbisWallet_v1.0.1.apk",
+        "apkUrl": "https://github.com/aeonBTC/IbisWallet/releases/download/v1.0.1/IbisWallet_v1.0.1.apk",
+        "size": 107044448,
+        "publishedAt": "2026-12-22T06:16:33Z"
+      },
+      "latestReleaseDate": "2026-12-22T06:16:33Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "money",
+        "security",
+        "wallet",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1018216033,
+      "name": "mobile_app",
+      "fullName": "qvapay/mobile_app",
+      "owner": {
+        "login": "qvapay",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/88758865?v=4"
+      },
+      "description": "QvaPay's official mobile app: digital USD balance, self-custody multi-chain wallet, P2P marketplace, savings, top-ups and gift cards for Latin America and the Caribbean. React Native + TypeScript.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/qvapay/mobile_app",
+      "stargazersCount": 35,
+      "forksCount": 14,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "bitcoin",
+        "crypto",
+        "cuba",
+        "fintech",
+        "ios",
+        "latam",
+        "mobile-app",
+        "p2p",
+        "react-native",
+        "self-custody",
+        "solana",
+        "tron",
+        "typescript",
+        "wallet"
+      ],
+      "releasesUrl": "https://api.github.com/repos/qvapay/mobile_app/releases{/id}",
+      "updatedAt": "2026-12-20T02:34:33Z",
+      "createdAt": "2025-07-11T20:13:40Z",
+      "pushedAt": "2026-12-22T04:23:15Z",
+      "downloadCount": 1348,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.2.1",
+          "publishedAt": "2026-12-10T20:12:21Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.2.1",
+        "fileName": "QvaPay40201-arm64-v8a.apk",
+        "apkUrl": "https://github.com/qvapay/mobile_app/releases/download/v4.2.1/QvaPay40201-arm64-v8a.apk",
+        "size": 54609577,
+        "publishedAt": "2026-12-10T20:12:21Z"
+      },
+      "latestReleaseDate": "2026-12-10T20:12:21Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "money",
+        "wallet",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1175591120,
+      "name": "BeyWallet",
+      "fullName": "Bey-Wallet/BeyWallet",
+      "owner": {
+        "login": "Bey-Wallet",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/280404408?v=4"
+      },
+      "description": "Modular, Local-First Cashu & Nostr Wallet. Direct Bitcoin ecash payments with hardware-level security.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Bey-Wallet/BeyWallet",
+      "stargazersCount": 19,
+      "forksCount": 1,
+      "language": "TypeScript",
+      "topics": [
+        "bitcoin",
+        "cashu",
+        "cashubtc",
+        "ecash",
+        "expo",
+        "local-first",
+        "nostr",
+        "privacy",
+        "react-native",
+        "wallet"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Bey-Wallet/BeyWallet/releases{/id}",
+      "updatedAt": "2026-11-27T01:52:14Z",
+      "createdAt": "2026-03-07T23:02:25Z",
+      "pushedAt": "2026-12-18T17:17:21Z",
+      "downloadCount": 313,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.0",
+          "publishedAt": "2026-12-10T11:19:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.0",
+        "fileName": "bey-wallet-v0.3.0-universal.apk",
+        "apkUrl": "https://github.com/Bey-Wallet/BeyWallet/releases/download/v0.3.0/bey-wallet-v0.3.0-universal.apk",
+        "size": 155983751,
+        "publishedAt": "2026-12-10T11:19:35Z"
+      },
+      "latestReleaseDate": "2026-12-10T11:19:35Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "money",
+        "security",
+        "social-network",
+        "wallet",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1153549260,
+      "name": "keycard-pal",
+      "fullName": "mmlado/keycard-pal",
+      "owner": {
+        "login": "mmlado",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/10460806?v=4"
+      },
+      "description": "Air-gapped wallet for Status Keycard - Android and iOS",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mmlado/keycard-pal",
+      "stargazersCount": 18,
+      "forksCount": 3,
+      "language": "TypeScript",
+      "topics": [
+        "air-gapped-wallet",
+        "android",
+        "bitcoin",
+        "ethereum",
+        "hardware-wallet",
+        "ios",
+        "keycard",
+        "nfc",
+        "react-native"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mmlado/keycard-pal/releases{/id}",
+      "updatedAt": "2026-11-17T00:22:18Z",
+      "createdAt": "2026-02-09T12:33:25Z",
+      "pushedAt": "2026-12-21T05:22:47Z",
+      "downloadCount": 2840,
+      "openIssuesCount": 74,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.19.0",
+          "publishedAt": "2026-12-11T17:07:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.19.0",
+        "fileName": "keycard-pal-full-release-universal.apk",
+        "apkUrl": "https://github.com/mmlado/keycard-pal/releases/download/v1.19.0/keycard-pal-full-release-universal.apk",
+        "size": 51866097,
+        "publishedAt": "2026-12-11T17:07:49Z"
+      },
+      "latestReleaseDate": "2026-12-11T17:07:49Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "connectivity",
+        "money",
+        "wallet",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1257934252,
+      "name": "LibreCrate",
+      "fullName": "DavidNeurieder/LibreCrate",
+      "owner": {
+        "login": "DavidNeurieder",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/278371827?v=4"
+      },
+      "description": "Offline document vault. Keep PDFs, ebooks, pkpass files, comic archives, document images, and personal notes safe, viewable, organized, and searchable.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/DavidNeurieder/LibreCrate",
+      "stargazersCount": 9,
+      "forksCount": 0,
+      "language": "Rust",
+      "topics": [
+        "android-app",
+        "document",
+        "documents",
+        "ebook",
+        "ebook-reader",
+        "ebooks",
+        "notes",
+        "pdfs",
+        "privacy",
+        "vault",
+        "wallet"
+      ],
+      "releasesUrl": "https://api.github.com/repos/DavidNeurieder/LibreCrate/releases{/id}",
+      "updatedAt": "2026-11-25T21:59:08Z",
+      "createdAt": "2026-06-03T06:09:22Z",
+      "pushedAt": "2026-12-22T07:40:44Z",
+      "downloadCount": 364,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.7.0",
+          "publishedAt": "2026-12-20T20:48:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.7.0",
+        "fileName": "LibreCrate_v0.7.0.apk",
+        "apkUrl": "https://github.com/DavidNeurieder/LibreCrate/releases/download/v0.7.0/LibreCrate_v0.7.0.apk",
+        "size": 21652858,
+        "publishedAt": "2026-12-20T20:48:20Z"
+      },
+      "latestReleaseDate": "2026-12-20T20:48:20Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/DavidNeurieder/LibreCrate/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ebook-reader",
+        "file-encryption",
+        "note",
+        "pass-wallet",
+        "security",
+        "wallet",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1153615928,
+      "name": "Wallet-Flutter",
+      "fullName": "mrdarksidetm/Wallet-Flutter",
+      "owner": {
+        "login": "mrdarksidetm",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/117047324?v=4"
+      },
+      "description": "An offline-first, privacy-focused personal finance and expense tracking app built entirely with Flutter. Features local storage via Isar, smart spending insights, and Material 3 design.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mrdarksidetm/Wallet-Flutter",
+      "stargazersCount": 4,
+      "forksCount": 0,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "clean-architecture",
+        "dart",
+        "expense-tracker",
+        "flutter",
+        "material-design",
+        "material-ui",
+        "personal-finance",
+        "wallet"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mrdarksidetm/Wallet-Flutter/releases{/id}",
+      "updatedAt": "2026-12-21T06:02:35Z",
+      "createdAt": "2026-02-09T14:02:05Z",
+      "pushedAt": "2026-12-22T07:35:29Z",
+      "downloadCount": 101,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.0.0",
+          "publishedAt": "2026-12-22T07:26:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.0.0",
+        "fileName": "wallet-universal.apk",
+        "apkUrl": "https://github.com/mrdarksidetm/Wallet-Flutter/releases/download/v6.0.0/wallet-universal.apk",
+        "size": 96721660,
+        "publishedAt": "2026-12-22T07:26:34Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:26:34Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/mrdarksidetm/Wallet-Flutter/main/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "security",
+        "wallet",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1418527816,
+      "name": "ivy-wallet",
+      "fullName": "joravarsinghing/ivy-wallet",
+      "owner": {
+        "login": "joravarsinghing",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/130782077?v=4"
+      },
+      "description": "Jvy Wallet is a privacy-first, local-only Android money manager for tracking accounts, spending, budgets, goals, and upcoming cash flow.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/joravarsinghing/ivy-wallet",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "budgeting",
+        "expense-tracker",
+        "kotlin",
+        "offline-first",
+        "open-source",
+        "personal-finance",
+        "privacy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/joravarsinghing/ivy-wallet/releases{/id}",
+      "updatedAt": "2026-12-15T06:46:16Z",
+      "createdAt": "2026-10-14T07:22:02Z",
+      "pushedAt": "2026-12-22T07:25:48Z",
+      "downloadCount": 25,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.7.18",
+          "publishedAt": "2026-12-15T06:40:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.7.18",
+        "fileName": "Jvy_wallet_v0.7.18.apk",
+        "apkUrl": "https://github.com/joravarsinghing/ivy-wallet/releases/download/v0.7.18/Jvy_wallet_v0.7.18.apk",
+        "size": 13735091,
+        "publishedAt": "2026-12-15T06:40:58Z"
+      },
+      "latestReleaseDate": "2026-12-15T06:40:58Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "finance-manager",
+        "money",
+        "security",
+        "wallet",
+        "new-releases"
       ]
     }
   ]

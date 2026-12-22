@@ -4,8 +4,8 @@
   "name": "Public Transport",
   "stringKey": "cat_name_public_transport",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 7,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 11,
   "repositories": [
     {
       "id": 12641222,
@@ -51,7 +51,7 @@
       "releaseRecency": 743,
       "releaseRecencyText": "Released 743 days ago",
       "trendingScore": 24.85,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/grote/Transportr/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -196,7 +196,7 @@
       "releaseRecency": 777,
       "releaseRecencyText": "Released 777 days ago",
       "trendingScore": 45.07,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/OneBusAway/onebusaway-android/main/onebusaway-android/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -228,7 +228,7 @@
       "description": "Kav (קו), a free public transport app for Israel on Android: live buses, trip planning, trains and light rail, and a map and timetable that work offline. No ads, no account, no tracking.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ImNoammm/Kav",
-      "stargazersCount": 93,
+      "stargazersCount": 96,
       "forksCount": 17,
       "language": "Kotlin",
       "topics": [
@@ -252,11 +252,11 @@
         "trip-planner"
       ],
       "releasesUrl": "https://api.github.com/repos/ImNoammm/Kav/releases{/id}",
-      "updatedAt": "2026-12-16T08:54:53Z",
+      "updatedAt": "2026-12-21T20:04:41Z",
       "createdAt": "2026-09-09T08:10:55Z",
-      "pushedAt": "2026-12-18T15:55:13Z",
-      "downloadCount": 8067,
-      "openIssuesCount": 32,
+      "pushedAt": "2026-12-22T06:53:26Z",
+      "downloadCount": 8251,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -273,9 +273,8 @@
         "publishedAt": "2026-12-16T22:26:36Z"
       },
       "latestReleaseDate": "2026-12-16T22:26:36Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 84.06,
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
       "iconUrl": "https://raw.githubusercontent.com/ImNoammm/Kav/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -297,7 +296,8 @@
         "navigation",
         "public-transport",
         "security",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -416,7 +416,7 @@
       "releaseRecency": 22,
       "releaseRecencyText": "Released 22 days ago",
       "trendingScore": 26.71,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/TrafArch/TrafArch/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -436,6 +436,70 @@
         "connectivity",
         "public-transport",
         "trending"
+      ]
+    },
+    {
+      "id": 1328519787,
+      "name": "TU-Reader",
+      "fullName": "HaoTian22/TU-Reader",
+      "owner": {
+        "login": "HaoTian22",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/48882584?v=4"
+      },
+      "description": "A NFC reading APP to show the stored records in transit cards",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/HaoTian22/TU-Reader",
+      "stargazersCount": 29,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "nfc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/HaoTian22/TU-Reader/releases{/id}",
+      "updatedAt": "2026-12-08T04:46:38Z",
+      "createdAt": "2026-08-09T06:46:57Z",
+      "pushedAt": "2026-12-22T04:23:24Z",
+      "downloadCount": 1552,
+      "openIssuesCount": 14,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.2.13",
+          "publishedAt": "2026-12-15T16:49:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.2.13",
+        "fileName": "TU-Reader-0.2.13.apk",
+        "apkUrl": "https://github.com/HaoTian22/TU-Reader/releases/download/0.2.13/TU-Reader-0.2.13.apk",
+        "size": 21214213,
+        "publishedAt": "2026-12-15T16:49:03Z"
+      },
+      "latestReleaseDate": "2026-12-15T16:49:03Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/HaoTian22/TU-Reader/main/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "connectivity",
+        "public-transport",
+        "reading",
+        "new-releases"
       ]
     },
     {
@@ -509,6 +573,243 @@
         "public-transport",
         "security",
         "trending"
+      ]
+    },
+    {
+      "id": 1057257505,
+      "name": "train-libre",
+      "fullName": "rfivesix/train-libre",
+      "owner": {
+        "login": "rfivesix",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/232375389?v=4"
+      },
+      "description": "Private workout and nutrition tracking for Android & iOS",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/rfivesix/train-libre",
+      "stargazersCount": 22,
+      "forksCount": 5,
+      "language": "Dart",
+      "topics": [
+        "ai",
+        "android",
+        "bodybuilding",
+        "calorie-calculator",
+        "calories",
+        "calories-calculator",
+        "calories-tracker",
+        "dart",
+        "fitness",
+        "flutter",
+        "gym",
+        "health",
+        "healthcare-ai",
+        "healthkit",
+        "ios",
+        "nutrition",
+        "nutrition-tracker",
+        "offline-first",
+        "workout",
+        "workout-tracker"
+      ],
+      "releasesUrl": "https://api.github.com/repos/rfivesix/train-libre/releases{/id}",
+      "updatedAt": "2026-12-21T19:52:24Z",
+      "createdAt": "2025-09-15T13:38:47Z",
+      "pushedAt": "2026-12-21T14:38:46Z",
+      "downloadCount": 2957,
+      "openIssuesCount": 7,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.8.0",
+          "publishedAt": "2026-12-21T01:08:21Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.8.0",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/rfivesix/train-libre/releases/download/v1.8.0/app-arm64-v8a-release.apk",
+        "size": 48824692,
+        "publishedAt": "2026-12-21T01:08:21Z"
+      },
+      "latestReleaseDate": "2026-12-21T01:08:21Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/rfivesix/train-libre/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "public-transport",
+        "sports-health",
+        "workout",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1466267515,
+      "name": "chengdu-bus-voice",
+      "fullName": "yangx4250/chengdu-bus-voice",
+      "owner": {
+        "login": "yangx4250",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/165652901?v=4"
+      },
+      "description": "成都公交实时到站 + 语音播报（含地铁/有轨电车静态站点）",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yangx4250/chengdu-bus-voice",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "HTML",
+      "topics": [
+        "android",
+        "bus",
+        "chengdu",
+        "metro",
+        "realtime",
+        "tts",
+        "voice"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yangx4250/chengdu-bus-voice/releases{/id}",
+      "updatedAt": "2026-12-17T14:50:57Z",
+      "createdAt": "2026-11-21T06:47:38Z",
+      "pushedAt": "2026-12-22T08:32:10Z",
+      "downloadCount": 195,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.1.1",
+          "publishedAt": "2026-12-17T04:28:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.1.1",
+        "fileName": "gongjiao_laile.apk",
+        "apkUrl": "https://github.com/yangx4250/chengdu-bus-voice/releases/download/v3.1.1/gongjiao_laile.apk",
+        "size": 1452859,
+        "publishedAt": "2026-12-17T04:28:35Z"
+      },
+      "latestReleaseDate": "2026-12-17T04:28:35Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "e844535c31d35e199df9e8f5c7ce5678fe7b1168b310e7862d1bfcbd6094392a",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:37Z"
+      },
+      "categories": [
+        "public-transport",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1326223973,
+      "name": "vibe_VLCmetroMap",
+      "fullName": "JieGH/vibe_VLCmetroMap",
+      "owner": {
+        "login": "JieGH",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/24254717?v=4"
+      },
+      "description": "Xarxa: live Valencia metro and EMT bus map. Real-time train positions and next departures, city-bus arrivals beside them. Web, iOS and Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/JieGH/vibe_VLCmetroMap",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "bus",
+        "capacitor",
+        "cloudflare-workers",
+        "emt",
+        "fgv",
+        "gtfs",
+        "ios",
+        "maplibre",
+        "metro",
+        "metrovalencia",
+        "pmtiles",
+        "public-transport",
+        "pwa",
+        "react",
+        "real-time-transit",
+        "realtime",
+        "transit",
+        "valencia",
+        "vite"
+      ],
+      "releasesUrl": "https://api.github.com/repos/JieGH/vibe_VLCmetroMap/releases{/id}",
+      "updatedAt": "2026-11-28T11:02:44Z",
+      "createdAt": "2026-08-07T04:51:13Z",
+      "pushedAt": "2026-12-22T07:30:37Z",
+      "downloadCount": 86,
+      "openIssuesCount": 47,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.19.0",
+          "publishedAt": "2026-12-22T07:30:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.19.0",
+        "fileName": "Xarxa-capacitor.apk",
+        "apkUrl": "https://github.com/JieGH/vibe_VLCmetroMap/releases/download/v1.19.0/Xarxa-capacitor.apk",
+        "size": 45955646,
+        "publishedAt": "2026-12-22T07:30:38Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:30:38Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "public-transport",
+        "time",
+        "new-releases"
       ]
     }
   ]

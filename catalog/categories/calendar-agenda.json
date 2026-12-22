@@ -4,8 +4,8 @@
   "name": "Calendar & Agenda",
   "stringKey": "cat_name_calendar_agenda",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 15,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 39,
   "repositories": [
     {
       "id": 1355349898,
@@ -325,6 +325,88 @@
       ]
     },
     {
+      "id": 1412617976,
+      "name": "OpenTodo",
+      "fullName": "OpenTodoApp/OpenTodo",
+      "owner": {
+        "login": "OpenTodoApp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/348410951?v=4"
+      },
+      "description": "Your tasks, your server. An open-source, local-first task manager you can host yourself. Everything you expect from a commercial task app, without the subscription or the lock-in.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/OpenTodoApp/OpenTodo",
+      "stargazersCount": 1887,
+      "forksCount": 183,
+      "language": "TypeScript",
+      "topics": [
+        "caldav",
+        "end-to-end-encryption",
+        "golang",
+        "gtd",
+        "kanban",
+        "local-first",
+        "mcp",
+        "offline-first",
+        "productivity",
+        "pwa",
+        "react",
+        "self-hosted",
+        "selfhosted",
+        "sqlite",
+        "task",
+        "task-manager",
+        "todo",
+        "todo-app",
+        "todoist-alternative"
+      ],
+      "releasesUrl": "https://api.github.com/repos/OpenTodoApp/OpenTodo/releases{/id}",
+      "updatedAt": "2026-12-22T08:29:37Z",
+      "createdAt": "2026-10-10T01:19:28Z",
+      "pushedAt": "2026-12-22T08:29:18Z",
+      "downloadCount": 24225,
+      "openIssuesCount": 125,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.25.2",
+          "publishedAt": "2026-12-21T16:47:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.25.2",
+        "fileName": "opentodo-android-1.25.2.apk",
+        "apkUrl": "https://github.com/OpenTodoApp/OpenTodo/releases/download/v1.25.2/opentodo-android-1.25.2.apk",
+        "size": 2452948,
+        "publishedAt": "2026-12-21T16:47:22Z"
+      },
+      "latestReleaseDate": "2026-12-21T16:47:22Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/OpenTodoApp/OpenTodo/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "task",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
       "id": 646227237,
       "name": "Paperize",
       "fullName": "Anthonyy232/Paperize",
@@ -547,6 +629,70 @@
       ]
     },
     {
+      "id": 1102719615,
+      "name": "quick-search",
+      "fullName": "teja2495/quick-search",
+      "owner": {
+        "login": "teja2495",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/28596758?v=4"
+      },
+      "description": "Universal search app for Android which can search apps, shortcuts, contacts, files, calendar events, notes, settings and the internet.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/teja2495/quick-search",
+      "stargazersCount": 717,
+      "forksCount": 64,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/teja2495/quick-search/releases{/id}",
+      "updatedAt": "2026-12-21T20:54:19Z",
+      "createdAt": "2025-11-24T00:17:23Z",
+      "pushedAt": "2026-12-22T06:01:33Z",
+      "downloadCount": 23542,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.6-122",
+          "publishedAt": "2026-12-21T20:03:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.6-122",
+        "fileName": "quick-search-v5.6-122.apk",
+        "apkUrl": "https://github.com/teja2495/quick-search/releases/download/v5.6-122/quick-search-v5.6-122.apk",
+        "size": 10939518,
+        "publishedAt": "2026-12-21T20:03:02Z"
+      },
+      "latestReleaseDate": "2026-12-21T20:03:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/teja2495/quick-search/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "contact",
+        "internet",
+        "note",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
       "id": 100626191,
       "name": "aaf-easydiary",
       "fullName": "hanjoongcho/aaf-easydiary",
@@ -616,7 +762,71 @@
         "calendar-agenda",
         "reading",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1287679172,
+      "name": "NuvioTV-Fork",
+      "fullName": "ysosrs123/NuvioTV-Fork",
+      "owner": {
+        "login": "ysosrs123",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/299313990?v=4"
+      },
+      "description": "Nuvio Arc: the Nuvio Android TV app plus seek thumbnails, Jellyfin, Emby and Silo, watch party, a release calendar and lossless surround sound.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ysosrs123/NuvioTV-Fork",
+      "stargazersCount": 511,
+      "forksCount": 40,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/ysosrs123/NuvioTV-Fork/releases{/id}",
+      "updatedAt": "2026-12-22T08:32:00Z",
+      "createdAt": "2026-07-02T23:08:24Z",
+      "pushedAt": "2026-12-22T08:00:02Z",
+      "downloadCount": 61666,
+      "openIssuesCount": 22,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.2.0-arc.9.1",
+          "publishedAt": "2026-12-22T08:00:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.2.0-arc.9.1",
+        "fileName": "app-full-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/ysosrs123/NuvioTV-Fork/releases/download/1.2.0-arc.9.1/app-full-arm64-v8a-release.apk",
+        "size": 113813429,
+        "publishedAt": "2026-12-22T08:00:44Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:00:44Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/ysosrs123/NuvioTV-Fork/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "multimedia",
+        "online-media-player",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -669,7 +879,7 @@
       "releaseRecency": 1141,
       "releaseRecencyText": "Released 1141 days ago",
       "trendingScore": 38.13,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/SapuSeven/BetterUntis/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -692,6 +902,79 @@
       ]
     },
     {
+      "id": 1215437927,
+      "name": "native",
+      "fullName": "bulwarkmail/native",
+      "owner": {
+        "login": "bulwarkmail",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/266882946?v=4"
+      },
+      "description": "Bulwark Mobile: React Native client for iOS and Android. Mail, calendar and contacts over JMAP. Beta.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/bulwarkmail/native",
+      "stargazersCount": 202,
+      "forksCount": 34,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "bulwark",
+        "email-client",
+        "expo",
+        "ios",
+        "jmap",
+        "mobile",
+        "react-native",
+        "stalwart"
+      ],
+      "releasesUrl": "https://api.github.com/repos/bulwarkmail/native/releases{/id}",
+      "updatedAt": "2026-12-22T01:51:24Z",
+      "createdAt": "2026-04-19T22:56:51Z",
+      "pushedAt": "2026-12-21T10:40:59Z",
+      "downloadCount": 26565,
+      "openIssuesCount": 19,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.1.100",
+          "publishedAt": "2026-12-21T10:41:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.1.100",
+        "fileName": "bulwark-mobile-0.1.100-70a4108.apk",
+        "apkUrl": "https://github.com/bulwarkmail/native/releases/download/0.1.100/bulwark-mobile-0.1.100-70a4108.apk",
+        "size": 74047673,
+        "publishedAt": "2026-12-21T10:41:01Z"
+      },
+      "latestReleaseDate": "2026-12-21T10:41:01Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/bulwarkmail/native/main/assets/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "contact",
+        "email",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1362391687,
       "name": "Kav",
       "fullName": "ImNoammm/Kav",
@@ -702,7 +985,7 @@
       "description": "Kav (קו), a free public transport app for Israel on Android: live buses, trip planning, trains and light rail, and a map and timetable that work offline. No ads, no account, no tracking.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ImNoammm/Kav",
-      "stargazersCount": 93,
+      "stargazersCount": 96,
       "forksCount": 17,
       "language": "Kotlin",
       "topics": [
@@ -726,11 +1009,11 @@
         "trip-planner"
       ],
       "releasesUrl": "https://api.github.com/repos/ImNoammm/Kav/releases{/id}",
-      "updatedAt": "2026-12-16T08:54:53Z",
+      "updatedAt": "2026-12-21T20:04:41Z",
       "createdAt": "2026-09-09T08:10:55Z",
-      "pushedAt": "2026-12-18T15:55:13Z",
-      "downloadCount": 8067,
-      "openIssuesCount": 32,
+      "pushedAt": "2026-12-22T06:53:26Z",
+      "downloadCount": 8251,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -747,9 +1030,8 @@
         "publishedAt": "2026-12-16T22:26:36Z"
       },
       "latestReleaseDate": "2026-12-16T22:26:36Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 84.06,
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
       "iconUrl": "https://raw.githubusercontent.com/ImNoammm/Kav/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -771,7 +1053,8 @@
         "navigation",
         "public-transport",
         "security",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -851,6 +1134,232 @@
       ]
     },
     {
+      "id": 1148716659,
+      "name": "Lwidget",
+      "fullName": "LeanBitLab/Lwidget",
+      "owner": {
+        "login": "LeanBitLab",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/245915690?v=4"
+      },
+      "description": "A modern,minimal,lightweight open-source Android dashboard",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/LeanBitLab/Lwidget",
+      "stargazersCount": 87,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "androidwidget",
+        "battery-level",
+        "battery-temperature",
+        "events",
+        "leanbitlab",
+        "lightweight",
+        "minimal",
+        "opensource",
+        "time",
+        "widgets"
+      ],
+      "releasesUrl": "https://api.github.com/repos/LeanBitLab/Lwidget/releases{/id}",
+      "updatedAt": "2026-12-21T20:03:34Z",
+      "createdAt": "2026-02-03T09:32:22Z",
+      "pushedAt": "2026-12-22T04:59:47Z",
+      "downloadCount": 3485,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.4",
+          "publishedAt": "2026-12-13T19:13:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.4",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/LeanBitLab/Lwidget/releases/download/v3.4/app-release.apk",
+        "size": 2342545,
+        "publishedAt": "2026-12-13T19:13:40Z"
+      },
+      "latestReleaseDate": "2026-12-13T19:13:40Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/LeanBitLab/Lwidget/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "time",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1257856162,
+      "name": "pinned-calendar",
+      "fullName": "ahnafnafee/pinned-calendar",
+      "owner": {
+        "login": "ahnafnafee",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/48362866?v=4"
+      },
+      "description": "📌 Pin this week's Google Calendar events + to-dos to your Android notification shade — self-healing, 100% on-device, Material You. Kotlin · Jetpack Compose.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ahnafnafee/pinned-calendar",
+      "stargazersCount": 61,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "agenda",
+        "android",
+        "android-app",
+        "calendar",
+        "dynamic-color",
+        "foss",
+        "google-calendar",
+        "jetpack-compose",
+        "kotlin",
+        "material-you",
+        "material3",
+        "notification",
+        "offline",
+        "privacy",
+        "productivity",
+        "todo",
+        "workmanager"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ahnafnafee/pinned-calendar/releases{/id}",
+      "updatedAt": "2026-12-19T11:57:23Z",
+      "createdAt": "2026-06-03T04:18:46Z",
+      "pushedAt": "2026-12-18T06:52:54Z",
+      "downloadCount": 2830,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.4.1",
+          "publishedAt": "2026-12-18T06:52:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.4.1",
+        "fileName": "PinnedCalendar-4.4.1.apk",
+        "apkUrl": "https://github.com/ahnafnafee/pinned-calendar/releases/download/v4.4.1/PinnedCalendar-4.4.1.apk",
+        "size": 5233351,
+        "publishedAt": "2026-12-18T06:52:55Z"
+      },
+      "latestReleaseDate": "2026-12-18T06:52:55Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "security",
+        "task",
+        "theming",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 972932751,
+      "name": "axichat",
+      "fullName": "axichat/axichat",
+      "owner": {
+        "login": "axichat",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/209186017?v=4"
+      },
+      "description": "Replace your email, messenger, and calendar with one app.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/axichat/axichat",
+      "stargazersCount": 59,
+      "forksCount": 12,
+      "language": "Dart",
+      "topics": [
+        "calendar",
+        "chat",
+        "dart",
+        "email",
+        "flutter",
+        "xmpp",
+        "xmpp-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/axichat/axichat/releases{/id}",
+      "updatedAt": "2026-12-20T10:26:06Z",
+      "createdAt": "2025-04-25T23:20:36Z",
+      "pushedAt": "2026-12-22T02:50:01Z",
+      "downloadCount": 1275,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.0",
+          "publishedAt": "2026-12-22T04:05:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.0",
+        "fileName": "app-arm64-v8a-production-release.apk",
+        "apkUrl": "https://github.com/axichat/axichat/releases/download/v0.9.0/app-arm64-v8a-production-release.apk",
+        "size": 175059887,
+        "publishedAt": "2026-12-22T04:05:16Z"
+      },
+      "latestReleaseDate": "2026-12-22T04:05:16Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "email",
+        "messaging",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
       "id": 342018745,
       "name": "NoteCalendar",
       "fullName": "Sztorm/NoteCalendar",
@@ -921,7 +1430,8 @@
         "calendar-agenda",
         "note",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -985,7 +1495,7 @@
       "releaseRecency": 56,
       "releaseRecencyText": "Released 56 days ago",
       "trendingScore": 27.72,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/YTFL/AttendMate-Bunk-Calculator-Attendance-Tracker/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1007,6 +1517,458 @@
         "science-education",
         "productivity",
         "trending"
+      ]
+    },
+    {
+      "id": 1389116020,
+      "name": "Anisu",
+      "fullName": "Ansu216/Anisu",
+      "owner": {
+        "login": "Ansu216",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/285899042?v=4"
+      },
+      "description": "Track anime with AniList, check the airing schedule, and more.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Ansu216/Anisu",
+      "stargazersCount": 41,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/Ansu216/Anisu/releases{/id}",
+      "updatedAt": "2026-12-19T11:24:10Z",
+      "createdAt": "2026-09-26T11:48:16Z",
+      "pushedAt": "2026-12-22T06:56:44Z",
+      "downloadCount": 2461,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.10",
+          "publishedAt": "2026-12-09T09:46:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.10",
+        "fileName": "Anisu-1.2.10.apk",
+        "apkUrl": "https://github.com/Ansu216/Anisu/releases/download/v1.2.10/Anisu-1.2.10.apk",
+        "size": 10580839,
+        "publishedAt": "2026-12-09T09:46:28Z"
+      },
+      "latestReleaseDate": "2026-12-09T09:46:28Z",
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Ansu216/Anisu/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "video-players",
+        "online-media-player",
+        "streaming-app",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1423645451,
+      "name": "Zomello",
+      "fullName": "ZomBeatz/Zomello",
+      "owner": {
+        "login": "ZomBeatz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/77365212?v=4"
+      },
+      "description": "Your planner, on your own computer. Free kanban boards like Trello and Microsoft Planner, with calendar, timeline, charts and auto-assign built in. No account, no cloud, works offline.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ZomBeatz/Zomello",
+      "stargazersCount": 23,
+      "forksCount": 4,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "ios",
+        "kanban",
+        "kanban-board",
+        "kanban-board-application",
+        "offline",
+        "planner",
+        "privacy",
+        "privacy-friendly",
+        "project-management",
+        "self-hosted",
+        "selfhosted",
+        "task-manager",
+        "to-do",
+        "to-do-app",
+        "to-do-list",
+        "todo",
+        "todolist",
+        "trello",
+        "trello-alternative"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ZomBeatz/Zomello/releases{/id}",
+      "updatedAt": "2026-12-16T11:07:52Z",
+      "createdAt": "2026-10-17T18:53:30Z",
+      "pushedAt": "2026-12-22T08:20:47Z",
+      "downloadCount": 822,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.7.15",
+          "publishedAt": "2026-12-22T06:34:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.7.15",
+        "fileName": "Zomello-fdroid-arm64.apk",
+        "apkUrl": "https://github.com/ZomBeatz/Zomello/releases/download/v0.7.15/Zomello-fdroid-arm64.apk",
+        "size": 12735138,
+        "publishedAt": "2026-12-22T06:34:12Z"
+      },
+      "latestReleaseDate": "2026-12-22T06:34:12Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "security",
+        "task",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1375725072,
+      "name": "JUWPHub",
+      "fullName": "Inonvation/JUWPHub",
+      "owner": {
+        "login": "Inonvation",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/197215650?v=4"
+      },
+      "description": "JUWPHub · 江西水利电力大学校园生活 App —— 从教务一键导入课表，查询成绩与考试安排；顺手把学生每天要开的那些应用、网页和小程序收进一个应用里。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Inonvation/JUWPHub",
+      "stargazersCount": 17,
+      "forksCount": 4,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "campus",
+        "college-app",
+        "glance-widget",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "room",
+        "schedule"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Inonvation/JUWPHub/releases{/id}",
+      "updatedAt": "2026-12-18T09:10:42Z",
+      "createdAt": "2026-09-18T10:46:14Z",
+      "pushedAt": "2026-12-17T04:13:00Z",
+      "downloadCount": 732,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "3.7.0",
+          "publishedAt": "2026-12-17T04:13:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "3.7.0",
+        "fileName": "JUWPHub-3.7.0.apk",
+        "apkUrl": "https://github.com/Inonvation/JUWPHub/releases/download/3.7.0/JUWPHub-3.7.0.apk",
+        "size": 16984366,
+        "publishedAt": "2026-12-17T04:13:00Z"
+      },
+      "latestReleaseDate": "2026-12-17T04:13:00Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1480956473,
+      "name": "folven-day",
+      "fullName": "jzhoucdt/folven-day",
+      "owner": {
+        "login": "jzhoucdt",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/361943157?v=4"
+      },
+      "description": "Folven Day · 行板 | Local-first calendar, tasks, habits & focus timer. Optional self-hosted sync. 42 MCP tools for AI · 日程、待办、习惯与专注，支持 Windows、Android、Web。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jzhoucdt/folven-day",
+      "stargazersCount": 16,
+      "forksCount": 1,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "android",
+        "calendar",
+        "docker",
+        "focus-timer",
+        "habit-tracker",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "offline-first",
+        "productivity",
+        "rust",
+        "self-hosted",
+        "task-management",
+        "tauri",
+        "ticktick-alternative",
+        "time-management",
+        "todo",
+        "typescript"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jzhoucdt/folven-day/releases{/id}",
+      "updatedAt": "2026-12-21T18:39:37Z",
+      "createdAt": "2026-12-02T15:54:51Z",
+      "pushedAt": "2026-12-22T08:38:05Z",
+      "downloadCount": 457,
+      "openIssuesCount": 27,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-12-22T08:27:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "FolvenDay-v1.0.0-android.apk",
+        "apkUrl": "https://github.com/jzhoucdt/folven-day/releases/download/v1.0.0/FolvenDay-v1.0.0-android.apk",
+        "size": 4697985,
+        "publishedAt": "2026-12-22T08:27:48Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:27:48Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "calendar-agenda",
+        "clock",
+        "habit-tracker",
+        "task",
+        "tools",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1077448557,
+      "name": "GKUICalendar",
+      "fullName": "gx-bangsong/GKUICalendar",
+      "owner": {
+        "login": "gx-bangsong",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/146644201?v=4"
+      },
+      "description": "基于Etar日历的开源项目，并添加轮班排班、农历显示、生理期、限行订阅、日期跳转、日期推算等本土化功能",
+      "defaultBranch": "lineage-23.0",
+      "htmlUrl": "https://github.com/gx-bangsong/GKUICalendar",
+      "stargazersCount": 15,
+      "forksCount": 1,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "calendar",
+        "lineageos"
+      ],
+      "releasesUrl": "https://api.github.com/repos/gx-bangsong/GKUICalendar/releases{/id}",
+      "updatedAt": "2026-12-08T13:19:27Z",
+      "createdAt": "2025-10-16T09:08:14Z",
+      "pushedAt": "2026-12-17T22:16:21Z",
+      "downloadCount": 438,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v20261217.7742",
+          "publishedAt": "2026-12-17T22:16:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v20261217.7742",
+        "fileName": "GKUICalendar-20261217.7742.apk",
+        "apkUrl": "https://github.com/gx-bangsong/GKUICalendar/releases/download/v20261217.7742/GKUICalendar-20261217.7742.apk",
+        "size": 9144816,
+        "publishedAt": "2026-12-17T22:16:22Z"
+      },
+      "latestReleaseDate": "2026-12-17T22:16:22Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/gx-bangsong/GKUICalendar/lineage-23.0/app/src/main/ic_launcher-playstore.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1454927373,
+      "name": "flowlist",
+      "fullName": "Vulkan1125/flowlist",
+      "owner": {
+        "login": "Vulkan1125",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/158831922?v=4"
+      },
+      "description": "Local-first task management for macOS. Native Rust/GPUI app with nested projects, saved perspectives, Forecast calendar, full-screen reminders, CLI + MCP automation, and an Android companion that syncs over your own network.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Vulkan1125/flowlist",
+      "stargazersCount": 14,
+      "forksCount": 1,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "cli",
+        "gpui",
+        "keyboard-first",
+        "local-first",
+        "macos",
+        "mcp",
+        "privacy",
+        "productivity",
+        "rust",
+        "task-manager",
+        "todo"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Vulkan1125/flowlist/releases{/id}",
+      "updatedAt": "2026-12-12T23:15:59Z",
+      "createdAt": "2026-11-12T06:41:24Z",
+      "pushedAt": "2026-12-22T08:14:50Z",
+      "downloadCount": 123,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.16.0",
+          "publishedAt": "2026-12-19T16:50:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.16.0",
+        "fileName": "Flowlist-Android-0.16.0.apk",
+        "apkUrl": "https://github.com/Vulkan1125/flowlist/releases/download/v0.16.0/Flowlist-Android-0.16.0.apk",
+        "size": 59799987,
+        "publishedAt": "2026-12-19T16:50:32Z"
+      },
+      "latestReleaseDate": "2026-12-19T16:50:32Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "network-analyzer",
+        "security",
+        "system",
+        "task",
+        "tools",
+        "weather",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -1100,6 +2062,73 @@
       ]
     },
     {
+      "id": 1390633378,
+      "name": "SuperXD",
+      "fullName": "huverse/SuperXD",
+      "owner": {
+        "login": "huverse",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/107184237?v=4"
+      },
+      "description": "开源、非官方的校园课表与成绩 Android 客户端（Flutter），附免登录百宝箱与端到端加密的课表分享私信",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/huverse/SuperXD",
+      "stargazersCount": 12,
+      "forksCount": 2,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "campus",
+        "dart",
+        "flutter",
+        "nestjs",
+        "timetable"
+      ],
+      "releasesUrl": "https://api.github.com/repos/huverse/SuperXD/releases{/id}",
+      "updatedAt": "2026-12-20T09:05:46Z",
+      "createdAt": "2026-09-27T10:30:43Z",
+      "pushedAt": "2026-12-22T06:12:29Z",
+      "downloadCount": 570,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.0-spring.1",
+          "publishedAt": "2026-12-16T03:15:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.0-spring.1",
+        "fileName": "SuperXD-2.0.0-spring.1-arm64-v8a.apk",
+        "apkUrl": "https://github.com/huverse/SuperXD/releases/download/v2.0.0-spring.1/SuperXD-2.0.0-spring.1-arm64-v8a.apk",
+        "size": 42399924,
+        "publishedAt": "2026-12-16T03:15:22Z"
+      },
+      "latestReleaseDate": "2026-12-16T03:15:22Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1427215588,
       "name": "flipdesk",
       "fullName": "Smith-Mountain-Lake-Resale/flipdesk",
@@ -1178,7 +2207,740 @@
         "finance-manager",
         "inventory",
         "tools",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1449294821,
+      "name": "clash-Trackers",
+      "fullName": "Killersparrow1/clash-Trackers",
+      "owner": {
+        "login": "Killersparrow1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/139992627?v=4"
+      },
+      "description": "Android app and home-screen widget for Clash of Clans that tracks your Home Village and Builder Base upgrade timers, potions, and events, with multiple account support.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Killersparrow1/clash-Trackers",
+      "stargazersCount": 10,
+      "forksCount": 2,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "clash-of-clans",
+        "clashking",
+        "clashofclan",
+        "clashofclans",
+        "clsashofclansjs",
+        "coc",
+        "shizuku",
+        "shizuku-android",
+        "shizuku-api",
+        "widget",
+        "widgets"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Killersparrow1/clash-Trackers/releases{/id}",
+      "updatedAt": "2026-12-16T12:28:49Z",
+      "createdAt": "2026-11-07T11:30:46Z",
+      "pushedAt": "2026-12-21T16:53:35Z",
+      "downloadCount": 906,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "CT4.4.0",
+          "publishedAt": "2026-12-20T11:13:13Z"
+        }
+      },
+      "androidApk": {
+        "tag": "CT4.4.0",
+        "fileName": "ClashTrackers-CT4.4.0-PlayProtectSafe.apk",
+        "apkUrl": "https://github.com/Killersparrow1/clash-Trackers/releases/download/CT4.4.0/ClashTrackers-CT4.4.0-PlayProtectSafe.apk",
+        "size": 22712933,
+        "publishedAt": "2026-12-20T11:13:13Z"
+      },
+      "latestReleaseDate": "2026-12-20T11:13:13Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "app-manager",
+        "calendar-agenda",
+        "launcher",
+        "vpn",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1365978737,
+      "name": "her",
+      "fullName": "AlirezaAzadbakht/her",
+      "owner": {
+        "login": "AlirezaAzadbakht",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/30026056?v=4"
+      },
+      "description": "A persistent personal AI assistant for Android — one conversation, long-term memory, goals, calendar, and proactive follow-ups.",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/AlirezaAzadbakht/her",
+      "stargazersCount": 6,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "agent",
+        "ai-assistant",
+        "android",
+        "android-app",
+        "chatbot",
+        "jetpack-compose",
+        "kotlin",
+        "llm",
+        "local-llm",
+        "long-term-memory",
+        "material3",
+        "openai",
+        "personal-assistant",
+        "self-hosted"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AlirezaAzadbakht/her/releases{/id}",
+      "updatedAt": "2026-12-02T18:07:14Z",
+      "createdAt": "2026-09-11T11:43:27Z",
+      "pushedAt": "2026-12-22T08:35:18Z",
+      "downloadCount": 178,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.3.6",
+          "publishedAt": "2026-12-12T17:33:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.3.6",
+        "fileName": "her-0.3.6.apk",
+        "apkUrl": "https://github.com/AlirezaAzadbakht/her/releases/download/v0.3.6/her-0.3.6.apk",
+        "size": 7965950,
+        "publishedAt": "2026-12-12T17:33:41Z"
+      },
+      "latestReleaseDate": "2026-12-12T17:33:41Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "calendar-agenda",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1490043748,
+      "name": "Emi-Widget",
+      "fullName": "White-Wolf-dv/Emi-Widget",
+      "owner": {
+        "login": "White-Wolf-dv",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/125697703?v=4"
+      },
+      "description": "Minimalist dark-themed Android home screen widgets featuring an analog/digital clock, dual Gregorian & Persian calendar, app-locked music player, and dynamic battery wave.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/White-Wolf-dv/Emi-Widget",
+      "stargazersCount": 6,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-widgets",
+        "appwidget",
+        "battery-widget",
+        "bento-ui",
+        "dark-theme",
+        "jalali-calendar",
+        "kotlin",
+        "kotlin-android",
+        "minimal-ui",
+        "music-widget",
+        "persian-calendar"
+      ],
+      "releasesUrl": "https://api.github.com/repos/White-Wolf-dv/Emi-Widget/releases{/id}",
+      "updatedAt": "2026-12-16T15:48:23Z",
+      "createdAt": "2026-12-09T14:56:04Z",
+      "pushedAt": "2026-12-09T16:04:24Z",
+      "downloadCount": 20,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2026-12-09T15:06:22Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "Emi.v1.0.0.apk",
+        "apkUrl": "https://github.com/White-Wolf-dv/Emi-Widget/releases/download/v1.0.0/Emi.v1.0.0.apk",
+        "size": 2868651,
+        "publishedAt": "2026-12-09T15:06:22Z"
+      },
+      "latestReleaseDate": "2026-12-09T15:06:22Z",
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "battery",
+        "calendar-agenda",
+        "clock",
+        "music-audio",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1443129522,
+      "name": "Lockin",
+      "fullName": "rudra-th/Lockin",
+      "owner": {
+        "login": "rudra-th",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/274510259?v=4"
+      },
+      "description": "A study-first focus PWA: recurring schedule blocks, alarms, wake-locked Study Mode, an honest slip log, a Chrome blocker and an Android shell.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/rudra-th/Lockin",
+      "stargazersCount": 3,
+      "forksCount": 0,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "focus",
+        "pomodoro",
+        "productivity",
+        "pwa",
+        "study",
+        "vanilla-js"
+      ],
+      "releasesUrl": "https://api.github.com/repos/rudra-th/Lockin/releases{/id}",
+      "updatedAt": "2026-12-15T17:22:51Z",
+      "createdAt": "2026-11-02T15:21:29Z",
+      "pushedAt": "2026-12-22T07:50:03Z",
+      "downloadCount": 364,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.4.0",
+          "publishedAt": "2026-12-16T07:08:06Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.4.0",
+        "fileName": "lockin-3.4.0-release.apk",
+        "apkUrl": "https://github.com/rudra-th/Lockin/releases/download/v3.4.0/lockin-3.4.0-release.apk",
+        "size": 3045989,
+        "publishedAt": "2026-12-16T07:08:06Z"
+      },
+      "latestReleaseDate": "2026-12-16T07:08:06Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "development",
+        "science-education",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1388833875,
+      "name": "ntmt-schedule-app",
+      "fullName": "currentslot/ntmt-schedule-app",
+      "owner": {
+        "login": "currentslot",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/89256779?v=4"
+      },
+      "description": "Смотрите расписание Нижнетагильского машиностроительного техникума и управляйте личным кабинетом в одном приложении",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/currentslot/ntmt-schedule-app",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "open-source",
+        "schedule"
+      ],
+      "releasesUrl": "https://api.github.com/repos/currentslot/ntmt-schedule-app/releases{/id}",
+      "updatedAt": "2026-12-03T08:37:06Z",
+      "createdAt": "2026-09-26T08:01:30Z",
+      "pushedAt": "2026-12-22T08:21:31Z",
+      "downloadCount": 83,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.1",
+          "publishedAt": "2026-12-22T07:36:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.1",
+        "fileName": "NTMT-3.1-Stable-151.apk",
+        "apkUrl": "https://github.com/currentslot/ntmt-schedule-app/releases/download/v3.1/NTMT-3.1-Stable-151.apk",
+        "size": 3132387,
+        "publishedAt": "2026-12-22T07:36:19Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:36:19Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1469625197,
+      "name": "Atveyn",
+      "fullName": "simplyyrosan/Atveyn",
+      "owner": {
+        "login": "simplyyrosan",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/161043151?v=4"
+      },
+      "description": "Atveyn - Free, offline-first Android attendance tracker & timetable OCR scanner app for students. Features bunk calculator, what-if simulator, class-end reminders & direct APK download.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/simplyyrosan/Atveyn",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "apk-download",
+        "attendance-manager",
+        "attendance-tracker",
+        "bunk-calculator",
+        "clean-architecture",
+        "college-attendance",
+        "jetpack-compose",
+        "kotlin",
+        "material3",
+        "ml-kit",
+        "mvvm",
+        "ocr",
+        "offline-first",
+        "open-source",
+        "room-database",
+        "student-app",
+        "timetable-app",
+        "timetable-scanner"
+      ],
+      "releasesUrl": "https://api.github.com/repos/simplyyrosan/Atveyn/releases{/id}",
+      "updatedAt": "2026-12-21T12:05:34Z",
+      "createdAt": "2026-11-24T03:58:34Z",
+      "pushedAt": "2026-12-21T15:10:34Z",
+      "downloadCount": 138,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.84",
+          "publishedAt": "2026-12-21T15:10:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.84",
+        "fileName": "app-universal-foss-release.apk",
+        "apkUrl": "https://github.com/simplyyrosan/Atveyn/releases/download/v1.84/app-universal-foss-release.apk",
+        "size": 50687280,
+        "publishedAt": "2026-12-21T15:10:35Z"
+      },
+      "latestReleaseDate": "2026-12-21T15:10:35Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/simplyyrosan/Atveyn/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calculator",
+        "calendar-agenda",
+        "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1479226694,
+      "name": "HiSchedule",
+      "fullName": "zengxingyuan7/HiSchedule",
+      "owner": {
+        "login": "zengxingyuan7",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/176738863?v=4"
+      },
+      "description": "广东海洋大学本科生课表应用 · Android 原生（Kotlin + Jetpack Compose） · 应用内登录教务导课、今日与整周课表、考试安排、成绩查询、空教室查询、桌面挂件 · 数据只存本机",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/zengxingyuan7/HiSchedule",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "course-schedule",
+        "gdou",
+        "jetpack-compose",
+        "kotlin",
+        "schedule",
+        "timetable"
+      ],
+      "releasesUrl": "https://api.github.com/repos/zengxingyuan7/HiSchedule/releases{/id}",
+      "updatedAt": "2026-12-20T07:24:12Z",
+      "createdAt": "2026-12-01T11:37:17Z",
+      "pushedAt": "2026-12-21T13:25:20Z",
+      "downloadCount": 190,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.5.3",
+          "publishedAt": "2026-12-21T13:31:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.5.3",
+        "fileName": "HiSchedule-v1.5.3.apk",
+        "apkUrl": "https://github.com/zengxingyuan7/HiSchedule/releases/download/v1.5.3/HiSchedule-v1.5.3.apk",
+        "size": 5829576,
+        "publishedAt": "2026-12-21T13:31:02Z"
+      },
+      "latestReleaseDate": "2026-12-21T13:31:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1485338635,
+      "name": "sakura-schedule",
+      "fullName": "Matchalove666/sakura-schedule",
+      "owner": {
+        "login": "Matchalove666",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/329958487?v=4"
+      },
+      "description": "WIP local-first timetable — web / PWA / Android / Electron. 樱花课程表 (Tide Schedule).",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Matchalove666/sakura-schedule",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "electron",
+        "local-first",
+        "pwa",
+        "schedule",
+        "timetable",
+        "vanilla-js",
+        "webview"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Matchalove666/sakura-schedule/releases{/id}",
+      "updatedAt": "2026-12-06T07:54:01Z",
+      "createdAt": "2026-12-06T03:10:57Z",
+      "pushedAt": "2026-12-22T08:40:36Z",
+      "downloadCount": 797,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.45.9",
+          "publishedAt": "2026-12-22T08:40:36Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.45.9",
+        "fileName": "sakura-schedule.apk",
+        "apkUrl": "https://github.com/Matchalove666/sakura-schedule/releases/download/v1.45.9/sakura-schedule.apk",
+        "size": 13248055,
+        "publishedAt": "2026-12-22T08:40:36Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:40:36Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/Matchalove666/sakura-schedule/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "browser",
+        "calendar-agenda",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1502276519,
+      "name": "cu-student-portal",
+      "fullName": "AryanChauhanDev/cu-student-portal",
+      "owner": {
+        "login": "AryanChauhanDev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/118990117?v=4"
+      },
+      "description": "CU Student Portal — Rust-first offline Android companion for attendance, timetable, marks and results with reviewed CUIMS imports. Unofficial test preview.",
+      "defaultBranch": "fix/isolated-cuims-import",
+      "htmlUrl": "https://github.com/AryanChauhanDev/cu-student-portal",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "attendance-tracker",
+        "jetpack-compose",
+        "kotlin",
+        "rust",
+        "student-app",
+        "student-portal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AryanChauhanDev/cu-student-portal/releases{/id}",
+      "updatedAt": "2026-12-22T07:52:15Z",
+      "createdAt": "2026-12-18T16:20:41Z",
+      "pushedAt": "2026-12-22T08:09:27Z",
+      "downloadCount": 48,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "test-cuims-6dfd8b0",
+          "publishedAt": "2026-12-21T15:33:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "test-cuims-6dfd8b0",
+        "fileName": "cuims-6dfd8b0-debug.apk",
+        "apkUrl": "https://github.com/AryanChauhanDev/cu-student-portal/releases/download/test-cuims-6dfd8b0/cuims-6dfd8b0-debug.apk",
+        "size": 58602232,
+        "publishedAt": "2026-12-21T15:33:24Z"
+      },
+      "latestReleaseDate": "2026-12-21T15:33:24Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1440484682,
+      "name": "calendar",
+      "fullName": "sumon317/calendar",
+      "owner": {
+        "login": "sumon317",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/186138915?v=4"
+      },
+      "description": "A simple, local-only calendar app for Android.  Built with Kotlin, Jetpack Compose (Material 3) and Room. ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sumon317/calendar",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "beautiful",
+        "foss",
+        "kotlin",
+        "kotlin-android",
+        "minimal",
+        "minimal-ui",
+        "minimalist",
+        "offline-first",
+        "open-source"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sumon317/calendar/releases{/id}",
+      "updatedAt": "2026-12-12T17:51:25Z",
+      "createdAt": "2026-10-31T03:59:50Z",
+      "pushedAt": "2026-12-12T07:31:01Z",
+      "downloadCount": 47,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.1.6",
+          "publishedAt": "2026-12-12T07:32:34Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.1.6",
+        "fileName": "calendar-v1.1.6.apk",
+        "apkUrl": "https://github.com/sumon317/calendar/releases/download/v1.1.6/calendar-v1.1.6.apk",
+        "size": 2951439,
+        "publishedAt": "2026-12-12T07:32:34Z"
+      },
+      "latestReleaseDate": "2026-12-12T07:32:34Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "productivity",
+        "new-releases"
       ]
     }
   ]

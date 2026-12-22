@@ -4,8 +4,8 @@
   "name": "Note",
   "stringKey": "cat_name_note",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 36,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 67,
   "repositories": [
     {
       "id": 377496562,
@@ -81,6 +81,87 @@
         "note",
         "writing",
         "trending"
+      ]
+    },
+    {
+      "id": 92111509,
+      "name": "Trilium",
+      "fullName": "TriliumNext/Trilium",
+      "owner": {
+        "login": "TriliumNext",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/160046342?v=4"
+      },
+      "description": "Build your personal knowledge base with Trilium Notes",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TriliumNext/Trilium",
+      "stargazersCount": 39612,
+      "forksCount": 2693,
+      "language": "TypeScript",
+      "topics": [
+        "electron",
+        "electron-app",
+        "knowledge-base",
+        "knowledge-graph",
+        "knowledge-management",
+        "knowledge-management-graph",
+        "local-first",
+        "note-managment",
+        "note-taker",
+        "note-taking",
+        "notebook",
+        "notes",
+        "notes-app",
+        "personal-knowledge-base",
+        "personal-wiki",
+        "scriptable",
+        "self-hosted",
+        "self-hosting",
+        "wiki"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TriliumNext/Trilium/releases{/id}",
+      "updatedAt": "2026-12-22T08:34:23Z",
+      "createdAt": "2017-05-23T00:30:20Z",
+      "pushedAt": "2026-12-22T08:08:28Z",
+      "downloadCount": 1177606,
+      "openIssuesCount": 632,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.108.1",
+          "publishedAt": "2026-12-11T18:55:01Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.108.1",
+        "fileName": "TriliumNotes-v0.108.1-android.apk",
+        "apkUrl": "https://github.com/TriliumNext/Trilium/releases/download/v0.108.1/TriliumNotes-v0.108.1-android.apk",
+        "size": 65327087,
+        "publishedAt": "2026-12-11T18:55:01Z"
+      },
+      "latestReleaseDate": "2026-12-11T18:55:01Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "note",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -248,8 +329,8 @@
       "description": "🔥 PlainApp is an open-source app that lets you securely manage your phone from a web browser. Access files, media, contacts, SMS, calls, and more through a simple, easy-to-use interface on your desktop.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/plainhub/plain-app",
-      "stargazersCount": 7436,
-      "forksCount": 470,
+      "stargazersCount": 7441,
+      "forksCount": 471,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -274,30 +355,29 @@
         "web"
       ],
       "releasesUrl": "https://api.github.com/repos/plainhub/plain-app/releases{/id}",
-      "updatedAt": "2026-12-21T07:03:39Z",
+      "updatedAt": "2026-12-22T05:36:12Z",
       "createdAt": "2021-10-17T10:03:14Z",
-      "pushedAt": "2026-12-21T07:51:54Z",
-      "downloadCount": 112385,
+      "pushedAt": "2026-12-22T02:46:36Z",
+      "downloadCount": 113489,
       "openIssuesCount": 66,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v4.0.13",
-          "publishedAt": "2026-12-21T02:17:03Z"
+          "tag": "v4.0.14",
+          "publishedAt": "2026-12-22T01:11:20Z"
         }
       },
       "androidApk": {
-        "tag": "v4.0.13",
-        "fileName": "PlainApp-4.0.13-64bit-Recommended.apk",
-        "apkUrl": "https://github.com/plainhub/plain-app/releases/download/v4.0.13/PlainApp-4.0.13-64bit-Recommended.apk",
-        "size": 79957683,
-        "publishedAt": "2026-12-21T02:17:03Z"
+        "tag": "v4.0.14",
+        "fileName": "PlainApp-4.0.14-64bit-Recommended.apk",
+        "apkUrl": "https://github.com/plainhub/plain-app/releases/download/v4.0.14/PlainApp-4.0.14-64bit-Recommended.apk",
+        "size": 79958195,
+        "publishedAt": "2026-12-22T01:11:20Z"
       },
-      "latestReleaseDate": "2026-12-21T02:17:03Z",
+      "latestReleaseDate": "2026-12-22T01:11:20Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 157.65,
       "iconUrl": "https://raw.githubusercontent.com/plainhub/plain-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -326,7 +406,8 @@
         "science-education",
         "theming",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -576,50 +657,66 @@
       ]
     },
     {
-      "id": 1441897000,
-      "name": "quiet-md",
-      "fullName": "s1dashu/quiet-md",
+      "id": 1281033762,
+      "name": "edgeever",
+      "fullName": "tianma-if/edgeever",
       "owner": {
-        "login": "s1dashu",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/129982137?v=4"
+        "login": "tianma-if",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5895871?v=4"
       },
-      "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.",
+      "description": "AI-native note-taking app & Notion/Obsidian/Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
       "defaultBranch": "main",
-      "htmlUrl": "https://github.com/s1dashu/quiet-md",
-      "stargazersCount": 4368,
-      "forksCount": 367,
-      "language": "Rust",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/s1dashu/quiet-md/releases{/id}",
-      "updatedAt": "2026-12-20T07:56:58Z",
-      "createdAt": "2026-11-01T14:22:53Z",
-      "pushedAt": "2026-12-20T07:01:02Z",
-      "downloadCount": 18202,
-      "openIssuesCount": 104,
+      "htmlUrl": "https://github.com/tianma-if/edgeever",
+      "stargazersCount": 4589,
+      "forksCount": 2440,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "cloudflare",
+        "cloudflare-workers",
+        "diagrams",
+        "docker",
+        "evernote",
+        "evernote-alternative",
+        "knowledge-base",
+        "markdown",
+        "mcp",
+        "mindmap",
+        "note-taking",
+        "notion-alternative",
+        "obsidian",
+        "obsidian-alternative",
+        "offline-first",
+        "pkm",
+        "second-brain",
+        "self-hosted",
+        "web-clipper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/tianma-if/edgeever/releases{/id}",
+      "updatedAt": "2026-12-22T08:36:00Z",
+      "createdAt": "2026-06-26T06:59:58Z",
+      "pushedAt": "2026-12-22T08:08:46Z",
+      "downloadCount": 317425,
+      "openIssuesCount": 131,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.2.11",
-          "publishedAt": "2026-12-12T20:43:09Z"
+          "tag": "v2.71.0",
+          "publishedAt": "2026-12-21T17:04:18Z"
         }
       },
       "androidApk": {
-        "tag": "v0.2.11",
-        "fileName": "quiet-md-0.2.11-android-arm64.apk",
-        "apkUrl": "https://github.com/s1dashu/quiet-md/releases/download/v0.2.11/quiet-md-0.2.11-android-arm64.apk",
-        "size": 78608633,
-        "publishedAt": "2026-12-12T20:43:09Z"
+        "tag": "v2.71.0",
+        "fileName": "edgeever-android-v2.71.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/tianma-if/edgeever/releases/download/v2.71.0/edgeever-android-v2.71.0-arm64-v8a.apk",
+        "size": 46428317,
+        "publishedAt": "2026-12-21T17:04:18Z"
       },
-      "latestReleaseDate": "2026-12-12T20:43:09Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
+      "latestReleaseDate": "2026-12-21T17:04:18Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "iconUrl": null,
-      "categories": [
-        "note",
-        "productivity",
-        "new-releases"
-      ],
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -634,7 +731,15 @@
         "vtPermalink": null,
         "reason": null,
         "checkedAt": null
-      }
+      },
+      "categories": [
+        "ai-chat",
+        "navigation",
+        "note",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
     },
     {
       "id": 1166837809,
@@ -1094,7 +1199,7 @@
       "releaseRecency": 9,
       "releaseRecencyText": "Released 9 days ago",
       "trendingScore": 47.72,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/LinwoodDev/Butterfly/develop/metadata/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1466,8 +1571,8 @@
       "description": "Private diary & mood journal",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Demizo/Daily_You",
-      "stargazersCount": 1487,
-      "forksCount": 91,
+      "stargazersCount": 1489,
+      "forksCount": 92,
       "language": "Dart",
       "topics": [
         "diary",
@@ -1482,11 +1587,11 @@
         "privacy"
       ],
       "releasesUrl": "https://api.github.com/repos/Demizo/Daily_You/releases{/id}",
-      "updatedAt": "2026-12-21T06:29:08Z",
+      "updatedAt": "2026-12-22T04:49:00Z",
       "createdAt": "2023-08-05T04:01:03Z",
-      "pushedAt": "2026-12-17T02:12:17Z",
-      "downloadCount": 55689,
-      "openIssuesCount": 61,
+      "pushedAt": "2026-12-22T02:01:45Z",
+      "downloadCount": 55773,
+      "openIssuesCount": 59,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1503,10 +1608,9 @@
         "publishedAt": "2026-12-17T02:12:17Z"
       },
       "latestReleaseDate": "2026-12-17T02:12:17Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 31.1,
-      "iconUrl": null,
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Demizo/Daily_You/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1527,7 +1631,8 @@
         "note",
         "security",
         "writing",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1541,8 +1646,8 @@
       "description": "An app to help you capture thoughts and ideas",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mudkipme/MoeMemosAndroid",
-      "stargazersCount": 1278,
-      "forksCount": 160,
+      "stargazersCount": 1279,
+      "forksCount": 159,
       "language": "Kotlin",
       "topics": [
         "android-application",
@@ -1555,39 +1660,36 @@
         "self-hosted"
       ],
       "releasesUrl": "https://api.github.com/repos/mudkipme/MoeMemosAndroid/releases{/id}",
-      "updatedAt": "2026-12-20T13:07:17Z",
+      "updatedAt": "2026-12-21T16:05:07Z",
       "createdAt": "2022-10-12T15:12:56Z",
-      "pushedAt": "2026-12-21T09:34:34Z",
-      "downloadCount": 21128,
+      "pushedAt": "2026-12-21T14:34:56Z",
+      "downloadCount": 21506,
       "openIssuesCount": 88,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "2.1.0",
-          "publishedAt": "2026-11-09T08:12:12Z"
+          "tag": "2.2.0",
+          "publishedAt": "2026-12-21T14:34:57Z"
         }
       },
       "androidApk": {
-        "tag": "2.1.0",
-        "fileName": "moememos-v2.1.0.apk",
-        "apkUrl": "https://github.com/mudkipme/MoeMemosAndroid/releases/download/2.1.0/moememos-v2.1.0.apk",
-        "size": 4354641,
-        "publishedAt": "2026-11-09T08:12:12Z"
+        "tag": "2.2.0",
+        "fileName": "moememos-v2.2.0.apk",
+        "apkUrl": "https://github.com/mudkipme/MoeMemosAndroid/releases/download/2.2.0/moememos-v2.2.0.apk",
+        "size": 4408201,
+        "publishedAt": "2026-12-21T14:34:57Z"
       },
-      "latestReleaseDate": "2026-11-09T08:12:12Z",
-      "releaseRecency": 42,
-      "releaseRecencyText": "Released 42 days ago",
-      "trendingScore": 95.71,
+      "latestReleaseDate": "2026-12-21T14:34:57Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "iconUrl": "https://raw.githubusercontent.com/mudkipme/MoeMemosAndroid/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v2+"
-        ],
-        "sha256": "f1d28b13700489e3f592f9a8a4c82c2b0b1356a5ff84052f6497c1b5ed49ceaa",
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -1595,11 +1697,12 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": "2026-12-21T11:44:48Z"
+        "checkedAt": null
       },
       "categories": [
         "note",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1613,7 +1716,7 @@
       "description": "「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout,  through a local MCP server with AI assistants. Panache turn notes, LaTeX math, tables, diagrams and thoughts into pages.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/SXP-Simon/Panache",
-      "stargazersCount": 1150,
+      "stargazersCount": 1169,
       "forksCount": 151,
       "language": "Rust",
       "topics": [
@@ -1624,30 +1727,29 @@
         "rust"
       ],
       "releasesUrl": "https://api.github.com/repos/SXP-Simon/Panache/releases{/id}",
-      "updatedAt": "2026-12-21T10:08:37Z",
+      "updatedAt": "2026-12-22T07:39:16Z",
       "createdAt": "2026-09-30T13:59:31Z",
-      "pushedAt": "2026-12-21T05:23:52Z",
-      "downloadCount": 11437,
+      "pushedAt": "2026-12-21T14:12:25Z",
+      "downloadCount": 11881,
       "openIssuesCount": 25,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.27.0",
-          "publishedAt": "2026-12-21T05:40:48Z"
+          "tag": "v1.27.1",
+          "publishedAt": "2026-12-21T14:49:58Z"
         }
       },
       "androidApk": {
-        "tag": "v1.27.0",
-        "fileName": "Flutter-Panache-1.27.0-android-arm64-v8a.apk",
-        "apkUrl": "https://github.com/SXP-Simon/Panache/releases/download/v1.27.0/Flutter-Panache-1.27.0-android-arm64-v8a.apk",
+        "tag": "v1.27.1",
+        "fileName": "Flutter-Panache-1.27.1-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/SXP-Simon/Panache/releases/download/v1.27.1/Flutter-Panache-1.27.1-android-arm64-v8a.apk",
         "size": 77719765,
-        "publishedAt": "2026-12-21T05:40:48Z"
+        "publishedAt": "2026-12-21T14:49:58Z"
       },
-      "latestReleaseDate": "2026-12-21T05:40:48Z",
+      "latestReleaseDate": "2026-12-21T14:49:58Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 283.95,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -1669,7 +1771,168 @@
         "note",
         "science-education",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1154749803,
+      "name": "Artefact",
+      "fullName": "ArtefactApp/Artefact",
+      "owner": {
+        "login": "ArtefactApp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/366100139?v=4"
+      },
+      "description": "Free, open-source PDF reader and document editor for Android. Edit PDF, Word and Excel files offline, with notes, lists, photos and voice memos. Rust engine, Kotlin and Jetpack Compose.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ArtefactApp/Artefact",
+      "stargazersCount": 1135,
+      "forksCount": 120,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "document-scanner",
+        "docx",
+        "image-editor",
+        "jetpack-compose",
+        "kotlin",
+        "liquid-glass",
+        "markdown",
+        "offline",
+        "open-source",
+        "pdf",
+        "pdf-editor",
+        "pdf-reader",
+        "pdf-tools",
+        "pdf-viewer",
+        "pptx",
+        "privacy",
+        "rust",
+        "spreadsheet-editor",
+        "xlsx"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ArtefactApp/Artefact/releases{/id}",
+      "updatedAt": "2026-12-22T06:26:32Z",
+      "createdAt": "2026-02-10T18:28:19Z",
+      "pushedAt": "2026-12-22T07:11:38Z",
+      "downloadCount": 64469,
+      "openIssuesCount": 23,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.0.0-beta.13",
+          "publishedAt": "2026-12-18T14:46:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.0.0-beta.13",
+        "fileName": "Artefact-v3.0.0-beta.13-universal.apk",
+        "apkUrl": "https://github.com/ArtefactApp/Artefact/releases/download/v3.0.0-beta.13/Artefact-v3.0.0-beta.13-universal.apk",
+        "size": 376195291,
+        "publishedAt": "2026-12-18T14:46:24Z"
+      },
+      "latestReleaseDate": "2026-12-18T14:46:24Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "ebook-reader",
+        "gallery",
+        "graphics",
+        "note",
+        "reading",
+        "security",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 43505757,
+      "name": "notes-android",
+      "fullName": "nextcloud/notes-android",
+      "owner": {
+        "login": "nextcloud",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/19211038?v=4"
+      },
+      "description": "✎ Android client for Nextcloud Notes app.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nextcloud/notes-android",
+      "stargazersCount": 1119,
+      "forksCount": 181,
+      "language": "Java",
+      "topics": [
+        "android",
+        "android-client",
+        "java",
+        "nextcloud",
+        "nextcloud-notes",
+        "notebook",
+        "notes",
+        "screenshot",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nextcloud/notes-android/releases{/id}",
+      "updatedAt": "2026-12-21T06:54:06Z",
+      "createdAt": "2015-10-01T15:53:21Z",
+      "pushedAt": "2026-12-22T03:24:40Z",
+      "downloadCount": 60470,
+      "openIssuesCount": 277,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "35.1.0",
+          "publishedAt": "2026-12-16T15:16:31Z"
+        }
+      },
+      "androidApk": {
+        "tag": "35.1.0",
+        "fileName": "nextcloud-notes-generic-350010090.apk",
+        "apkUrl": "https://github.com/nextcloud/notes-android/releases/download/35.1.0/nextcloud-notes-generic-350010090.apk",
+        "size": 57980770,
+        "publishedAt": "2026-12-16T15:16:31Z"
+      },
+      "latestReleaseDate": "2026-12-16T15:16:31Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/nextcloud/notes-android/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "note",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -1751,6 +2014,157 @@
         "system",
         "translation-dictionary",
         "trending"
+      ]
+    },
+    {
+      "id": 1102719615,
+      "name": "quick-search",
+      "fullName": "teja2495/quick-search",
+      "owner": {
+        "login": "teja2495",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/28596758?v=4"
+      },
+      "description": "Universal search app for Android which can search apps, shortcuts, contacts, files, calendar events, notes, settings and the internet.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/teja2495/quick-search",
+      "stargazersCount": 717,
+      "forksCount": 64,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/teja2495/quick-search/releases{/id}",
+      "updatedAt": "2026-12-21T20:54:19Z",
+      "createdAt": "2025-11-24T00:17:23Z",
+      "pushedAt": "2026-12-22T06:01:33Z",
+      "downloadCount": 23542,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.6-122",
+          "publishedAt": "2026-12-21T20:03:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.6-122",
+        "fileName": "quick-search-v5.6-122.apk",
+        "apkUrl": "https://github.com/teja2495/quick-search/releases/download/v5.6-122/quick-search-v5.6-122.apk",
+        "size": 10939518,
+        "publishedAt": "2026-12-21T20:03:02Z"
+      },
+      "latestReleaseDate": "2026-12-21T20:03:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/teja2495/quick-search/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "calendar-agenda",
+        "contact",
+        "internet",
+        "note",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1332399543,
+      "name": "floe-agent",
+      "fullName": "JiangNanGenius/floe-agent",
+      "owner": {
+        "login": "JiangNanGenius",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/79638157?v=4"
+      },
+      "description": "Open-source AI Agent for iOS, iPadOS and Android, designed primarily for iPadOS. On-device Linux, 3D/CAD, Notes, Office, Canvas, Python/Node.js, terminal, Git, voice and Skill Hub. BYOK AI; supported local models and native 3D editing on iOS. 开源设备端 AI 工作台，以 iPadOS 体验为核心。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/JiangNanGenius/floe-agent",
+      "stargazersCount": 594,
+      "forksCount": 82,
+      "language": "Swift",
+      "topics": [
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "byok",
+        "ios",
+        "ios-ai-agent",
+        "ipad",
+        "ipados",
+        "iphone",
+        "linux",
+        "llm",
+        "on-device",
+        "on-device-ai",
+        "open-source",
+        "productivity",
+        "remote-desktop",
+        "ssh",
+        "swift",
+        "swiftui",
+        "vnc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/JiangNanGenius/floe-agent/releases{/id}",
+      "updatedAt": "2026-12-20T07:45:16Z",
+      "createdAt": "2026-08-12T19:57:04Z",
+      "pushedAt": "2026-12-22T07:17:38Z",
+      "downloadCount": 7787,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android/v1.0.36",
+          "publishedAt": "2026-12-20T15:46:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android/v1.0.36",
+        "fileName": "Floe-Android-1.0.36-full-arm64-v8a.apk",
+        "apkUrl": "https://github.com/JiangNanGenius/floe-agent/releases/download/android/v1.0.36/Floe-Android-1.0.36-full-arm64-v8a.apk",
+        "size": 190789122,
+        "publishedAt": "2026-12-20T15:46:54Z"
+      },
+      "latestReleaseDate": "2026-12-20T15:46:54Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "development",
+        "draw",
+        "graphics",
+        "note",
+        "remote-controller",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -1895,7 +2309,7 @@
       "releaseRecency": 13,
       "releaseRecencyText": "Released 13 days ago",
       "trendingScore": 33.45,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/appml/neutrinote/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1966,7 +2380,7 @@
       "releaseRecency": 11,
       "releaseRecencyText": "Released 11 days ago",
       "trendingScore": 44.75,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/FliegendeWurst/TriliumDroid/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1985,7 +2399,8 @@
       "categories": [
         "note",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -2153,6 +2568,170 @@
       ]
     },
     {
+      "id": 1175834514,
+      "name": "jotsy",
+      "fullName": "CikeSeven/jotsy",
+      "owner": {
+        "login": "CikeSeven",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/78466962?v=4"
+      },
+      "description": "An open-source, offline-first journaling app built with Flutter. Focus on your thoughts with rich metadata, mood tracking, and absolute privacy.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CikeSeven/jotsy",
+      "stargazersCount": 276,
+      "forksCount": 19,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "backup",
+        "dart",
+        "diary",
+        "diary-app",
+        "flutter",
+        "journal",
+        "journaling",
+        "journaling-app",
+        "local-first",
+        "lunar-calendar",
+        "material-design",
+        "material-you",
+        "material3",
+        "mood-tracker",
+        "note-taking",
+        "offline-first",
+        "privacy",
+        "rich-text-editor",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CikeSeven/jotsy/releases{/id}",
+      "updatedAt": "2026-12-21T23:20:03Z",
+      "createdAt": "2026-03-08T08:32:51Z",
+      "pushedAt": "2026-12-21T05:07:27Z",
+      "downloadCount": 79099,
+      "openIssuesCount": 63,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.8.0",
+          "publishedAt": "2026-12-14T04:32:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.8.0",
+        "fileName": "jotsy-v1.8.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/CikeSeven/jotsy/releases/download/v1.8.0/jotsy-v1.8.0-arm64-v8a.apk",
+        "size": 49950592,
+        "publishedAt": "2026-12-14T04:32:40Z"
+      },
+      "latestReleaseDate": "2026-12-14T04:32:40Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "habit-tracker",
+        "note",
+        "security",
+        "theming",
+        "writing",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1119817914,
+      "name": "simple-notes-sync",
+      "fullName": "inventory69/simple-notes-sync",
+      "owner": {
+        "login": "inventory69",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/50034034?v=4"
+      },
+      "description": "📝 Minimalist offline note-taking app with automatic Wi-Fi synchronisation via WebDAV without many permissions 🛡️",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/inventory69/simple-notes-sync",
+      "stargazersCount": 258,
+      "forksCount": 32,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "fdroid",
+        "kotlin",
+        "kotlin-android",
+        "markdown",
+        "material-design-3",
+        "notes-app",
+        "privacy",
+        "self-hosted",
+        "simple-app",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/inventory69/simple-notes-sync/releases{/id}",
+      "updatedAt": "2026-12-22T03:14:32Z",
+      "createdAt": "2025-12-19T22:47:41Z",
+      "pushedAt": "2026-12-21T09:16:04Z",
+      "downloadCount": 11943,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.27.0",
+          "publishedAt": "2026-12-17T21:51:16Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.27.0",
+        "fileName": "simple-notes-sync-v2.27.0-fdroid.apk",
+        "apkUrl": "https://github.com/inventory69/simple-notes-sync/releases/download/v2.27.0/simple-notes-sync-v2.27.0-fdroid.apk",
+        "size": 5448058,
+        "publishedAt": "2026-12-17T21:51:16Z"
+      },
+      "latestReleaseDate": "2026-12-17T21:51:16Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/inventory69/simple-notes-sync/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "connectivity",
+        "note",
+        "security",
+        "writing",
+        "productivity",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1046834415,
       "name": "trudido",
       "fullName": "dominikmuellr/trudido",
@@ -2207,7 +2786,7 @@
       "releaseRecency": 231,
       "releaseRecencyText": "Released 231 days ago",
       "trendingScore": 20.77,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/dominikmuellr/trudido/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2227,84 +2806,6 @@
         "file-encryption",
         "note",
         "task",
-        "writing",
-        "productivity",
-        "trending"
-      ]
-    },
-    {
-      "id": 1119817914,
-      "name": "simple-notes-sync",
-      "fullName": "inventory69/simple-notes-sync",
-      "owner": {
-        "login": "inventory69",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/50034034?v=4"
-      },
-      "description": "📝 Minimalist offline note-taking app with automatic Wi-Fi synchronisation via WebDAV without many permissions 🛡️",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/inventory69/simple-notes-sync",
-      "stargazersCount": 255,
-      "forksCount": 31,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "fdroid",
-        "kotlin",
-        "kotlin-android",
-        "markdown",
-        "material-design-3",
-        "notes-app",
-        "privacy",
-        "self-hosted",
-        "simple-app",
-        "webdav"
-      ],
-      "releasesUrl": "https://api.github.com/repos/inventory69/simple-notes-sync/releases{/id}",
-      "updatedAt": "2026-12-20T14:10:53Z",
-      "createdAt": "2025-12-19T22:47:41Z",
-      "pushedAt": "2026-12-21T09:16:04Z",
-      "downloadCount": 11875,
-      "openIssuesCount": 6,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.27.0",
-          "publishedAt": "2026-12-17T21:51:16Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.27.0",
-        "fileName": "simple-notes-sync-v2.27.0-fdroid.apk",
-        "apkUrl": "https://github.com/inventory69/simple-notes-sync/releases/download/v2.27.0/simple-notes-sync-v2.27.0-fdroid.apk",
-        "size": 5448058,
-        "publishedAt": "2026-12-17T21:51:16Z"
-      },
-      "latestReleaseDate": "2026-12-17T21:51:16Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 100.93,
-      "iconUrl": "https://raw.githubusercontent.com/inventory69/simple-notes-sync/main/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "cloud-storage",
-        "connectivity",
-        "note",
-        "security",
         "writing",
         "productivity",
         "trending"
@@ -2392,6 +2893,152 @@
       ]
     },
     {
+      "id": 1237280659,
+      "name": "ScreenOnAuto-releases",
+      "fullName": "slzn/ScreenOnAuto-releases",
+      "owner": {
+        "login": "slzn",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/23331716?v=4"
+      },
+      "description": "Public APK downloads and release notes for ScreenOnAuto — mirror your phone's screen to an Android Auto head unit.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/slzn/ScreenOnAuto-releases",
+      "stargazersCount": 199,
+      "forksCount": 9,
+      "language": "HTML",
+      "topics": [
+        "android",
+        "android-auto",
+        "apk",
+        "screen-mirroring",
+        "screenonauto",
+        "sideload"
+      ],
+      "releasesUrl": "https://api.github.com/repos/slzn/ScreenOnAuto-releases/releases{/id}",
+      "updatedAt": "2026-12-21T02:37:31Z",
+      "createdAt": "2026-05-13T03:24:45Z",
+      "pushedAt": "2026-12-22T07:10:15Z",
+      "downloadCount": 30178,
+      "openIssuesCount": 14,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.12.0",
+          "publishedAt": "2026-12-22T05:49:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.12.0",
+        "fileName": "ScreenOnAuto-V1.12.0.apk",
+        "apkUrl": "https://github.com/slzn/ScreenOnAuto-releases/releases/download/v1.12.0/ScreenOnAuto-V1.12.0.apk",
+        "size": 2782730,
+        "publishedAt": "2026-12-22T05:49:40Z"
+      },
+      "latestReleaseDate": "2026-12-22T05:49:40Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "note",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1224100935,
+      "name": "markleaf-android",
+      "fullName": "jeiel85/markleaf-android",
+      "owner": {
+        "login": "jeiel85",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/5762382?v=4"
+      },
+      "description": "A lightweight, local-first Markdown note app for Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jeiel85/markleaf-android",
+      "stargazersCount": 170,
+      "forksCount": 19,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "fdroid",
+        "jetpack-compose",
+        "kotlin",
+        "local-first",
+        "markdown",
+        "markdown-editor",
+        "material3",
+        "note-taking",
+        "notes",
+        "offline-first",
+        "privacy-first",
+        "room",
+        "sqlite"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jeiel85/markleaf-android/releases{/id}",
+      "updatedAt": "2026-12-17T06:44:05Z",
+      "createdAt": "2026-04-29T00:51:29Z",
+      "pushedAt": "2026-12-22T04:56:37Z",
+      "downloadCount": 12046,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.78.0",
+          "publishedAt": "2026-12-17T01:51:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.78.0",
+        "fileName": "markleaf-v2.78.0-sideload.apk",
+        "apkUrl": "https://github.com/jeiel85/markleaf-android/releases/download/v2.78.0/markleaf-v2.78.0-sideload.apk",
+        "size": 4011701,
+        "publishedAt": "2026-12-17T01:51:02Z"
+      },
+      "latestReleaseDate": "2026-12-17T01:51:02Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "note",
+        "text-editor",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
       "id": 945556397,
       "name": "karui",
       "fullName": "ronynn/karui",
@@ -2452,7 +3099,7 @@
       "releaseRecency": 31,
       "releaseRecencyText": "Released 31 days ago",
       "trendingScore": 32.07,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/ronynn/karui/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -2527,7 +3174,7 @@
       "releaseRecency": 120,
       "releaseRecencyText": "Released 120 days ago",
       "trendingScore": 26.44,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/FFDA/SourCherry/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2560,7 +3207,7 @@
       "description": "Free, open-source Android app for learning languages with YouTube: dual subtitles on your phone, tap-to-replay, AI subtitles for uncaptioned videos, synced lyrics for music videos, live livestream translation, and Anki export.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/hoangkien1703/dual-sub-replay",
-      "stargazersCount": 118,
+      "stargazersCount": 119,
       "forksCount": 28,
       "language": "Kotlin",
       "topics": [
@@ -2586,30 +3233,29 @@
         "youtube-subtitles"
       ],
       "releasesUrl": "https://api.github.com/repos/hoangkien1703/dual-sub-replay/releases{/id}",
-      "updatedAt": "2026-12-20T15:42:29Z",
+      "updatedAt": "2026-12-22T01:50:31Z",
       "createdAt": "2026-08-10T02:42:39Z",
-      "pushedAt": "2026-12-21T11:29:33Z",
-      "downloadCount": 29218,
-      "openIssuesCount": 3,
+      "pushedAt": "2026-12-22T06:50:16Z",
+      "downloadCount": 29715,
+      "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.12.4",
-          "publishedAt": "2026-12-20T05:12:45Z"
+          "tag": "v1.12.5",
+          "publishedAt": "2026-12-22T00:10:37Z"
         }
       },
       "androidApk": {
-        "tag": "v1.12.4",
+        "tag": "v1.12.5",
         "fileName": "DualSub-Replay.apk",
-        "apkUrl": "https://github.com/hoangkien1703/dual-sub-replay/releases/download/v1.12.4/DualSub-Replay.apk",
-        "size": 30848881,
-        "publishedAt": "2026-12-20T05:12:45Z"
+        "apkUrl": "https://github.com/hoangkien1703/dual-sub-replay/releases/download/v1.12.5/DualSub-Replay.apk",
+        "size": 31016980,
+        "publishedAt": "2026-12-22T00:10:37Z"
       },
-      "latestReleaseDate": "2026-12-20T05:12:45Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 116.74,
+      "latestReleaseDate": "2026-12-22T00:10:37Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -2635,7 +3281,8 @@
         "science-education",
         "streaming-app",
         "translation-dictionary",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -2688,7 +3335,7 @@
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
       "trendingScore": 19.56,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/IamAndelib/Tally-android/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -2713,7 +3360,8 @@
         "note",
         "security",
         "theming",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -2786,7 +3434,243 @@
         "note",
         "task",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1275974334,
+      "name": "keepIT",
+      "fullName": "Richy1989/keepIT",
+      "owner": {
+        "login": "Richy1989",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1913682?v=4"
+      },
+      "description": "A self-hosted notes app with sharing between users, real-time sync, search, and reminders - plus a native Android app with offline support and a home-screen widget",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Richy1989/keepIT",
+      "stargazersCount": 47,
+      "forksCount": 3,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "notes",
+        "notes-app",
+        "notes-application",
+        "notes-keeper",
+        "notes-management-system",
+        "notes-tool",
+        "notesapp",
+        "noteshare"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Richy1989/keepIT/releases{/id}",
+      "updatedAt": "2026-12-19T12:34:27Z",
+      "createdAt": "2026-06-21T11:36:16Z",
+      "pushedAt": "2026-12-21T07:16:17Z",
+      "downloadCount": 1312,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.11.0",
+          "publishedAt": "2026-12-16T13:16:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.11.0",
+        "fileName": "keepit-v1.11.0-universal.apk",
+        "apkUrl": "https://github.com/Richy1989/keepIT/releases/download/v1.11.0/keepit-v1.11.0-universal.apk",
+        "size": 7027403,
+        "publishedAt": "2026-12-16T13:16:54Z"
+      },
+      "latestReleaseDate": "2026-12-16T13:16:54Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "launcher",
+        "note",
+        "time",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1236846838,
+      "name": "AvoCook",
+      "fullName": "Logarex/AvoCook",
+      "owner": {
+        "login": "Logarex",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/95475400?v=4"
+      },
+      "description": "A privacy-first, offline mobile recipe notebook with Nextcloud Cookbook sync, cooking timers, and AI recipe import.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Logarex/AvoCook",
+      "stargazersCount": 46,
+      "forksCount": 4,
+      "language": "TypeScript",
+      "topics": [
+        "android",
+        "cooking",
+        "expo",
+        "ios",
+        "nextcloud-cookbook",
+        "offline-first",
+        "react-native",
+        "recipe-manager",
+        "typescript"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Logarex/AvoCook/releases{/id}",
+      "updatedAt": "2026-12-12T16:24:51Z",
+      "createdAt": "2026-05-12T16:19:48Z",
+      "pushedAt": "2026-12-22T04:33:04Z",
+      "downloadCount": 2242,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v6.1.0",
+          "publishedAt": "2026-12-20T11:56:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v6.1.0",
+        "fileName": "AvoCook.apk",
+        "apkUrl": "https://github.com/Logarex/AvoCook/releases/download/v6.1.0/AvoCook.apk",
+        "size": 178553963,
+        "publishedAt": "2026-12-20T11:56:04Z"
+      },
+      "latestReleaseDate": "2026-12-20T11:56:04Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/Logarex/AvoCook/main/assets/icon.png",
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "cloud-storage",
+        "note",
+        "recipe-manager",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1305289725,
+      "name": "KillerNotes",
+      "fullName": "SteveTheKiller/KillerNotes",
+      "owner": {
+        "login": "SteveTheKiller",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/268099285?v=4"
+      },
+      "description": "Searchable rich-text and Markdown notes for techs on Windows, Linux and Android. One encrypted notepad instead of 80 Notepad tabs: SQLite FTS5 search, SQLCipher protection, wikilinks and a link graph, images and tables, tear-off .knote sharing.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/SteveTheKiller/KillerNotes",
+      "stargazersCount": 45,
+      "forksCount": 6,
+      "language": "C#",
+      "topics": [
+        "android",
+        "avalonia",
+        "csharp",
+        "dotnet",
+        "encrypted-notes",
+        "encryption",
+        "full-text-search",
+        "linux",
+        "markdown",
+        "note-taking",
+        "notepad",
+        "notes",
+        "portable",
+        "rich-text-editor",
+        "sqlcipher",
+        "sqlite",
+        "sysadmin",
+        "wikilinks",
+        "windows",
+        "wpf"
+      ],
+      "releasesUrl": "https://api.github.com/repos/SteveTheKiller/KillerNotes/releases{/id}",
+      "updatedAt": "2026-12-20T18:16:44Z",
+      "createdAt": "2026-07-18T23:32:07Z",
+      "pushedAt": "2026-12-22T06:19:02Z",
+      "downloadCount": 9973,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.1",
+          "publishedAt": "2026-12-22T06:19:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.1",
+        "fileName": "KillerNotes.apk",
+        "apkUrl": "https://github.com/SteveTheKiller/KillerNotes/releases/download/v2.0.1/KillerNotes.apk",
+        "size": 43759501,
+        "publishedAt": "2026-12-22T06:19:57Z"
+      },
+      "latestReleaseDate": "2026-12-22T06:19:57Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-encryption",
+        "note",
+        "system",
+        "text-editor",
+        "writing",
+        "productivity",
+        "new-releases"
       ]
     },
     {
@@ -2860,7 +3744,1557 @@
         "calendar-agenda",
         "note",
         "productivity",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1425663028,
+      "name": "folio",
+      "fullName": "allient/folio",
+      "owner": {
+        "login": "allient",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/69184412?v=4"
+      },
+      "description": "Handwritten Notes & eReader App with Stylus support",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/allient/folio",
+      "stargazersCount": 37,
+      "forksCount": 12,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "canvas",
+        "ereader",
+        "handwriting",
+        "ink",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-multiplatform",
+        "note-taking",
+        "notes",
+        "pdf",
+        "stylus",
+        "tablet"
+      ],
+      "releasesUrl": "https://api.github.com/repos/allient/folio/releases{/id}",
+      "updatedAt": "2026-12-22T03:49:19Z",
+      "createdAt": "2026-10-19T13:31:00Z",
+      "pushedAt": "2026-12-22T03:31:03Z",
+      "downloadCount": 285,
+      "openIssuesCount": 4,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.53",
+          "publishedAt": "2026-12-21T22:15:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.53",
+        "fileName": "Folio-1.0.53.apk",
+        "apkUrl": "https://github.com/allient/folio/releases/download/v1.0.53/Folio-1.0.53.apk",
+        "size": 132796685,
+        "publishedAt": "2026-12-21T22:15:00Z"
+      },
+      "latestReleaseDate": "2026-12-21T22:15:00Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "draw",
+        "note",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1233863881,
+      "name": "jotdrop",
+      "fullName": "Diexar-Labs/jotdrop",
+      "owner": {
+        "login": "Diexar-Labs",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/277457818?v=4"
+      },
+      "description": "Free, open-source Google Keep alternative for Android, Obsidian, the web and Chrome. Keep-style note cards, plain Markdown files you own and optional end-to-end encrypted sync. Free forever, no cloud required: sync with Syncthing or any folder sync.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Diexar-Labs/jotdrop",
+      "stargazersCount": 37,
+      "forksCount": 4,
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "android-app",
+        "chrome-extension",
+        "end-to-end-encryption",
+        "google-keep",
+        "google-keep-alternative",
+        "markdown",
+        "markdown-notes",
+        "note-taking",
+        "notes",
+        "notes-app",
+        "obsidian",
+        "obsidian-plugin",
+        "offline-first",
+        "open-source",
+        "privacy",
+        "quick-capture",
+        "syncthing",
+        "voice-memos",
+        "web-clipper"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Diexar-Labs/jotdrop/releases{/id}",
+      "updatedAt": "2026-12-19T18:47:36Z",
+      "createdAt": "2026-05-09T13:02:28Z",
+      "pushedAt": "2026-12-22T08:40:07Z",
+      "downloadCount": 15220,
+      "openIssuesCount": 10,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.28.100",
+          "publishedAt": "2026-12-19T17:48:33Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.28.100",
+        "fileName": "jotdrop.apk",
+        "apkUrl": "https://github.com/Diexar-Labs/jotdrop/releases/download/v0.28.100/jotdrop.apk",
+        "size": 99863693,
+        "publishedAt": "2026-12-19T17:48:33Z"
+      },
+      "latestReleaseDate": "2026-12-19T17:48:33Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/Diexar-Labs/jotdrop/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "note",
+        "security",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1156031788,
+      "name": "notepad",
+      "fullName": "deepanjanxyz/notepad",
+      "owner": {
+        "login": "deepanjanxyz",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/257700593?v=4"
+      },
+      "description": "Private by design. Elite Memo Pro is a local-first Android notes app that unites text notes, checklists and freehand drawing — organised with labels, colours, pins, search and reminders. Everything stays on your device: no account, no ads, no tracking. Built with Kotlin and Jetpack Compose.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/deepanjanxyz/notepad",
+      "stargazersCount": 33,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "clean-architecture",
+        "drawing",
+        "jetpack-compose",
+        "kotlin",
+        "local-first",
+        "material3",
+        "note-taking",
+        "notepad",
+        "notes-app",
+        "offline-first",
+        "privacy",
+        "productivity",
+        "room-database"
+      ],
+      "releasesUrl": "https://api.github.com/repos/deepanjanxyz/notepad/releases{/id}",
+      "updatedAt": "2026-12-15T20:31:40Z",
+      "createdAt": "2026-02-12T07:16:13Z",
+      "pushedAt": "2026-12-21T20:57:06Z",
+      "downloadCount": 1754,
+      "openIssuesCount": 12,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.0",
+          "publishedAt": "2026-12-11T16:27:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.0",
+        "fileName": "EliteMemoPro-v1.2.0-36-universal.apk",
+        "apkUrl": "https://github.com/deepanjanxyz/notepad/releases/download/v1.2.0/EliteMemoPro-v1.2.0-36-universal.apk",
+        "size": 3750743,
+        "publishedAt": "2026-12-11T16:27:50Z"
+      },
+      "latestReleaseDate": "2026-12-11T16:27:50Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/deepanjanxyz/notepad/main/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "draw",
+        "note",
+        "security",
+        "text-editor",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 457405015,
+      "name": "a-medic-log",
+      "fullName": "rh-id/a-medic-log",
+      "owner": {
+        "login": "rh-id",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/58564005?v=4"
+      },
+      "description": "A simple and easy to use personal medical notes.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/rh-id/a-medic-log",
+      "stargazersCount": 21,
+      "forksCount": 1,
+      "language": "Java",
+      "topics": [
+        "a-navigator",
+        "a-provider",
+        "android",
+        "android-app",
+        "android-application",
+        "android-applications"
+      ],
+      "releasesUrl": "https://api.github.com/repos/rh-id/a-medic-log/releases{/id}",
+      "updatedAt": "2026-11-21T03:02:52Z",
+      "createdAt": "2022-02-09T14:59:38Z",
+      "pushedAt": "2026-12-18T15:26:01Z",
+      "downloadCount": 2305,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.6.0",
+          "publishedAt": "2026-12-16T04:29:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.6.0",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/rh-id/a-medic-log/releases/download/v2.6.0/app-release.apk",
+        "size": 23098691,
+        "publishedAt": "2026-12-16T04:29:03Z"
+      },
+      "latestReleaseDate": "2026-12-16T04:29:03Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/rh-id/a-medic-log/master/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "note",
+        "sports-health",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1359380456,
+      "name": "Obinot",
+      "fullName": "LexicoON/Obinot",
+      "owner": {
+        "login": "LexicoON",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/140135754?v=4"
+      },
+      "description": "Community-maintained fork of Binot. AI voice notes for Android: record audio, transcribe with Gemini or Groq, get clean Markdown. Material 3 Expressive, offline-first, open source.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/LexicoON/Obinot",
+      "stargazersCount": 12,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "ai",
+        "android",
+        "expressive",
+        "gemini",
+        "gemini-ai",
+        "groq",
+        "jetpack",
+        "jetpack-android",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android",
+        "markdown",
+        "material-ui",
+        "material3",
+        "note-taking",
+        "notetaking",
+        "speech-recognition",
+        "speech-to-text",
+        "transcription",
+        "voice-notes"
+      ],
+      "releasesUrl": "https://api.github.com/repos/LexicoON/Obinot/releases{/id}",
+      "updatedAt": "2026-12-21T05:15:13Z",
+      "createdAt": "2026-09-06T17:40:49Z",
+      "pushedAt": "2026-12-22T05:10:15Z",
+      "downloadCount": 417,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.1.1",
+          "publishedAt": "2026-12-17T20:59:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.1.1",
+        "fileName": "Obinot-v3.1.1.apk",
+        "apkUrl": "https://github.com/LexicoON/Obinot/releases/download/v3.1.1/Obinot-v3.1.1.apk",
+        "size": 21455065,
+        "publishedAt": "2026-12-17T20:59:42Z"
+      },
+      "latestReleaseDate": "2026-12-17T20:59:42Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "music-audio",
+        "note",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1448310759,
+      "name": "Coursive",
+      "fullName": "WALKERKILLER/Coursive",
+      "owner": {
+        "login": "WALKERKILLER",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/189623296?v=4"
+      },
+      "description": "Coursive — weave lecture video, transcripts, slides, handwriting and AI understanding into one knowledge canvas.",
+      "defaultBranch": "dev",
+      "htmlUrl": "https://github.com/WALKERKILLER/Coursive",
+      "stargazersCount": 12,
+      "forksCount": 2,
+      "language": "Dart",
+      "topics": [
+        "ai-assistant",
+        "flutter",
+        "go",
+        "infinite-canvas",
+        "knowledge-management",
+        "lecture-notes",
+        "local-first",
+        "note-taking",
+        "plugins",
+        "speech-to-text"
+      ],
+      "releasesUrl": "https://api.github.com/repos/WALKERKILLER/Coursive/releases{/id}",
+      "updatedAt": "2026-12-22T06:50:21Z",
+      "createdAt": "2026-11-06T13:41:51Z",
+      "pushedAt": "2026-12-22T08:10:41Z",
+      "downloadCount": 2106,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.0",
+          "publishedAt": "2026-12-17T05:23:12Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.0",
+        "fileName": "coursive-0.2.0-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/WALKERKILLER/Coursive/releases/download/v0.2.0/coursive-0.2.0-android-arm64-v8a.apk",
+        "size": 35889929,
+        "publishedAt": "2026-12-17T05:23:12Z"
+      },
+      "latestReleaseDate": "2026-12-17T05:23:12Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "draw",
+        "video-players",
+        "note",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1257934252,
+      "name": "LibreCrate",
+      "fullName": "DavidNeurieder/LibreCrate",
+      "owner": {
+        "login": "DavidNeurieder",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/278371827?v=4"
+      },
+      "description": "Offline document vault. Keep PDFs, ebooks, pkpass files, comic archives, document images, and personal notes safe, viewable, organized, and searchable.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/DavidNeurieder/LibreCrate",
+      "stargazersCount": 9,
+      "forksCount": 0,
+      "language": "Rust",
+      "topics": [
+        "android-app",
+        "document",
+        "documents",
+        "ebook",
+        "ebook-reader",
+        "ebooks",
+        "notes",
+        "pdfs",
+        "privacy",
+        "vault",
+        "wallet"
+      ],
+      "releasesUrl": "https://api.github.com/repos/DavidNeurieder/LibreCrate/releases{/id}",
+      "updatedAt": "2026-11-25T21:59:08Z",
+      "createdAt": "2026-06-03T06:09:22Z",
+      "pushedAt": "2026-12-22T07:40:44Z",
+      "downloadCount": 364,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.7.0",
+          "publishedAt": "2026-12-20T20:48:20Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.7.0",
+        "fileName": "LibreCrate_v0.7.0.apk",
+        "apkUrl": "https://github.com/DavidNeurieder/LibreCrate/releases/download/v0.7.0/LibreCrate_v0.7.0.apk",
+        "size": 21652858,
+        "publishedAt": "2026-12-20T20:48:20Z"
+      },
+      "latestReleaseDate": "2026-12-20T20:48:20Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": "https://raw.githubusercontent.com/DavidNeurieder/LibreCrate/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ebook-reader",
+        "file-encryption",
+        "note",
+        "pass-wallet",
+        "security",
+        "wallet",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1257208471,
+      "name": "DocBox",
+      "fullName": "yuzlyn/DocBox",
+      "owner": {
+        "login": "yuzlyn",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/118119767?v=4"
+      },
+      "description": "Markdown notebook and ebook reader for Android: local-first, vertical (top-to-bottom) text, Material 3 Expressive. Plain .md files, no account, no INTERNET permission.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yuzlyn/DocBox",
+      "stargazersCount": 7,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "apk",
+        "ebook-reader",
+        "epub",
+        "jetpack-compose",
+        "kotlin",
+        "local-first",
+        "markdown",
+        "markdown-editor",
+        "material-design",
+        "material3",
+        "note-taking",
+        "notes",
+        "offline",
+        "privacy",
+        "room",
+        "vertical-text"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yuzlyn/DocBox/releases{/id}",
+      "updatedAt": "2026-12-22T04:23:09Z",
+      "createdAt": "2026-06-02T13:15:28Z",
+      "pushedAt": "2026-12-22T02:13:10Z",
+      "downloadCount": 254,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.4.10",
+          "publishedAt": "2026-12-22T02:19:50Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.4.10",
+        "fileName": "DocBox-2.4.10.apk",
+        "apkUrl": "https://github.com/yuzlyn/DocBox/releases/download/v2.4.10/DocBox-2.4.10.apk",
+        "size": 61448370,
+        "publishedAt": "2026-12-22T02:19:50Z"
+      },
+      "latestReleaseDate": "2026-12-22T02:19:50Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ebook-reader",
+        "internet",
+        "note",
+        "reading",
+        "security",
+        "text-editor",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1432046728,
+      "name": "getticApp",
+      "fullName": "darking053official/getticApp",
+      "owner": {
+        "login": "darking053official",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/257836212?v=4"
+      },
+      "description": "Gettic Flutter ve Dart ile Yazılmış Uygulaması.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/darking053official/getticApp",
+      "stargazersCount": 3,
+      "forksCount": 0,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "chat",
+        "chatting-app",
+        "dart",
+        "flutter",
+        "linux",
+        "notebook",
+        "notes",
+        "password",
+        "password-manager",
+        "passwords",
+        "security",
+        "turkce",
+        "turkey",
+        "turkish",
+        "windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "releasesUrl": "https://api.github.com/repos/darking053official/getticApp/releases{/id}",
+      "updatedAt": "2026-12-12T14:20:28Z",
+      "createdAt": "2026-10-24T10:02:59Z",
+      "pushedAt": "2026-12-21T20:31:17Z",
+      "downloadCount": 7,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.9",
+          "publishedAt": "2026-12-20T15:11:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.9",
+        "fileName": "gettic-android-arm64.apk",
+        "apkUrl": "https://github.com/darking053official/getticApp/releases/download/v1.0.9/gettic-android-arm64.apk",
+        "size": 100711369,
+        "publishedAt": "2026-12-20T15:11:56Z"
+      },
+      "latestReleaseDate": "2026-12-20T15:11:56Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "messaging",
+        "note",
+        "password-2fa",
+        "security",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1505413348,
+      "name": "LilacNotes",
+      "fullName": "sawaransh/LilacNotes",
+      "owner": {
+        "login": "sawaransh",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/91049812?v=4"
+      },
+      "description": "Offline Markdown notes for Android and macOS. Self-hosted end-to-end encrypted sync, verified QR pairing and in-note conflict review.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sawaransh/LilacNotes",
+      "stargazersCount": 2,
+      "forksCount": 1,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "electron",
+        "kotlin",
+        "macos",
+        "markdown",
+        "note-taking",
+        "offline-first",
+        "self-hosted"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sawaransh/LilacNotes/releases{/id}",
+      "updatedAt": "2026-12-22T07:46:31Z",
+      "createdAt": "2026-12-21T09:27:44Z",
+      "pushedAt": "2026-12-22T08:01:20Z",
+      "downloadCount": 54,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.1",
+          "publishedAt": "2026-12-22T08:01:21Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.1",
+        "fileName": "LilacNotes.apk",
+        "apkUrl": "https://github.com/sawaransh/LilacNotes/releases/download/v1.4.1/LilacNotes.apk",
+        "size": 3213870,
+        "publishedAt": "2026-12-22T08:01:21Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:01:21Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "note",
+        "tools",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1490215589,
+      "name": "Neva",
+      "fullName": "jvqtil/Neva",
+      "owner": {
+        "login": "jvqtil",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/109822937?v=4"
+      },
+      "description": "Simple, yet effective notes & tasks app for Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/jvqtil/Neva",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-application",
+        "compose",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jvqtil/Neva/releases{/id}",
+      "updatedAt": "2026-12-12T07:33:40Z",
+      "createdAt": "2026-12-09T17:15:35Z",
+      "pushedAt": "2026-12-16T22:09:22Z",
+      "downloadCount": 21,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.2.0",
+          "publishedAt": "2026-12-11T19:34:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.2.0",
+        "fileName": "neva-v1.2.0.apk",
+        "apkUrl": "https://github.com/jvqtil/Neva/releases/download/v1.2.0/neva-v1.2.0.apk",
+        "size": 2395036,
+        "publishedAt": "2026-12-11T19:34:28Z"
+      },
+      "latestReleaseDate": "2026-12-11T19:34:28Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/jvqtil/Neva/master/app/src/main/res/mipmap-xhdpi/ic_launcher.webp",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "note",
+        "task",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1495171401,
+      "name": "pagewave",
+      "fullName": "jetrocket1/pagewave",
+      "owner": {
+        "login": "jetrocket1",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/193353412?v=4"
+      },
+      "description": "Official Pagewave downloads, release notes and guides. Listen to audiobooks and read along on Windows, Android, Fire TV and iPhone with Pi Companion.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jetrocket1/pagewave",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": null,
+      "topics": [
+        "android",
+        "audiobook-player",
+        "audiobooks",
+        "audiobookshelf",
+        "csharp",
+        "epub",
+        "epub-reader",
+        "fire-os",
+        "fire-tv",
+        "google-drive",
+        "java",
+        "jellyfin",
+        "media-player",
+        "offline-first",
+        "read-along",
+        "webview2",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jetrocket1/pagewave/releases{/id}",
+      "updatedAt": "2026-12-19T12:13:14Z",
+      "createdAt": "2026-12-13T15:18:20Z",
+      "pushedAt": "2026-12-22T08:12:50Z",
+      "downloadCount": 1384,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v18.1.0",
+          "publishedAt": "2026-12-22T08:13:40Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v18.1.0",
+        "fileName": "Pagewave-18.1.0-Android.apk",
+        "apkUrl": "https://github.com/jetrocket1/pagewave/releases/download/v18.1.0/Pagewave-18.1.0-Android.apk",
+        "size": 386681,
+        "publishedAt": "2026-12-22T08:13:40Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:13:40Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "b3ecd327ff3217c9abda648f392065d54eae1ef8a4d80fab5d78e1eb7009ea04",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-22T08:53:35Z"
+      },
+      "categories": [
+        "cloud-storage",
+        "ebook-reader",
+        "multimedia",
+        "music-audio",
+        "note",
+        "online-media-player",
+        "reading",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1465118675,
+      "name": "noteelus.github.io",
+      "fullName": "Noteelus/noteelus.github.io",
+      "owner": {
+        "login": "Noteelus",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/359039742?v=4"
+      },
+      "description": "Noteelus: Free minimalist offline notes app for macOS, Windows, and Android with live math tables, charts, offline maps, and encrypted vaults.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Noteelus/noteelus.github.io",
+      "stargazersCount": 1,
+      "forksCount": 1,
+      "language": "HTML",
+      "topics": [
+        "android",
+        "budgeting",
+        "cross-platform",
+        "local-first",
+        "macos",
+        "markdown",
+        "notes-app",
+        "offline-first",
+        "privacy",
+        "productivity",
+        "travel-planner",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Noteelus/noteelus.github.io/releases{/id}",
+      "updatedAt": "2026-12-15T13:02:19Z",
+      "createdAt": "2026-11-20T07:26:54Z",
+      "pushedAt": "2026-12-22T08:05:15Z",
+      "downloadCount": 953,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.268",
+          "publishedAt": "2026-12-22T07:59:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.268",
+        "fileName": "Noteelus-1.0.268-android.apk",
+        "apkUrl": "https://github.com/Noteelus/noteelus.github.io/releases/download/v1.0.268/Noteelus-1.0.268-android.apk",
+        "size": 27414023,
+        "publishedAt": "2026-12-22T07:59:26Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:59:26Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "navigation",
+        "note",
+        "science-education",
+        "security",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1505671429,
+      "name": "Bublo",
+      "fullName": "4tiknugraha/Bublo",
+      "owner": {
+        "login": "4tiknugraha",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/38272198?v=4"
+      },
+      "description": "Bublo - offline-first language learning app for kids (Flutter + Node.js): 6 languages, 450-word dictionaries, neural MP3 audio, SRS flashcards, mini-games, virtual pet, AI tutor",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/4tiknugraha/Bublo",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Dart",
+      "topics": [
+        "android-app",
+        "dart",
+        "duolingo-alternative",
+        "education",
+        "flashcards",
+        "flutter",
+        "kids",
+        "language-learning",
+        "nodejs",
+        "offline-first",
+        "spaced-repetition",
+        "text-to-speech"
+      ],
+      "releasesUrl": "https://api.github.com/repos/4tiknugraha/Bublo/releases{/id}",
+      "updatedAt": "2026-12-21T13:27:54Z",
+      "createdAt": "2026-12-21T13:18:07Z",
+      "pushedAt": "2026-12-21T13:26:16Z",
+      "downloadCount": 3,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.9.0",
+          "publishedAt": "2026-12-21T13:19:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.9.0",
+        "fileName": "Bublo.apk",
+        "apkUrl": "https://github.com/4tiknugraha/Bublo/releases/download/v1.9.0/Bublo.apk",
+        "size": 113522641,
+        "publishedAt": "2026-12-21T13:19:30Z"
+      },
+      "latestReleaseDate": "2026-12-21T13:19:30Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "games",
+        "local-media-player",
+        "music-audio",
+        "note",
+        "science-education",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1494684633,
+      "name": "WordContext",
+      "fullName": "suijiao480257/WordContext",
+      "owner": {
+        "login": "suijiao480257",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/320145281?v=4"
+      },
+      "description": "词境 WordContext — 原研哉极简美学 × FSRS 科学记忆 × AI 语境短文闭环背单词 App（Android 7.7MB / Web PWA）",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/suijiao480257/WordContext",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": null,
+      "topics": [
+        "ai-learning",
+        "android-app",
+        "cijing",
+        "english-learning",
+        "flashcards",
+        "fsrs",
+        "ielts",
+        "pwa",
+        "spaced-repetition",
+        "vocabulary",
+        "wordcontext"
+      ],
+      "releasesUrl": "https://api.github.com/repos/suijiao480257/WordContext/releases{/id}",
+      "updatedAt": "2026-12-13T06:21:55Z",
+      "createdAt": "2026-12-13T05:49:48Z",
+      "pushedAt": "2026-12-21T05:40:17Z",
+      "downloadCount": 20,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.4",
+          "publishedAt": "2026-12-21T04:47:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.4",
+        "fileName": "WordContext-v1.3.4-android.apk",
+        "apkUrl": "https://github.com/suijiao480257/WordContext/releases/download/v1.3.4/WordContext-v1.3.4-android.apk",
+        "size": 8291069,
+        "publishedAt": "2026-12-21T04:47:39Z"
+      },
+      "latestReleaseDate": "2026-12-21T04:47:39Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "note",
+        "science-education",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1420570617,
+      "name": "brulion",
+      "fullName": "janusz-bit/brulion",
+      "owner": {
+        "login": "janusz-bit",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/125198635?v=4"
+      },
+      "description": "Notatki w Markdownie offline-first: dziennik i outliner jak w Logseq, zwykłe pliki jak w Obsidianie, kalendarz, przypomnienia z alarmami, obliczenia i tabele. NixOS, Android, przeglądarka. C++/Qt 6. Synchronizacja Syncthing/Nextcloud.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/janusz-bit/brulion",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "cpp",
+        "logseq-alternative",
+        "markdown",
+        "nextcloud",
+        "nixos",
+        "note-taking",
+        "notes",
+        "obsidian-alternative",
+        "offline-first",
+        "outliner",
+        "qml",
+        "qt6",
+        "syncthing",
+        "webassembly"
+      ],
+      "releasesUrl": "https://api.github.com/repos/janusz-bit/brulion/releases{/id}",
+      "updatedAt": "2026-12-07T21:18:34Z",
+      "createdAt": "2026-10-15T10:58:53Z",
+      "pushedAt": "2026-12-22T08:11:20Z",
+      "downloadCount": 1752,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.53.0",
+          "publishedAt": "2026-12-20T20:37:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.53.0",
+        "fileName": "brulion-0.53.0-arm64-v8a.apk",
+        "apkUrl": "https://github.com/janusz-bit/brulion/releases/download/v0.53.0/brulion-0.53.0-arm64-v8a.apk",
+        "size": 22932609,
+        "publishedAt": "2026-12-20T20:37:19Z"
+      },
+      "latestReleaseDate": "2026-12-20T20:37:19Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "note",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1424667811,
+      "name": "SinNotas",
+      "fullName": "wulflo/SinNotas",
+      "owner": {
+        "login": "wulflo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/237118304?v=4"
+      },
+      "description": "Ultra fast. Bullet-based note-taking app, with flashcards, local file storage, and you choose how to sync.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/wulflo/SinNotas",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "TypeScript",
+      "topics": [
+        "android-app",
+        "gamepad-support",
+        "git",
+        "graph",
+        "linux-app",
+        "markdown",
+        "note-taking",
+        "rust",
+        "spaced-repetition",
+        "tauri-v2",
+        "windows-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/wulflo/SinNotas/releases{/id}",
+      "updatedAt": "2026-11-29T07:30:38Z",
+      "createdAt": "2026-10-18T18:04:53Z",
+      "pushedAt": "2026-12-21T23:41:31Z",
+      "downloadCount": 529,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.8.6",
+          "publishedAt": "2026-12-19T20:40:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.8.6",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/wulflo/SinNotas/releases/download/v0.8.6/app-release.apk",
+        "size": 13786720,
+        "publishedAt": "2026-12-19T20:40:29Z"
+      },
+      "latestReleaseDate": "2026-12-19T20:40:29Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "development",
+        "note",
+        "science-education",
+        "writing",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1438362310,
+      "name": "LFM3Pocket",
+      "fullName": "NotCherry/LFM3Pocket",
+      "owner": {
+        "login": "NotCherry",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/21290264?v=4"
+      },
+      "description": "Hanami 🌸 Private, offline-first AI assistant for Android — runs Liquid AI LFM3/LFM3-Omni locally via llama.cpp. Chat, vision, voice, PDFs & Obsidian vault tools with human approval. No cloud account. Works in Airplane Mode.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/NotCherry/LFM3Pocket",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "ai-assistant",
+        "android",
+        "android-app",
+        "edge-ai",
+        "gguf",
+        "lfm3",
+        "liquid-ai",
+        "llama-cpp",
+        "local-ai",
+        "mcp",
+        "model-context-protocol",
+        "multimodal",
+        "obsidian",
+        "offline-first",
+        "on-device-ai",
+        "personal-assistant",
+        "privacy",
+        "voice-assistant"
+      ],
+      "releasesUrl": "https://api.github.com/repos/NotCherry/LFM3Pocket/releases{/id}",
+      "updatedAt": "2026-12-15T20:23:08Z",
+      "createdAt": "2026-10-29T12:03:08Z",
+      "pushedAt": "2026-12-22T08:32:36Z",
+      "downloadCount": 214,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.42.0",
+          "publishedAt": "2026-12-18T19:12:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.42.0",
+        "fileName": "Hanami-v0.42.0-arm64-v8.2-dotprod.apk",
+        "apkUrl": "https://github.com/NotCherry/LFM3Pocket/releases/download/v0.42.0/Hanami-v0.42.0-arm64-v8.2-dotprod.apk",
+        "size": 39583818,
+        "publishedAt": "2026-12-18T19:12:49Z"
+      },
+      "latestReleaseDate": "2026-12-18T19:12:49Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "file-encryption",
+        "messaging",
+        "note",
+        "security",
+        "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1490171124,
+      "name": "Antigravity-Standroid",
+      "fullName": "DanielFirmans/Antigravity-Standroid",
+      "owner": {
+        "login": "DanielFirmans",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/144238520?v=4"
+      },
+      "description": "Standalone Antigravity Android with Obsidian Prism Ui, and custom Background Photo or Vidio with audio settings, already included Gemini Chan and Furina Genshin Impact ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/DanielFirmans/Antigravity-Standroid",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "JavaScript",
+      "topics": [
+        "android-app",
+        "android-port",
+        "antigravity"
+      ],
+      "releasesUrl": "https://api.github.com/repos/DanielFirmans/Antigravity-Standroid/releases{/id}",
+      "updatedAt": "2026-12-17T06:43:07Z",
+      "createdAt": "2026-12-09T16:38:07Z",
+      "pushedAt": "2026-12-21T02:13:54Z",
+      "downloadCount": 7,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.7.9-obsidian-prism",
+          "publishedAt": "2026-12-09T16:58:31Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.7.9-obsidian-prism",
+        "fileName": "antigravity-dev.apk",
+        "apkUrl": "https://github.com/DanielFirmans/Antigravity-Standroid/releases/download/v2.7.9-obsidian-prism/antigravity-dev.apk",
+        "size": 187509618,
+        "publishedAt": "2026-12-09T16:58:31Z"
+      },
+      "latestReleaseDate": "2026-12-09T16:58:31Z",
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/DanielFirmans/Antigravity-Standroid/main/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "music-audio",
+        "note",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1475347484,
+      "name": "scribefold",
+      "fullName": "GOne0816/scribefold",
+      "owner": {
+        "login": "GOne0816",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/114650144?v=4"
+      },
+      "description": "Scribefold for Android — notes and journaling with optional Google sync.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/GOne0816/scribefold",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "flutter",
+        "journaling",
+        "note-taking",
+        "notes-app"
+      ],
+      "releasesUrl": "https://api.github.com/repos/GOne0816/scribefold/releases{/id}",
+      "updatedAt": "2026-12-09T13:45:37Z",
+      "createdAt": "2026-11-28T08:03:39Z",
+      "pushedAt": "2026-12-22T07:06:45Z",
+      "downloadCount": 29,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.70",
+          "publishedAt": "2026-12-09T10:02:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.70",
+        "fileName": "scribefold-1.0.70-android.apk",
+        "apkUrl": "https://github.com/GOne0816/scribefold/releases/download/v1.0.70/scribefold-1.0.70-android.apk",
+        "size": 26937677,
+        "publishedAt": "2026-12-09T10:02:53Z"
+      },
+      "latestReleaseDate": "2026-12-09T10:02:53Z",
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/GOne0816/scribefold/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "note",
+        "productivity",
+        "new-releases"
       ]
     }
   ]

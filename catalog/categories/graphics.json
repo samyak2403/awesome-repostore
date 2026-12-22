@@ -4,8 +4,8 @@
   "name": "Graphics",
   "stringKey": "cat_name_graphics",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 22,
+  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "totalCount": 41,
   "repositories": [
     {
       "id": 15634981,
@@ -251,8 +251,8 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ZSeven-W/op-studio",
-      "stargazersCount": 7788,
-      "forksCount": 675,
+      "stargazersCount": 7833,
+      "forksCount": 679,
       "language": "Rust",
       "topics": [
         "agent",
@@ -277,11 +277,11 @@
         "vibedesign"
       ],
       "releasesUrl": "https://api.github.com/repos/ZSeven-W/op-studio/releases{/id}",
-      "updatedAt": "2026-12-21T11:26:41Z",
+      "updatedAt": "2026-12-22T06:36:55Z",
       "createdAt": "2026-02-17T10:51:46Z",
-      "pushedAt": "2026-12-21T03:38:58Z",
-      "downloadCount": 91776,
-      "openIssuesCount": 30,
+      "pushedAt": "2026-12-22T08:23:49Z",
+      "downloadCount": 92492,
+      "openIssuesCount": 26,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -298,9 +298,8 @@
         "publishedAt": "2026-12-20T12:09:05Z"
       },
       "latestReleaseDate": "2026-12-20T12:09:05Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 507.36,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
       "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -321,7 +320,8 @@
         "ai-chat",
         "development",
         "graphics",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -566,7 +566,7 @@
       "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/jhaizhou-ops/S2Arm",
-      "stargazersCount": 5191,
+      "stargazersCount": 5208,
       "forksCount": 768,
       "language": "C#",
       "topics": [
@@ -584,39 +584,36 @@
         "vulkan"
       ],
       "releasesUrl": "https://api.github.com/repos/jhaizhou-ops/S2Arm/releases{/id}",
-      "updatedAt": "2026-12-21T09:59:50Z",
+      "updatedAt": "2026-12-22T08:30:56Z",
       "createdAt": "2026-11-08T05:49:46Z",
-      "pushedAt": "2026-12-21T10:55:11Z",
-      "downloadCount": 207451,
-      "openIssuesCount": 1299,
+      "pushedAt": "2026-12-22T07:36:01Z",
+      "downloadCount": 211586,
+      "openIssuesCount": 1265,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.8.3",
-          "publishedAt": "2026-12-14T04:29:05Z"
+          "tag": "v0.8.4",
+          "publishedAt": "2026-12-21T13:40:16Z"
         }
       },
       "androidApk": {
-        "tag": "v0.8.3",
+        "tag": "v0.8.4",
         "fileName": "S2Arm-Android.apk",
-        "apkUrl": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.3/S2Arm-Android.apk",
-        "size": 62656385,
-        "publishedAt": "2026-12-14T04:29:05Z"
+        "apkUrl": "https://github.com/jhaizhou-ops/S2Arm/releases/download/v0.8.4/S2Arm-Android.apk",
+        "size": 63730081,
+        "publishedAt": "2026-12-21T13:40:16Z"
       },
-      "latestReleaseDate": "2026-12-14T04:29:05Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
-      "trendingScore": 2444.42,
+      "latestReleaseDate": "2026-12-21T13:40:16Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v2+"
-        ],
-        "sha256": "d2935d00149a0ddc3a1f292f7631da8ae8c9494b7192311ff41093c903b9f39a",
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -624,12 +621,13 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": "2026-12-21T08:51:55Z"
+        "checkedAt": null
       },
       "categories": [
         "games",
         "graphics",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -694,6 +692,88 @@
         "graphics",
         "remote-controller",
         "trending"
+      ]
+    },
+    {
+      "id": 1188652883,
+      "name": "OpenCADStudio",
+      "fullName": "HakanSeven12/OpenCADStudio",
+      "owner": {
+        "login": "HakanSeven12",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/3831435?v=4"
+      },
+      "description": "A CAD application built with Rust — 2D/3D drawing, DWG/DXF support, and GPU-accelerated rendering",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/HakanSeven12/OpenCADStudio",
+      "stargazersCount": 4682,
+      "forksCount": 615,
+      "language": "Rust",
+      "topics": [
+        "cad",
+        "dwg",
+        "dwg-compatible",
+        "dwg-editor",
+        "dwg-files",
+        "dwg-parser",
+        "dwg-reader",
+        "dwg-support",
+        "dwg-viewer",
+        "dwg-writer",
+        "dxf",
+        "dxf-compatible",
+        "dxf-editor",
+        "dxf-files",
+        "dxf-parser",
+        "dxf-reader",
+        "dxf-support",
+        "dxf-viewer",
+        "dxf-writer",
+        "rust"
+      ],
+      "releasesUrl": "https://api.github.com/repos/HakanSeven12/OpenCADStudio/releases{/id}",
+      "updatedAt": "2026-12-22T08:29:51Z",
+      "createdAt": "2026-03-22T11:53:50Z",
+      "pushedAt": "2026-12-22T08:20:38Z",
+      "downloadCount": 314411,
+      "openIssuesCount": 51,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2026.52",
+          "publishedAt": "2026-12-21T05:17:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2026.52",
+        "fileName": "OpenCADStudio-v2026.52-android-arm64.apk",
+        "apkUrl": "https://github.com/HakanSeven12/OpenCADStudio/releases/download/v2026.52/OpenCADStudio-v2026.52-android-arm64.apk",
+        "size": 117613173,
+        "publishedAt": "2026-12-21T05:17:58Z"
+      },
+      "latestReleaseDate": "2026-12-21T05:17:58Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "draw",
+        "graphics",
+        "new-releases"
       ]
     },
     {
@@ -774,8 +854,8 @@
       "description": "KuroCat — Free open-source 3D/2D desktop typing cat pet & AI companion (Bongo Cat alternative, Rust/Tauri, Win/Mac/Linux/Android)",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/qianyiai/KuroCat",
-      "stargazersCount": 3580,
-      "forksCount": 450,
+      "stargazersCount": 3628,
+      "forksCount": 456,
       "language": "TypeScript",
       "topics": [
         "3d",
@@ -800,11 +880,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/qianyiai/KuroCat/releases{/id}",
-      "updatedAt": "2026-12-21T09:11:08Z",
+      "updatedAt": "2026-12-22T08:36:31Z",
       "createdAt": "2026-11-21T15:49:31Z",
-      "pushedAt": "2026-12-21T11:16:21Z",
-      "downloadCount": 465501,
-      "openIssuesCount": 93,
+      "pushedAt": "2026-12-22T08:16:05Z",
+      "downloadCount": 469392,
+      "openIssuesCount": 96,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -817,13 +897,12 @@
         "tag": "v5.2.7",
         "fileName": "KuroCat-v5.2.7-android.apk",
         "apkUrl": "https://github.com/qianyiai/KuroCat/releases/download/v5.2.7/KuroCat-v5.2.7-android.apk",
-        "size": 10282214,
+        "size": 10283606,
         "publishedAt": "2026-12-19T16:26:55Z"
       },
       "latestReleaseDate": "2026-12-19T16:26:55Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 2520.97,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
       "iconUrl": "https://raw.githubusercontent.com/qianyiai/KuroCat/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "verified",
@@ -845,7 +924,8 @@
       "categories": [
         "ai-chat",
         "graphics",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1020,6 +1100,181 @@
       ]
     },
     {
+      "id": 1154749803,
+      "name": "Artefact",
+      "fullName": "ArtefactApp/Artefact",
+      "owner": {
+        "login": "ArtefactApp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/366100139?v=4"
+      },
+      "description": "Free, open-source PDF reader and document editor for Android. Edit PDF, Word and Excel files offline, with notes, lists, photos and voice memos. Rust engine, Kotlin and Jetpack Compose.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ArtefactApp/Artefact",
+      "stargazersCount": 1135,
+      "forksCount": 120,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "document-scanner",
+        "docx",
+        "image-editor",
+        "jetpack-compose",
+        "kotlin",
+        "liquid-glass",
+        "markdown",
+        "offline",
+        "open-source",
+        "pdf",
+        "pdf-editor",
+        "pdf-reader",
+        "pdf-tools",
+        "pdf-viewer",
+        "pptx",
+        "privacy",
+        "rust",
+        "spreadsheet-editor",
+        "xlsx"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ArtefactApp/Artefact/releases{/id}",
+      "updatedAt": "2026-12-22T06:26:32Z",
+      "createdAt": "2026-02-10T18:28:19Z",
+      "pushedAt": "2026-12-22T07:11:38Z",
+      "downloadCount": 64469,
+      "openIssuesCount": 23,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.0.0-beta.13",
+          "publishedAt": "2026-12-18T14:46:24Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.0.0-beta.13",
+        "fileName": "Artefact-v3.0.0-beta.13-universal.apk",
+        "apkUrl": "https://github.com/ArtefactApp/Artefact/releases/download/v3.0.0-beta.13/Artefact-v3.0.0-beta.13-universal.apk",
+        "size": 376195291,
+        "publishedAt": "2026-12-18T14:46:24Z"
+      },
+      "latestReleaseDate": "2026-12-18T14:46:24Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "ebook-reader",
+        "gallery",
+        "graphics",
+        "note",
+        "reading",
+        "security",
+        "writing",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1332399543,
+      "name": "floe-agent",
+      "fullName": "JiangNanGenius/floe-agent",
+      "owner": {
+        "login": "JiangNanGenius",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/79638157?v=4"
+      },
+      "description": "Open-source AI Agent for iOS, iPadOS and Android, designed primarily for iPadOS. On-device Linux, 3D/CAD, Notes, Office, Canvas, Python/Node.js, terminal, Git, voice and Skill Hub. BYOK AI; supported local models and native 3D editing on iOS. 开源设备端 AI 工作台，以 iPadOS 体验为核心。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/JiangNanGenius/floe-agent",
+      "stargazersCount": 594,
+      "forksCount": 82,
+      "language": "Swift",
+      "topics": [
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "byok",
+        "ios",
+        "ios-ai-agent",
+        "ipad",
+        "ipados",
+        "iphone",
+        "linux",
+        "llm",
+        "on-device",
+        "on-device-ai",
+        "open-source",
+        "productivity",
+        "remote-desktop",
+        "ssh",
+        "swift",
+        "swiftui",
+        "vnc"
+      ],
+      "releasesUrl": "https://api.github.com/repos/JiangNanGenius/floe-agent/releases{/id}",
+      "updatedAt": "2026-12-20T07:45:16Z",
+      "createdAt": "2026-08-12T19:57:04Z",
+      "pushedAt": "2026-12-22T07:17:38Z",
+      "downloadCount": 7787,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "android/v1.0.36",
+          "publishedAt": "2026-12-20T15:46:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "android/v1.0.36",
+        "fileName": "Floe-Android-1.0.36-full-arm64-v8a.apk",
+        "apkUrl": "https://github.com/JiangNanGenius/floe-agent/releases/download/android/v1.0.36/Floe-Android-1.0.36-full-arm64-v8a.apk",
+        "size": 190789122,
+        "publishedAt": "2026-12-20T15:46:54Z"
+      },
+      "latestReleaseDate": "2026-12-20T15:46:54Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "development",
+        "draw",
+        "graphics",
+        "note",
+        "remote-controller",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1299682787,
       "name": "CalibRaw",
       "fullName": "Duecki1/CalibRaw",
@@ -1030,7 +1285,7 @@
       "description": "Free, open-source RAW editor for Linux, Android, Windows and macOS. GPU-accelerated, non-destructive, with masks, HDR merge and local AI.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Duecki1/CalibRaw",
-      "stargazersCount": 429,
+      "stargazersCount": 431,
       "forksCount": 39,
       "language": "Rust",
       "topics": [
@@ -1056,11 +1311,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/Duecki1/CalibRaw/releases{/id}",
-      "updatedAt": "2026-12-21T09:18:30Z",
+      "updatedAt": "2026-12-22T06:38:00Z",
       "createdAt": "2026-07-13T19:53:20Z",
-      "pushedAt": "2026-12-20T22:08:04Z",
-      "downloadCount": 2946,
-      "openIssuesCount": 17,
+      "pushedAt": "2026-12-21T19:32:01Z",
+      "downloadCount": 3164,
+      "openIssuesCount": 18,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1077,9 +1332,8 @@
         "publishedAt": "2026-12-15T01:56:06Z"
       },
       "latestReleaseDate": "2026-12-15T01:56:06Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
-      "trendingScore": 83.62,
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
       "iconUrl": "https://raw.githubusercontent.com/Duecki1/CalibRaw/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1099,7 +1353,77 @@
       "categories": [
         "ai-chat",
         "graphics",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 28314263,
+      "name": "remixed-dungeon",
+      "fullName": "NYRDS/remixed-dungeon",
+      "owner": {
+        "login": "NYRDS",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/10262969?v=4"
+      },
+      "description": "Traditional roguelike game with pixel-art graphics and simple interface - Remixed Pixel Dungeon",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/NYRDS/remixed-dungeon",
+      "stargazersCount": 304,
+      "forksCount": 87,
+      "language": "Java",
+      "topics": [
+        "android",
+        "dungeon",
+        "dungeon-crawler-game",
+        "game",
+        "pixel-art",
+        "remixed",
+        "roguelike"
+      ],
+      "releasesUrl": "https://api.github.com/repos/NYRDS/remixed-dungeon/releases{/id}",
+      "updatedAt": "2026-12-19T20:24:30Z",
+      "createdAt": "2014-12-21T21:43:24Z",
+      "pushedAt": "2026-12-22T08:39:24Z",
+      "downloadCount": 2072,
+      "openIssuesCount": 11,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "32.4.beta.29",
+          "publishedAt": "2026-12-13T15:38:14Z"
+        }
+      },
+      "androidApk": {
+        "tag": "32.4.beta.29",
+        "fileName": "RemixedDungeon-android-fdroid-release.apk",
+        "apkUrl": "https://github.com/NYRDS/remixed-dungeon/releases/download/32.4.beta.29/RemixedDungeon-android-fdroid-release.apk",
+        "size": 16826016,
+        "publishedAt": "2026-12-13T15:38:14Z"
+      },
+      "latestReleaseDate": "2026-12-13T15:38:14Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "games",
+        "graphics",
+        "new-releases"
       ]
     },
     {
@@ -1162,7 +1486,7 @@
       "releaseRecency": 537,
       "releaseRecencyText": "Released 537 days ago",
       "trendingScore": 41.98,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Hamza417/Positional/master/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1248,7 +1572,7 @@
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
       "trendingScore": 37.79,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/xiayu1987/noobot/main/noobot.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1270,7 +1594,8 @@
         "money",
         "navigation",
         "tools",
-        "trending"
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1419,6 +1744,67 @@
       ]
     },
     {
+      "id": 1440783059,
+      "name": "sony-lut-camera",
+      "fullName": "EnglandLobster/sony-lut-camera",
+      "owner": {
+        "login": "EnglandLobster",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/93986837?v=4"
+      },
+      "description": "Camera-side full 3D LUT photo processing for Sony PMCA cameras. Verified on A6300; original + graded JPEGs, adaptive JPEG quality and offline diagnostic export.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/EnglandLobster/sony-lut-camera",
+      "stargazersCount": 62,
+      "forksCount": 7,
+      "language": "Java",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/EnglandLobster/sony-lut-camera/releases{/id}",
+      "updatedAt": "2026-12-18T05:52:24Z",
+      "createdAt": "2026-10-31T11:18:39Z",
+      "pushedAt": "2026-12-22T07:11:13Z",
+      "downloadCount": 2962,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.12.3",
+          "publishedAt": "2026-12-22T07:11:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.12.3",
+        "fileName": "SonyLutCamera-v0.12.3.apk",
+        "apkUrl": "https://github.com/EnglandLobster/sony-lut-camera/releases/download/v0.12.3/SonyLutCamera-v0.12.3.apk",
+        "size": 3787798,
+        "publishedAt": "2026-12-22T07:11:18Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:11:18Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "graphics",
+        "multimedia",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1417166685,
       "name": "Meshwise",
       "fullName": "doesthings/Meshwise",
@@ -1491,7 +1877,151 @@
       },
       "categories": [
         "graphics",
-        "trending"
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1447407888,
+      "name": "CR-BYOB",
+      "fullName": "NickLD/CR-BYOB",
+      "owner": {
+        "login": "NickLD",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7613292?v=4"
+      },
+      "description": "CR-BYOB (Bring-Your-Own-Bridge) is a DIY Scan Bridge for Creality 3D scanners, running on an Android phone (unofficial/community)",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/NickLD/CR-BYOB",
+      "stargazersCount": 29,
+      "forksCount": 2,
+      "language": "Java",
+      "topics": [
+        "3d-scanner",
+        "3d-scanning",
+        "android",
+        "android-app",
+        "apk",
+        "creality",
+        "creality-ferret",
+        "creality-otter",
+        "creality-scan",
+        "java",
+        "mobile",
+        "reverse-engineering",
+        "scan-bridge",
+        "usb-host",
+        "uvc",
+        "wifi-direct",
+        "wireless-scanning"
+      ],
+      "releasesUrl": "https://api.github.com/repos/NickLD/CR-BYOB/releases{/id}",
+      "updatedAt": "2026-12-21T02:01:52Z",
+      "createdAt": "2026-11-05T19:09:40Z",
+      "pushedAt": "2026-12-21T05:44:41Z",
+      "downloadCount": 636,
+      "openIssuesCount": 15,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.2.25",
+          "publishedAt": "2026-12-21T05:46:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.2.25",
+        "fileName": "CR-BYOB-0.2.25-github.apk",
+        "apkUrl": "https://github.com/NickLD/CR-BYOB/releases/download/v0.2.25/CR-BYOB-0.2.25-github.apk",
+        "size": 1877316,
+        "publishedAt": "2026-12-21T05:46:45Z"
+      },
+      "latestReleaseDate": "2026-12-21T05:46:45Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "graphics",
+        "workout",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 791696086,
+      "name": "KPix",
+      "fullName": "krush62/KPix",
+      "owner": {
+        "login": "krush62",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/62800919?v=4"
+      },
+      "description": "A pixel art creation tool.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/krush62/KPix",
+      "stargazersCount": 24,
+      "forksCount": 2,
+      "language": "Dart",
+      "topics": [
+        "flutter",
+        "pixel-art"
+      ],
+      "releasesUrl": "https://api.github.com/repos/krush62/KPix/releases{/id}",
+      "updatedAt": "2026-12-21T15:45:36Z",
+      "createdAt": "2024-04-25T07:38:03Z",
+      "pushedAt": "2026-12-21T14:45:17Z",
+      "downloadCount": 3266,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.9",
+          "publishedAt": "2026-12-21T14:45:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.9",
+        "fileName": "KPix-android-apk-v0.9.9.apk",
+        "apkUrl": "https://github.com/krush62/KPix/releases/download/v0.9.9/KPix-android-apk-v0.9.9.apk",
+        "size": 76874954,
+        "publishedAt": "2026-12-21T14:45:18Z"
+      },
+      "latestReleaseDate": "2026-12-21T14:45:18Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/krush62/KPix/master/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "graphics",
+        "tools",
+        "new-releases"
       ]
     },
     {
@@ -1543,7 +2073,7 @@
       "releaseRecency": 81,
       "releaseRecencyText": "Released 81 days ago",
       "trendingScore": 41.8,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/BugeStudioTeam/Buge-Calculator/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1687,7 +2217,7 @@
       "releaseRecency": 2,
       "releaseRecencyText": "Released 2 days ago",
       "trendingScore": 22.7,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/kirinonakar/symvacas/main/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1707,6 +2237,904 @@
         "calculator",
         "graphics",
         "trending"
+      ]
+    },
+    {
+      "id": 1441088678,
+      "name": "OpenFile",
+      "fullName": "sumon317/OpenFile",
+      "owner": {
+        "login": "sumon317",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/186138915?v=4"
+      },
+      "description": "Fast, ad-free Android file manager, media player and document suite - free and open source",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sumon317/OpenFile",
+      "stargazersCount": 12,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "ad-free",
+        "android",
+        "android-app",
+        "file-browser",
+        "file-explorer",
+        "file-manager",
+        "ftp-server",
+        "image-editor",
+        "jetpack-compose",
+        "kotlin",
+        "material-design",
+        "media-player",
+        "music-player",
+        "open-source",
+        "pdf-viewer",
+        "privacy",
+        "sftp",
+        "smb",
+        "storage-access-framework",
+        "video-player"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sumon317/OpenFile/releases{/id}",
+      "updatedAt": "2026-12-20T06:23:42Z",
+      "createdAt": "2026-10-31T17:21:27Z",
+      "pushedAt": "2026-12-22T08:10:40Z",
+      "downloadCount": 688,
+      "openIssuesCount": 8,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.17",
+          "publishedAt": "2026-12-19T16:26:41Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.17",
+        "fileName": "OpenFile-v2.2.17-universal-release.apk",
+        "apkUrl": "https://github.com/sumon317/OpenFile/releases/download/v2.2.17/OpenFile-v2.2.17-universal-release.apk",
+        "size": 78032043,
+        "publishedAt": "2026-12-19T16:26:41Z"
+      },
+      "latestReleaseDate": "2026-12-19T16:26:41Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "iconUrl": "https://raw.githubusercontent.com/sumon317/OpenFile/main/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-transfer",
+        "graphics",
+        "local-media-player",
+        "multimedia",
+        "video-players",
+        "security",
+        "productivity",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1360293514,
+      "name": "awake",
+      "fullName": "awakekt/awake",
+      "owner": {
+        "login": "awakekt",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/323236547?v=4"
+      },
+      "description": "A Kotlin engine for 2D and 3D apps",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/awakekt/awake",
+      "stargazersCount": 11,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "2d-game-engine",
+        "2d-graphics",
+        "3d-game-engine",
+        "3d-graphics",
+        "android",
+        "compose-multiplatform",
+        "game-engine",
+        "ios",
+        "kmp",
+        "kotlin",
+        "kotlin-multiplatform",
+        "vulkan",
+        "wasm",
+        "webgpu"
+      ],
+      "releasesUrl": "https://api.github.com/repos/awakekt/awake/releases{/id}",
+      "updatedAt": "2026-12-03T23:18:13Z",
+      "createdAt": "2026-09-07T13:55:24Z",
+      "pushedAt": "2026-12-22T07:50:04Z",
+      "downloadCount": 4002,
+      "openIssuesCount": 50,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.105.0",
+          "publishedAt": "2026-12-21T05:50:35Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.105.0",
+        "fileName": "android-player.apk",
+        "apkUrl": "https://github.com/awakekt/awake/releases/download/v0.105.0/android-player.apk",
+        "size": 57838588,
+        "publishedAt": "2026-12-21T05:50:35Z"
+      },
+      "latestReleaseDate": "2026-12-21T05:50:35Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "graphics",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1414208644,
+      "name": "slicepilot-android-public",
+      "fullName": "yemyatthu1990/slicepilot-android-public",
+      "owner": {
+        "login": "yemyatthu1990",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6486696?v=4"
+      },
+      "description": "On-device Android 3D slicer (native libslic3r), MakerWorld customizer & print controller for Elegoo Centauri Carbon 1/2 (AMS/Canvas), OpenCentauri COSMOS & Klipper/Moonraker with mid-print Skip Part",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/yemyatthu1990/slicepilot-android-public",
+      "stargazersCount": 6,
+      "forksCount": 1,
+      "language": "C++",
+      "topics": [
+        "3d-printing",
+        "3mf",
+        "ams",
+        "android",
+        "centauri-carbon",
+        "centauri-carbon-2",
+        "cosmos-firmware",
+        "elegoo",
+        "exclude-object",
+        "gcode",
+        "klipper",
+        "libslic3r",
+        "makerworld",
+        "moonraker",
+        "opencentauri",
+        "slicer"
+      ],
+      "releasesUrl": "https://api.github.com/repos/yemyatthu1990/slicepilot-android-public/releases{/id}",
+      "updatedAt": "2026-12-20T01:09:44Z",
+      "createdAt": "2026-10-11T10:22:38Z",
+      "pushedAt": "2026-12-22T06:55:18Z",
+      "downloadCount": 118,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.22.1",
+          "publishedAt": "2026-12-20T12:45:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.22.1",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/yemyatthu1990/slicepilot-android-public/releases/download/v1.22.1/app-release.apk",
+        "size": 145775728,
+        "publishedAt": "2026-12-20T12:45:39Z"
+      },
+      "latestReleaseDate": "2026-12-20T12:45:39Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "draw",
+        "graphics",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1321893382,
+      "name": "Starfall_Interceptor",
+      "fullName": "JustSolo-org/Starfall_Interceptor",
+      "owner": {
+        "login": "JustSolo-org",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/161799980?v=4"
+      },
+      "description": "Cross-platform (Windows/Android) 3D space combat game in Unity 6 (URP) — 12-mission campaign, PID AI flight, quadratic lead-target ballistics, and custom URP shaders.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/JustSolo-org/Starfall_Interceptor",
+      "stargazersCount": 6,
+      "forksCount": 0,
+      "language": "C#",
+      "topics": [
+        "android",
+        "android-app",
+        "csharp",
+        "game",
+        "game-3d",
+        "game-dev",
+        "game-development",
+        "gamedev",
+        "gamedeveloper",
+        "gamedevelopment",
+        "games",
+        "space-shooter",
+        "space-shooter-",
+        "space-shooter-game",
+        "space-shooter-games",
+        "space-shooters",
+        "unity",
+        "unity3d",
+        "urp",
+        "vfx-graph"
+      ],
+      "releasesUrl": "https://api.github.com/repos/JustSolo-org/Starfall_Interceptor/releases{/id}",
+      "updatedAt": "2026-12-21T16:22:37Z",
+      "createdAt": "2026-08-03T14:42:59Z",
+      "pushedAt": "2026-12-18T14:04:03Z",
+      "downloadCount": 82,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v3.0.0",
+          "publishedAt": "2026-12-11T18:50:28Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v3.0.0",
+        "fileName": "StarFallIntercepter_V3.0.apk",
+        "apkUrl": "https://github.com/JustSolo-org/Starfall_Interceptor/releases/download/v3.0.0/StarFallIntercepter_V3.0.apk",
+        "size": 106839059,
+        "publishedAt": "2026-12-11T18:50:28Z"
+      },
+      "latestReleaseDate": "2026-12-11T18:50:28Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "games",
+        "graphics",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1345873924,
+      "name": "io.github.i2B4G10.NoLockQS",
+      "fullName": "Xposed-Modules-Repo/io.github.i2B4G10.NoLockQS",
+      "owner": {
+        "login": "Xposed-Modules-Repo",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/78217009?v=4"
+      },
+      "description": "NoLockQS",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Xposed-Modules-Repo/io.github.i2B4G10.NoLockQS",
+      "stargazersCount": 3,
+      "forksCount": 0,
+      "language": null,
+      "topics": [
+        "android",
+        "android-pixel-sdk",
+        "android-root",
+        "lsposed-module",
+        "vector"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Xposed-Modules-Repo/io.github.i2B4G10.NoLockQS/releases{/id}",
+      "updatedAt": "2026-12-22T07:08:31Z",
+      "createdAt": "2026-08-25T08:27:35Z",
+      "pushedAt": "2026-12-22T08:00:09Z",
+      "downloadCount": 48,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "27-2.20",
+          "publishedAt": "2026-12-22T08:00:10Z"
+        }
+      },
+      "androidApk": {
+        "tag": "27-2.20",
+        "fileName": "NoLockQS-v2.20.apk",
+        "apkUrl": "https://github.com/Xposed-Modules-Repo/io.github.i2B4G10.NoLockQS/releases/download/27-2.20/NoLockQS-v2.20.apk",
+        "size": 12824248,
+        "publishedAt": "2026-12-22T08:00:10Z"
+      },
+      "latestReleaseDate": "2026-12-22T08:00:10Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "graphics",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1486521476,
+      "name": "x-3d-led",
+      "fullName": "reneclaus/x-3d-led",
+      "owner": {
+        "login": "reneclaus",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1834172?v=4"
+      },
+      "description": "An Android app that turns a Christmas tree strung with WLED lights into a 3D display.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/reneclaus/x-3d-led",
+      "stargazersCount": 3,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android-app",
+        "structure-from-motion",
+        "wled"
+      ],
+      "releasesUrl": "https://api.github.com/repos/reneclaus/x-3d-led/releases{/id}",
+      "updatedAt": "2026-12-21T11:35:08Z",
+      "createdAt": "2026-12-07T04:06:28Z",
+      "pushedAt": "2026-12-21T03:17:45Z",
+      "downloadCount": 17,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.0",
+          "publishedAt": "2026-12-20T18:19:30Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.0",
+        "fileName": "x3dled-0.1.0.apk",
+        "apkUrl": "https://github.com/reneclaus/x-3d-led/releases/download/v0.1.0/x3dled-0.1.0.apk",
+        "size": 12557954,
+        "publishedAt": "2026-12-20T18:19:30Z"
+      },
+      "latestReleaseDate": "2026-12-20T18:19:30Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "graphics",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1490251646,
+      "name": "weepro",
+      "fullName": "CustomGPTer/weepro",
+      "owner": {
+        "login": "CustomGPTer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/215191807?v=4"
+      },
+      "description": "Wee Pro: A private Wii emulator, with play together nearby. Wee Pro plays your own Wii discs and Wii homebrew on Android, built on the Dolphin core. Save named states, adjust graphics per game, play together over Wi-Fi or a hotspot, or use a second phone as a Bluetooth controller. Free Android app (APK). No adverts. Download: torusapps.com/weepro",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CustomGPTer/weepro",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": null,
+      "topics": [
+        "android",
+        "android-app",
+        "android-game",
+        "apk",
+        "emulator",
+        "free",
+        "no-ads",
+        "privacy",
+        "torus-apps",
+        "wii-emulator"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CustomGPTer/weepro/releases{/id}",
+      "updatedAt": "2026-12-21T16:37:09Z",
+      "createdAt": "2026-12-09T17:47:11Z",
+      "pushedAt": "2026-12-21T09:32:48Z",
+      "downloadCount": 13,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.6",
+          "publishedAt": "2026-12-21T09:32:49Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.6",
+        "fileName": "WeePro.apk",
+        "apkUrl": "https://github.com/CustomGPTer/weepro/releases/download/v1.0.6/WeePro.apk",
+        "size": 31400677,
+        "publishedAt": "2026-12-21T09:32:49Z"
+      },
+      "latestReleaseDate": "2026-12-21T09:32:49Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "connectivity",
+        "games",
+        "graphics",
+        "security",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1490519568,
+      "name": "NotchGlow",
+      "fullName": "AriyanD/NotchGlow",
+      "owner": {
+        "login": "AriyanD",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/284143773?v=4"
+      },
+      "description": "Customizable Android notification light for punch-hole displays, featuring glowing camera rings, per-app and per-contact colors, visual effects, animations, and Pixel Art.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AriyanD/NotchGlow",
+      "stargazersCount": 2,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "amoled",
+        "android",
+        "android-app",
+        "camera-cutout",
+        "hyperos",
+        "kotlin",
+        "miui",
+        "notch",
+        "notification-customization",
+        "notification-effects",
+        "notification-led",
+        "notification-light",
+        "notification-ring",
+        "notifications",
+        "oled",
+        "pixel-art",
+        "pixel-art-maker",
+        "punch-hole"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AriyanD/NotchGlow/releases{/id}",
+      "updatedAt": "2026-12-21T00:34:02Z",
+      "createdAt": "2026-12-09T22:26:06Z",
+      "pushedAt": "2026-12-22T01:41:54Z",
+      "downloadCount": 38,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.1",
+          "publishedAt": "2026-12-21T00:31:03Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.1",
+        "fileName": "NotchGlow-v1.3.1.apk",
+        "apkUrl": "https://github.com/AriyanD/NotchGlow/releases/download/v1.3.1/NotchGlow-v1.3.1.apk",
+        "size": 19554793,
+        "publishedAt": "2026-12-21T00:31:03Z"
+      },
+      "latestReleaseDate": "2026-12-21T00:31:03Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "contact",
+        "graphics",
+        "multimedia",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1474912094,
+      "name": "MarkIt",
+      "fullName": "dgmltn/MarkIt",
+      "owner": {
+        "login": "dgmltn",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/698270?v=4"
+      },
+      "description": "A simple opinionated photo markup tool for Android. Purposely feature limited.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/dgmltn/MarkIt",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "image-markup",
+        "kotlin",
+        "photo-editor"
+      ],
+      "releasesUrl": "https://api.github.com/repos/dgmltn/MarkIt/releases{/id}",
+      "updatedAt": "2026-11-29T03:41:26Z",
+      "createdAt": "2026-11-27T21:13:05Z",
+      "pushedAt": "2026-12-22T07:09:46Z",
+      "downloadCount": 17,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.4.0",
+          "publishedAt": "2026-12-22T07:12:18Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.4.0",
+        "fileName": "MarkIt-v0.4.0.apk",
+        "apkUrl": "https://github.com/dgmltn/MarkIt/releases/download/v0.4.0/MarkIt-v0.4.0.apk",
+        "size": 1829762,
+        "publishedAt": "2026-12-22T07:12:18Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:12:18Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "graphics",
+        "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1505464686,
+      "name": "WhaleWorld-Tidebook",
+      "fullName": "Yowane-Hakudesu/WhaleWorld-Tidebook",
+      "owner": {
+        "login": "Yowane-Hakudesu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/352363820?v=4"
+      },
+      "description": "Whale World · 潮汐手账 | 陪溟月在海边小镇生活。竖屏 2D 安卓游戏，探索、AI 陪伴与居民故事。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Yowane-Hakudesu/WhaleWorld-Tidebook",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": null,
+      "topics": [
+        "2d-game",
+        "ai-companion",
+        "android",
+        "apk",
+        "cozy-game",
+        "life-simulation",
+        "pixel-art",
+        "whale-world"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Yowane-Hakudesu/WhaleWorld-Tidebook/releases{/id}",
+      "updatedAt": "2026-12-21T13:49:41Z",
+      "createdAt": "2026-12-21T10:13:15Z",
+      "pushedAt": "2026-12-22T07:10:48Z",
+      "downloadCount": 61,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.3.11",
+          "publishedAt": "2026-12-22T07:10:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.3.11",
+        "fileName": "WhaleWorld-1.3.11.apk",
+        "apkUrl": "https://github.com/Yowane-Hakudesu/WhaleWorld-Tidebook/releases/download/v1.3.11/WhaleWorld-1.3.11.apk",
+        "size": 46846547,
+        "publishedAt": "2026-12-22T07:10:58Z"
+      },
+      "latestReleaseDate": "2026-12-22T07:10:58Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "graphics",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1458853211,
+      "name": "clearcut",
+      "fullName": "CustomGPTer/clearcut",
+      "owner": {
+        "login": "CustomGPTer",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/215191807?v=4"
+      },
+      "description": "Clearcut: A background remover that works on your phone. One tap cuts the subject out of a photo, and hand tools tidy the rest. Save it see-through, put something new behind it, or make it a WhatsApp sticker. Your photos are never uploaded. Free Android app (APK). No adverts. Download: torusapps.com/clearcut",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/CustomGPTer/clearcut",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": null,
+      "topics": [
+        "android",
+        "android-app",
+        "apk",
+        "background-remover",
+        "free",
+        "no-ads",
+        "photo-editor",
+        "privacy",
+        "torus-apps"
+      ],
+      "releasesUrl": "https://api.github.com/repos/CustomGPTer/clearcut/releases{/id}",
+      "updatedAt": "2026-12-21T15:52:41Z",
+      "createdAt": "2026-11-15T13:53:38Z",
+      "pushedAt": "2026-12-21T11:21:09Z",
+      "downloadCount": 132,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4.3",
+          "publishedAt": "2026-12-21T11:21:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4.3",
+        "fileName": "Clearcut.apk",
+        "apkUrl": "https://github.com/CustomGPTer/clearcut/releases/download/v1.4.3/Clearcut.apk",
+        "size": 103723813,
+        "publishedAt": "2026-12-21T11:21:09Z"
+      },
+      "latestReleaseDate": "2026-12-21T11:21:09Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "gallery",
+        "graphics",
+        "messaging",
+        "security",
+        "tools",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1496573900,
+      "name": "Dotweave",
+      "fullName": "phonedu/Dotweave",
+      "owner": {
+        "login": "phonedu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/135960865?v=4"
+      },
+      "description": "Local-first cross-device pixel art and frame-by-frame animation editor.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/phonedu/Dotweave",
+      "stargazersCount": 1,
+      "forksCount": 0,
+      "language": "Rust",
+      "topics": [
+        "android",
+        "animation",
+        "canvas",
+        "frame-animation",
+        "gif",
+        "linux",
+        "local-first",
+        "pixel-art",
+        "pixel-art-editor",
+        "pixel-editor",
+        "pwa",
+        "rust",
+        "sprite-editor",
+        "spritesheet",
+        "tauri",
+        "wasm",
+        "webassembly",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/phonedu/Dotweave/releases{/id}",
+      "updatedAt": "2026-12-16T23:12:53Z",
+      "createdAt": "2026-12-14T16:04:44Z",
+      "pushedAt": "2026-12-22T08:17:10Z",
+      "downloadCount": 74,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.1.9",
+          "publishedAt": "2026-12-15T13:41:19Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.1.9",
+        "fileName": "Dotweave_0.1.9_arm64.apk",
+        "apkUrl": "https://github.com/phonedu/Dotweave/releases/download/v0.1.9/Dotweave_0.1.9_arm64.apk",
+        "size": 12935896,
+        "publishedAt": "2026-12-15T13:41:19Z"
+      },
+      "latestReleaseDate": "2026-12-15T13:41:19Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "draw",
+        "graphics",
+        "new-releases"
       ]
     }
   ]

@@ -4,7 +4,7 @@
   "name": "Launcher",
   "stringKey": "cat_name_launcher",
   "platform": "android",
-  "lastUpdated": "2026-12-22T08:40:52.921524Z",
+  "lastUpdated": "2026-12-23T08:35:06.757981Z",
   "totalCount": 69,
   "repositories": [
     {
@@ -18,45 +18,42 @@
       "description": "给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/pengchujin/aerial-tv",
-      "stargazersCount": 15154,
-      "forksCount": 1308,
+      "stargazersCount": 15275,
+      "forksCount": 1314,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/pengchujin/aerial-tv/releases{/id}",
-      "updatedAt": "2026-12-21T11:03:06Z",
+      "updatedAt": "2026-12-23T08:35:10Z",
       "createdAt": "2026-10-20T09:13:06Z",
-      "pushedAt": "2026-12-21T01:53:22Z",
-      "downloadCount": 261696,
-      "openIssuesCount": 387,
+      "pushedAt": "2026-12-23T05:29:31Z",
+      "downloadCount": 266688,
+      "openIssuesCount": 383,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.34",
-          "publishedAt": "2026-12-21T01:52:07Z"
+          "tag": "v2.35",
+          "publishedAt": "2026-12-23T05:28:18Z"
         }
       },
       "androidApk": {
-        "tag": "v2.34",
+        "tag": "v2.35",
         "fileName": "aerial-guard.apk",
-        "apkUrl": "https://github.com/pengchujin/aerial-tv/releases/download/v2.34/aerial-guard.apk",
-        "size": 3274031,
-        "publishedAt": "2026-12-21T01:52:07Z"
+        "apkUrl": "https://github.com/pengchujin/aerial-tv/releases/download/v2.35/aerial-guard.apk",
+        "size": 3274584,
+        "publishedAt": "2026-12-23T05:28:18Z"
       },
-      "latestReleaseDate": "2026-12-21T01:52:07Z",
+      "latestReleaseDate": "2026-12-23T05:28:18Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 4908.39,
+      "trendingScore": 4869.21,
       "iconUrl": "https://raw.githubusercontent.com/pengchujin/aerial-tv/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v1",
-          "v2+"
-        ],
-        "sha256": "f585c750162d051bd84960fe6a92abb3e29e85c15477166c3d292e31b589a8f9",
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -64,7 +61,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": "2026-12-21T08:51:52Z"
+        "checkedAt": null
       },
       "categories": [
         "launcher",
@@ -83,8 +80,8 @@
       "description": "No clever tagline needed.",
       "defaultBranch": "16-dev",
       "htmlUrl": "https://github.com/LawnchairLauncher/lawnchair",
-      "stargazersCount": 14237,
-      "forksCount": 1936,
+      "stargazersCount": 14252,
+      "forksCount": 1949,
       "language": "Java",
       "topics": [
         "android",
@@ -96,11 +93,11 @@
         "launcher3"
       ],
       "releasesUrl": "https://api.github.com/repos/LawnchairLauncher/lawnchair/releases{/id}",
-      "updatedAt": "2026-12-21T09:01:46Z",
+      "updatedAt": "2026-12-23T06:49:56Z",
       "createdAt": "2017-03-03T13:12:58Z",
-      "pushedAt": "2026-12-21T01:42:14Z",
-      "downloadCount": 2874218,
-      "openIssuesCount": 883,
+      "pushedAt": "2026-12-22T22:53:25Z",
+      "downloadCount": 2879773,
+      "openIssuesCount": 890,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -117,9 +114,9 @@
         "publishedAt": "2018-07-23T19:02:30Z"
       },
       "latestReleaseDate": "2018-07-23T19:02:30Z",
-      "releaseRecency": 3072,
-      "releaseRecencyText": "Released 3072 days ago",
-      "trendingScore": 148.56,
+      "releaseRecency": 3074,
+      "releaseRecencyText": "Released 3074 days ago",
+      "trendingScore": 148.6,
       "iconUrl": "https://raw.githubusercontent.com/LawnchairLauncher/lawnchair/16-dev/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -156,8 +153,8 @@
       "description": "A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen. One button to undo.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/simbasjungles/free-my-tv",
-      "stargazersCount": 7290,
-      "forksCount": 1326,
+      "stargazersCount": 7307,
+      "forksCount": 1327,
       "language": "Java",
       "topics": [
         "android-tv",
@@ -173,11 +170,11 @@
         "webos"
       ],
       "releasesUrl": "https://api.github.com/repos/simbasjungles/free-my-tv/releases{/id}",
-      "updatedAt": "2026-12-22T06:36:40Z",
+      "updatedAt": "2026-12-23T08:27:45Z",
       "createdAt": "2026-10-19T19:29:01Z",
       "pushedAt": "2026-12-22T05:42:06Z",
-      "downloadCount": 77777,
-      "openIssuesCount": 106,
+      "downloadCount": 79777,
+      "openIssuesCount": 113,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -194,15 +191,19 @@
         "publishedAt": "2026-12-22T05:42:07Z"
       },
       "latestReleaseDate": "2026-12-22T05:42:07Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 2299.44,
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "ec312ede2a089f67e189021cb7d3bfa5bd8f4927fc8e9e23e7ab01e9a72cb6d5",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -210,7 +211,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-23T08:51:51Z"
       },
       "categories": [
         "ai-chat",
@@ -231,8 +232,8 @@
       "description": "A search-focused Android launcher",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/MM2-0/Kvaesitso",
-      "stargazersCount": 5539,
-      "forksCount": 337,
+      "stargazersCount": 5542,
+      "forksCount": 342,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -241,11 +242,11 @@
         "launcher"
       ],
       "releasesUrl": "https://api.github.com/repos/MM2-0/Kvaesitso/releases{/id}",
-      "updatedAt": "2026-12-21T09:34:50Z",
+      "updatedAt": "2026-12-23T04:49:51Z",
       "createdAt": "2021-09-18T21:35:28Z",
       "pushedAt": "2026-12-20T14:31:44Z",
-      "downloadCount": 401702,
-      "openIssuesCount": 727,
+      "downloadCount": 405215,
+      "openIssuesCount": 735,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -262,9 +263,9 @@
         "publishedAt": "2026-12-20T14:31:45Z"
       },
       "latestReleaseDate": "2026-12-20T14:31:45Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 156.73,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 156.7,
       "iconUrl": "https://raw.githubusercontent.com/MM2-0/Kvaesitso/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -298,15 +299,15 @@
       "description": "Fold Craft Launcher, an Android Minecraft : Java Edition launcher.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FCL-Team/FoldCraftLauncher",
-      "stargazersCount": 5427,
-      "forksCount": 417,
+      "stargazersCount": 5435,
+      "forksCount": 420,
       "language": "Java",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/FCL-Team/FoldCraftLauncher/releases{/id}",
-      "updatedAt": "2026-12-22T07:02:23Z",
+      "updatedAt": "2026-12-23T07:26:41Z",
       "createdAt": "2022-10-19T10:12:18Z",
-      "pushedAt": "2026-12-22T05:08:35Z",
-      "downloadCount": 9979866,
+      "pushedAt": "2026-12-22T23:51:35Z",
+      "downloadCount": 9991151,
       "openIssuesCount": 363,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -324,8 +325,9 @@
         "publishedAt": "2026-12-22T02:38:17Z"
       },
       "latestReleaseDate": "2026-12-22T02:38:17Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 91.28,
       "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -361,8 +363,8 @@
       "description": "Minimal AF Launcher for Android. Reduce your screen time. Daily wallpapers.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/tanujnotes/Olauncher",
-      "stargazersCount": 4082,
-      "forksCount": 590,
+      "stargazersCount": 4084,
+      "forksCount": 593,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -378,11 +380,11 @@
         "wallpaper"
       ],
       "releasesUrl": "https://api.github.com/repos/tanujnotes/Olauncher/releases{/id}",
-      "updatedAt": "2026-12-21T08:43:03Z",
+      "updatedAt": "2026-12-22T12:55:45Z",
       "createdAt": "2020-07-10T13:16:58Z",
       "pushedAt": "2026-11-26T10:04:23Z",
-      "downloadCount": 61592,
-      "openIssuesCount": 23,
+      "downloadCount": 61958,
+      "openIssuesCount": 24,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -399,9 +401,9 @@
         "publishedAt": "2026-09-17T10:29:29Z"
       },
       "latestReleaseDate": "2026-09-17T10:29:29Z",
-      "releaseRecency": 95,
-      "releaseRecencyText": "Released 95 days ago",
-      "trendingScore": 106.68,
+      "releaseRecency": 96,
+      "releaseRecencyText": "Released 96 days ago",
+      "trendingScore": 106.67,
       "iconUrl": "https://raw.githubusercontent.com/tanujnotes/Olauncher/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -439,8 +441,8 @@
       "description": "免 ROOT 免 Termux，在手机上跑 DeepSeek Harness。完整 Ubuntu 环境 + proroot 零 ptrace 开销 · AI 输出实时上屏 · ADB 直连 · 数据不丢",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/DSH-APP/DSHA",
-      "stargazersCount": 4011,
-      "forksCount": 249,
+      "stargazersCount": 4023,
+      "forksCount": 251,
       "language": "Java",
       "topics": [
         "android",
@@ -455,11 +457,11 @@
         "webui"
       ],
       "releasesUrl": "https://api.github.com/repos/DSH-APP/DSHA/releases{/id}",
-      "updatedAt": "2026-12-21T11:09:19Z",
+      "updatedAt": "2026-12-23T04:14:59Z",
       "createdAt": "2026-08-14T16:52:02Z",
       "pushedAt": "2026-11-27T04:39:25Z",
-      "downloadCount": 321859,
-      "openIssuesCount": 122,
+      "downloadCount": 323946,
+      "openIssuesCount": 123,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -476,9 +478,9 @@
         "publishedAt": "2026-11-10T18:33:02Z"
       },
       "latestReleaseDate": "2026-11-10T18:33:02Z",
-      "releaseRecency": 40,
-      "releaseRecencyText": "Released 40 days ago",
-      "trendingScore": 678.72,
+      "releaseRecency": 42,
+      "releaseRecencyText": "Released 42 days ago",
+      "trendingScore": 670.92,
       "iconUrl": "https://raw.githubusercontent.com/DSH-APP/DSHA/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -515,8 +517,8 @@
       "description": "A community-built phone app for Clean Your TV: clean up an Android TV from your phone. No laptop, no coding agent, nothing uninstalled.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/udhaykumarbala/cleanyourtv-app",
-      "stargazersCount": 2885,
-      "forksCount": 285,
+      "stargazersCount": 2903,
+      "forksCount": 288,
       "language": "Kotlin",
       "topics": [
         "adb",
@@ -527,11 +529,11 @@
         "launcher"
       ],
       "releasesUrl": "https://api.github.com/repos/udhaykumarbala/cleanyourtv-app/releases{/id}",
-      "updatedAt": "2026-12-21T10:53:08Z",
+      "updatedAt": "2026-12-23T07:17:02Z",
       "createdAt": "2026-10-21T12:42:09Z",
       "pushedAt": "2026-11-03T17:11:51Z",
-      "downloadCount": 605941,
-      "openIssuesCount": 15185,
+      "downloadCount": 611098,
+      "openIssuesCount": 15384,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -548,9 +550,9 @@
         "publishedAt": "2026-11-03T10:18:35Z"
       },
       "latestReleaseDate": "2026-11-03T10:18:35Z",
-      "releaseRecency": 48,
-      "releaseRecencyText": "Released 48 days ago",
-      "trendingScore": 981.67,
+      "releaseRecency": 49,
+      "releaseRecencyText": "Released 49 days ago",
+      "trendingScore": 956.45,
       "iconUrl": "https://raw.githubusercontent.com/udhaykumarbala/cleanyourtv-app/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -587,8 +589,8 @@
       "description": "A Minecraft: Java Edition Launcher for Android and iOS based on PojavLauncher. This repository contains source code for Android platform.",
       "defaultBranch": "v3_openjdk",
       "htmlUrl": "https://github.com/AngelAuraMC/Amethyst-Android",
-      "stargazersCount": 2536,
-      "forksCount": 622,
+      "stargazersCount": 2543,
+      "forksCount": 627,
       "language": "C",
       "topics": [
         "android",
@@ -596,10 +598,10 @@
         "minecraft-launcher"
       ],
       "releasesUrl": "https://api.github.com/repos/AngelAuraMC/Amethyst-Android/releases{/id}",
-      "updatedAt": "2026-12-21T08:22:39Z",
+      "updatedAt": "2026-12-23T08:12:11Z",
       "createdAt": "2025-05-16T19:43:17Z",
       "pushedAt": "2026-12-19T17:35:44Z",
-      "downloadCount": 248057,
+      "downloadCount": 250381,
       "openIssuesCount": 70,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -617,9 +619,9 @@
         "publishedAt": "2026-07-31T03:09:40Z"
       },
       "latestReleaseDate": "2026-07-31T03:09:40Z",
-      "releaseRecency": 143,
-      "releaseRecencyText": "Released 143 days ago",
-      "trendingScore": 117.0,
+      "releaseRecency": 145,
+      "releaseRecencyText": "Released 145 days ago",
+      "trendingScore": 116.94,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -654,8 +656,8 @@
       "description": "A Minecraft: Java Edition Launcher for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ZalithLauncher/ZalithLauncher2",
-      "stargazersCount": 2478,
-      "forksCount": 782,
+      "stargazersCount": 2482,
+      "forksCount": 793,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -669,11 +671,11 @@
         "zalithlauncher"
       ],
       "releasesUrl": "https://api.github.com/repos/ZalithLauncher/ZalithLauncher2/releases{/id}",
-      "updatedAt": "2026-12-21T03:47:01Z",
+      "updatedAt": "2026-12-23T06:00:53Z",
       "createdAt": "2025-03-24T12:30:06Z",
-      "pushedAt": "2026-12-21T11:22:23Z",
-      "downloadCount": 4176403,
-      "openIssuesCount": 142,
+      "pushedAt": "2026-12-21T21:35:00Z",
+      "downloadCount": 4195092,
+      "openIssuesCount": 140,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -690,9 +692,9 @@
         "publishedAt": "2026-12-12T11:51:50Z"
       },
       "latestReleaseDate": "2026-12-12T11:51:50Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 164.92,
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 164.81,
       "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -717,71 +719,6 @@
       ]
     },
     {
-      "id": 275966393,
-      "name": "Neo-Launcher",
-      "fullName": "NeoApplications/Neo-Launcher",
-      "owner": {
-        "login": "NeoApplications",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/101910870?v=4"
-      },
-      "description": "Neo-Launcher",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/NeoApplications/Neo-Launcher",
-      "stargazersCount": 2192,
-      "forksCount": 174,
-      "language": "Java",
-      "topics": [
-        "android",
-        "launcher"
-      ],
-      "releasesUrl": "https://api.github.com/repos/NeoApplications/Neo-Launcher/releases{/id}",
-      "updatedAt": "2026-12-20T06:34:00Z",
-      "createdAt": "2020-06-30T01:32:31Z",
-      "pushedAt": "2026-12-20T23:48:31Z",
-      "downloadCount": 149682,
-      "openIssuesCount": 134,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "0.9.3",
-          "publishedAt": "2023-12-18T21:59:01Z"
-        }
-      },
-      "androidApk": {
-        "tag": "0.9.3",
-        "fileName": "NeoLauncher-release.apk",
-        "apkUrl": "https://github.com/NeoApplications/Neo-Launcher/releases/download/0.9.3/NeoLauncher-release.apk",
-        "size": 23344074,
-        "publishedAt": "2023-12-18T21:59:01Z"
-      },
-      "latestReleaseDate": "2023-12-18T21:59:01Z",
-      "releaseRecency": 1098,
-      "releaseRecencyText": "Released 1098 days ago",
-      "trendingScore": 70.54,
-      "iconUrl": "https://raw.githubusercontent.com/NeoApplications/Neo-Launcher/main/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "launcher",
-        "productivity",
-        "trending"
-      ]
-    },
-    {
       "id": 16923112,
       "name": "ActivityLauncher",
       "fullName": "ActivityLauncher/ActivityLauncher",
@@ -792,18 +729,18 @@
       "description": "Activity launcher creates shortcuts for any installed app and hidden activities to launch them with ease",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/ActivityLauncher/ActivityLauncher",
-      "stargazersCount": 2187,
-      "forksCount": 576,
+      "stargazersCount": 2192,
+      "forksCount": 582,
       "language": "Kotlin",
       "topics": [
         "android",
         "java"
       ],
       "releasesUrl": "https://api.github.com/repos/ActivityLauncher/ActivityLauncher/releases{/id}",
-      "updatedAt": "2026-12-21T02:55:44Z",
+      "updatedAt": "2026-12-22T22:25:08Z",
       "createdAt": "2014-02-17T19:00:28Z",
       "pushedAt": "2026-12-14T14:54:17Z",
-      "downloadCount": 153074,
+      "downloadCount": 154744,
       "openIssuesCount": 20,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -821,10 +758,10 @@
         "publishedAt": "2026-11-25T17:10:01Z"
       },
       "latestReleaseDate": "2026-11-25T17:10:01Z",
-      "releaseRecency": 25,
-      "releaseRecencyText": "Released 25 days ago",
-      "trendingScore": 39.33,
-      "iconUrl": "https://raw.githubusercontent.com/ActivityLauncher/ActivityLauncher/master/app/src/main/ic_launcher-web.png",
+      "releaseRecency": 27,
+      "releaseRecencyText": "Released 27 days ago",
+      "trendingScore": 39.35,
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -946,8 +883,8 @@
       "description": "A new lease on life for your vehicle’s Android screen.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/lordnordic-debug/StradaOS",
-      "stargazersCount": 849,
-      "forksCount": 120,
+      "stargazersCount": 937,
+      "forksCount": 127,
       "language": "Java",
       "topics": [
         "android",
@@ -963,11 +900,11 @@
         "openstreetmap"
       ],
       "releasesUrl": "https://api.github.com/repos/lordnordic-debug/StradaOS/releases{/id}",
-      "updatedAt": "2026-12-22T08:23:38Z",
+      "updatedAt": "2026-12-23T08:30:29Z",
       "createdAt": "2026-11-04T16:15:37Z",
-      "pushedAt": "2026-12-22T07:07:43Z",
-      "downloadCount": 41546,
-      "openIssuesCount": 48,
+      "pushedAt": "2026-12-23T05:33:46Z",
+      "downloadCount": 49479,
+      "openIssuesCount": 50,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -984,8 +921,9 @@
         "publishedAt": "2026-12-21T15:44:19Z"
       },
       "latestReleaseDate": "2026-12-21T15:44:19Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 450.42,
       "iconUrl": "https://raw.githubusercontent.com/lordnordic-debug/StradaOS/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1010,76 +948,6 @@
       ]
     },
     {
-      "id": 1138813964,
-      "name": "at4k",
-      "fullName": "avadhesh18/at4k",
-      "owner": {
-        "login": "avadhesh18",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/7838916?v=4"
-      },
-      "description": "AT4K Launcher",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/avadhesh18/at4k",
-      "stargazersCount": 803,
-      "forksCount": 10,
-      "language": null,
-      "topics": [
-        "android",
-        "android-app",
-        "android-tv",
-        "apple-tv",
-        "launcher",
-        "launcher-application",
-        "lawnchair"
-      ],
-      "releasesUrl": "https://api.github.com/repos/avadhesh18/at4k/releases{/id}",
-      "updatedAt": "2026-12-19T06:32:56Z",
-      "createdAt": "2026-01-21T06:35:25Z",
-      "pushedAt": "2026-12-04T12:13:29Z",
-      "downloadCount": 23204,
-      "openIssuesCount": 47,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.4",
-          "publishedAt": "2026-12-04T12:13:29Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.4",
-        "fileName": "app-release.apk",
-        "apkUrl": "https://github.com/avadhesh18/at4k/releases/download/v1.4/app-release.apk",
-        "size": 8840869,
-        "publishedAt": "2026-12-04T12:13:29Z"
-      },
-      "latestReleaseDate": "2026-12-04T12:13:29Z",
-      "releaseRecency": 16,
-      "releaseRecencyText": "Released 16 days ago",
-      "trendingScore": 70.08,
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "launcher",
-        "productivity",
-        "trending"
-      ]
-    },
-    {
       "id": 1418828130,
       "name": "Supernova",
       "fullName": "tanujnotes/Supernova",
@@ -1090,8 +958,8 @@
       "description": "Infinitely customisable Android launcher.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/tanujnotes/Supernova",
-      "stargazersCount": 775,
-      "forksCount": 70,
+      "stargazersCount": 805,
+      "forksCount": 72,
       "language": "Kotlin",
       "topics": [
         "android-app",
@@ -1104,11 +972,11 @@
         "nova-launcher-alternative"
       ],
       "releasesUrl": "https://api.github.com/repos/tanujnotes/Supernova/releases{/id}",
-      "updatedAt": "2026-12-22T07:37:24Z",
+      "updatedAt": "2026-12-23T07:59:02Z",
       "createdAt": "2026-10-14T11:52:18Z",
-      "pushedAt": "2026-12-22T08:14:03Z",
-      "downloadCount": 21294,
-      "openIssuesCount": 16,
+      "pushedAt": "2026-12-22T11:13:18Z",
+      "downloadCount": 22591,
+      "openIssuesCount": 20,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1125,8 +993,9 @@
         "publishedAt": "2026-12-22T05:20:10Z"
       },
       "latestReleaseDate": "2026-12-22T05:20:10Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 270.33,
       "iconUrl": "https://raw.githubusercontent.com/tanujnotes/Supernova/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1151,6 +1020,76 @@
       ]
     },
     {
+      "id": 1138813964,
+      "name": "at4k",
+      "fullName": "avadhesh18/at4k",
+      "owner": {
+        "login": "avadhesh18",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7838916?v=4"
+      },
+      "description": "AT4K Launcher",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/avadhesh18/at4k",
+      "stargazersCount": 804,
+      "forksCount": 10,
+      "language": null,
+      "topics": [
+        "android",
+        "android-app",
+        "android-tv",
+        "apple-tv",
+        "launcher",
+        "launcher-application",
+        "lawnchair"
+      ],
+      "releasesUrl": "https://api.github.com/repos/avadhesh18/at4k/releases{/id}",
+      "updatedAt": "2026-12-22T22:01:14Z",
+      "createdAt": "2026-01-21T06:35:25Z",
+      "pushedAt": "2026-12-04T12:13:29Z",
+      "downloadCount": 23581,
+      "openIssuesCount": 47,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.4",
+          "publishedAt": "2026-12-04T12:13:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.4",
+        "fileName": "app-release.apk",
+        "apkUrl": "https://github.com/avadhesh18/at4k/releases/download/v1.4/app-release.apk",
+        "size": 8840869,
+        "publishedAt": "2026-12-04T12:13:29Z"
+      },
+      "latestReleaseDate": "2026-12-04T12:13:29Z",
+      "releaseRecency": 18,
+      "releaseRecencyText": "Released 18 days ago",
+      "trendingScore": 69.86,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "launcher",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
       "id": 255363244,
       "name": "Prism",
       "fullName": "Hash-Studios/Prism",
@@ -1161,7 +1100,7 @@
       "description": "Prism is an open-source Flutter wallpapers and home screen setups app for Android and iOS, with community uploads, curated collections, and AI wallpaper generation.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Hash-Studios/Prism",
-      "stargazersCount": 684,
+      "stargazersCount": 685,
       "forksCount": 150,
       "language": "Dart",
       "topics": [
@@ -1182,10 +1121,10 @@
         "wallpaper"
       ],
       "releasesUrl": "https://api.github.com/repos/Hash-Studios/Prism/releases{/id}",
-      "updatedAt": "2026-12-12T15:59:43Z",
+      "updatedAt": "2026-12-22T15:20:50Z",
       "createdAt": "2020-04-13T15:16:38Z",
-      "pushedAt": "2026-12-19T10:14:20Z",
-      "downloadCount": 13679,
+      "pushedAt": "2026-12-23T08:04:48Z",
+      "downloadCount": 13722,
       "openIssuesCount": 19,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1203,10 +1142,10 @@
         "publishedAt": "2026-12-15T14:54:37Z"
       },
       "latestReleaseDate": "2026-12-15T14:54:37Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 25.2,
-      "iconUrl": "https://raw.githubusercontent.com/Hash-Studios/Prism/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 26.61,
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1240,8 +1179,8 @@
       "description": "A minimal, open-source Android TV launcher featuring WiFi data usage widget, an inbuilt OLED friendly screensaver, and improved UX. A customized fork of FLauncher.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/leanbitlab-org/LtvLauncher",
-      "stargazersCount": 537,
-      "forksCount": 143,
+      "stargazersCount": 540,
+      "forksCount": 145,
       "language": "Dart",
       "topics": [
         "android",
@@ -1257,11 +1196,11 @@
         "open-source"
       ],
       "releasesUrl": "https://api.github.com/repos/leanbitlab-org/LtvLauncher/releases{/id}",
-      "updatedAt": "2026-12-22T04:19:50Z",
+      "updatedAt": "2026-12-23T05:10:39Z",
       "createdAt": "2026-01-16T09:17:29Z",
-      "pushedAt": "2026-12-22T05:32:47Z",
-      "downloadCount": 76107,
-      "openIssuesCount": 6,
+      "pushedAt": "2026-12-23T04:47:06Z",
+      "downloadCount": 76994,
+      "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1278,8 +1217,9 @@
         "publishedAt": "2026-12-21T22:23:49Z"
       },
       "latestReleaseDate": "2026-12-21T22:23:49Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 52.76,
       "iconUrl": "https://raw.githubusercontent.com/leanbitlab-org/LtvLauncher/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1315,7 +1255,7 @@
       "description": "A minimalist android launcher to help you quit your phone addiction",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/GeorgeClensy/Escape-Launcher",
-      "stargazersCount": 503,
+      "stargazersCount": 505,
       "forksCount": 63,
       "language": "Kotlin",
       "topics": [
@@ -1340,10 +1280,10 @@
         "self-improvement"
       ],
       "releasesUrl": "https://api.github.com/repos/GeorgeClensy/Escape-Launcher/releases{/id}",
-      "updatedAt": "2026-12-20T22:57:04Z",
+      "updatedAt": "2026-12-22T11:24:44Z",
       "createdAt": "2024-08-22T16:33:22Z",
       "pushedAt": "2026-12-17T22:56:45Z",
-      "downloadCount": 15335,
+      "downloadCount": 15424,
       "openIssuesCount": 35,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1361,9 +1301,9 @@
         "publishedAt": "2026-01-02T20:22:12Z"
       },
       "latestReleaseDate": "2026-01-02T20:22:12Z",
-      "releaseRecency": 352,
-      "releaseRecencyText": "Released 352 days ago",
-      "trendingScore": 110.84,
+      "releaseRecency": 354,
+      "releaseRecencyText": "Released 354 days ago",
+      "trendingScore": 110.85,
       "iconUrl": "https://raw.githubusercontent.com/GeorgeClensy/Escape-Launcher/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1413,8 +1353,8 @@
       "releasesUrl": "https://api.github.com/repos/Elnix90/Dragon-Launcher/releases{/id}",
       "updatedAt": "2026-12-19T16:13:29Z",
       "createdAt": "2025-11-26T16:56:54Z",
-      "pushedAt": "2026-12-19T14:37:40Z",
-      "downloadCount": 28204,
+      "pushedAt": "2026-12-21T12:38:50Z",
+      "downloadCount": 28602,
       "openIssuesCount": 18,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1432,9 +1372,9 @@
         "publishedAt": "2026-12-19T14:37:40Z"
       },
       "latestReleaseDate": "2026-12-19T14:37:40Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 78.66,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 78.57,
       "iconUrl": "https://raw.githubusercontent.com/Elnix90/Dragon-Launcher/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1469,8 +1409,8 @@
       "description": "Minimal Launcher app for Android. Customized olauncher as I just started learning kotlin . ",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/CodeWorksCreativeHub/mLauncher",
-      "stargazersCount": 332,
-      "forksCount": 39,
+      "stargazersCount": 333,
+      "forksCount": 40,
       "language": "Kotlin",
       "topics": [
         "ad-free",
@@ -1495,10 +1435,10 @@
         "viewmodel"
       ],
       "releasesUrl": "https://api.github.com/repos/CodeWorksCreativeHub/mLauncher/releases{/id}",
-      "updatedAt": "2026-12-20T21:30:46Z",
+      "updatedAt": "2026-12-21T15:45:00Z",
       "createdAt": "2022-12-09T09:29:03Z",
-      "pushedAt": "2026-12-21T05:54:00Z",
-      "downloadCount": 44258,
+      "pushedAt": "2026-12-23T04:08:46Z",
+      "downloadCount": 44732,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1516,9 +1456,9 @@
         "publishedAt": "2026-11-13T19:47:29Z"
       },
       "latestReleaseDate": "2026-11-13T19:47:29Z",
-      "releaseRecency": 37,
-      "releaseRecencyText": "Released 37 days ago",
-      "trendingScore": 103.51,
+      "releaseRecency": 39,
+      "releaseRecencyText": "Released 39 days ago",
+      "trendingScore": 103.52,
       "iconUrl": "https://raw.githubusercontent.com/CodeWorksCreativeHub/mLauncher/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1554,8 +1494,8 @@
       "description": "归藏电视：适配国内小米电视的简洁 Android 桌面，大字列表、壁纸轮播与 HDMI 直达。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/op7418/guizang-tv",
-      "stargazersCount": 308,
-      "forksCount": 38,
+      "stargazersCount": 310,
+      "forksCount": 39,
       "language": "Java",
       "topics": [
         "android-tv",
@@ -1565,10 +1505,10 @@
         "xiaomi"
       ],
       "releasesUrl": "https://api.github.com/repos/op7418/guizang-tv/releases{/id}",
-      "updatedAt": "2026-12-10T11:01:59Z",
+      "updatedAt": "2026-12-23T02:48:12Z",
       "createdAt": "2026-10-20T15:00:29Z",
       "pushedAt": "2026-10-22T03:49:08Z",
-      "downloadCount": 2177,
+      "downloadCount": 2203,
       "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1586,9 +1526,9 @@
         "publishedAt": "2026-10-21T07:06:54Z"
       },
       "latestReleaseDate": "2026-10-21T07:06:54Z",
-      "releaseRecency": 61,
-      "releaseRecencyText": "Released 61 days ago",
-      "trendingScore": 103.74,
+      "releaseRecency": 63,
+      "releaseRecencyText": "Released 63 days ago",
+      "trendingScore": 126.41,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -1612,6 +1552,94 @@
         "wallpaper",
         "productivity",
         "trending"
+      ]
+    },
+    {
+      "id": 1480982947,
+      "name": "openLauncher",
+      "fullName": "bonfiglioalessio/openLauncher",
+      "owner": {
+        "login": "bonfiglioalessio",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/52224078?v=4"
+      },
+      "description": "Minimalist, fast Niagara-inspired Android launcher built with Kotlin and Jetpack Compose",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/bonfiglioalessio/openLauncher",
+      "stargazersCount": 259,
+      "forksCount": 17,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "android-launcher",
+        "f-droid",
+        "fdroid",
+        "foss",
+        "gplv3",
+        "homescreen",
+        "icon-pack",
+        "jetpack-compose",
+        "kotlin",
+        "launcher",
+        "material3",
+        "minimalist",
+        "minimalist-launcher",
+        "niagara",
+        "obtainium",
+        "offline",
+        "open-source",
+        "privacy"
+      ],
+      "releasesUrl": "https://api.github.com/repos/bonfiglioalessio/openLauncher/releases{/id}",
+      "updatedAt": "2026-12-23T06:55:12Z",
+      "createdAt": "2026-12-02T16:16:08Z",
+      "pushedAt": "2026-12-22T15:07:25Z",
+      "downloadCount": 4408,
+      "openIssuesCount": 9,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.6.0",
+          "publishedAt": "2026-12-19T13:04:44Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.6.0",
+        "fileName": "OpenLauncher-v1.6.0.apk",
+        "apkUrl": "https://github.com/bonfiglioalessio/openLauncher/releases/download/v1.6.0/OpenLauncher-v1.6.0.apk",
+        "size": 2683060,
+        "publishedAt": "2026-12-19T13:04:44Z"
+      },
+      "latestReleaseDate": "2026-12-19T13:04:44Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 362.0,
+      "iconUrl": "https://raw.githubusercontent.com/bonfiglioalessio/openLauncher/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "c5237e823c7eab749c585fa44582820f202467a8b612e85d9724c0e57a744738",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T09:07:37Z"
+      },
+      "categories": [
+        "icon-pack",
+        "launcher",
+        "security",
+        "productivity",
+        "trending",
+        "new-releases"
       ]
     },
     {
@@ -1675,11 +1703,14 @@
       "releaseRecencyText": "Released today",
       "iconUrl": "https://raw.githubusercontent.com/IrvingGuerra/litedash/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "0825ca8912eb62ffc8250e41fbc68d3ed073979ea96715636ff33f4c07b37420",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -1687,7 +1718,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-23T08:51:53Z"
       },
       "categories": [
         "launcher",
@@ -1695,93 +1726,6 @@
         "radio",
         "unit-converter",
         "productivity",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1480982947,
-      "name": "openLauncher",
-      "fullName": "bonfiglioalessio/openLauncher",
-      "owner": {
-        "login": "bonfiglioalessio",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/52224078?v=4"
-      },
-      "description": "Minimalist, fast Niagara-inspired Android launcher built with Kotlin and Jetpack Compose",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/bonfiglioalessio/openLauncher",
-      "stargazersCount": 231,
-      "forksCount": 16,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "android-launcher",
-        "f-droid",
-        "fdroid",
-        "foss",
-        "gplv3",
-        "homescreen",
-        "icon-pack",
-        "jetpack-compose",
-        "kotlin",
-        "launcher",
-        "material3",
-        "minimalist",
-        "minimalist-launcher",
-        "niagara",
-        "obtainium",
-        "offline",
-        "open-source",
-        "privacy"
-      ],
-      "releasesUrl": "https://api.github.com/repos/bonfiglioalessio/openLauncher/releases{/id}",
-      "updatedAt": "2026-12-22T07:56:47Z",
-      "createdAt": "2026-12-02T16:16:08Z",
-      "pushedAt": "2026-12-21T15:42:11Z",
-      "downloadCount": 3939,
-      "openIssuesCount": 9,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.6.0",
-          "publishedAt": "2026-12-19T13:04:44Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.6.0",
-        "fileName": "OpenLauncher-v1.6.0.apk",
-        "apkUrl": "https://github.com/bonfiglioalessio/openLauncher/releases/download/v1.6.0/OpenLauncher-v1.6.0.apk",
-        "size": 2683060,
-        "publishedAt": "2026-12-19T13:04:44Z"
-      },
-      "latestReleaseDate": "2026-12-19T13:04:44Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/bonfiglioalessio/openLauncher/main/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v2+"
-        ],
-        "sha256": "c5237e823c7eab749c585fa44582820f202467a8b612e85d9724c0e57a744738",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-21T09:07:37Z"
-      },
-      "categories": [
-        "icon-pack",
-        "launcher",
-        "security",
-        "productivity",
-        "trending",
         "new-releases"
       ]
     },
@@ -1824,9 +1768,9 @@
       "releasesUrl": "https://api.github.com/repos/fk0u/once-home/releases{/id}",
       "updatedAt": "2026-12-21T21:22:25Z",
       "createdAt": "2026-10-23T13:53:20Z",
-      "pushedAt": "2026-12-22T08:31:32Z",
-      "downloadCount": 7510,
-      "openIssuesCount": 13,
+      "pushedAt": "2026-12-23T08:34:17Z",
+      "downloadCount": 7824,
+      "openIssuesCount": 14,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1843,8 +1787,9 @@
         "publishedAt": "2026-12-20T12:10:17Z"
       },
       "latestReleaseDate": "2026-12-20T12:10:17Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 126.0,
       "iconUrl": "https://raw.githubusercontent.com/fk0u/once-home/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1883,7 +1828,7 @@
       "description": "Take back your Android TV / Google TV: a home screen with no ads, debloat with undo, and a remote on your phone, computer or any browser. No root, no cloud, no account.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/HoangTran0410/tv-remote",
-      "stargazersCount": 180,
+      "stargazersCount": 182,
       "forksCount": 37,
       "language": "Kotlin",
       "topics": [
@@ -1908,11 +1853,11 @@
         "tcl"
       ],
       "releasesUrl": "https://api.github.com/repos/HoangTran0410/tv-remote/releases{/id}",
-      "updatedAt": "2026-12-21T23:37:47Z",
+      "updatedAt": "2026-12-23T04:27:50Z",
       "createdAt": "2026-10-12T17:00:54Z",
-      "pushedAt": "2026-12-22T04:56:30Z",
-      "downloadCount": 1304337,
-      "openIssuesCount": 5,
+      "pushedAt": "2026-12-23T07:31:44Z",
+      "downloadCount": 1324345,
+      "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1929,8 +1874,9 @@
         "publishedAt": "2026-12-18T01:56:20Z"
       },
       "latestReleaseDate": "2026-12-18T01:56:20Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 91.27,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -2128,7 +2074,7 @@
       "updatedAt": "2026-12-12T14:56:30Z",
       "createdAt": "2025-11-24T21:44:06Z",
       "pushedAt": "2026-09-11T12:54:44Z",
-      "downloadCount": 6739,
+      "downloadCount": 6789,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2146,10 +2092,10 @@
         "publishedAt": "2026-08-31T14:22:51Z"
       },
       "latestReleaseDate": "2026-08-31T14:22:51Z",
-      "releaseRecency": 111,
-      "releaseRecencyText": "Released 111 days ago",
-      "trendingScore": 41.29,
-      "iconUrl": "https://raw.githubusercontent.com/FeDeveloper95/Game-Hub/main/app/src/main/ic_launcher-playstore.png",
+      "releaseRecency": 113,
+      "releaseRecencyText": "Released 113 days ago",
+      "trendingScore": 41.26,
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -2187,7 +2133,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Gingerbreadfork/lounge",
       "stargazersCount": 125,
-      "forksCount": 15,
+      "forksCount": 16,
       "language": "Rust",
       "topics": [
         "android-launcher",
@@ -2213,28 +2159,29 @@
       "releasesUrl": "https://api.github.com/repos/Gingerbreadfork/lounge/releases{/id}",
       "updatedAt": "2026-12-21T23:36:25Z",
       "createdAt": "2026-10-18T17:40:34Z",
-      "pushedAt": "2026-12-21T18:18:24Z",
-      "downloadCount": 6620,
-      "openIssuesCount": 7,
+      "pushedAt": "2026-12-23T08:11:18Z",
+      "downloadCount": 7060,
+      "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.0.6",
-          "publishedAt": "2026-12-20T03:36:49Z"
+          "tag": "v1.1.0",
+          "publishedAt": "2026-12-22T19:23:15Z"
         }
       },
       "androidApk": {
-        "tag": "v1.0.6",
-        "fileName": "Lounge-1.0.6.apk",
-        "apkUrl": "https://github.com/Gingerbreadfork/lounge/releases/download/v1.0.6/Lounge-1.0.6.apk",
-        "size": 35670312,
-        "publishedAt": "2026-12-20T03:36:49Z"
+        "tag": "v1.1.0",
+        "fileName": "Lounge-1.1.0.apk",
+        "apkUrl": "https://github.com/Gingerbreadfork/lounge/releases/download/v1.1.0/Lounge-1.1.0.apk",
+        "size": 36555350,
+        "publishedAt": "2026-12-22T19:23:15Z"
       },
-      "latestReleaseDate": "2026-12-20T03:36:49Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/Gingerbreadfork/lounge/main/docs/logo.png",
+      "latestReleaseDate": "2026-12-22T19:23:15Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 43.46,
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2272,7 +2219,7 @@
       "description": "minimalauncher - A minimal Android launcher.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/0-manbir/minimalauncher",
-      "stargazersCount": 91,
+      "stargazersCount": 90,
       "forksCount": 11,
       "language": "Dart",
       "topics": [
@@ -2291,10 +2238,10 @@
         "open-source"
       ],
       "releasesUrl": "https://api.github.com/repos/0-manbir/minimalauncher/releases{/id}",
-      "updatedAt": "2026-12-20T14:16:17Z",
+      "updatedAt": "2026-12-22T01:34:28Z",
       "createdAt": "2024-10-10T09:30:55Z",
       "pushedAt": "2026-11-03T12:08:35Z",
-      "downloadCount": 10962,
+      "downloadCount": 11038,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2312,10 +2259,10 @@
         "publishedAt": "2026-11-03T11:59:58Z"
       },
       "latestReleaseDate": "2026-11-03T11:59:58Z",
-      "releaseRecency": 47,
-      "releaseRecencyText": "Released 47 days ago",
-      "trendingScore": 32.27,
-      "iconUrl": "https://raw.githubusercontent.com/0-manbir/minimalauncher/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "releaseRecency": 49,
+      "releaseRecencyText": "Released 49 days ago",
+      "trendingScore": 32.24,
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2348,7 +2295,7 @@
       "description": "Run 32-bit Android apps on 64-bit-only ARM phones: source-available ARM32 -> ARM64 native code translator and app launcher",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ZailoxTT/ZettaBridge",
-      "stargazersCount": 73,
+      "stargazersCount": 76,
       "forksCount": 16,
       "language": "C++",
       "topics": [
@@ -2370,11 +2317,11 @@
         "translator"
       ],
       "releasesUrl": "https://api.github.com/repos/ZailoxTT/ZettaBridge/releases{/id}",
-      "updatedAt": "2026-12-20T03:28:19Z",
+      "updatedAt": "2026-12-23T08:19:07Z",
       "createdAt": "2026-09-15T15:15:57Z",
       "pushedAt": "2026-11-20T23:54:14Z",
-      "downloadCount": 3099,
-      "openIssuesCount": 33,
+      "downloadCount": 3198,
+      "openIssuesCount": 34,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -2391,9 +2338,9 @@
         "publishedAt": "2026-11-20T23:53:47Z"
       },
       "latestReleaseDate": "2026-11-20T23:53:47Z",
-      "releaseRecency": 30,
-      "releaseRecencyText": "Released 30 days ago",
-      "trendingScore": 45.21,
+      "releaseRecency": 32,
+      "releaseRecencyText": "Released 32 days ago",
+      "trendingScore": 45.51,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -2414,6 +2361,85 @@
         "launcher",
         "translation-dictionary",
         "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1283752568,
+      "name": "Device-Watch",
+      "fullName": "jrs8205/Device-Watch",
+      "owner": {
+        "login": "jrs8205",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/213915353?v=4"
+      },
+      "description": "Android device monitor with a home-screen widget, per-app usage insights and a charging screensaver. Fully offline - no internet permission. GPL-3.0-or-later.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/jrs8205/Device-Watch",
+      "stargazersCount": 61,
+      "forksCount": 5,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "arkstore",
+        "battery",
+        "foss",
+        "hilt",
+        "jetpack-compose",
+        "jetpack-glance",
+        "kotlin",
+        "material3",
+        "screen-time",
+        "screensaver",
+        "system-monitor",
+        "widget"
+      ],
+      "releasesUrl": "https://api.github.com/repos/jrs8205/Device-Watch/releases{/id}",
+      "updatedAt": "2026-12-23T08:36:59Z",
+      "createdAt": "2026-06-29T07:52:56Z",
+      "pushedAt": "2026-11-22T13:02:31Z",
+      "downloadCount": 4767,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.14.0",
+          "publishedAt": "2026-11-22T13:06:26Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.14.0",
+        "fileName": "Device-Watch-v1.14.0-release-signed.apk",
+        "apkUrl": "https://github.com/jrs8205/Device-Watch/releases/download/v1.14.0/Device-Watch-v1.14.0-release-signed.apk",
+        "size": 4606116,
+        "publishedAt": "2026-11-22T13:06:26Z"
+      },
+      "latestReleaseDate": "2026-11-22T13:06:26Z",
+      "releaseRecency": 30,
+      "releaseRecencyText": "Released 30 days ago",
+      "trendingScore": 72.89,
+      "iconUrl": "https://raw.githubusercontent.com/jrs8205/Device-Watch/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "1f2464d1b6db1bb83d9e39eff309ee6a5c1ce57a651a5ec513aa2df4753b6981",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T11:44:50Z"
+      },
+      "categories": [
+        "battery",
+        "internet",
+        "launcher",
         "trending"
       ]
     },
@@ -2495,85 +2521,6 @@
       ]
     },
     {
-      "id": 1283752568,
-      "name": "Device-Watch",
-      "fullName": "jrs8205/Device-Watch",
-      "owner": {
-        "login": "jrs8205",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/213915353?v=4"
-      },
-      "description": "Android device monitor with a home-screen widget, per-app usage insights and a charging screensaver. Fully offline - no internet permission. GPL-3.0-or-later.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/jrs8205/Device-Watch",
-      "stargazersCount": 58,
-      "forksCount": 5,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "arkstore",
-        "battery",
-        "foss",
-        "hilt",
-        "jetpack-compose",
-        "jetpack-glance",
-        "kotlin",
-        "material3",
-        "screen-time",
-        "screensaver",
-        "system-monitor",
-        "widget"
-      ],
-      "releasesUrl": "https://api.github.com/repos/jrs8205/Device-Watch/releases{/id}",
-      "updatedAt": "2026-12-18T13:11:21Z",
-      "createdAt": "2026-06-29T07:52:56Z",
-      "pushedAt": "2026-11-22T13:02:31Z",
-      "downloadCount": 4689,
-      "openIssuesCount": 1,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.14.0",
-          "publishedAt": "2026-11-22T13:06:26Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.14.0",
-        "fileName": "Device-Watch-v1.14.0-release-signed.apk",
-        "apkUrl": "https://github.com/jrs8205/Device-Watch/releases/download/v1.14.0/Device-Watch-v1.14.0-release-signed.apk",
-        "size": 4606116,
-        "publishedAt": "2026-11-22T13:06:26Z"
-      },
-      "latestReleaseDate": "2026-11-22T13:06:26Z",
-      "releaseRecency": 28,
-      "releaseRecencyText": "Released 28 days ago",
-      "trendingScore": 72.63,
-      "iconUrl": "https://raw.githubusercontent.com/jrs8205/Device-Watch/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v2+"
-        ],
-        "sha256": "1f2464d1b6db1bb83d9e39eff309ee6a5c1ce57a651a5ec513aa2df4753b6981",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-21T11:44:50Z"
-      },
-      "categories": [
-        "battery",
-        "internet",
-        "launcher",
-        "trending"
-      ]
-    },
-    {
       "id": 1315123208,
       "name": "dashline",
       "fullName": "metehankaygsz/dashline",
@@ -2584,7 +2531,7 @@
       "description": "A minimal Android launcher for car head units — clock, weather, media controls and app shortcuts. Works down to Android 4.4, no Google Play Services required.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/metehankaygsz/dashline",
-      "stargazersCount": 53,
+      "stargazersCount": 55,
       "forksCount": 12,
       "language": "Kotlin",
       "topics": [
@@ -2600,10 +2547,10 @@
         "launcher"
       ],
       "releasesUrl": "https://api.github.com/repos/metehankaygsz/dashline/releases{/id}",
-      "updatedAt": "2026-12-14T18:25:35Z",
+      "updatedAt": "2026-12-23T07:40:37Z",
       "createdAt": "2026-07-28T15:13:00Z",
       "pushedAt": "2026-10-24T07:36:26Z",
-      "downloadCount": 2950,
+      "downloadCount": 3060,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2621,9 +2568,9 @@
         "publishedAt": "2026-09-07T14:23:45Z"
       },
       "latestReleaseDate": "2026-09-07T14:23:45Z",
-      "releaseRecency": 104,
-      "releaseRecencyText": "Released 104 days ago",
-      "trendingScore": 55.31,
+      "releaseRecency": 106,
+      "releaseRecencyText": "Released 106 days ago",
+      "trendingScore": 55.48,
       "iconUrl": "https://raw.githubusercontent.com/metehankaygsz/dashline/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "verified",
@@ -2671,29 +2618,29 @@
       "releasesUrl": "https://api.github.com/repos/brevityA/CoreBuildsApps/releases{/id}",
       "updatedAt": "2026-12-20T12:18:27Z",
       "createdAt": "2026-08-17T07:00:00Z",
-      "pushedAt": "2026-12-21T04:27:00Z",
-      "downloadCount": 18603,
-      "openIssuesCount": 58,
+      "pushedAt": "2026-12-23T07:44:58Z",
+      "downloadCount": 18971,
+      "openIssuesCount": 27,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "coreline-v1.5.0",
-          "publishedAt": "2026-12-21T04:27:06Z"
+          "tag": "coreline-v1.5.1",
+          "publishedAt": "2026-12-22T08:27:00Z"
         }
       },
       "androidApk": {
-        "tag": "coreline-v1.5.0",
+        "tag": "coreline-v1.5.1",
         "fileName": "coreline-release.apk",
-        "apkUrl": "https://github.com/brevityA/CoreBuildsApps/releases/download/coreline-v1.5.0/coreline-release.apk",
-        "size": 2467323,
-        "publishedAt": "2026-12-21T04:27:06Z"
+        "apkUrl": "https://github.com/brevityA/CoreBuildsApps/releases/download/coreline-v1.5.1/coreline-release.apk",
+        "size": 2471861,
+        "publishedAt": "2026-12-22T08:27:00Z"
       },
-      "latestReleaseDate": "2026-12-21T04:27:06Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 33.25,
-      "iconUrl": "https://raw.githubusercontent.com/brevityA/CoreBuildsApps/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "latestReleaseDate": "2026-12-22T08:27:00Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 33.12,
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -2701,7 +2648,7 @@
         "signatureSchemes": [
           "v2+"
         ],
-        "sha256": "966d31a1f5f9accec323b6a27175c0f0253247ee4e882ee595e93f0822979bf1",
+        "sha256": "6a0e908c9dd8ad1e421942c4b732c2381d03d71979d1bc2f0c42f7be7a81675b",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -2709,7 +2656,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": "2026-12-21T11:44:45Z"
+        "checkedAt": "2026-12-23T08:51:53Z"
       },
       "categories": [
         "file-transfer",
@@ -2809,7 +2756,7 @@
       "description": "Minimal Android launcher that turns your home screen into a live, terminal-style system monitor: status rows, processes, connections, DNS, battery drain, CRT effects. SRL for short.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/AndSni/SysReadout-Launcher",
-      "stargazersCount": 43,
+      "stargazersCount": 45,
       "forksCount": 14,
       "language": "Kotlin",
       "topics": [
@@ -2830,10 +2777,10 @@
         "terminal"
       ],
       "releasesUrl": "https://api.github.com/repos/AndSni/SysReadout-Launcher/releases{/id}",
-      "updatedAt": "2026-12-18T01:27:34Z",
+      "updatedAt": "2026-12-23T07:09:02Z",
       "createdAt": "2026-09-24T16:50:54Z",
       "pushedAt": "2026-12-17T08:50:35Z",
-      "downloadCount": 2232,
+      "downloadCount": 2299,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2851,9 +2798,9 @@
         "publishedAt": "2026-12-17T08:47:02Z"
       },
       "latestReleaseDate": "2026-12-17T08:47:02Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 75.89,
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 76.11,
       "iconUrl": "https://raw.githubusercontent.com/AndSni/SysReadout-Launcher/main/metadata/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -3024,7 +2971,7 @@
       "description": "Spider-themed, ad-free launcher for Android TV: web-swing app carousel, flip clock, Recents switcher and one-click debloat. ~450 KB, open source. Fan-made, unofficial.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/SrkianFardin25/Spider-Tv-Launcher",
-      "stargazersCount": 34,
+      "stargazersCount": 35,
       "forksCount": 8,
       "language": "Java",
       "topics": [
@@ -3038,10 +2985,10 @@
         "spider-man"
       ],
       "releasesUrl": "https://api.github.com/repos/SrkianFardin25/Spider-Tv-Launcher/releases{/id}",
-      "updatedAt": "2026-12-02T12:56:42Z",
+      "updatedAt": "2026-12-22T02:34:18Z",
       "createdAt": "2026-10-21T11:19:09Z",
       "pushedAt": "2026-12-14T12:54:07Z",
-      "downloadCount": 951,
+      "downloadCount": 1015,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3059,9 +3006,9 @@
         "publishedAt": "2026-11-01T17:53:46Z"
       },
       "latestReleaseDate": "2026-11-01T17:53:46Z",
-      "releaseRecency": 49,
-      "releaseRecencyText": "Released 49 days ago",
-      "trendingScore": 33.36,
+      "releaseRecency": 51,
+      "releaseRecencyText": "Released 51 days ago",
+      "trendingScore": 36.29,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -3265,7 +3212,7 @@
       "updatedAt": "2026-12-19T20:17:57Z",
       "createdAt": "2026-06-23T08:04:29Z",
       "pushedAt": "2026-07-15T18:11:10Z",
-      "downloadCount": 659,
+      "downloadCount": 667,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3283,9 +3230,9 @@
         "publishedAt": "2026-06-28T09:32:28Z"
       },
       "latestReleaseDate": "2026-06-28T09:32:28Z",
-      "releaseRecency": 176,
-      "releaseRecencyText": "Released 176 days ago",
-      "trendingScore": 63.54,
+      "releaseRecency": 177,
+      "releaseRecencyText": "Released 177 days ago",
+      "trendingScore": 63.51,
       "iconUrl": "https://raw.githubusercontent.com/agupta07505/Tsuzuku/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -3307,6 +3254,97 @@
         "habit-tracker",
         "launcher",
         "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1503587742,
+      "name": "genretube",
+      "fullName": "Genretube/genretube",
+      "owner": {
+        "login": "Genretube",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/371159517?v=4"
+      },
+      "description": "Videos, music, podcasts, radio and audiobooks in one free Android app, without the slop. A YouTube and YouTube Music alternative that leaves out AI slop, content farms, clickbait and re-uploads. Genres of checked creators, synced lyrics, home-screen widgets, 4K downloads and SponsorBlock. No ads, no account. Open source (GPL-3.0).",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Genretube/genretube",
+      "stargazersCount": 22,
+      "forksCount": 0,
+      "language": "JavaScript",
+      "topics": [
+        "ad-free",
+        "ai-slop",
+        "android",
+        "android-widget",
+        "audiobooks",
+        "internet-radio",
+        "lyrics",
+        "music-player",
+        "newpipe-alternative",
+        "podcasts",
+        "privacy",
+        "slop-free",
+        "sponsorblock",
+        "spotify-alternative",
+        "youtube",
+        "youtube-alternative",
+        "youtube-client",
+        "youtube-music",
+        "youtube-music-alternative",
+        "youtube-music-client"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Genretube/genretube/releases{/id}",
+      "updatedAt": "2026-12-23T08:18:15Z",
+      "createdAt": "2026-12-19T18:48:27Z",
+      "pushedAt": "2026-12-22T09:41:42Z",
+      "downloadCount": 511,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.57",
+          "publishedAt": "2026-12-22T09:41:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.57",
+        "fileName": "genretube.apk",
+        "apkUrl": "https://github.com/Genretube/genretube/releases/download/v1.57/genretube.apk",
+        "size": 6119853,
+        "publishedAt": "2026-12-22T09:41:38Z"
+      },
+      "latestReleaseDate": "2026-12-22T09:41:38Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 166.67,
+      "iconUrl": "https://raw.githubusercontent.com/Genretube/genretube/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "launcher",
+        "local-media-player",
+        "music-audio",
+        "video-players",
+        "online-media-player",
+        "podcast",
+        "radio",
+        "reading",
+        "security",
         "trending"
       ]
     },
@@ -3350,7 +3388,7 @@
       "updatedAt": "2026-12-17T18:00:14Z",
       "createdAt": "2026-12-15T12:15:41Z",
       "pushedAt": "2026-12-16T07:11:54Z",
-      "downloadCount": 31,
+      "downloadCount": 49,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3368,9 +3406,9 @@
         "publishedAt": "2026-12-16T07:11:55Z"
       },
       "latestReleaseDate": "2026-12-16T07:11:55Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 138.0,
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 112.86,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -3788,7 +3826,7 @@
       "updatedAt": "2026-12-19T23:10:14Z",
       "createdAt": "2026-10-29T04:33:16Z",
       "pushedAt": "2026-12-15T23:09:47Z",
-      "downloadCount": 752,
+      "downloadCount": 788,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3806,9 +3844,9 @@
         "publishedAt": "2026-12-15T23:09:47Z"
       },
       "latestReleaseDate": "2026-12-15T23:09:47Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 73.91,
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 73.73,
       "iconUrl": "https://raw.githubusercontent.com/riyadmondol2006/Taskfern/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "verified",
@@ -4721,11 +4759,14 @@
       "releaseRecencyText": "Released today",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "66b581867eacde48291742236eb26a1e29ba64c6d7eb3a2d06603cdb3cc31033",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -4733,7 +4774,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-23T08:51:53Z"
       },
       "categories": [
         "launcher",
@@ -5093,11 +5134,13 @@
       "releaseRecencyText": "Released today",
       "iconUrl": "https://raw.githubusercontent.com/lewynj/Orion/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "ee5ccaa1c6b34c9bae81be6bd1d3bb5c9f295fc50140c78b5d089003e5564062",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -5105,7 +5148,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-23T08:51:51Z"
       },
       "categories": [
         "browser",

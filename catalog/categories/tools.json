@@ -4,8 +4,8 @@
   "name": "Tools",
   "stringKey": "cat_name_tools",
   "platform": "android",
-  "lastUpdated": "2026-12-24T08:34:40.974390Z",
-  "totalCount": 191,
+  "lastUpdated": "2026-12-25T08:48:42.572013Z",
+  "totalCount": 190,
   "repositories": [
     {
       "id": 871781831,
@@ -18,8 +18,8 @@
       "description": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/readest/readest",
-      "stargazersCount": 27696,
-      "forksCount": 2096,
+      "stargazersCount": 27733,
+      "forksCount": 2107,
       "language": "TypeScript",
       "topics": [
         "calibre",
@@ -44,11 +44,11 @@
         "webdav"
       ],
       "releasesUrl": "https://api.github.com/repos/readest/readest/releases{/id}",
-      "updatedAt": "2026-12-24T07:53:49Z",
+      "updatedAt": "2026-12-25T08:02:57Z",
       "createdAt": "2024-10-12T23:16:55Z",
-      "pushedAt": "2026-12-24T08:34:47Z",
-      "downloadCount": 2286703,
-      "openIssuesCount": 141,
+      "pushedAt": "2026-12-25T08:49:21Z",
+      "downloadCount": 2290895,
+      "openIssuesCount": 134,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -65,9 +65,9 @@
         "publishedAt": "2026-11-26T18:33:38Z"
       },
       "latestReleaseDate": "2026-11-26T18:33:38Z",
-      "releaseRecency": 27,
-      "releaseRecencyText": "Released 27 days ago",
-      "trendingScore": 700.67,
+      "releaseRecency": 28,
+      "releaseRecencyText": "Released 28 days ago",
+      "trendingScore": 700.73,
       "iconUrl": "https://raw.githubusercontent.com/readest/readest/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -107,8 +107,8 @@
       "description": "Get Android app updates straight from the source.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ImranR98/Obtainium",
-      "stargazersCount": 23015,
-      "forksCount": 780,
+      "stargazersCount": 23046,
+      "forksCount": 788,
       "language": "Dart",
       "topics": [
         "android",
@@ -129,11 +129,11 @@
         "updater"
       ],
       "releasesUrl": "https://api.github.com/repos/ImranR98/Obtainium/releases{/id}",
-      "updatedAt": "2026-12-24T08:32:00Z",
+      "updatedAt": "2026-12-25T08:09:47Z",
       "createdAt": "2022-08-11T00:16:36Z",
       "pushedAt": "2026-12-23T19:05:21Z",
-      "downloadCount": 9015047,
-      "openIssuesCount": 410,
+      "downloadCount": 9037928,
+      "openIssuesCount": 417,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -150,9 +150,9 @@
         "publishedAt": "2026-12-18T05:01:20Z"
       },
       "latestReleaseDate": "2026-12-18T05:01:20Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
-      "trendingScore": 337.41,
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 337.62,
       "iconUrl": "https://raw.githubusercontent.com/ImranR98/Obtainium/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -188,8 +188,8 @@
       "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ersinkoc/phonebox",
-      "stargazersCount": 19486,
-      "forksCount": 1869,
+      "stargazersCount": 19667,
+      "forksCount": 1887,
       "language": "JavaScript",
       "topics": [
         "ai-coding",
@@ -214,10 +214,10 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/ersinkoc/phonebox/releases{/id}",
-      "updatedAt": "2026-12-24T08:22:54Z",
+      "updatedAt": "2026-12-25T08:32:32Z",
       "createdAt": "2026-11-07T16:45:16Z",
-      "pushedAt": "2026-12-24T08:15:12Z",
-      "downloadCount": 2585399,
+      "pushedAt": "2026-12-25T08:42:00Z",
+      "downloadCount": 2632507,
       "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -235,16 +235,19 @@
         "publishedAt": "2026-12-23T00:35:11Z"
       },
       "latestReleaseDate": "2026-12-23T00:35:11Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 8502.17,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 8398.94,
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "239c18ab3749f1fd8a1133b9396cb6b8afc43014659fcdbec484cbbd1dce74a4",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -252,7 +255,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-25T09:04:41Z"
       },
       "categories": [
         "ai-chat",
@@ -278,8 +281,8 @@
       "description": "🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/T8RIN/ImageToolbox",
-      "stargazersCount": 16230,
-      "forksCount": 720,
+      "stargazersCount": 16255,
+      "forksCount": 722,
       "language": "Kotlin",
       "topics": [
         "ai",
@@ -304,30 +307,30 @@
         "upscaling"
       ],
       "releasesUrl": "https://api.github.com/repos/T8RIN/ImageToolbox/releases{/id}",
-      "updatedAt": "2026-12-24T07:28:46Z",
+      "updatedAt": "2026-12-25T08:25:37Z",
       "createdAt": "2022-04-06T20:06:28Z",
-      "pushedAt": "2026-12-23T20:30:11Z",
-      "downloadCount": 717692,
-      "openIssuesCount": 0,
+      "pushedAt": "2026-12-25T07:36:51Z",
+      "downloadCount": 728100,
+      "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "4.2.0",
-          "publishedAt": "2026-09-04T20:59:32Z"
+          "tag": "4.3.1",
+          "publishedAt": "2026-12-25T07:36:52Z"
         }
       },
       "androidApk": {
-        "tag": "4.2.0",
-        "fileName": "image-toolbox-4.2.0-foss-universal.apk",
-        "apkUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.2.0/image-toolbox-4.2.0-foss-universal.apk",
-        "size": 226172367,
-        "publishedAt": "2026-09-04T20:59:32Z"
+        "tag": "4.3.1",
+        "fileName": "image-toolbox-4.3.1-foss-universal.apk",
+        "apkUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.3.1/image-toolbox-4.3.1-foss-universal.apk",
+        "size": 242589035,
+        "publishedAt": "2026-12-25T07:36:52Z"
       },
-      "latestReleaseDate": "2026-09-04T20:59:32Z",
-      "releaseRecency": 110,
-      "releaseRecencyText": "Released 110 days ago",
-      "trendingScore": 279.5,
+      "latestReleaseDate": "2026-12-25T07:36:52Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 279.68,
       "iconUrl": "https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -365,7 +368,7 @@
       "description": "A cross-platform programmable network tool",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/txthinking/brook",
-      "stargazersCount": 15220,
+      "stargazersCount": 15222,
       "forksCount": 2352,
       "language": "Go",
       "topics": [
@@ -391,10 +394,10 @@
         "zero-configuration"
       ],
       "releasesUrl": "https://api.github.com/repos/txthinking/brook/releases{/id}",
-      "updatedAt": "2026-12-23T20:41:37Z",
+      "updatedAt": "2026-12-24T15:10:44Z",
       "createdAt": "2017-03-18T03:00:28Z",
       "pushedAt": "2026-12-21T03:25:14Z",
-      "downloadCount": 18769,
+      "downloadCount": 19080,
       "openIssuesCount": 23,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -412,9 +415,9 @@
         "publishedAt": "2026-09-14T04:56:56Z"
       },
       "latestReleaseDate": "2026-09-14T04:56:56Z",
-      "releaseRecency": 101,
-      "releaseRecencyText": "Released 101 days ago",
-      "trendingScore": 130.31,
+      "releaseRecency": 102,
+      "releaseRecencyText": "Released 102 days ago",
+      "trendingScore": 130.3,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -450,8 +453,8 @@
       "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/wangzan101/Mika",
-      "stargazersCount": 12082,
-      "forksCount": 2698,
+      "stargazersCount": 12134,
+      "forksCount": 2711,
       "language": "Kotlin",
       "topics": [
         "accessibility",
@@ -464,30 +467,30 @@
         "mobile-agent"
       ],
       "releasesUrl": "https://api.github.com/repos/wangzan101/Mika/releases{/id}",
-      "updatedAt": "2026-12-24T08:19:42Z",
+      "updatedAt": "2026-12-25T08:33:44Z",
       "createdAt": "2026-10-29T14:34:07Z",
-      "pushedAt": "2026-12-23T17:15:47Z",
-      "downloadCount": 199048,
-      "openIssuesCount": 44,
+      "pushedAt": "2026-12-24T23:11:47Z",
+      "downloadCount": 202539,
+      "openIssuesCount": 54,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.1.72",
-          "publishedAt": "2026-12-22T16:18:08Z"
+          "tag": "v0.1.73",
+          "publishedAt": "2026-12-24T23:14:14Z"
         }
       },
       "androidApk": {
-        "tag": "v0.1.72",
-        "fileName": "Mika-v0.1.72-arm64.apk",
-        "apkUrl": "https://github.com/wangzan101/Mika/releases/download/v0.1.72/Mika-v0.1.72-arm64.apk",
-        "size": 165810631,
-        "publishedAt": "2026-12-22T16:18:08Z"
+        "tag": "v0.1.73",
+        "fileName": "Mika-v0.1.73-arm64.apk",
+        "apkUrl": "https://github.com/wangzan101/Mika/releases/download/v0.1.73/Mika-v0.1.73-arm64.apk",
+        "size": 165990707,
+        "publishedAt": "2026-12-24T23:14:14Z"
       },
-      "latestReleaseDate": "2026-12-22T16:18:08Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 4492.45,
+      "latestReleaseDate": "2026-12-24T23:14:14Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 4432.57,
       "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -523,7 +526,7 @@
       "description": "📸 A powerful, high-performance React Native Camera library.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/margelo/react-native-vision-camera",
-      "stargazersCount": 9694,
+      "stargazersCount": 9695,
       "forksCount": 1410,
       "language": "TypeScript",
       "topics": [
@@ -549,10 +552,10 @@
         "worklet"
       ],
       "releasesUrl": "https://api.github.com/repos/margelo/react-native-vision-camera/releases{/id}",
-      "updatedAt": "2026-12-24T07:44:04Z",
+      "updatedAt": "2026-12-25T04:59:03Z",
       "createdAt": "2021-02-19T14:59:44Z",
       "pushedAt": "2026-12-21T14:34:04Z",
-      "downloadCount": 4496,
+      "downloadCount": 4597,
       "openIssuesCount": 158,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -570,9 +573,9 @@
         "publishedAt": "2026-10-29T09:02:16Z"
       },
       "latestReleaseDate": "2026-10-29T09:02:16Z",
-      "releaseRecency": 55,
-      "releaseRecencyText": "Released 55 days ago",
-      "trendingScore": 112.9,
+      "releaseRecency": 56,
+      "releaseRecencyText": "Released 56 days ago",
+      "trendingScore": 112.86,
       "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -606,8 +609,8 @@
       "description": "Mobile music utility built with Flutter and Rust. High-quality audio management for your personal library. open source, no ads, no subscription.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mornyeapp/Mornye",
-      "stargazersCount": 8857,
-      "forksCount": 525,
+      "stargazersCount": 8879,
+      "forksCount": 528,
       "language": "Dart",
       "topics": [
         "android",
@@ -620,30 +623,30 @@
         "rust-lang"
       ],
       "releasesUrl": "https://api.github.com/repos/mornyeapp/Mornye/releases{/id}",
-      "updatedAt": "2026-12-24T07:47:46Z",
+      "updatedAt": "2026-12-25T08:25:12Z",
       "createdAt": "2025-12-31T20:18:21Z",
-      "pushedAt": "2026-12-23T17:03:42Z",
-      "downloadCount": 933579,
-      "openIssuesCount": 482,
+      "pushedAt": "2026-12-24T11:32:08Z",
+      "downloadCount": 957967,
+      "openIssuesCount": 490,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v5.5.5",
-          "publishedAt": "2026-12-18T19:04:29Z"
+          "tag": "v5.6.0",
+          "publishedAt": "2026-12-24T11:31:44Z"
         }
       },
       "androidApk": {
-        "tag": "v5.5.5",
-        "fileName": "Mornye-v5.5.5-arm64.apk",
-        "apkUrl": "https://github.com/mornyeapp/Mornye/releases/download/v5.5.5/Mornye-v5.5.5-arm64.apk",
-        "size": 99339299,
-        "publishedAt": "2026-12-18T19:04:29Z"
+        "tag": "v5.6.0",
+        "fileName": "Mornye-v5.6.0-arm64.apk",
+        "apkUrl": "https://github.com/mornyeapp/Mornye/releases/download/v5.6.0/Mornye-v5.6.0-arm64.apk",
+        "size": 103699009,
+        "publishedAt": "2026-12-24T11:31:44Z"
       },
-      "latestReleaseDate": "2026-12-18T19:04:29Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 538.19,
+      "latestReleaseDate": "2026-12-24T11:31:44Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 538.03,
       "iconUrl": "https://raw.githubusercontent.com/mornyeapp/Mornye/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -678,8 +681,8 @@
       "description": "SD Maid 2/SE is Android's most thorough cleaning tool.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/d4rken-org/sdmaid-se",
-      "stargazersCount": 8791,
-      "forksCount": 871,
+      "stargazersCount": 8808,
+      "forksCount": 870,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -690,10 +693,10 @@
         "system-cleaner"
       ],
       "releasesUrl": "https://api.github.com/repos/d4rken-org/sdmaid-se/releases{/id}",
-      "updatedAt": "2026-12-24T07:36:27Z",
+      "updatedAt": "2026-12-25T08:26:27Z",
       "createdAt": "2022-11-20T07:07:04Z",
       "pushedAt": "2026-12-20T12:17:50Z",
-      "downloadCount": 2070239,
+      "downloadCount": 2072615,
       "openIssuesCount": 24,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -711,9 +714,9 @@
         "publishedAt": "2026-12-11T22:31:07Z"
       },
       "latestReleaseDate": "2026-12-11T22:31:07Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago",
-      "trendingScore": 177.61,
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 177.75,
       "iconUrl": "https://raw.githubusercontent.com/d4rken-org/sdmaid-se/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -746,8 +749,8 @@
       "description": "The chat decision assistant: before you reply, Jev reads the chat, judges intent and risk, and drafts replies you fill in with one tap. You press send. Android · Windows · macOS · iOS | 聊天辅助决策工具：先看懂对方再回复，发不发由你。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/jev-chat/jev-chat-jarvis",
-      "stargazersCount": 8726,
-      "forksCount": 1371,
+      "stargazersCount": 8737,
+      "forksCount": 1372,
       "language": "Kotlin",
       "topics": [
         "accessibility-service",
@@ -761,10 +764,10 @@
         "whatsapp"
       ],
       "releasesUrl": "https://api.github.com/repos/jev-chat/jev-chat-jarvis/releases{/id}",
-      "updatedAt": "2026-12-24T07:30:46Z",
+      "updatedAt": "2026-12-25T08:26:07Z",
       "createdAt": "2026-09-21T11:12:53Z",
       "pushedAt": "2026-11-05T17:34:41Z",
-      "downloadCount": 5872,
+      "downloadCount": 5914,
       "openIssuesCount": 34,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -782,9 +785,9 @@
         "publishedAt": "2026-10-05T16:12:03Z"
       },
       "latestReleaseDate": "2026-10-05T16:12:03Z",
-      "releaseRecency": 79,
-      "releaseRecencyText": "Released 79 days ago",
-      "trendingScore": 1916.56,
+      "releaseRecency": 80,
+      "releaseRecencyText": "Released 80 days ago",
+      "trendingScore": 1898.94,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -821,8 +824,8 @@
       "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/InukaAsith/TwinDesk",
-      "stargazersCount": 7689,
-      "forksCount": 664,
+      "stargazersCount": 7799,
+      "forksCount": 671,
       "language": "JavaScript",
       "topics": [
         "android",
@@ -847,37 +850,39 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/InukaAsith/TwinDesk/releases{/id}",
-      "updatedAt": "2026-12-24T08:32:39Z",
+      "updatedAt": "2026-12-25T08:44:33Z",
       "createdAt": "2026-10-14T01:19:02Z",
-      "pushedAt": "2026-12-24T08:33:35Z",
-      "downloadCount": 251360,
-      "openIssuesCount": 49,
+      "pushedAt": "2026-12-25T08:43:48Z",
+      "downloadCount": 260841,
+      "openIssuesCount": 52,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v3.4.1",
-          "publishedAt": "2026-12-24T02:10:38Z"
+          "tag": "v3.4.2",
+          "publishedAt": "2026-12-25T08:27:32Z"
         }
       },
       "androidApk": {
-        "tag": "v3.4.1",
-        "fileName": "TwinDesk-3.4.1-full.apk",
-        "apkUrl": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.1/TwinDesk-3.4.1-full.apk",
-        "size": 31135090,
-        "publishedAt": "2026-12-24T02:10:38Z"
+        "tag": "v3.4.2",
+        "fileName": "TwinDesk-TV-3.4.2.apk",
+        "apkUrl": "https://github.com/InukaAsith/TwinDesk/releases/download/v3.4.2/TwinDesk-TV-3.4.2.apk",
+        "size": 413677,
+        "publishedAt": "2026-12-25T08:27:32Z"
       },
-      "latestReleaseDate": "2026-12-24T02:10:38Z",
+      "latestReleaseDate": "2026-12-25T08:27:32Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 2195.92,
+      "trendingScore": 2196.39,
       "iconUrl": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "1756b61f59c42ab4b930ccbd62409bfb9de8569eb0be48e630c08ad7d836fda2",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -885,7 +890,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-25T09:04:38Z"
       },
       "categories": [
         "file-transfer",
@@ -922,10 +927,10 @@
         "ui-testing"
       ],
       "releasesUrl": "https://api.github.com/repos/alipay/SoloPi/releases{/id}",
-      "updatedAt": "2026-12-24T05:28:31Z",
+      "updatedAt": "2026-12-25T08:40:49Z",
       "createdAt": "2019-03-14T15:32:49Z",
       "pushedAt": "2026-12-23T04:57:22Z",
-      "downloadCount": 60367,
+      "downloadCount": 60409,
       "openIssuesCount": 169,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -943,9 +948,9 @@
         "publishedAt": "2026-12-07T08:44:47Z"
       },
       "latestReleaseDate": "2026-12-07T08:44:47Z",
-      "releaseRecency": 16,
-      "releaseRecencyText": "Released 16 days ago",
-      "trendingScore": 102.39,
+      "releaseRecency": 18,
+      "releaseRecencyText": "Released 18 days ago",
+      "trendingScore": 102.37,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -981,8 +986,8 @@
       "description": "安卓平台 JavaScript 自动化工具 (Auto.js 二次开发项目), 已停止维护, 最终版本 6.8.1 (no longer maintained, final version 6.8.1)",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/SuperMonster003/AutoJs6",
-      "stargazersCount": 6825,
-      "forksCount": 1891,
+      "stargazersCount": 6828,
+      "forksCount": 1893,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -993,10 +998,10 @@
         "javascript"
       ],
       "releasesUrl": "https://api.github.com/repos/SuperMonster003/AutoJs6/releases{/id}",
-      "updatedAt": "2026-12-24T06:43:38Z",
+      "updatedAt": "2026-12-25T08:47:35Z",
       "createdAt": "2021-12-01T05:27:22Z",
       "pushedAt": "2026-12-04T16:26:29Z",
-      "downloadCount": 265442,
+      "downloadCount": 266595,
       "openIssuesCount": 303,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1014,8 +1019,8 @@
         "publishedAt": "2026-12-04T16:26:29Z"
       },
       "latestReleaseDate": "2026-12-04T16:26:29Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago",
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
       "trendingScore": 125.82,
       "iconUrl": null,
       "apkSecurity": {
@@ -1050,8 +1055,8 @@
       "description": "Text editor - Notes, ToDo & Filemanager (for Android) - Markdown, todo.txt, plaintext, math, ..",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/gsantner/markor",
-      "stargazersCount": 6623,
-      "forksCount": 595,
+      "stargazersCount": 6631,
+      "forksCount": 594,
       "language": "Java",
       "topics": [
         "android-app",
@@ -1076,11 +1081,11 @@
         "zim-wiki"
       ],
       "releasesUrl": "https://api.github.com/repos/gsantner/markor/releases{/id}",
-      "updatedAt": "2026-12-24T03:03:53Z",
+      "updatedAt": "2026-12-25T05:59:45Z",
       "createdAt": "2017-08-26T00:08:35Z",
       "pushedAt": "2026-12-23T07:37:09Z",
-      "downloadCount": 199726,
-      "openIssuesCount": 224,
+      "downloadCount": 200264,
+      "openIssuesCount": 227,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1097,9 +1102,9 @@
         "publishedAt": "2026-10-25T21:23:23Z"
       },
       "latestReleaseDate": "2026-10-25T21:23:23Z",
-      "releaseRecency": 59,
-      "releaseRecencyText": "Released 59 days ago",
-      "trendingScore": 75.88,
+      "releaseRecency": 60,
+      "releaseRecencyText": "Released 60 days ago",
+      "trendingScore": 75.91,
       "iconUrl": "https://raw.githubusercontent.com/gsantner/markor/master/app/src/main/ic_launcher-web.png",
       "apkSecurity": {
         "status": "pending",
@@ -1139,8 +1144,8 @@
       "description": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/callstack/agent-device",
-      "stargazersCount": 5874,
-      "forksCount": 484,
+      "stargazersCount": 5888,
+      "forksCount": 491,
       "language": "TypeScript",
       "topics": [
         "adb",
@@ -1162,30 +1167,30 @@
         "xcuitest"
       ],
       "releasesUrl": "https://api.github.com/repos/callstack/agent-device/releases{/id}",
-      "updatedAt": "2026-12-24T07:29:32Z",
+      "updatedAt": "2026-12-25T08:18:46Z",
       "createdAt": "2026-01-30T18:41:54Z",
-      "pushedAt": "2026-12-24T07:41:31Z",
-      "downloadCount": 237044,
-      "openIssuesCount": 187,
+      "pushedAt": "2026-12-25T08:27:02Z",
+      "downloadCount": 250651,
+      "openIssuesCount": 188,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.22.11",
-          "publishedAt": "2026-12-23T16:18:21Z"
+          "tag": "v0.22.14",
+          "publishedAt": "2026-12-25T07:55:34Z"
         }
       },
       "androidApk": {
-        "tag": "v0.22.11",
-        "fileName": "agent-device-android-snapshot-helper-0.22.11.apk",
-        "apkUrl": "https://github.com/callstack/agent-device/releases/download/v0.22.11/agent-device-android-snapshot-helper-0.22.11.apk",
+        "tag": "v0.22.14",
+        "fileName": "agent-device-android-snapshot-helper-0.22.14.apk",
+        "apkUrl": "https://github.com/callstack/agent-device/releases/download/v0.22.14/agent-device-android-snapshot-helper-0.22.14.apk",
         "size": 57767,
-        "publishedAt": "2026-12-23T16:18:21Z"
+        "publishedAt": "2026-12-25T07:55:34Z"
       },
-      "latestReleaseDate": "2026-12-23T16:18:21Z",
+      "latestReleaseDate": "2026-12-25T07:55:34Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 366.27,
+      "trendingScore": 366.02,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -1195,7 +1200,7 @@
           "v1",
           "v2+"
         ],
-        "sha256": "77e5b2532c98048983a2467923db565654b120d9ca9a9d0183491fd6f0e1b32c",
+        "sha256": "a85700b741d3473ba1c6f6ab6ec12b8ac42b27abf8267570c49545c709a3c38d",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -1203,7 +1208,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": "2026-12-24T08:50:29Z"
+        "checkedAt": "2026-12-25T09:04:38Z"
       },
       "categories": [
         "ai-chat",
@@ -1225,15 +1230,15 @@
       "description": "A tool that can share DeviceOwner permissions to other application.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/iamr0s/Dhizuku",
-      "stargazersCount": 5310,
+      "stargazersCount": 5339,
       "forksCount": 170,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/iamr0s/Dhizuku/releases{/id}",
-      "updatedAt": "2026-12-24T08:22:45Z",
+      "updatedAt": "2026-12-25T07:59:11Z",
       "createdAt": "2023-04-10T07:01:40Z",
-      "pushedAt": "2026-12-22T05:08:41Z",
-      "downloadCount": 270074,
+      "pushedAt": "2026-12-25T05:09:05Z",
+      "downloadCount": 271767,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1251,9 +1256,9 @@
         "publishedAt": "2026-11-27T00:00:48Z"
       },
       "latestReleaseDate": "2026-11-27T00:00:48Z",
-      "releaseRecency": 27,
-      "releaseRecencyText": "Released 27 days ago",
-      "trendingScore": 94.43,
+      "releaseRecency": 28,
+      "releaseRecencyText": "Released 28 days ago",
+      "trendingScore": 94.8,
       "iconUrl": "https://raw.githubusercontent.com/iamr0s/Dhizuku/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -1289,8 +1294,8 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/RookieEnough/Orion-Store",
-      "stargazersCount": 5021,
-      "forksCount": 187,
+      "stargazersCount": 5040,
+      "forksCount": 190,
       "language": "Kotlin",
       "topics": [
         "foss",
@@ -1307,11 +1312,11 @@
         "store"
       ],
       "releasesUrl": "https://api.github.com/repos/RookieEnough/Orion-Store/releases{/id}",
-      "updatedAt": "2026-12-24T07:57:40Z",
+      "updatedAt": "2026-12-25T08:41:42Z",
       "createdAt": "2025-11-28T11:15:56Z",
-      "pushedAt": "2026-12-22T18:17:47Z",
-      "downloadCount": 2344929,
-      "openIssuesCount": 70,
+      "pushedAt": "2026-12-25T08:33:14Z",
+      "downloadCount": 2356073,
+      "openIssuesCount": 74,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1328,9 +1333,9 @@
         "publishedAt": "2026-12-16T00:03:58Z"
       },
       "latestReleaseDate": "2026-12-16T00:03:58Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 273.49,
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 273.8,
       "iconUrl": "https://raw.githubusercontent.com/RookieEnough/Orion-Store/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -1366,8 +1371,8 @@
       "description": "Free and open-source PDF editor for Windows, Linux and Android with its own PDF 2.0 engine. View, annotate, OCR, edit text, redact, sign, fill forms, compare, merge, split and export to Word, Excel and PowerPoint. Reads EPUB and DjVu. No account, no subscription.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/SteveTheKiller/KillerPDF",
-      "stargazersCount": 4703,
-      "forksCount": 375,
+      "stargazersCount": 4708,
+      "forksCount": 376,
       "language": "C#",
       "topics": [
         "android",
@@ -1392,11 +1397,11 @@
         "wpf"
       ],
       "releasesUrl": "https://api.github.com/repos/SteveTheKiller/KillerPDF/releases{/id}",
-      "updatedAt": "2026-12-24T07:49:11Z",
+      "updatedAt": "2026-12-25T06:31:02Z",
       "createdAt": "2026-04-16T01:44:04Z",
       "pushedAt": "2026-12-23T22:29:17Z",
-      "downloadCount": 318929,
-      "openIssuesCount": 33,
+      "downloadCount": 320830,
+      "openIssuesCount": 34,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1413,9 +1418,9 @@
         "publishedAt": "2026-12-22T04:35:58Z"
       },
       "latestReleaseDate": "2026-12-22T04:35:58Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 403.25,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 402.17,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -1449,8 +1454,8 @@
       "description": "Essential tools and mods for Android nerds",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/sameerasw/essentials",
-      "stargazersCount": 4335,
-      "forksCount": 139,
+      "stargazersCount": 4344,
+      "forksCount": 141,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -1463,11 +1468,11 @@
         "shizuku"
       ],
       "releasesUrl": "https://api.github.com/repos/sameerasw/essentials/releases{/id}",
-      "updatedAt": "2026-12-24T05:48:15Z",
+      "updatedAt": "2026-12-25T08:48:33Z",
       "createdAt": "2025-12-04T10:51:08Z",
-      "pushedAt": "2026-12-23T22:27:20Z",
-      "downloadCount": 921727,
-      "openIssuesCount": 292,
+      "pushedAt": "2026-12-25T02:22:43Z",
+      "downloadCount": 926023,
+      "openIssuesCount": 289,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1484,9 +1489,9 @@
         "publishedAt": "2026-12-21T12:28:18Z"
       },
       "latestReleaseDate": "2026-12-21T12:28:18Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 346.78,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 346.66,
       "iconUrl": "https://raw.githubusercontent.com/sameerasw/essentials/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1521,7 +1526,7 @@
       "description": "APKUpdater is an open source tool that simplifies the process of finding updates for your installed apps.",
       "defaultBranch": "3.x",
       "htmlUrl": "https://github.com/rumboalla/apkupdater",
-      "stargazersCount": 4129,
+      "stargazersCount": 4131,
       "forksCount": 289,
       "language": "Kotlin",
       "topics": [
@@ -1545,10 +1550,10 @@
         "workmanager"
       ],
       "releasesUrl": "https://api.github.com/repos/rumboalla/apkupdater/releases{/id}",
-      "updatedAt": "2026-12-24T05:59:23Z",
+      "updatedAt": "2026-12-24T22:50:52Z",
       "createdAt": "2016-08-21T09:18:13Z",
       "pushedAt": "2026-05-28T11:22:07Z",
-      "downloadCount": 1169884,
+      "downloadCount": 1170233,
       "openIssuesCount": 30,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1566,8 +1571,8 @@
         "publishedAt": "2026-05-28T11:22:07Z"
       },
       "latestReleaseDate": "2026-05-28T11:22:07Z",
-      "releaseRecency": 209,
-      "releaseRecencyText": "Released 209 days ago",
+      "releaseRecency": 210,
+      "releaseRecencyText": "Released 210 days ago",
       "trendingScore": 74.87,
       "iconUrl": "https://raw.githubusercontent.com/rumboalla/apkupdater/3.x/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
@@ -1605,8 +1610,8 @@
       "description": "The Swiss Army Knife of Offline AI. Chat, see, speak, and generate images on your phone or Mac — GGUF LLMs, vision, Whisper speech-to-text, Stable Diffusion, tool calling, and local-network servers. Runs on your CPU, GPU, or NPU. No account, no API key, zero data leaves your device.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/off-grid-ai/OGAM",
-      "stargazersCount": 3972,
-      "forksCount": 410,
+      "stargazersCount": 3983,
+      "forksCount": 411,
       "language": "TypeScript",
       "topics": [
         "android",
@@ -1631,11 +1636,11 @@
         "whisper-cpp"
       ],
       "releasesUrl": "https://api.github.com/repos/off-grid-ai/OGAM/releases{/id}",
-      "updatedAt": "2026-12-24T05:22:27Z",
+      "updatedAt": "2026-12-25T08:46:10Z",
       "createdAt": "2026-01-29T11:00:58Z",
-      "pushedAt": "2026-12-24T07:50:12Z",
-      "downloadCount": 146511,
-      "openIssuesCount": 150,
+      "pushedAt": "2026-12-25T07:38:09Z",
+      "downloadCount": 147301,
+      "openIssuesCount": 64,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1652,9 +1657,9 @@
         "publishedAt": "2026-12-20T22:17:30Z"
       },
       "latestReleaseDate": "2026-12-20T22:17:30Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 264.2,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 264.13,
       "iconUrl": "https://raw.githubusercontent.com/off-grid-ai/OGAM/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -1692,8 +1697,8 @@
       "description": "An offline multi-tool Android app for hiking, backpacking, camping, wilderness survival, foraging, and hunting.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/kylecorry31/Trail-Sense",
-      "stargazersCount": 3119,
-      "forksCount": 200,
+      "stargazersCount": 3132,
+      "forksCount": 201,
       "language": "Kotlin",
       "topics": [
         "altimeter",
@@ -1718,11 +1723,11 @@
         "wilderness"
       ],
       "releasesUrl": "https://api.github.com/repos/kylecorry31/Trail-Sense/releases{/id}",
-      "updatedAt": "2026-12-24T06:23:35Z",
+      "updatedAt": "2026-12-25T06:00:48Z",
       "createdAt": "2019-10-14T22:10:03Z",
-      "pushedAt": "2026-12-23T21:05:42Z",
-      "downloadCount": 157387,
-      "openIssuesCount": 310,
+      "pushedAt": "2026-12-25T01:37:25Z",
+      "downloadCount": 157664,
+      "openIssuesCount": 309,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1739,9 +1744,9 @@
         "publishedAt": "2026-12-05T11:10:56Z"
       },
       "latestReleaseDate": "2026-12-05T11:10:56Z",
-      "releaseRecency": 18,
-      "releaseRecencyText": "Released 18 days ago",
-      "trendingScore": 95.75,
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 95.84,
       "iconUrl": "https://raw.githubusercontent.com/kylecorry31/Trail-Sense/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1780,7 +1785,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ossappscollective/OSS-DocumentScanner",
       "stargazersCount": 2792,
-      "forksCount": 168,
+      "forksCount": 169,
       "language": "C++",
       "topics": [
         "android",
@@ -1798,11 +1803,11 @@
         "zxingcpp"
       ],
       "releasesUrl": "https://api.github.com/repos/ossappscollective/OSS-DocumentScanner/releases{/id}",
-      "updatedAt": "2026-12-23T18:04:52Z",
+      "updatedAt": "2026-12-25T06:30:18Z",
       "createdAt": "2020-07-29T13:14:24Z",
-      "pushedAt": "2026-12-22T15:01:36Z",
-      "downloadCount": 599636,
-      "openIssuesCount": 125,
+      "pushedAt": "2026-12-24T17:23:27Z",
+      "downloadCount": 600867,
+      "openIssuesCount": 123,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1819,9 +1824,9 @@
         "publishedAt": "2026-12-08T21:48:16Z"
       },
       "latestReleaseDate": "2026-12-08T21:48:16Z",
-      "releaseRecency": 15,
-      "releaseRecencyText": "Released 15 days ago",
-      "trendingScore": 60.88,
+      "releaseRecency": 16,
+      "releaseRecencyText": "Released 16 days ago",
+      "trendingScore": 60.87,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -1855,7 +1860,7 @@
       "description": "Contains many tools to control android system via shizuku.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/legendsayantan/ShizuTools",
-      "stargazersCount": 2751,
+      "stargazersCount": 2752,
       "forksCount": 87,
       "language": "Kotlin",
       "topics": [
@@ -1878,10 +1883,10 @@
         "volume-control"
       ],
       "releasesUrl": "https://api.github.com/repos/legendsayantan/ShizuTools/releases{/id}",
-      "updatedAt": "2026-12-23T22:53:19Z",
+      "updatedAt": "2026-12-24T23:48:47Z",
       "createdAt": "2023-10-23T22:00:40Z",
       "pushedAt": "2026-09-29T17:32:37Z",
-      "downloadCount": 269864,
+      "downloadCount": 270197,
       "openIssuesCount": 33,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1899,9 +1904,9 @@
         "publishedAt": "2024-10-25T08:04:24Z"
       },
       "latestReleaseDate": "2024-10-25T08:04:24Z",
-      "releaseRecency": 790,
-      "releaseRecencyText": "Released 790 days ago",
-      "trendingScore": 79.55,
+      "releaseRecency": 791,
+      "releaseRecencyText": "Released 791 days ago",
+      "trendingScore": 79.53,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -1937,7 +1942,7 @@
       "description": "Yet another barcode scanner for Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/markusfisch/BinaryEye",
-      "stargazersCount": 2579,
+      "stargazersCount": 2582,
       "forksCount": 195,
       "language": "Kotlin",
       "topics": [
@@ -1949,10 +1954,10 @@
         "zxing"
       ],
       "releasesUrl": "https://api.github.com/repos/markusfisch/BinaryEye/releases{/id}",
-      "updatedAt": "2026-12-23T23:29:44Z",
+      "updatedAt": "2026-12-25T06:19:15Z",
       "createdAt": "2017-08-27T13:03:48Z",
-      "pushedAt": "2026-12-22T12:43:54Z",
-      "downloadCount": 214745,
+      "pushedAt": "2026-12-24T16:47:56Z",
+      "downloadCount": 216091,
       "openIssuesCount": 154,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1970,9 +1975,9 @@
         "publishedAt": "2026-12-22T12:44:24Z"
       },
       "latestReleaseDate": "2026-12-22T12:44:24Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 97.15,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 97.16,
       "iconUrl": "https://raw.githubusercontent.com/markusfisch/BinaryEye/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -2035,7 +2040,7 @@
       "updatedAt": "2026-12-23T23:44:21Z",
       "createdAt": "2020-03-16T10:07:05Z",
       "pushedAt": "2026-03-20T03:03:16Z",
-      "downloadCount": 2517,
+      "downloadCount": 2519,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2053,9 +2058,9 @@
         "publishedAt": "2021-01-16T11:43:15Z"
       },
       "latestReleaseDate": "2021-01-16T11:43:15Z",
-      "releaseRecency": 2167,
-      "releaseRecencyText": "Released 2167 days ago",
-      "trendingScore": 70.77,
+      "releaseRecency": 2168,
+      "releaseRecencyText": "Released 2168 days ago",
+      "trendingScore": 70.76,
       "iconUrl": "https://raw.githubusercontent.com/PatilShreyas/Foodium/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -2089,8 +2094,8 @@
       "description": "Real-time clipboard sync across all your devices — local-first, peer-to-peer, and end-to-end encrypted. No account. No cloud dependency. No central server.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/UniClipboard/UniClipboard",
-      "stargazersCount": 2273,
-      "forksCount": 127,
+      "stargazersCount": 2275,
+      "forksCount": 129,
       "language": "Go",
       "topics": [
         "clipboard-manager",
@@ -2108,30 +2113,30 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/UniClipboard/UniClipboard/releases{/id}",
-      "updatedAt": "2026-12-24T07:50:56Z",
+      "updatedAt": "2026-12-25T06:54:52Z",
       "createdAt": "2025-03-13T16:03:43Z",
-      "pushedAt": "2026-12-24T08:21:15Z",
-      "downloadCount": 107697,
-      "openIssuesCount": 131,
+      "pushedAt": "2026-12-25T08:06:01Z",
+      "downloadCount": 108004,
+      "openIssuesCount": 136,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "android/v3.7.0-build.254",
-          "publishedAt": "2026-12-19T15:03:30Z"
+          "tag": "android/v3.8.0-build.264",
+          "publishedAt": "2026-12-24T14:03:27Z"
         }
       },
       "androidApk": {
-        "tag": "android/v3.7.0-build.254",
-        "fileName": "unic-android-3.7.0-254-arm64-v8a.apk",
-        "apkUrl": "https://github.com/UniClipboard/UniClipboard/releases/download/android/v3.7.0-build.254/unic-android-3.7.0-254-arm64-v8a.apk",
-        "size": 115091685,
-        "publishedAt": "2026-12-19T15:03:30Z"
+        "tag": "android/v3.8.0-build.264",
+        "fileName": "unic-android-3.8.0-264-arm64-v8a.apk",
+        "apkUrl": "https://github.com/UniClipboard/UniClipboard/releases/download/android/v3.8.0-build.264/unic-android-3.8.0-264-arm64-v8a.apk",
+        "size": 34582563,
+        "publishedAt": "2026-12-24T14:03:27Z"
       },
-      "latestReleaseDate": "2026-12-19T15:03:30Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 79.94,
+      "latestReleaseDate": "2026-12-24T14:03:27Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 79.89,
       "iconUrl": "https://raw.githubusercontent.com/UniClipboard/UniClipboard/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -2165,8 +2170,8 @@
       "description": "Unlock Google 11's Gemini \"Rambler\" Natural Voice Dictation & AI Writing Tools on ANY Android phone. No root required.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Akshayykadam/PixelBoard",
-      "stargazersCount": 2237,
-      "forksCount": 143,
+      "stargazersCount": 2246,
+      "forksCount": 147,
       "language": "Kotlin",
       "topics": [
         "ai-writing-tools",
@@ -2188,11 +2193,11 @@
         "voice-typing-app"
       ],
       "releasesUrl": "https://api.github.com/repos/Akshayykadam/PixelBoard/releases{/id}",
-      "updatedAt": "2026-12-24T07:38:25Z",
+      "updatedAt": "2026-12-25T02:43:38Z",
       "createdAt": "2026-09-17T04:23:43Z",
       "pushedAt": "2026-12-17T03:18:40Z",
-      "downloadCount": 334701,
-      "openIssuesCount": 115,
+      "downloadCount": 337517,
+      "openIssuesCount": 119,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -2209,9 +2214,9 @@
         "publishedAt": "2026-12-17T03:18:40Z"
       },
       "latestReleaseDate": "2026-12-17T03:18:40Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
-      "trendingScore": 520.53,
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 517.74,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -2247,7 +2252,7 @@
       "description": "Local Android file converter built with Kotlin and Jetpack Compose. Convert files on device, with no ads, accounts, or upload-based fallback.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Jasonzhu1207/ZenConverter",
-      "stargazersCount": 2166,
+      "stargazersCount": 2172,
       "forksCount": 69,
       "language": "Kotlin",
       "topics": [
@@ -2272,11 +2277,11 @@
         "video-converter"
       ],
       "releasesUrl": "https://api.github.com/repos/Jasonzhu1207/ZenConverter/releases{/id}",
-      "updatedAt": "2026-12-24T08:11:05Z",
+      "updatedAt": "2026-12-25T08:29:39Z",
       "createdAt": "2026-07-09T09:29:10Z",
-      "pushedAt": "2026-12-12T13:43:29Z",
-      "downloadCount": 23412,
-      "openIssuesCount": 8,
+      "pushedAt": "2026-12-24T10:23:03Z",
+      "downloadCount": 23654,
+      "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -2293,9 +2298,9 @@
         "publishedAt": "2026-11-21T13:02:34Z"
       },
       "latestReleaseDate": "2026-11-21T13:02:34Z",
-      "releaseRecency": 32,
-      "releaseRecencyText": "Released 32 days ago",
-      "trendingScore": 323.4,
+      "releaseRecency": 33,
+      "releaseRecencyText": "Released 33 days ago",
+      "trendingScore": 322.57,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -2330,16 +2335,16 @@
       "description": "《明日方舟》小助手 Android 版，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Aliothmoon/MAA-Meow",
-      "stargazersCount": 2063,
-      "forksCount": 100,
+      "stargazersCount": 2068,
+      "forksCount": 98,
       "language": "Kotlin",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/Aliothmoon/MAA-Meow/releases{/id}",
-      "updatedAt": "2026-12-24T04:11:37Z",
+      "updatedAt": "2026-12-25T03:40:03Z",
       "createdAt": "2026-02-10T02:19:18Z",
       "pushedAt": "2026-12-23T17:39:44Z",
-      "downloadCount": 1093352,
-      "openIssuesCount": 28,
+      "downloadCount": 1096562,
+      "openIssuesCount": 29,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -2356,9 +2361,9 @@
         "publishedAt": "2026-12-18T17:30:49Z"
       },
       "latestReleaseDate": "2026-12-18T17:30:49Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 150.16,
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 150.06,
       "iconUrl": "https://raw.githubusercontent.com/Aliothmoon/MAA-Meow/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -2393,8 +2398,8 @@
       "description": "An elegant and beautiful premium Android app manager with Root and Shizuku support, a built-in terminal, analytics, virustotal, debloat, stats and various other features with a custom theme engine, developed with purely custom UI design and reproducible build.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Hamza417/Inure",
-      "stargazersCount": 2053,
-      "forksCount": 115,
+      "stargazersCount": 2054,
+      "forksCount": 116,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -2417,10 +2422,10 @@
         "utilities"
       ],
       "releasesUrl": "https://api.github.com/repos/Hamza417/Inure/releases{/id}",
-      "updatedAt": "2026-12-23T20:16:05Z",
+      "updatedAt": "2026-12-24T09:39:30Z",
       "createdAt": "2021-03-07T18:31:46Z",
       "pushedAt": "2026-12-21T15:17:15Z",
-      "downloadCount": 86418,
+      "downloadCount": 86781,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2438,8 +2443,8 @@
         "publishedAt": "2026-12-17T10:45:06Z"
       },
       "latestReleaseDate": "2026-12-17T10:45:06Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
       "trendingScore": 95.4,
       "iconUrl": "https://raw.githubusercontent.com/Hamza417/Inure/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
@@ -2477,8 +2482,8 @@
       "description": "StudyOnTV (题了个题) — open-source Android TV, tablet & phone learning gate where kids unlock screen time by answering questions. Runs fully locally: no server, no account. Parents scan a QR code and manage from the LAN. Learn first. Watch later.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/chadyi/StudyOnTV",
-      "stargazersCount": 2035,
-      "forksCount": 459,
+      "stargazersCount": 2039,
+      "forksCount": 460,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -2503,10 +2508,10 @@
         "tv-box"
       ],
       "releasesUrl": "https://api.github.com/repos/chadyi/StudyOnTV/releases{/id}",
-      "updatedAt": "2026-12-24T08:13:45Z",
+      "updatedAt": "2026-12-25T01:59:23Z",
       "createdAt": "2026-11-01T15:31:22Z",
-      "pushedAt": "2026-12-24T08:14:18Z",
-      "downloadCount": 64814,
+      "pushedAt": "2026-12-25T01:32:13Z",
+      "downloadCount": 65829,
       "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2524,24 +2529,29 @@
         "publishedAt": "2026-12-23T16:26:34Z"
       },
       "latestReleaseDate": "2026-12-23T16:26:34Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 814.69,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 801.43,
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "2ff8064e9514efcf1e210e7eeb3a1ae620067f30468c29e6f2bd352ac6ac58c1",
         "adModules": [],
-        "analyticsModules": [],
+        "analyticsModules": [
+          "Tencent Bugly"
+        ],
         "paymentModules": [],
-        "trackerCount": 0,
+        "trackerCount": 1,
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-25T09:04:42Z"
       },
       "categories": [
         "science-education",
@@ -2562,8 +2572,8 @@
       "description": "Free open-source Typora & Obsidian alternative (~15 MB, Tauri/Rust). Pure WYSIWYG, whole-note mindmap, tldraw/Excalidraw whiteboards, 5-platform E2EE sync, 9-format export, local AI & 16-tool MCP server.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/zhitongblog/solomd",
-      "stargazersCount": 2008,
-      "forksCount": 157,
+      "stargazersCount": 2023,
+      "forksCount": 158,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -2588,30 +2598,30 @@
         "wikilinks"
       ],
       "releasesUrl": "https://api.github.com/repos/zhitongblog/solomd/releases{/id}",
-      "updatedAt": "2026-12-24T08:27:49Z",
+      "updatedAt": "2026-12-25T07:02:53Z",
       "createdAt": "2026-04-08T03:52:45Z",
-      "pushedAt": "2026-12-24T04:35:45Z",
-      "downloadCount": 164274,
-      "openIssuesCount": 52,
+      "pushedAt": "2026-12-25T08:07:32Z",
+      "downloadCount": 165600,
+      "openIssuesCount": 43,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v5.6.8",
-          "publishedAt": "2026-12-23T11:18:38Z"
+          "tag": "v5.7.0",
+          "publishedAt": "2026-12-24T17:29:21Z"
         }
       },
       "androidApk": {
-        "tag": "v5.6.8",
-        "fileName": "SoloMD_5.6.8_universal.apk",
-        "apkUrl": "https://github.com/zhitongblog/solomd/releases/download/v5.6.8/SoloMD_5.6.8_universal.apk",
-        "size": 99258327,
-        "publishedAt": "2026-12-23T11:18:38Z"
+        "tag": "v5.7.0",
+        "fileName": "SoloMD_5.7.0_universal.apk",
+        "apkUrl": "https://github.com/zhitongblog/solomd/releases/download/v5.7.0/SoloMD_5.7.0_universal.apk",
+        "size": 101632435,
+        "publishedAt": "2026-12-24T17:29:21Z"
       },
-      "latestReleaseDate": "2026-12-23T11:18:38Z",
+      "latestReleaseDate": "2026-12-24T17:29:21Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 175.46,
+      "trendingScore": 176.02,
       "iconUrl": "https://raw.githubusercontent.com/zhitongblog/solomd/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -2635,6 +2645,76 @@
         "text-editor",
         "tools",
         "writing",
+        "trending"
+      ]
+    },
+    {
+      "id": 794342072,
+      "name": "WaEnhancer",
+      "fullName": "Waenhancer-Dev/WaEnhancer",
+      "owner": {
+        "login": "Waenhancer-Dev",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/361554264?v=4"
+      },
+      "description": "WhatsApp tools for Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/Waenhancer-Dev/WaEnhancer",
+      "stargazersCount": 2012,
+      "forksCount": 295,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "lsposed",
+        "module-xposed",
+        "whatsapp",
+        "xposed-module"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Waenhancer-Dev/WaEnhancer/releases{/id}",
+      "updatedAt": "2026-12-25T06:47:23Z",
+      "createdAt": "2024-04-30T23:56:59Z",
+      "pushedAt": "2026-12-25T04:52:51Z",
+      "downloadCount": 1165764,
+      "openIssuesCount": 153,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.7.2-a99e1771",
+          "publishedAt": "2026-12-25T04:52:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.7.2-a99e1771",
+        "fileName": "WaEnhancer-1.7.2.A99E1771.apk",
+        "apkUrl": "https://github.com/Waenhancer-Dev/WaEnhancer/releases/download/1.7.2-a99e1771/WaEnhancer-1.7.2.A99E1771.apk",
+        "size": 8821915,
+        "publishedAt": "2026-12-25T04:52:51Z"
+      },
+      "latestReleaseDate": "2026-12-25T04:52:51Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 73.57,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "app-manager",
+        "messaging",
+        "system",
+        "tools",
         "trending"
       ]
     },
@@ -2715,151 +2795,6 @@
       ]
     },
     {
-      "id": 794342072,
-      "name": "WaEnhancer",
-      "fullName": "Waenhancer-Dev/WaEnhancer",
-      "owner": {
-        "login": "Waenhancer-Dev",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/361554264?v=4"
-      },
-      "description": "WhatsApp tools for Android",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/Waenhancer-Dev/WaEnhancer",
-      "stargazersCount": 2005,
-      "forksCount": 293,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "lsposed",
-        "module-xposed",
-        "whatsapp",
-        "xposed-module"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Waenhancer-Dev/WaEnhancer/releases{/id}",
-      "updatedAt": "2026-12-23T20:54:41Z",
-      "createdAt": "2024-04-30T23:56:59Z",
-      "pushedAt": "2026-12-21T09:39:42Z",
-      "downloadCount": 1160954,
-      "openIssuesCount": 155,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "1.7.1-d404f40f",
-          "publishedAt": "2026-12-18T01:21:51Z"
-        }
-      },
-      "androidApk": {
-        "tag": "1.7.1-d404f40f",
-        "fileName": "WaEnhancer-1.7.1.D404F40F.apk",
-        "apkUrl": "https://github.com/Waenhancer-Dev/WaEnhancer/releases/download/1.7.1-d404f40f/WaEnhancer-1.7.1.D404F40F.apk",
-        "size": 8705687,
-        "publishedAt": "2026-12-18T01:21:51Z"
-      },
-      "latestReleaseDate": "2026-12-18T01:21:51Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
-      "trendingScore": 73.47,
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "app-manager",
-        "messaging",
-        "system",
-        "tools",
-        "trending"
-      ]
-    },
-    {
-      "id": 735230186,
-      "name": "husi",
-      "fullName": "xchacha20-poly1305/husi",
-      "owner": {
-        "login": "xchacha20-poly1305",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/139959885?v=4"
-      },
-      "description": "Husi is a non-professional proxy-set-based multiplatform proxy tool set and dashboard.",
-      "defaultBranch": "dev",
-      "htmlUrl": "https://github.com/xchacha20-poly1305/husi",
-      "stargazersCount": 1990,
-      "forksCount": 128,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "kotlin",
-        "linux",
-        "shadowsocks",
-        "sip002",
-        "sip004",
-        "sip007",
-        "sip008",
-        "sip022",
-        "vpn",
-        "vpn-client",
-        "wasm"
-      ],
-      "releasesUrl": "https://api.github.com/repos/xchacha20-poly1305/husi/releases{/id}",
-      "updatedAt": "2026-12-24T08:14:35Z",
-      "createdAt": "2023-12-24T06:19:29Z",
-      "pushedAt": "2026-12-24T06:46:25Z",
-      "downloadCount": 330600,
-      "openIssuesCount": 1,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.4.12",
-          "publishedAt": "2026-12-20T08:35:51Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.4.12",
-        "fileName": "husi-2.4.12-arm64-v8a.apk",
-        "apkUrl": "https://github.com/xchacha20-poly1305/husi/releases/download/v2.4.12/husi-2.4.12-arm64-v8a.apk",
-        "size": 38894549,
-        "publishedAt": "2026-12-20T08:35:51Z"
-      },
-      "latestReleaseDate": "2026-12-20T08:35:51Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 82.31,
-      "iconUrl": "https://raw.githubusercontent.com/xchacha20-poly1305/husi/dev/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "tools",
-        "vpn",
-        "trending"
-      ]
-    },
-    {
       "id": 281094148,
       "name": "EasyWatermark",
       "fullName": "rosuH/EasyWatermark",
@@ -2871,7 +2806,7 @@
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/rosuH/EasyWatermark",
       "stargazersCount": 1926,
-      "forksCount": 155,
+      "forksCount": 154,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -2885,7 +2820,7 @@
       "updatedAt": "2026-12-23T03:24:40Z",
       "createdAt": "2020-07-20T11:09:11Z",
       "pushedAt": "2026-12-22T13:39:14Z",
-      "downloadCount": 23420,
+      "downloadCount": 23442,
       "openIssuesCount": 33,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2903,8 +2838,8 @@
         "publishedAt": "2026-12-07T14:50:05Z"
       },
       "latestReleaseDate": "2026-12-07T14:50:05Z",
-      "releaseRecency": 16,
-      "releaseRecencyText": "Released 16 days ago",
+      "releaseRecency": 17,
+      "releaseRecencyText": "Released 17 days ago",
       "trendingScore": 44.41,
       "iconUrl": null,
       "apkSecurity": {
@@ -2942,7 +2877,7 @@
       "description": "Document Scanner that protects your privacy",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/ethereal-developers/OpenScan",
-      "stargazersCount": 1907,
+      "stargazersCount": 1908,
       "forksCount": 121,
       "language": "Dart",
       "topics": [
@@ -2953,10 +2888,10 @@
         "scanner-app"
       ],
       "releasesUrl": "https://api.github.com/repos/ethereal-developers/OpenScan/releases{/id}",
-      "updatedAt": "2026-12-24T03:37:09Z",
+      "updatedAt": "2026-12-24T16:19:30Z",
       "createdAt": "2020-06-25T06:39:53Z",
       "pushedAt": "2026-10-17T09:05:20Z",
-      "downloadCount": 19645,
+      "downloadCount": 19972,
       "openIssuesCount": 20,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2974,8 +2909,8 @@
         "publishedAt": "2026-10-17T09:05:20Z"
       },
       "latestReleaseDate": "2026-10-17T09:05:20Z",
-      "releaseRecency": 67,
-      "releaseRecencyText": "Released 67 days ago",
+      "releaseRecency": 68,
+      "releaseRecencyText": "Released 68 days ago",
       "trendingScore": 26.07,
       "iconUrl": null,
       "apkSecurity": {
@@ -3038,7 +2973,7 @@
       "updatedAt": "2026-12-23T23:44:43Z",
       "createdAt": "2020-10-11T16:30:32Z",
       "pushedAt": "2026-04-23T02:23:34Z",
-      "downloadCount": 6252,
+      "downloadCount": 6253,
       "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3056,9 +2991,9 @@
         "publishedAt": "2025-06-22T14:04:21Z"
       },
       "latestReleaseDate": "2025-06-22T14:04:21Z",
-      "releaseRecency": 549,
-      "releaseRecencyText": "Released 549 days ago",
-      "trendingScore": 70.63,
+      "releaseRecency": 550,
+      "releaseRecencyText": "Released 550 days ago",
+      "trendingScore": 70.62,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -3091,8 +3026,8 @@
       "description": "无需 ROOT 的开源 Android 屏幕实时翻译工具，适合游戏、视觉小说和漫画。支持端侧与云端 OCR、离线 LLM、多种翻译服务和文字朗读（TTS），译文可直接显示在画面上。Open-source no-root Android real-time screen translator for games, visual novels, and manga. Supports on-device and cloud OCR, offline LLMs, multiple translation services, on-screen translations, and text-to-speech (TTS).",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ciddwd/overlay-translator",
-      "stargazersCount": 1635,
-      "forksCount": 96,
+      "stargazersCount": 1644,
+      "forksCount": 97,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -3117,10 +3052,10 @@
         "visual-novel"
       ],
       "releasesUrl": "https://api.github.com/repos/ciddwd/overlay-translator/releases{/id}",
-      "updatedAt": "2026-12-24T07:30:37Z",
+      "updatedAt": "2026-12-25T07:06:12Z",
       "createdAt": "2026-06-22T10:58:05Z",
       "pushedAt": "2026-11-30T15:22:41Z",
-      "downloadCount": 60860,
+      "downloadCount": 61544,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3138,9 +3073,9 @@
         "publishedAt": "2026-10-24T16:33:17Z"
       },
       "latestReleaseDate": "2026-10-24T16:33:17Z",
-      "releaseRecency": 60,
-      "releaseRecencyText": "Released 60 days ago",
-      "trendingScore": 249.72,
+      "releaseRecency": 61,
+      "releaseRecencyText": "Released 61 days ago",
+      "trendingScore": 249.73,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -3180,7 +3115,7 @@
       "description": "Launch any application activity",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/sdex/ActivityManager",
-      "stargazersCount": 1468,
+      "stargazersCount": 1469,
       "forksCount": 78,
       "language": "Kotlin",
       "topics": [
@@ -3194,10 +3129,10 @@
         "tools"
       ],
       "releasesUrl": "https://api.github.com/repos/sdex/ActivityManager/releases{/id}",
-      "updatedAt": "2026-12-24T08:18:51Z",
+      "updatedAt": "2026-12-24T14:20:49Z",
       "createdAt": "2020-07-10T13:07:40Z",
       "pushedAt": "2026-12-18T09:01:35Z",
-      "downloadCount": 71744,
+      "downloadCount": 71930,
       "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3215,8 +3150,8 @@
         "publishedAt": "2026-12-11T13:41:47Z"
       },
       "latestReleaseDate": "2026-12-11T13:41:47Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
       "trendingScore": 64.46,
       "iconUrl": "https://raw.githubusercontent.com/sdex/ActivityManager/main/metadata/en-US/images/icon.png",
       "apkSecurity": {
@@ -3393,8 +3328,8 @@
       "description": "专为小说创作打造的跨平台、用户友好、AI Native 的一站式 Vibe Writing 工具。A cross-platform, user-friendly, AI-native, all-in-one Vibe Writing tool designed specifically for novel writing.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/syrizelink/OpenFic",
-      "stargazersCount": 1355,
-      "forksCount": 157,
+      "stargazersCount": 1357,
+      "forksCount": 155,
       "language": "Python",
       "topics": [
         "agent",
@@ -3412,10 +3347,10 @@
         "writing-tool"
       ],
       "releasesUrl": "https://api.github.com/repos/syrizelink/OpenFic/releases{/id}",
-      "updatedAt": "2026-12-24T03:03:54Z",
+      "updatedAt": "2026-12-25T06:44:27Z",
       "createdAt": "2026-06-28T09:01:51Z",
       "pushedAt": "2026-12-23T09:26:41Z",
-      "downloadCount": 70212,
+      "downloadCount": 70455,
       "openIssuesCount": 37,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3433,9 +3368,9 @@
         "publishedAt": "2026-12-22T11:28:01Z"
       },
       "latestReleaseDate": "2026-12-22T11:28:01Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 162.25,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 161.62,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -3539,7 +3474,7 @@
       "description": "An open, shared, connected tools platform — capability contracts, a permissioned runtime, workflows, and an agent runtime.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Crequency/KitX",
-      "stargazersCount": 1154,
+      "stargazersCount": 1155,
       "forksCount": 43,
       "language": "Rust",
       "topics": [
@@ -3565,7 +3500,7 @@
         "workflow-engine"
       ],
       "releasesUrl": "https://api.github.com/repos/Crequency/KitX/releases{/id}",
-      "updatedAt": "2026-12-24T02:13:54Z",
+      "updatedAt": "2026-12-25T06:51:44Z",
       "createdAt": "2022-01-27T14:54:20Z",
       "pushedAt": "2026-12-23T11:44:18Z",
       "downloadCount": 31501,
@@ -3586,8 +3521,8 @@
         "publishedAt": "2023-03-12T20:43:37Z"
       },
       "latestReleaseDate": "2023-03-12T20:43:37Z",
-      "releaseRecency": 1382,
-      "releaseRecencyText": "Released 1382 days ago",
+      "releaseRecency": 1383,
+      "releaseRecencyText": "Released 1383 days ago",
       "trendingScore": 22.89,
       "iconUrl": null,
       "apkSecurity": {
@@ -3644,7 +3579,7 @@
       "updatedAt": "2026-12-22T15:05:28Z",
       "createdAt": "2024-07-11T06:28:44Z",
       "pushedAt": "2026-10-15T06:44:33Z",
-      "downloadCount": 40013,
+      "downloadCount": 40039,
       "openIssuesCount": 44,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3662,9 +3597,9 @@
         "publishedAt": "2026-10-14T17:20:47Z"
       },
       "latestReleaseDate": "2026-10-14T17:20:47Z",
-      "releaseRecency": 70,
-      "releaseRecencyText": "Released 70 days ago",
-      "trendingScore": 99.21,
+      "releaseRecency": 71,
+      "releaseRecencyText": "Released 71 days ago",
+      "trendingScore": 99.19,
       "iconUrl": "https://raw.githubusercontent.com/shrimqy/Sefirah-Android/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -3716,7 +3651,7 @@
       "updatedAt": "2026-12-21T12:19:21Z",
       "createdAt": "2022-10-29T20:43:40Z",
       "pushedAt": "2026-12-19T11:02:22Z",
-      "downloadCount": 16632,
+      "downloadCount": 16636,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3734,9 +3669,9 @@
         "publishedAt": "2026-12-18T08:16:18Z"
       },
       "latestReleaseDate": "2026-12-18T08:16:18Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
-      "trendingScore": 21.2,
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 21.19,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -3794,7 +3729,7 @@
       "updatedAt": "2026-12-22T16:06:45Z",
       "createdAt": "2026-10-05T16:31:42Z",
       "pushedAt": "2026-12-21T18:14:33Z",
-      "downloadCount": 21567,
+      "downloadCount": 22177,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3812,9 +3747,9 @@
         "publishedAt": "2026-10-25T16:42:25Z"
       },
       "latestReleaseDate": "2026-10-25T16:42:25Z",
-      "releaseRecency": 59,
-      "releaseRecencyText": "Released 59 days ago",
-      "trendingScore": 227.85,
+      "releaseRecency": 60,
+      "releaseRecencyText": "Released 60 days ago",
+      "trendingScore": 225.25,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -3849,8 +3784,8 @@
       "description": "学习通/雨课堂课程管理，支持签到、随堂练习等功能",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/AneryCoft/course_helper",
-      "stargazersCount": 770,
-      "forksCount": 77,
+      "stargazersCount": 775,
+      "forksCount": 78,
       "language": "Dart",
       "topics": [
         "android-app",
@@ -3861,11 +3796,11 @@
         "rainclassroom"
       ],
       "releasesUrl": "https://api.github.com/repos/AneryCoft/course_helper/releases{/id}",
-      "updatedAt": "2026-12-24T06:50:28Z",
+      "updatedAt": "2026-12-25T08:12:10Z",
       "createdAt": "2026-02-23T07:08:16Z",
       "pushedAt": "2026-12-18T01:12:35Z",
-      "downloadCount": 20909,
-      "openIssuesCount": 16,
+      "downloadCount": 21496,
+      "openIssuesCount": 19,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -3882,9 +3817,9 @@
         "publishedAt": "2026-12-17T10:06:50Z"
       },
       "latestReleaseDate": "2026-12-17T10:06:50Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
-      "trendingScore": 65.66,
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 65.82,
       "iconUrl": "https://raw.githubusercontent.com/AneryCoft/course_helper/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -3918,7 +3853,7 @@
       "description": "Privacy-first, offline PDF editor for Android. Merge, split, compress, convert and annotate PDFs — 100% on-device, no internet required.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Karna14314/Pdf_Tools",
-      "stargazersCount": 760,
+      "stargazersCount": 763,
       "forksCount": 54,
       "language": "Kotlin",
       "topics": [
@@ -3933,10 +3868,10 @@
         "pdf-editor"
       ],
       "releasesUrl": "https://api.github.com/repos/Karna14314/Pdf_Tools/releases{/id}",
-      "updatedAt": "2026-12-23T23:05:31Z",
+      "updatedAt": "2026-12-24T18:10:02Z",
       "createdAt": "2025-12-25T05:28:17Z",
       "pushedAt": "2026-12-11T05:07:11Z",
-      "downloadCount": 11673,
+      "downloadCount": 11818,
       "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3954,9 +3889,9 @@
         "publishedAt": "2026-12-11T05:07:12Z"
       },
       "latestReleaseDate": "2026-12-11T05:07:12Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago",
-      "trendingScore": 140.76,
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 140.81,
       "iconUrl": "https://raw.githubusercontent.com/Karna14314/Pdf_Tools/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -4145,7 +4080,7 @@
       "updatedAt": "2026-12-16T22:01:15Z",
       "createdAt": "2024-05-30T17:17:34Z",
       "pushedAt": "2026-12-18T12:16:47Z",
-      "downloadCount": 14432,
+      "downloadCount": 14439,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -4163,9 +4098,9 @@
         "publishedAt": "2026-12-18T12:16:47Z"
       },
       "latestReleaseDate": "2026-12-18T12:16:47Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 41.64,
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 38.22,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -4199,7 +4134,7 @@
       "description": "Cross platform network analysis and monitoring tool ",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/osociety/vernet",
-      "stargazersCount": 597,
+      "stargazersCount": 598,
       "forksCount": 54,
       "language": "Dart",
       "topics": [
@@ -4220,10 +4155,10 @@
         "subnet-scanner"
       ],
       "releasesUrl": "https://api.github.com/repos/osociety/vernet/releases{/id}",
-      "updatedAt": "2026-12-23T01:10:52Z",
+      "updatedAt": "2026-12-24T20:40:59Z",
       "createdAt": "2021-06-05T16:18:25Z",
       "pushedAt": "2026-12-15T15:27:05Z",
-      "downloadCount": 33354,
+      "downloadCount": 33388,
       "openIssuesCount": 32,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -4241,9 +4176,9 @@
         "publishedAt": "2026-12-05T15:30:55Z"
       },
       "latestReleaseDate": "2026-12-05T15:30:55Z",
-      "releaseRecency": 18,
-      "releaseRecencyText": "Released 18 days ago",
-      "trendingScore": 22.89,
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 22.9,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -4296,7 +4231,7 @@
       "updatedAt": "2026-12-20T03:43:39Z",
       "createdAt": "2024-04-02T18:58:21Z",
       "pushedAt": "2026-12-22T07:01:40Z",
-      "downloadCount": 12584,
+      "downloadCount": 12595,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -4314,9 +4249,9 @@
         "publishedAt": "2026-08-14T09:38:26Z"
       },
       "latestReleaseDate": "2026-08-14T09:38:26Z",
-      "releaseRecency": 131,
-      "releaseRecencyText": "Released 131 days ago",
-      "trendingScore": 28.74,
+      "releaseRecency": 132,
+      "releaseRecencyText": "Released 132 days ago",
+      "trendingScore": 28.73,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -4350,7 +4285,7 @@
       "description": "Control your Pi coding agent from your phone. Pair with a one-time QR code and chat with your local agent, even when you're away from your computer.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/jacobaraujo7/remote_pi",
-      "stargazersCount": 531,
+      "stargazersCount": 532,
       "forksCount": 153,
       "language": "Dart",
       "topics": [
@@ -4363,11 +4298,11 @@
         "rust"
       ],
       "releasesUrl": "https://api.github.com/repos/jacobaraujo7/remote_pi/releases{/id}",
-      "updatedAt": "2026-12-24T00:10:32Z",
+      "updatedAt": "2026-12-24T12:13:18Z",
       "createdAt": "2026-05-22T04:59:59Z",
       "pushedAt": "2026-12-21T15:58:38Z",
-      "downloadCount": 8952,
-      "openIssuesCount": 117,
+      "downloadCount": 8971,
+      "openIssuesCount": 119,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -4384,9 +4319,9 @@
         "publishedAt": "2026-12-21T03:23:05Z"
       },
       "latestReleaseDate": "2026-12-21T03:23:05Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 56.17,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 56.03,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -4462,11 +4397,14 @@
       "releaseRecencyText": "Released 10 days ago",
       "iconUrl": "https://raw.githubusercontent.com/GeneralZyonix/morphe-download-helper/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "65219a086b12557dfd0b051db71eaf138e63fac348c4bfedde194802a4143537",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -4474,7 +4412,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-25T09:04:41Z"
       },
       "categories": [
         "ai-chat",
@@ -4604,7 +4542,7 @@
       "updatedAt": "2026-12-22T01:15:54Z",
       "createdAt": "2024-10-09T07:06:49Z",
       "pushedAt": "2026-08-30T21:38:56Z",
-      "downloadCount": 16368,
+      "downloadCount": 16476,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -4622,9 +4560,9 @@
         "publishedAt": "2026-02-22T23:50:06Z"
       },
       "latestReleaseDate": "2026-02-22T23:50:06Z",
-      "releaseRecency": 304,
-      "releaseRecencyText": "Released 304 days ago",
-      "trendingScore": 77.14,
+      "releaseRecency": 305,
+      "releaseRecencyText": "Released 305 days ago",
+      "trendingScore": 77.13,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -4677,7 +4615,7 @@
       "updatedAt": "2026-12-24T05:59:52Z",
       "createdAt": "2023-03-16T15:25:28Z",
       "pushedAt": "2026-12-13T13:26:19Z",
-      "downloadCount": 55538,
+      "downloadCount": 55620,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -4695,9 +4633,9 @@
         "publishedAt": "2026-12-08T12:03:40Z"
       },
       "latestReleaseDate": "2026-12-08T12:03:40Z",
-      "releaseRecency": 15,
-      "releaseRecencyText": "Released 15 days ago",
-      "trendingScore": 23.23,
+      "releaseRecency": 16,
+      "releaseRecencyText": "Released 16 days ago",
+      "trendingScore": 23.22,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -4818,7 +4756,7 @@
       "updatedAt": "2026-12-22T08:38:30Z",
       "createdAt": "2022-03-20T14:07:55Z",
       "pushedAt": "2026-12-23T19:58:13Z",
-      "downloadCount": 15081,
+      "downloadCount": 15098,
       "openIssuesCount": 15,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -4836,9 +4774,9 @@
         "publishedAt": "2026-12-21T11:48:50Z"
       },
       "latestReleaseDate": "2026-12-21T11:48:50Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 29.19,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 29.18,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -4872,8 +4810,8 @@
       "description": "猫耳看板娘的系统权限助手：不 Root 也能用特权 API，兼容 Shizuku-API 生态（官方 SDK 应用零改动直连）| A catgirl-mascot privileged-API assistant for Android. Shizuku-API compatible — apps built on the official SDK connect unchanged. Apache-2.0",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/cr1437/Shizako",
-      "stargazersCount": 356,
-      "forksCount": 13,
+      "stargazersCount": 362,
+      "forksCount": 14,
       "language": "Kotlin",
       "topics": [
         "adb",
@@ -4898,10 +4836,10 @@
         "wireless-debugging"
       ],
       "releasesUrl": "https://api.github.com/repos/cr1437/Shizako/releases{/id}",
-      "updatedAt": "2026-12-24T07:02:29Z",
+      "updatedAt": "2026-12-25T07:49:56Z",
       "createdAt": "2026-08-16T02:12:37Z",
-      "pushedAt": "2026-12-24T03:20:28Z",
-      "downloadCount": 11697,
+      "pushedAt": "2026-12-25T06:11:26Z",
+      "downloadCount": 11847,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -4919,9 +4857,9 @@
         "publishedAt": "2026-12-19T08:15:45Z"
       },
       "latestReleaseDate": "2026-12-19T08:15:45Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 130.77,
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 131.27,
       "iconUrl": "https://raw.githubusercontent.com/cr1437/Shizako/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -4990,7 +4928,7 @@
       "updatedAt": "2026-12-23T10:56:35Z",
       "createdAt": "2024-10-27T19:15:34Z",
       "pushedAt": "2026-12-21T17:49:08Z",
-      "downloadCount": 20128,
+      "downloadCount": 20164,
       "openIssuesCount": 11,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -5008,9 +4946,9 @@
         "publishedAt": "2026-11-12T08:08:32Z"
       },
       "latestReleaseDate": "2026-11-12T08:08:32Z",
-      "releaseRecency": 42,
-      "releaseRecencyText": "Released 42 days ago",
-      "trendingScore": 107.87,
+      "releaseRecency": 43,
+      "releaseRecencyText": "Released 43 days ago",
+      "trendingScore": 107.86,
       "iconUrl": "https://raw.githubusercontent.com/xLexip/Adaptive-Theme/main/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "verified",
@@ -5048,8 +4986,8 @@
       "description": "Droidance: 将你的普通安卓手机变成 AI 手机。 Autonomous on-device Android AI agent powered by pure vision. Runs 100% natively on a background virtual display—no root, no PC, no Accessibility Service, and no Termux/Linux sandbox needed. Just pair once via Wireless Debugging, add your API key, and go.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ybblab/Droidance",
-      "stargazersCount": 307,
-      "forksCount": 50,
+      "stargazersCount": 320,
+      "forksCount": 51,
       "language": "Kotlin",
       "topics": [
         "agent",
@@ -5062,10 +5000,10 @@
         "personal-agent"
       ],
       "releasesUrl": "https://api.github.com/repos/ybblab/Droidance/releases{/id}",
-      "updatedAt": "2026-12-24T08:11:32Z",
+      "updatedAt": "2026-12-25T07:25:56Z",
       "createdAt": "2026-08-12T06:45:32Z",
       "pushedAt": "2026-12-23T05:07:18Z",
-      "downloadCount": 27616,
+      "downloadCount": 28803,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -5083,9 +5021,9 @@
         "publishedAt": "2026-12-23T05:21:11Z"
       },
       "latestReleaseDate": "2026-12-23T05:21:11Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 105.82,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 107.41,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -5149,7 +5087,7 @@
       "updatedAt": "2026-12-21T22:01:09Z",
       "createdAt": "2026-04-17T18:15:25Z",
       "pushedAt": "2026-08-09T16:01:40Z",
-      "downloadCount": 7909,
+      "downloadCount": 8002,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -5167,9 +5105,9 @@
         "publishedAt": "2026-07-30T19:02:03Z"
       },
       "latestReleaseDate": "2026-07-30T19:02:03Z",
-      "releaseRecency": 146,
-      "releaseRecencyText": "Released 146 days ago",
-      "trendingScore": 24.32,
+      "releaseRecency": 147,
+      "releaseRecencyText": "Released 147 days ago",
+      "trendingScore": 24.22,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -5218,7 +5156,7 @@
       "updatedAt": "2026-12-13T05:33:01Z",
       "createdAt": "2020-12-24T12:10:12Z",
       "pushedAt": "2026-12-18T19:56:15Z",
-      "downloadCount": 1535,
+      "downloadCount": 1540,
       "openIssuesCount": 43,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -5236,8 +5174,8 @@
         "publishedAt": "2024-11-11T09:54:55Z"
       },
       "latestReleaseDate": "2024-11-11T09:54:55Z",
-      "releaseRecency": 772,
-      "releaseRecencyText": "Released 772 days ago",
+      "releaseRecency": 773,
+      "releaseRecencyText": "Released 773 days ago",
       "trendingScore": 63.03,
       "iconUrl": "https://raw.githubusercontent.com/ofalvai/HabitBuilder/main/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
@@ -5301,9 +5239,9 @@
       "releasesUrl": "https://api.github.com/repos/Chimahon/chimahon/releases{/id}",
       "updatedAt": "2026-12-23T19:59:28Z",
       "createdAt": "2026-03-27T13:58:01Z",
-      "pushedAt": "2026-12-24T01:18:37Z",
-      "downloadCount": 62644,
-      "openIssuesCount": 69,
+      "pushedAt": "2026-12-25T01:25:59Z",
+      "downloadCount": 62762,
+      "openIssuesCount": 74,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -5320,9 +5258,9 @@
         "publishedAt": "2026-12-13T07:33:17Z"
       },
       "latestReleaseDate": "2026-12-13T07:33:17Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 64.48,
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "trendingScore": 64.4,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -5379,7 +5317,7 @@
       "updatedAt": "2026-12-24T07:26:43Z",
       "createdAt": "2023-05-18T12:58:34Z",
       "pushedAt": "2026-12-06T06:57:37Z",
-      "downloadCount": 14543,
+      "downloadCount": 14568,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -5397,9 +5335,9 @@
         "publishedAt": "2026-11-25T04:02:16Z"
       },
       "latestReleaseDate": "2026-11-25T04:02:16Z",
-      "releaseRecency": 29,
-      "releaseRecencyText": "Released 29 days ago",
-      "trendingScore": 34.02,
+      "releaseRecency": 30,
+      "releaseRecencyText": "Released 30 days ago",
+      "trendingScore": 34.01,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -5435,7 +5373,7 @@
       "description": "Run Claude Code and OpenCode on your Android phone, no computer needed. Or follow and steer agents on your computer: live sessions, tool approvals and diffs.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Eslamasabry/opencode-mobile-next",
-      "stargazersCount": 257,
+      "stargazersCount": 259,
       "forksCount": 49,
       "language": "Kotlin",
       "topics": [
@@ -5458,11 +5396,11 @@
         "termux"
       ],
       "releasesUrl": "https://api.github.com/repos/Eslamasabry/opencode-mobile-next/releases{/id}",
-      "updatedAt": "2026-12-23T23:01:41Z",
+      "updatedAt": "2026-12-25T04:39:22Z",
       "createdAt": "2026-09-02T10:19:30Z",
       "pushedAt": "2026-12-23T13:17:57Z",
-      "downloadCount": 21170,
-      "openIssuesCount": 47,
+      "downloadCount": 21394,
+      "openIssuesCount": 48,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -5479,9 +5417,9 @@
         "publishedAt": "2026-12-09T18:45:27Z"
       },
       "latestReleaseDate": "2026-12-09T18:45:27Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago",
-      "trendingScore": 105.89,
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
+      "trendingScore": 105.84,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -5689,7 +5627,7 @@
       "description": "Curated Shizuku and no-root Android apps, wireless ADB tools, debloat utilities, privacy tools, and root alternatives.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root",
-      "stargazersCount": 219,
+      "stargazersCount": 220,
       "forksCount": 11,
       "language": "Python",
       "topics": [
@@ -5715,30 +5653,30 @@
         "wireless-adb"
       ],
       "releasesUrl": "https://api.github.com/repos/krishna3163/best_shizuku_apps_for_android_no_root/releases{/id}",
-      "updatedAt": "2026-12-23T22:54:35Z",
+      "updatedAt": "2026-12-24T18:34:15Z",
       "createdAt": "2025-11-07T07:06:57Z",
-      "pushedAt": "2026-12-24T04:37:48Z",
-      "downloadCount": 68,
-      "openIssuesCount": 8,
+      "pushedAt": "2026-12-25T07:54:49Z",
+      "downloadCount": 122,
+      "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "zenfile-v3.9.9",
-          "publishedAt": "2026-12-24T04:35:27Z"
+          "tag": "vantacode-desktop-vanta.gateway-1.0.188",
+          "publishedAt": "2026-12-25T04:10:00Z"
         }
       },
       "androidApk": {
-        "tag": "zenfile-v3.9.9",
-        "fileName": "ZenFile-v3.9.9-arm64-v8a.apk",
-        "apkUrl": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/download/zenfile-v3.9.9/ZenFile-v3.9.9-arm64-v8a.apk",
-        "size": 42581426,
-        "publishedAt": "2026-12-24T04:35:27Z"
+        "tag": "vantacode-desktop-vanta.gateway-1.0.188",
+        "fileName": "VantaCode-anta.gateway-1.0.188.apk",
+        "apkUrl": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root/releases/download/vantacode-desktop-vanta.gateway-1.0.188/VantaCode-anta.gateway-1.0.188.apk",
+        "size": 40360407,
+        "publishedAt": "2026-12-25T04:10:00Z"
       },
-      "latestReleaseDate": "2026-12-24T04:35:27Z",
+      "latestReleaseDate": "2026-12-25T04:10:00Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 40.63,
+      "trendingScore": 40.65,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -5759,6 +5697,84 @@
         "app-manager",
         "development",
         "security",
+        "tools",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1432261568,
+      "name": "OmniShizuku",
+      "fullName": "krishna3163/OmniShizuku",
+      "owner": {
+        "login": "krishna3163",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/96763880?v=4"
+      },
+      "description": "An open-source Android utility for Shizuku, ADB, and Dhizuku workflows, with tools for Android phones, Android TV, and Wear OS.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/krishna3163/OmniShizuku",
+      "stargazersCount": 217,
+      "forksCount": 17,
+      "language": "Kotlin",
+      "topics": [
+        "adb",
+        "android",
+        "android-app",
+        "android-tv",
+        "device-owner",
+        "dhizuku",
+        "kotlin",
+        "shizuku",
+        "shizuku-adb",
+        "shizuku-android",
+        "shizuku-start",
+        "wear-os",
+        "wireless-adb"
+      ],
+      "releasesUrl": "https://api.github.com/repos/krishna3163/OmniShizuku/releases{/id}",
+      "updatedAt": "2026-12-25T01:30:49Z",
+      "createdAt": "2026-10-24T14:24:11Z",
+      "pushedAt": "2026-12-25T08:18:58Z",
+      "downloadCount": 15357,
+      "openIssuesCount": 89,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.54",
+          "publishedAt": "2026-12-10T08:55:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.54",
+        "fileName": "omnishizuku-v2.0.54-manager-universal-release.apk",
+        "apkUrl": "https://github.com/krishna3163/OmniShizuku/releases/download/v2.0.54/omnishizuku-v2.0.54-manager-universal-release.apk",
+        "size": 23356297,
+        "publishedAt": "2026-12-10T08:55:43Z"
+      },
+      "latestReleaseDate": "2026-12-10T08:55:43Z",
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
+      "trendingScore": 143.15,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "app-manager",
+        "development",
         "tools",
         "trending",
         "new-releases"
@@ -5826,84 +5842,6 @@
       ]
     },
     {
-      "id": 1432261568,
-      "name": "OmniShizuku",
-      "fullName": "krishna3163/OmniShizuku",
-      "owner": {
-        "login": "krishna3163",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/96763880?v=4"
-      },
-      "description": "An open-source Android utility for Shizuku, ADB, and Dhizuku workflows, with tools for Android phones, Android TV, and Wear OS.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/krishna3163/OmniShizuku",
-      "stargazersCount": 207,
-      "forksCount": 16,
-      "language": "Kotlin",
-      "topics": [
-        "adb",
-        "android",
-        "android-app",
-        "android-tv",
-        "device-owner",
-        "dhizuku",
-        "kotlin",
-        "shizuku",
-        "shizuku-adb",
-        "shizuku-android",
-        "shizuku-start",
-        "wear-os",
-        "wireless-adb"
-      ],
-      "releasesUrl": "https://api.github.com/repos/krishna3163/OmniShizuku/releases{/id}",
-      "updatedAt": "2026-12-24T07:35:35Z",
-      "createdAt": "2026-10-24T14:24:11Z",
-      "pushedAt": "2026-12-24T07:37:23Z",
-      "downloadCount": 13829,
-      "openIssuesCount": 46,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.0.54",
-          "publishedAt": "2026-12-10T08:55:43Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.0.54",
-        "fileName": "omnishizuku-v2.0.54-manager-universal-release.apk",
-        "apkUrl": "https://github.com/krishna3163/OmniShizuku/releases/download/v2.0.54/omnishizuku-v2.0.54-manager-universal-release.apk",
-        "size": 23356297,
-        "publishedAt": "2026-12-10T08:55:43Z"
-      },
-      "latestReleaseDate": "2026-12-10T08:55:43Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago",
-      "trendingScore": 141.0,
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "app-manager",
-        "development",
-        "tools",
-        "trending",
-        "new-releases"
-      ]
-    },
-    {
       "id": 220346944,
       "name": "tts-util-app",
       "fullName": "drmfinlay/tts-util-app",
@@ -5927,7 +5865,7 @@
       "updatedAt": "2026-12-16T14:25:32Z",
       "createdAt": "2019-11-07T23:24:55Z",
       "pushedAt": "2026-02-10T05:27:41Z",
-      "downloadCount": 3990,
+      "downloadCount": 4003,
       "openIssuesCount": 28,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -5945,9 +5883,9 @@
         "publishedAt": "2026-02-10T05:31:45Z"
       },
       "latestReleaseDate": "2026-02-10T05:31:45Z",
-      "releaseRecency": 317,
-      "releaseRecencyText": "Released 317 days ago",
-      "trendingScore": 39.58,
+      "releaseRecency": 318,
+      "releaseRecencyText": "Released 318 days ago",
+      "trendingScore": 39.18,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -6204,6 +6142,84 @@
       ]
     },
     {
+      "id": 1473994438,
+      "name": "RevolutionMobile",
+      "fullName": "nosyliam/RevolutionMobile",
+      "owner": {
+        "login": "nosyliam",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/9064955?v=4"
+      },
+      "description": "Bee Swarm Simulator macro for Android. Free Roblox BSS macro for phones and tablets: gathers, makes honey and collects dispensers with no PC, no root and no emulator.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/nosyliam/RevolutionMobile",
+      "stargazersCount": 198,
+      "forksCount": 26,
+      "language": null,
+      "topics": [
+        "android",
+        "android-app",
+        "android-macro",
+        "apk",
+        "automation",
+        "bee-swarm-simulator",
+        "bee-swarm-simulator-macro",
+        "bss",
+        "bss-macro",
+        "macro",
+        "mobile",
+        "revolution-macro",
+        "roblox",
+        "roblox-bee-swarm-simulator",
+        "roblox-macro"
+      ],
+      "releasesUrl": "https://api.github.com/repos/nosyliam/RevolutionMobile/releases{/id}",
+      "updatedAt": "2026-12-25T05:42:50Z",
+      "createdAt": "2026-11-27T04:58:12Z",
+      "pushedAt": "2026-12-25T01:55:50Z",
+      "downloadCount": 91630,
+      "openIssuesCount": 39,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.5.0",
+          "publishedAt": "2026-12-25T01:55:48Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.5.0",
+        "fileName": "revolution-mobile-0.5.0.apk",
+        "apkUrl": "https://github.com/nosyliam/RevolutionMobile/releases/download/v0.5.0/revolution-mobile-0.5.0.apk",
+        "size": 65650883,
+        "publishedAt": "2026-12-25T01:55:48Z"
+      },
+      "latestReleaseDate": "2026-12-25T01:55:48Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 187.43,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "system",
+        "tools",
+        "trending"
+      ]
+    },
+    {
       "id": 1213678427,
       "name": "noobot",
       "fullName": "xiayu1987/noobot",
@@ -6242,8 +6258,8 @@
       "releasesUrl": "https://api.github.com/repos/xiayu1987/noobot/releases{/id}",
       "updatedAt": "2026-12-23T11:08:12Z",
       "createdAt": "2026-04-17T16:34:22Z",
-      "pushedAt": "2026-12-24T03:39:33Z",
-      "downloadCount": 456,
+      "pushedAt": "2026-12-25T07:44:38Z",
+      "downloadCount": 471,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -6261,9 +6277,9 @@
         "publishedAt": "2026-12-24T03:45:02Z"
       },
       "latestReleaseDate": "2026-12-24T03:45:02Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 37.76,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 37.7,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -6301,7 +6317,7 @@
       "description": " PocketStrike is a privacy-first mobile AI workstation. It combines zero-cloud native on-device GGUF inference (ARM NEON accelerated)   │ with frontier cloud LLMs, multi-step ReAct agent tools, Model Context Protocol (MCP) servers, self-evolving cross-session memory, and FLUX neural image   │ generation.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/AbuZar-Ansarii/PocketStrike",
-      "stargazersCount": 194,
+      "stargazersCount": 196,
       "forksCount": 70,
       "language": "Dart",
       "topics": [
@@ -6323,10 +6339,10 @@
         "mcp-server"
       ],
       "releasesUrl": "https://api.github.com/repos/AbuZar-Ansarii/PocketStrike/releases{/id}",
-      "updatedAt": "2026-12-23T14:00:07Z",
+      "updatedAt": "2026-12-25T01:24:40Z",
       "createdAt": "2026-08-27T06:08:29Z",
       "pushedAt": "2026-08-27T07:13:31Z",
-      "downloadCount": 4300,
+      "downloadCount": 4326,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -6344,9 +6360,9 @@
         "publishedAt": "2026-08-29T09:40:35Z"
       },
       "latestReleaseDate": "2026-08-29T09:40:35Z",
-      "releaseRecency": 116,
-      "releaseRecencyText": "Released 116 days ago",
-      "trendingScore": 60.61,
+      "releaseRecency": 117,
+      "releaseRecencyText": "Released 117 days ago",
+      "trendingScore": 60.67,
       "iconUrl": "https://raw.githubusercontent.com/AbuZar-Ansarii/PocketStrike/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -6400,7 +6416,7 @@
       "updatedAt": "2026-12-20T21:23:25Z",
       "createdAt": "2026-04-24T09:22:23Z",
       "pushedAt": "2026-12-20T08:21:57Z",
-      "downloadCount": 8071,
+      "downloadCount": 8091,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -6418,9 +6434,9 @@
         "publishedAt": "2026-12-14T13:44:31Z"
       },
       "latestReleaseDate": "2026-12-14T13:44:31Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 52.97,
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 52.9,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -6449,84 +6465,6 @@
       ]
     },
     {
-      "id": 1473994438,
-      "name": "RevolutionMobile",
-      "fullName": "nosyliam/RevolutionMobile",
-      "owner": {
-        "login": "nosyliam",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/9064955?v=4"
-      },
-      "description": "Bee Swarm Simulator macro for Android. Free Roblox BSS macro for phones and tablets: gathers, makes honey and collects dispensers with no PC, no root and no emulator.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/nosyliam/RevolutionMobile",
-      "stargazersCount": 190,
-      "forksCount": 25,
-      "language": null,
-      "topics": [
-        "android",
-        "android-app",
-        "android-macro",
-        "apk",
-        "automation",
-        "bee-swarm-simulator",
-        "bee-swarm-simulator-macro",
-        "bss",
-        "bss-macro",
-        "macro",
-        "mobile",
-        "revolution-macro",
-        "roblox",
-        "roblox-bee-swarm-simulator",
-        "roblox-macro"
-      ],
-      "releasesUrl": "https://api.github.com/repos/nosyliam/RevolutionMobile/releases{/id}",
-      "updatedAt": "2026-12-24T04:07:06Z",
-      "createdAt": "2026-11-27T04:58:12Z",
-      "pushedAt": "2026-12-06T22:01:30Z",
-      "downloadCount": 87030,
-      "openIssuesCount": 35,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.4.2",
-          "publishedAt": "2026-12-06T22:01:30Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.4.2",
-        "fileName": "revolution-mobile-0.4.2.apk",
-        "apkUrl": "https://github.com/nosyliam/RevolutionMobile/releases/download/v0.4.2/revolution-mobile-0.4.2.apk",
-        "size": 59436757,
-        "publishedAt": "2026-12-06T22:01:30Z"
-      },
-      "latestReleaseDate": "2026-12-06T22:01:30Z",
-      "releaseRecency": 17,
-      "releaseRecencyText": "Released 17 days ago",
-      "trendingScore": 186.74,
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "system",
-        "tools",
-        "trending"
-      ]
-    },
-    {
       "id": 1468554524,
       "name": "SigninHub",
       "fullName": "Ayanguser/SigninHub",
@@ -6537,8 +6475,8 @@
       "description": "纯手机端 AI 平台自动签到助手：WorkBuddy、Trae Solo、Qoder、MiniMax、华为码道、智谱清言、百度搭子、TeleAgent、小浣熊、讯飞 Loomy、AStudio。一键签到、每日打卡、多账号、签到记录与积分统计、任务中心、应用内更新，无需电脑与服务器。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Ayanguser/SigninHub",
-      "stargazersCount": 185,
-      "forksCount": 23,
+      "stargazersCount": 192,
+      "forksCount": 24,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -6562,10 +6500,10 @@
         "zhipu"
       ],
       "releasesUrl": "https://api.github.com/repos/Ayanguser/SigninHub/releases{/id}",
-      "updatedAt": "2026-12-24T07:24:21Z",
+      "updatedAt": "2026-12-25T08:46:21Z",
       "createdAt": "2026-11-23T09:33:27Z",
       "pushedAt": "2026-12-15T03:02:05Z",
-      "downloadCount": 2620,
+      "downloadCount": 2791,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -6583,9 +6521,9 @@
         "publishedAt": "2026-12-10T06:33:58Z"
       },
       "latestReleaseDate": "2026-12-10T06:33:58Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago",
-      "trendingScore": 187.33,
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
+      "trendingScore": 187.87,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -6623,7 +6561,7 @@
       "description": "Shortcuts for Android like iPhone Shortcuts (Atajos para Android), Android automation, Tasker alternative. No code app creator, AI app generator, Free AI App builder for Android, AI Game Builder, AI coding assistant, create apps from voice, Vibe Code APK download",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/gonzaroman/acornix",
-      "stargazersCount": 177,
+      "stargazersCount": 179,
       "forksCount": 24,
       "language": "Kotlin",
       "topics": [
@@ -6649,10 +6587,10 @@
         "voice-to-app"
       ],
       "releasesUrl": "https://api.github.com/repos/gonzaroman/acornix/releases{/id}",
-      "updatedAt": "2026-12-20T19:09:27Z",
+      "updatedAt": "2026-12-24T19:41:20Z",
       "createdAt": "2026-02-11T16:07:44Z",
       "pushedAt": "2026-11-10T20:14:09Z",
-      "downloadCount": 2966,
+      "downloadCount": 2988,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -6670,9 +6608,9 @@
         "publishedAt": "2026-11-10T20:14:10Z"
       },
       "latestReleaseDate": "2026-11-10T20:14:10Z",
-      "releaseRecency": 43,
-      "releaseRecencyText": "Released 43 days ago",
-      "trendingScore": 77.24,
+      "releaseRecency": 44,
+      "releaseRecencyText": "Released 44 days ago",
+      "trendingScore": 77.33,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -6708,8 +6646,8 @@
       "description": "cl0udly: OpenCode right on your Android phone. A full OpenCode server in the phone, charts and pictures in replies, artifacts, agent teams, skills, GitHub, phone tools. By almost. Unofficial client, beta.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mistqkw/cl0udly-mobile",
-      "stargazersCount": 164,
-      "forksCount": 25,
+      "stargazersCount": 169,
+      "forksCount": 27,
       "language": "Kotlin",
       "topics": [
         "ai-agent",
@@ -6722,30 +6660,30 @@
         "proot"
       ],
       "releasesUrl": "https://api.github.com/repos/mistqkw/cl0udly-mobile/releases{/id}",
-      "updatedAt": "2026-12-24T07:47:22Z",
+      "updatedAt": "2026-12-24T17:41:57Z",
       "createdAt": "2026-10-25T21:38:14Z",
-      "pushedAt": "2026-12-23T23:44:24Z",
-      "downloadCount": 7274,
-      "openIssuesCount": 0,
+      "pushedAt": "2026-12-24T22:17:10Z",
+      "downloadCount": 7787,
+      "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.0.4-beta-3",
-          "publishedAt": "2026-12-23T19:57:04Z"
+          "tag": "v0.0.4-beta-6",
+          "publishedAt": "2026-12-24T22:24:11Z"
         }
       },
       "androidApk": {
-        "tag": "v0.0.4-beta-3",
-        "fileName": "cl0udly-mobile-v0.0.4-beta-3.apk",
-        "apkUrl": "https://github.com/mistqkw/cl0udly-mobile/releases/download/v0.0.4-beta-3/cl0udly-mobile-v0.0.4-beta-3.apk",
-        "size": 5559167,
-        "publishedAt": "2026-12-23T19:57:04Z"
+        "tag": "v0.0.4-beta-6",
+        "fileName": "cl0udly-mobile-v0.0.4-beta-6.apk",
+        "apkUrl": "https://github.com/mistqkw/cl0udly-mobile/releases/download/v0.0.4-beta-6/cl0udly-mobile-v0.0.4-beta-6.apk",
+        "size": 5734025,
+        "publishedAt": "2026-12-24T22:24:11Z"
       },
-      "latestReleaseDate": "2026-12-23T19:57:04Z",
+      "latestReleaseDate": "2026-12-24T22:24:11Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 154.59,
+      "trendingScore": 155.33,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -6927,7 +6865,7 @@
       "description": "Essential tools for WearOS to work with Android app",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/sameerasw/essentials-wear",
-      "stargazersCount": 134,
+      "stargazersCount": 135,
       "forksCount": 7,
       "language": "Kotlin",
       "topics": [
@@ -6940,10 +6878,10 @@
         "wearos"
       ],
       "releasesUrl": "https://api.github.com/repos/sameerasw/essentials-wear/releases{/id}",
-      "updatedAt": "2026-12-20T15:38:31Z",
+      "updatedAt": "2026-12-24T10:27:21Z",
       "createdAt": "2026-02-04T01:40:38Z",
       "pushedAt": "2026-12-14T10:49:27Z",
-      "downloadCount": 15153,
+      "downloadCount": 15212,
       "openIssuesCount": 10,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -6961,9 +6899,9 @@
         "publishedAt": "2026-12-04T03:14:20Z"
       },
       "latestReleaseDate": "2026-12-04T03:14:20Z",
-      "releaseRecency": 20,
-      "releaseRecencyText": "Released 20 days ago",
-      "trendingScore": 68.3,
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
+      "trendingScore": 68.33,
       "iconUrl": "https://raw.githubusercontent.com/sameerasw/essentials-wear/main/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
@@ -7093,9 +7031,9 @@
       "releasesUrl": "https://api.github.com/repos/akshit-bansal11/edgepad/releases{/id}",
       "updatedAt": "2026-12-23T07:47:29Z",
       "createdAt": "2026-09-11T08:37:10Z",
-      "pushedAt": "2026-12-24T07:44:38Z",
-      "downloadCount": 5899,
-      "openIssuesCount": 2,
+      "pushedAt": "2026-12-25T07:26:07Z",
+      "downloadCount": 6143,
+      "openIssuesCount": 13,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -7112,9 +7050,9 @@
         "publishedAt": "2026-12-24T07:43:57Z"
       },
       "latestReleaseDate": "2026-12-24T07:43:57Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 67.0,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 66.76,
       "iconUrl": "https://raw.githubusercontent.com/akshit-bansal11/edgepad/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -7169,7 +7107,7 @@
       "updatedAt": "2026-12-20T07:26:27Z",
       "createdAt": "2020-01-11T14:40:11Z",
       "pushedAt": "2026-11-30T01:53:17Z",
-      "downloadCount": 3014,
+      "downloadCount": 3015,
       "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -7187,8 +7125,8 @@
         "publishedAt": "2026-10-10T18:53:38Z"
       },
       "latestReleaseDate": "2026-10-10T18:53:38Z",
-      "releaseRecency": 74,
-      "releaseRecencyText": "Released 74 days ago",
+      "releaseRecency": 75,
+      "releaseRecencyText": "Released 75 days ago",
       "trendingScore": 39.02,
       "iconUrl": null,
       "apkSecurity": {
@@ -7312,7 +7250,7 @@
       "updatedAt": "2026-12-11T05:25:39Z",
       "createdAt": "2026-04-13T07:09:50Z",
       "pushedAt": "2026-10-12T08:01:56Z",
-      "downloadCount": 1631,
+      "downloadCount": 1646,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -7330,9 +7268,9 @@
         "publishedAt": "2026-10-12T07:58:22Z"
       },
       "latestReleaseDate": "2026-10-12T07:58:22Z",
-      "releaseRecency": 73,
-      "releaseRecencyText": "Released 73 days ago",
-      "trendingScore": 32.0,
+      "releaseRecency": 74,
+      "releaseRecencyText": "Released 74 days ago",
+      "trendingScore": 31.97,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -7395,7 +7333,7 @@
       "updatedAt": "2026-12-24T05:51:41Z",
       "createdAt": "2026-09-28T19:45:16Z",
       "pushedAt": "2026-11-11T08:37:15Z",
-      "downloadCount": 1423,
+      "downloadCount": 1441,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -7413,9 +7351,9 @@
         "publishedAt": "2026-11-08T13:00:31Z"
       },
       "latestReleaseDate": "2026-11-08T13:00:31Z",
-      "releaseRecency": 45,
-      "releaseRecencyText": "Released 45 days ago",
-      "trendingScore": 92.74,
+      "releaseRecency": 46,
+      "releaseRecencyText": "Released 46 days ago",
+      "trendingScore": 92.44,
       "iconUrl": "https://raw.githubusercontent.com/Verlintas/NovaBAIC/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -7480,7 +7418,7 @@
       "updatedAt": "2026-12-23T14:07:03Z",
       "createdAt": "2026-10-01T06:58:56Z",
       "pushedAt": "2026-10-31T06:08:34Z",
-      "downloadCount": 5019,
+      "downloadCount": 5045,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -7498,9 +7436,9 @@
         "publishedAt": "2026-10-30T07:55:23Z"
       },
       "latestReleaseDate": "2026-10-30T07:55:23Z",
-      "releaseRecency": 55,
-      "releaseRecencyText": "Released 55 days ago",
-      "trendingScore": 93.76,
+      "releaseRecency": 56,
+      "releaseRecencyText": "Released 56 days ago",
+      "trendingScore": 93.47,
       "iconUrl": "https://raw.githubusercontent.com/wuyhong715/rikkahub-agent-pure/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -7539,7 +7477,7 @@
       "description": "Android utility to make notifications persistent/undismissable using Shizuku.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/dkajan19/NotiFixer",
-      "stargazersCount": 101,
+      "stargazersCount": 102,
       "forksCount": 2,
       "language": "Kotlin",
       "topics": [
@@ -7553,10 +7491,10 @@
         "shizuku"
       ],
       "releasesUrl": "https://api.github.com/repos/dkajan19/NotiFixer/releases{/id}",
-      "updatedAt": "2026-12-24T07:45:48Z",
+      "updatedAt": "2026-12-24T20:26:43Z",
       "createdAt": "2026-01-06T11:39:33Z",
       "pushedAt": "2026-08-06T15:54:52Z",
-      "downloadCount": 3432,
+      "downloadCount": 3439,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -7574,9 +7512,9 @@
         "publishedAt": "2026-08-06T15:54:53Z"
       },
       "latestReleaseDate": "2026-08-06T15:54:53Z",
-      "releaseRecency": 139,
-      "releaseRecencyText": "Released 139 days ago",
-      "trendingScore": 59.75,
+      "releaseRecency": 140,
+      "releaseRecencyText": "Released 140 days ago",
+      "trendingScore": 59.8,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -7640,7 +7578,7 @@
       "updatedAt": "2026-12-19T23:52:56Z",
       "createdAt": "2024-03-21T04:41:32Z",
       "pushedAt": "2026-12-03T11:43:28Z",
-      "downloadCount": 449,
+      "downloadCount": 477,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -7658,8 +7596,8 @@
         "publishedAt": "2026-12-03T11:43:28Z"
       },
       "latestReleaseDate": "2026-12-03T11:43:28Z",
-      "releaseRecency": 20,
-      "releaseRecencyText": "Released 20 days ago",
+      "releaseRecency": 21,
+      "releaseRecencyText": "Released 21 days ago",
       "trendingScore": 26.94,
       "iconUrl": null,
       "apkSecurity": {
@@ -7725,7 +7663,7 @@
       "updatedAt": "2026-12-06T21:08:34Z",
       "createdAt": "2026-11-10T20:58:48Z",
       "pushedAt": "2026-11-29T01:30:34Z",
-      "downloadCount": 43,
+      "downloadCount": 49,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -7743,9 +7681,9 @@
         "publishedAt": "2026-11-27T09:34:15Z"
       },
       "latestReleaseDate": "2026-11-27T09:34:15Z",
-      "releaseRecency": 26,
-      "releaseRecencyText": "Released 26 days ago",
-      "trendingScore": 51.84,
+      "releaseRecency": 27,
+      "releaseRecencyText": "Released 27 days ago",
+      "trendingScore": 51.07,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -7851,74 +7789,6 @@
       ]
     },
     {
-      "id": 974297495,
-      "name": "trmnl-android",
-      "fullName": "usetrmnl/trmnl-android",
-      "owner": {
-        "login": "usetrmnl",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/150061407?v=4"
-      },
-      "description": "Utility to display TRMNL screens on an Android device",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/usetrmnl/trmnl-android",
-      "stargazersCount": 93,
-      "forksCount": 7,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "compose-circuit-udf",
-        "trmnl",
-        "trmnl-android"
-      ],
-      "releasesUrl": "https://api.github.com/repos/usetrmnl/trmnl-android/releases{/id}",
-      "updatedAt": "2026-12-16T01:03:13Z",
-      "createdAt": "2025-04-28T14:58:07Z",
-      "pushedAt": "2026-12-23T19:47:13Z",
-      "downloadCount": 1527,
-      "openIssuesCount": 2,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.17.0",
-          "publishedAt": "2026-12-23T19:50:53Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.17.0",
-        "fileName": "trmnl-v2.17.0.apk",
-        "apkUrl": "https://github.com/usetrmnl/trmnl-android/releases/download/v2.17.0/trmnl-v2.17.0.apk",
-        "size": 7597104,
-        "publishedAt": "2026-12-23T19:50:53Z"
-      },
-      "latestReleaseDate": "2026-12-23T19:50:53Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 34.31,
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "tools",
-        "trending",
-        "new-releases"
-      ]
-    },
-    {
       "id": 1169976237,
       "name": "ZeroDroid",
       "fullName": "theabhishekchandra/ZeroDroid",
@@ -7929,7 +7799,7 @@
       "description": "The all-in-one Android hardware toolkit. 29 tools for wireless analysis, sensor monitoring, network scanning, and security auditing.",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/theabhishekchandra/ZeroDroid",
-      "stargazersCount": 91,
+      "stargazersCount": 93,
       "forksCount": 11,
       "language": "Kotlin",
       "topics": [
@@ -7953,10 +7823,10 @@
         "wifi-scanner"
       ],
       "releasesUrl": "https://api.github.com/repos/theabhishekchandra/ZeroDroid/releases{/id}",
-      "updatedAt": "2026-12-22T16:01:52Z",
+      "updatedAt": "2026-12-24T12:50:03Z",
       "createdAt": "2026-03-01T14:17:13Z",
       "pushedAt": "2026-09-23T10:13:20Z",
-      "downloadCount": 2679,
+      "downloadCount": 2704,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -7974,9 +7844,9 @@
         "publishedAt": "2026-09-05T05:06:43Z"
       },
       "latestReleaseDate": "2026-09-05T05:06:43Z",
-      "releaseRecency": 110,
-      "releaseRecencyText": "Released 110 days ago",
-      "trendingScore": 58.13,
+      "releaseRecency": 111,
+      "releaseRecencyText": "Released 111 days ago",
+      "trendingScore": 58.24,
       "iconUrl": "https://raw.githubusercontent.com/theabhishekchandra/ZeroDroid/develop/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
       "apkSecurity": {
         "status": "pending",
@@ -8003,6 +7873,74 @@
       ]
     },
     {
+      "id": 974297495,
+      "name": "trmnl-android",
+      "fullName": "usetrmnl/trmnl-android",
+      "owner": {
+        "login": "usetrmnl",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/150061407?v=4"
+      },
+      "description": "Utility to display TRMNL screens on an Android device",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/usetrmnl/trmnl-android",
+      "stargazersCount": 93,
+      "forksCount": 7,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "compose-circuit-udf",
+        "trmnl",
+        "trmnl-android"
+      ],
+      "releasesUrl": "https://api.github.com/repos/usetrmnl/trmnl-android/releases{/id}",
+      "updatedAt": "2026-12-16T01:03:13Z",
+      "createdAt": "2025-04-28T14:58:07Z",
+      "pushedAt": "2026-12-23T19:47:13Z",
+      "downloadCount": 1536,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.17.0",
+          "publishedAt": "2026-12-23T19:50:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.17.0",
+        "fileName": "trmnl-v2.17.0.apk",
+        "apkUrl": "https://github.com/usetrmnl/trmnl-android/releases/download/v2.17.0/trmnl-v2.17.0.apk",
+        "size": 7597104,
+        "publishedAt": "2026-12-23T19:50:53Z"
+      },
+      "latestReleaseDate": "2026-12-23T19:50:53Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 34.31,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "tools",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
       "id": 1214161423,
       "name": "FPS-Meter-Android",
       "fullName": "rdevz-ph/FPS-Meter-Android",
@@ -8013,7 +7951,7 @@
       "description": "A high-performance, lightweight FPS monitoring tool for Android. This application provides real-time frame rate overlays inspired by Samsung Perf Z and MSI Afterburner Style (RTSS) telemetry, offering a clean monitoring experience for mobile gaming and performance testing.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/rdevz-ph/FPS-Meter-Android",
-      "stargazersCount": 90,
+      "stargazersCount": 91,
       "forksCount": 9,
       "language": "Kotlin",
       "topics": [
@@ -8024,10 +7962,10 @@
         "system"
       ],
       "releasesUrl": "https://api.github.com/repos/rdevz-ph/FPS-Meter-Android/releases{/id}",
-      "updatedAt": "2026-12-24T07:14:13Z",
+      "updatedAt": "2026-12-24T20:07:09Z",
       "createdAt": "2026-04-18T07:41:05Z",
-      "pushedAt": "2026-12-24T08:33:33Z",
-      "downloadCount": 21993,
+      "pushedAt": "2026-12-24T13:08:38Z",
+      "downloadCount": 22361,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -8045,9 +7983,9 @@
         "publishedAt": "2026-12-24T08:33:34Z"
       },
       "latestReleaseDate": "2026-12-24T08:33:34Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 41.2,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 41.25,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -8260,8 +8198,8 @@
       "releasesUrl": "https://api.github.com/repos/alexeyw/knotwork/releases{/id}",
       "updatedAt": "2026-12-23T10:29:55Z",
       "createdAt": "2026-03-02T19:04:56Z",
-      "pushedAt": "2026-12-23T00:08:12Z",
-      "downloadCount": 1021,
+      "pushedAt": "2026-12-25T02:29:13Z",
+      "downloadCount": 1026,
       "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -8279,9 +8217,9 @@
         "publishedAt": "2026-11-15T22:31:40Z"
       },
       "latestReleaseDate": "2026-11-15T22:31:40Z",
-      "releaseRecency": 38,
-      "releaseRecencyText": "Released 38 days ago",
-      "trendingScore": 69.0,
+      "releaseRecency": 39,
+      "releaseRecencyText": "Released 39 days ago",
+      "trendingScore": 68.98,
       "iconUrl": "https://raw.githubusercontent.com/alexeyw/knotwork/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -8317,7 +8255,7 @@
       "description": "Back Button Hero - a customizable back-button utility for the AYN Thor Android handheld.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/denissteinhorst/thor-back-button-hero",
-      "stargazersCount": 73,
+      "stargazersCount": 74,
       "forksCount": 0,
       "language": "Kotlin",
       "topics": [
@@ -8337,10 +8275,10 @@
         "shoulder-buttons"
       ],
       "releasesUrl": "https://api.github.com/repos/denissteinhorst/thor-back-button-hero/releases{/id}",
-      "updatedAt": "2026-12-21T13:20:47Z",
+      "updatedAt": "2026-12-24T15:14:24Z",
       "createdAt": "2026-10-24T11:53:15Z",
       "pushedAt": "2026-12-19T14:22:36Z",
-      "downloadCount": 5434,
+      "downloadCount": 5483,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -8358,9 +8296,9 @@
         "publishedAt": "2026-12-05T08:42:08Z"
       },
       "latestReleaseDate": "2026-12-05T08:42:08Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago",
-      "trendingScore": 62.33,
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 62.26,
       "iconUrl": "https://raw.githubusercontent.com/denissteinhorst/thor-back-button-hero/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "verified",
@@ -8423,8 +8361,8 @@
       "releasesUrl": "https://api.github.com/repos/Past-da-king/agent/releases{/id}",
       "updatedAt": "2026-12-16T17:15:15Z",
       "createdAt": "2026-10-05T19:05:23Z",
-      "pushedAt": "2026-12-22T07:40:49Z",
-      "downloadCount": 2252,
+      "pushedAt": "2026-12-24T23:57:52Z",
+      "downloadCount": 2274,
       "openIssuesCount": 10,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -8442,9 +8380,9 @@
         "publishedAt": "2026-12-15T19:04:19Z"
       },
       "latestReleaseDate": "2026-12-15T19:04:19Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 69.72,
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 65.12,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -8467,6 +8405,79 @@
         "development",
         "remote-controller",
         "security",
+        "system",
+        "tools",
+        "trending",
+        "new-releases"
+      ]
+    },
+    {
+      "id": 1259336125,
+      "name": "Lyra-Code",
+      "fullName": "lyracode-app/Lyra-Code",
+      "owner": {
+        "login": "lyracode-app",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/315346266?v=4"
+      },
+      "description": "A highly integrated, plugin-based AI Agent app for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/lyracode-app/Lyra-Code",
+      "stargazersCount": 69,
+      "forksCount": 10,
+      "language": "Kotlin",
+      "topics": [
+        "agent",
+        "ai",
+        "android-app",
+        "automation",
+        "proot",
+        "termux",
+        "vibe-coding"
+      ],
+      "releasesUrl": "https://api.github.com/repos/lyracode-app/Lyra-Code/releases{/id}",
+      "updatedAt": "2026-12-25T01:04:37Z",
+      "createdAt": "2026-06-04T12:06:57Z",
+      "pushedAt": "2026-12-25T07:44:02Z",
+      "downloadCount": 2658,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.4.2",
+          "publishedAt": "2026-12-25T07:44:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.4.2",
+        "fileName": "lyracode-4.4.2.apk",
+        "apkUrl": "https://github.com/lyracode-app/Lyra-Code/releases/download/v4.4.2/lyracode-4.4.2.apk",
+        "size": 31438291,
+        "publishedAt": "2026-12-25T07:44:02Z"
+      },
+      "latestReleaseDate": "2026-12-25T07:44:02Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 26.8,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "development",
         "system",
         "tools",
         "trending",
@@ -8540,77 +8551,6 @@
       ]
     },
     {
-      "id": 1259336125,
-      "name": "Lyra-Code",
-      "fullName": "lyracode-app/Lyra-Code",
-      "owner": {
-        "login": "lyracode-app",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/315346266?v=4"
-      },
-      "description": "A highly integrated, plugin-based AI Agent app for Android",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/lyracode-app/Lyra-Code",
-      "stargazersCount": 68,
-      "forksCount": 10,
-      "language": "Kotlin",
-      "topics": [
-        "agent",
-        "ai",
-        "android-app",
-        "automation",
-        "proot",
-        "termux",
-        "vibe-coding"
-      ],
-      "releasesUrl": "https://api.github.com/repos/lyracode-app/Lyra-Code/releases{/id}",
-      "updatedAt": "2026-12-20T10:33:38Z",
-      "createdAt": "2026-06-04T12:06:57Z",
-      "pushedAt": "2026-12-20T10:32:40Z",
-      "downloadCount": 2580,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v4.4.1",
-          "publishedAt": "2026-12-17T03:07:58Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v4.4.1",
-        "fileName": "lyracode-4.4.1.apk",
-        "apkUrl": "https://github.com/lyracode-app/Lyra-Code/releases/download/v4.4.1/lyracode-4.4.1.apk",
-        "size": 31319523,
-        "publishedAt": "2026-12-17T03:07:58Z"
-      },
-      "latestReleaseDate": "2026-12-17T03:07:58Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ai-chat",
-        "development",
-        "system",
-        "tools",
-        "new-releases"
-      ]
-    },
-    {
       "id": 1126077119,
       "name": "orangeplayer",
       "fullName": "706412584/orangeplayer",
@@ -8650,7 +8590,7 @@
       "updatedAt": "2026-12-22T18:23:31Z",
       "createdAt": "2026-01-01T03:30:21Z",
       "pushedAt": "2026-10-10T19:07:45Z",
-      "downloadCount": 3143,
+      "downloadCount": 3154,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -8668,9 +8608,9 @@
         "publishedAt": "2026-10-10T19:13:48Z"
       },
       "latestReleaseDate": "2026-10-10T19:13:48Z",
-      "releaseRecency": 74,
-      "releaseRecencyText": "Released 74 days ago",
-      "trendingScore": 38.64,
+      "releaseRecency": 75,
+      "releaseRecencyText": "Released 75 days ago",
+      "trendingScore": 38.63,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -9121,7 +9061,7 @@
       "updatedAt": "2026-12-22T15:34:33Z",
       "createdAt": "2026-04-15T12:25:52Z",
       "pushedAt": "2026-11-01T23:15:35Z",
-      "downloadCount": 7106,
+      "downloadCount": 7150,
       "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -9139,9 +9079,9 @@
         "publishedAt": "2026-10-22T14:46:35Z"
       },
       "latestReleaseDate": "2026-10-22T14:46:35Z",
-      "releaseRecency": 62,
-      "releaseRecencyText": "Released 62 days ago",
-      "trendingScore": 69.89,
+      "releaseRecency": 63,
+      "releaseRecencyText": "Released 63 days ago",
+      "trendingScore": 69.87,
       "iconUrl": "https://raw.githubusercontent.com/abanana84/abCheck/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -9372,9 +9312,9 @@
       "releasesUrl": "https://api.github.com/repos/arch10/Calculator-Plus/releases{/id}",
       "updatedAt": "2026-09-11T19:23:13Z",
       "createdAt": "2017-06-02T08:51:56Z",
-      "pushedAt": "2026-12-12T13:57:55Z",
+      "pushedAt": "2026-12-25T08:15:13Z",
       "downloadCount": 1198,
-      "openIssuesCount": 12,
+      "openIssuesCount": 15,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -9391,8 +9331,8 @@
         "publishedAt": "2026-12-12T13:32:11Z"
       },
       "latestReleaseDate": "2026-12-12T13:32:11Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
       "trendingScore": 46.11,
       "iconUrl": null,
       "apkSecurity": {
@@ -9444,7 +9384,7 @@
       "updatedAt": "2026-12-19T04:14:19Z",
       "createdAt": "2025-04-22T04:16:26Z",
       "pushedAt": "2026-04-06T10:59:04Z",
-      "downloadCount": 1466,
+      "downloadCount": 1470,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -9462,10 +9402,10 @@
         "publishedAt": "2025-10-20T19:41:26Z"
       },
       "latestReleaseDate": "2025-10-20T19:41:26Z",
-      "releaseRecency": 429,
-      "releaseRecencyText": "Released 429 days ago",
+      "releaseRecency": 430,
+      "releaseRecencyText": "Released 430 days ago",
       "trendingScore": 53.24,
-      "iconUrl": "https://raw.githubusercontent.com/aubynsamuel/clipsync-android/main/app/src/main/ic_launcher-playstore.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -9529,7 +9469,7 @@
       "updatedAt": "2026-12-22T17:07:32Z",
       "createdAt": "2026-11-24T13:14:58Z",
       "pushedAt": "2026-12-17T06:08:35Z",
-      "downloadCount": 1375,
+      "downloadCount": 1391,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -9547,9 +9487,9 @@
         "publishedAt": "2026-12-17T05:32:01Z"
       },
       "latestReleaseDate": "2026-12-17T05:32:01Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
-      "trendingScore": 74.83,
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 74.0,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -9616,8 +9556,8 @@
         "publishedAt": "2024-08-27T14:41:50Z"
       },
       "latestReleaseDate": "2024-08-27T14:41:50Z",
-      "releaseRecency": 848,
-      "releaseRecencyText": "Released 848 days ago",
+      "releaseRecency": 849,
+      "releaseRecencyText": "Released 849 days ago",
       "trendingScore": 40.17,
       "iconUrl": null,
       "apkSecurity": {
@@ -9668,25 +9608,25 @@
       "releasesUrl": "https://api.github.com/repos/elianiva/jisho-lens/releases{/id}",
       "updatedAt": "2026-12-23T13:50:37Z",
       "createdAt": "2022-06-08T02:05:11Z",
-      "pushedAt": "2026-12-24T03:04:41Z",
-      "downloadCount": 1165,
+      "pushedAt": "2026-12-25T07:34:02Z",
+      "downloadCount": 1187,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.1.0",
-          "publishedAt": "2026-12-24T03:07:41Z"
+          "tag": "v2.1.1",
+          "publishedAt": "2026-12-25T07:37:41Z"
         }
       },
       "androidApk": {
-        "tag": "v2.1.0",
-        "fileName": "jisho-lens-2.1.0.apk",
-        "apkUrl": "https://github.com/elianiva/jisho-lens/releases/download/v2.1.0/jisho-lens-2.1.0.apk",
+        "tag": "v2.1.1",
+        "fileName": "jisho-lens-2.1.1.apk",
+        "apkUrl": "https://github.com/elianiva/jisho-lens/releases/download/v2.1.1/jisho-lens-2.1.1.apk",
         "size": 69008051,
-        "publishedAt": "2026-12-24T03:07:41Z"
+        "publishedAt": "2026-12-25T07:37:41Z"
       },
-      "latestReleaseDate": "2026-12-24T03:07:41Z",
+      "latestReleaseDate": "2026-12-25T07:37:41Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
       "trendingScore": 66.41,
@@ -9724,7 +9664,7 @@
       "description": "Fully local manga translator for Android: Lemon MTL, based on Koharu, and supports Koharu project (.khr) import/export.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/finnuen/LemonMTL",
-      "stargazersCount": 32,
+      "stargazersCount": 33,
       "forksCount": 2,
       "language": "Kotlin",
       "topics": [
@@ -9743,10 +9683,10 @@
         "typesetting"
       ],
       "releasesUrl": "https://api.github.com/repos/finnuen/LemonMTL/releases{/id}",
-      "updatedAt": "2026-12-22T18:40:27Z",
+      "updatedAt": "2026-12-25T07:35:20Z",
       "createdAt": "2026-11-26T16:07:44Z",
       "pushedAt": "2026-12-23T17:20:40Z",
-      "downloadCount": 659,
+      "downloadCount": 679,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -9764,9 +9704,9 @@
         "publishedAt": "2026-12-23T17:20:40Z"
       },
       "latestReleaseDate": "2026-12-23T17:20:40Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 89.7,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 89.57,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -9886,9 +9826,9 @@
       "releasesUrl": "https://api.github.com/repos/ADSFAaron/NexFlow/releases{/id}",
       "updatedAt": "2026-12-22T20:30:10Z",
       "createdAt": "2026-06-03T08:14:09Z",
-      "pushedAt": "2026-12-24T06:32:20Z",
-      "downloadCount": 709,
-      "openIssuesCount": 5,
+      "pushedAt": "2026-12-25T08:20:14Z",
+      "downloadCount": 717,
+      "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -9905,9 +9845,9 @@
         "publishedAt": "2026-12-06T07:11:06Z"
       },
       "latestReleaseDate": "2026-12-06T07:11:06Z",
-      "releaseRecency": 18,
-      "releaseRecencyText": "Released 18 days ago",
-      "trendingScore": 37.04,
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 37.02,
       "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -9959,7 +9899,7 @@
       "updatedAt": "2026-12-03T13:10:02Z",
       "createdAt": "2025-08-03T08:43:53Z",
       "pushedAt": "2026-01-03T07:35:25Z",
-      "downloadCount": 1020,
+      "downloadCount": 1026,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -9977,9 +9917,9 @@
         "publishedAt": "2025-09-04T03:45:19Z"
       },
       "latestReleaseDate": "2025-09-04T03:45:19Z",
-      "releaseRecency": 476,
-      "releaseRecencyText": "Released 476 days ago",
-      "trendingScore": 35.86,
+      "releaseRecency": 477,
+      "releaseRecencyText": "Released 477 days ago",
+      "trendingScore": 35.85,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -10187,7 +10127,7 @@
       "updatedAt": "2026-12-12T05:31:24Z",
       "createdAt": "2026-04-26T06:30:49Z",
       "pushedAt": "2026-12-19T05:35:14Z",
-      "downloadCount": 1539,
+      "downloadCount": 1545,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -10205,9 +10145,9 @@
         "publishedAt": "2026-11-09T04:23:23Z"
       },
       "latestReleaseDate": "2026-11-09T04:23:23Z",
-      "releaseRecency": 45,
-      "releaseRecencyText": "Released 45 days ago",
-      "trendingScore": 45.61,
+      "releaseRecency": 46,
+      "releaseRecencyText": "Released 46 days ago",
+      "trendingScore": 45.6,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -10520,8 +10460,8 @@
         "publishedAt": "2024-03-15T06:00:48Z"
       },
       "latestReleaseDate": "2024-03-15T06:00:48Z",
-      "releaseRecency": 1014,
-      "releaseRecencyText": "Released 1014 days ago",
+      "releaseRecency": 1015,
+      "releaseRecencyText": "Released 1015 days ago",
       "trendingScore": 51.37,
       "iconUrl": null,
       "apkSecurity": {
@@ -10636,7 +10576,7 @@
       "updatedAt": "2026-12-15T12:00:54Z",
       "createdAt": "2026-08-22T04:54:48Z",
       "pushedAt": "2026-12-22T12:50:34Z",
-      "downloadCount": 291,
+      "downloadCount": 299,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -10654,9 +10594,9 @@
         "publishedAt": "2026-10-01T06:58:56Z"
       },
       "latestReleaseDate": "2026-10-01T06:58:56Z",
-      "releaseRecency": 84,
-      "releaseRecencyText": "Released 84 days ago",
-      "trendingScore": 40.78,
+      "releaseRecency": 85,
+      "releaseRecencyText": "Released 85 days ago",
+      "trendingScore": 40.76,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -10722,7 +10662,7 @@
       "updatedAt": "2026-12-17T18:00:14Z",
       "createdAt": "2026-12-15T12:15:41Z",
       "pushedAt": "2026-12-16T07:11:54Z",
-      "downloadCount": 52,
+      "downloadCount": 53,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -10740,9 +10680,9 @@
         "publishedAt": "2026-12-16T07:11:55Z"
       },
       "latestReleaseDate": "2026-12-16T07:11:55Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 105.0,
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 98.89,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -11390,8 +11330,8 @@
       "releasesUrl": "https://api.github.com/repos/AnabasaSoft/MantPro/releases{/id}",
       "updatedAt": "2026-12-03T17:06:14Z",
       "createdAt": "2026-01-30T05:54:29Z",
-      "pushedAt": "2026-12-24T06:53:55Z",
-      "downloadCount": 4839,
+      "pushedAt": "2026-12-24T09:15:49Z",
+      "downloadCount": 4855,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -11409,8 +11349,8 @@
         "publishedAt": "2026-12-17T09:45:57Z"
       },
       "latestReleaseDate": "2026-12-17T09:45:57Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
       "trendingScore": 20.5,
       "iconUrl": null,
       "apkSecurity": {
@@ -11457,7 +11397,7 @@
       "releasesUrl": "https://api.github.com/repos/sabourinj/basil-android/releases{/id}",
       "updatedAt": "2026-12-21T17:01:12Z",
       "createdAt": "2026-02-27T23:54:23Z",
-      "pushedAt": "2026-12-24T04:31:06Z",
+      "pushedAt": "2026-12-25T02:39:00Z",
       "downloadCount": 94,
       "openIssuesCount": 0,
       "archived": false,
@@ -11476,8 +11416,8 @@
         "publishedAt": "2026-12-24T04:10:28Z"
       },
       "latestReleaseDate": "2026-12-24T04:10:28Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
       "trendingScore": 25.67,
       "iconUrl": null,
       "apkSecurity": {
@@ -11534,8 +11474,8 @@
       "releasesUrl": "https://api.github.com/repos/Smith-Mountain-Lake-Resale/flipdesk/releases{/id}",
       "updatedAt": "2026-12-20T02:13:25Z",
       "createdAt": "2026-10-20T15:30:31Z",
-      "pushedAt": "2026-12-23T02:34:45Z",
-      "downloadCount": 59,
+      "pushedAt": "2026-12-24T16:53:55Z",
+      "downloadCount": 62,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -11553,9 +11493,9 @@
         "publishedAt": "2026-12-23T01:56:24Z"
       },
       "latestReleaseDate": "2026-12-23T01:56:24Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 23.12,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 23.08,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -11784,8 +11724,8 @@
         "publishedAt": "2026-11-15T15:12:53Z"
       },
       "latestReleaseDate": "2026-11-15T15:12:53Z",
-      "releaseRecency": 38,
-      "releaseRecencyText": "Released 38 days ago",
+      "releaseRecency": 39,
+      "releaseRecencyText": "Released 39 days ago",
       "trendingScore": 20.16,
       "iconUrl": null,
       "apkSecurity": {
@@ -13026,11 +12966,13 @@
       "releaseRecencyText": "Released today",
       "iconUrl": "https://raw.githubusercontent.com/dzul019/termon-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "a19dbcf7a84fc06952007209bb033483e1d32e0eb3be4c6323db0d627b1ad546",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -13038,7 +12980,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-25T09:04:42Z"
       },
       "categories": [
         "ai-chat",
@@ -13253,11 +13195,14 @@
       "releaseRecencyText": "Released today",
       "iconUrl": "https://raw.githubusercontent.com/Akibxh007/A-Kit/main/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "540d75d48eeabf4d306b293f6c9c6d6be6ec42c262a36183e87a05263b1b4aee",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -13265,7 +13210,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-25T09:04:43Z"
       },
       "categories": [
         "battery",
@@ -13720,11 +13665,14 @@
       "releaseRecencyText": "Released 2 days ago",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "c169ec5c95b5e9c808f6e770ff9d699f0484651245e366453c8bf8d15da51021",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -13732,7 +13680,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-25T09:04:41Z"
       },
       "categories": [
         "ebook-reader",

@@ -4,7 +4,7 @@
   "name": "Public Transport",
   "stringKey": "cat_name_public_transport",
   "platform": "android",
-  "lastUpdated": "2026-12-25T08:48:42.572013Z",
+  "lastUpdated": "2026-12-26T08:27:10.595196Z",
   "totalCount": 12,
   "repositories": [
     {
@@ -30,7 +30,7 @@
       "updatedAt": "2026-12-22T16:40:23Z",
       "createdAt": "2013-09-06T10:00:57Z",
       "pushedAt": "2026-10-30T18:25:13Z",
-      "downloadCount": 10828,
+      "downloadCount": 10903,
       "openIssuesCount": 117,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -48,10 +48,10 @@
         "publishedAt": "2024-12-07T19:36:07Z"
       },
       "latestReleaseDate": "2024-12-07T19:36:07Z",
-      "releaseRecency": 747,
-      "releaseRecencyText": "Released 747 days ago",
+      "releaseRecency": 748,
+      "releaseRecencyText": "Released 748 days ago",
       "trendingScore": 24.84,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/grote/Transportr/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -106,7 +106,7 @@
       "updatedAt": "2026-12-23T13:52:12Z",
       "createdAt": "2015-07-02T13:10:08Z",
       "pushedAt": "2026-10-02T11:38:05Z",
-      "downloadCount": 8158,
+      "downloadCount": 8168,
       "openIssuesCount": 80,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -124,8 +124,8 @@
         "publishedAt": "2025-11-14T02:32:39Z"
       },
       "latestReleaseDate": "2025-11-14T02:32:39Z",
-      "releaseRecency": 406,
-      "releaseRecencyText": "Released 406 days ago",
+      "releaseRecency": 407,
+      "releaseRecencyText": "Released 407 days ago",
       "trendingScore": 43.22,
       "iconUrl": null,
       "apkSecurity": {
@@ -161,7 +161,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/OneBusAway/onebusaway-android",
       "stargazersCount": 587,
-      "forksCount": 416,
+      "forksCount": 417,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -193,10 +193,10 @@
         "publishedAt": "2024-11-03T15:14:52Z"
       },
       "latestReleaseDate": "2024-11-03T15:14:52Z",
-      "releaseRecency": 781,
-      "releaseRecencyText": "Released 781 days ago",
+      "releaseRecency": 782,
+      "releaseRecencyText": "Released 782 days ago",
       "trendingScore": 45.07,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/OneBusAway/onebusaway-android/main/onebusaway-android/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -255,8 +255,8 @@
       "updatedAt": "2026-12-21T20:04:41Z",
       "createdAt": "2026-09-09T08:10:55Z",
       "pushedAt": "2026-12-24T16:11:58Z",
-      "downloadCount": 9192,
-      "openIssuesCount": 4,
+      "downloadCount": 10218,
+      "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -273,9 +273,9 @@
         "publishedAt": "2026-12-16T22:26:36Z"
       },
       "latestReleaseDate": "2026-12-16T22:26:36Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 83.94,
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 83.78,
       "iconUrl": "https://raw.githubusercontent.com/ImNoammm/Kav/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -325,8 +325,8 @@
       "releasesUrl": "https://api.github.com/repos/mtransitapps/mtransit-for-android/releases{/id}",
       "updatedAt": "2026-12-21T14:53:54Z",
       "createdAt": "2014-09-30T18:11:34Z",
-      "pushedAt": "2026-12-24T20:02:57Z",
-      "downloadCount": 2321,
+      "pushedAt": "2026-12-25T14:58:07Z",
+      "downloadCount": 2324,
       "openIssuesCount": 80,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -344,8 +344,8 @@
         "publishedAt": "2026-12-23T15:04:49Z"
       },
       "latestReleaseDate": "2026-12-23T15:04:49Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
       "trendingScore": 40.2,
       "iconUrl": null,
       "apkSecurity": {
@@ -364,6 +364,76 @@
         "checkedAt": null
       },
       "categories": [
+        "public-transport",
+        "trending"
+      ]
+    },
+    {
+      "id": 1415056868,
+      "name": "TrafArch",
+      "fullName": "TrafArch/TrafArch",
+      "owner": {
+        "login": "TrafArch",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/346187836?v=4"
+      },
+      "description": "TrafArch 是一款 Android 交通卡读取工具。将卡片贴近手机，即可查看卡片信息、可读取的余额和最近行程；也可以保存卡片，之后随时查看已保存的记录.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TrafArch/TrafArch",
+      "stargazersCount": 44,
+      "forksCount": 4,
+      "language": "Dart",
+      "topics": [
+        "nfc",
+        "nfc-card-reader",
+        "nfc-reader",
+        "transit",
+        "transit-card",
+        "transit-data",
+        "transition"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TrafArch/TrafArch/releases{/id}",
+      "updatedAt": "2026-12-26T07:57:11Z",
+      "createdAt": "2026-10-12T04:30:22Z",
+      "pushedAt": "2026-12-26T06:29:24Z",
+      "downloadCount": 463,
+      "openIssuesCount": 1,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.0.0-beta.4",
+          "publishedAt": "2026-11-28T12:03:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.0.0-beta.4",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/TrafArch/TrafArch/releases/download/v2.0.0-beta.4/app-arm64-v8a-release.apk",
+        "size": 36527262,
+        "publishedAt": "2026-11-28T12:03:02Z"
+      },
+      "latestReleaseDate": "2026-11-28T12:03:02Z",
+      "releaseRecency": 27,
+      "releaseRecencyText": "Released 27 days ago",
+      "trendingScore": 26.73,
+      "iconUrl": "https://raw.githubusercontent.com/TrafArch/TrafArch/main/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "connectivity",
         "public-transport",
         "trending"
       ]
@@ -402,8 +472,8 @@
       "releasesUrl": "https://api.github.com/repos/elija-7580/Publit/releases{/id}",
       "updatedAt": "2026-12-23T18:32:38Z",
       "createdAt": "2026-10-06T21:12:11Z",
-      "pushedAt": "2026-12-24T18:31:47Z",
-      "downloadCount": 176,
+      "pushedAt": "2026-12-26T01:46:36Z",
+      "downloadCount": 185,
       "openIssuesCount": 21,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -421,10 +491,10 @@
         "publishedAt": "2026-12-21T23:40:55Z"
       },
       "latestReleaseDate": "2026-12-21T23:40:55Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 33.89,
-      "iconUrl": null,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 33.75,
+      "iconUrl": "https://raw.githubusercontent.com/elija-7580/Publit/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -441,76 +511,6 @@
         "checkedAt": null
       },
       "categories": [
-        "public-transport",
-        "trending"
-      ]
-    },
-    {
-      "id": 1415056868,
-      "name": "TrafArch",
-      "fullName": "TrafArch/TrafArch",
-      "owner": {
-        "login": "TrafArch",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/346187836?v=4"
-      },
-      "description": "TrafArch 是一款 Android 交通卡读取工具。将卡片贴近手机，即可查看卡片信息、可读取的余额和最近行程；也可以保存卡片，之后随时查看已保存的记录.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/TrafArch/TrafArch",
-      "stargazersCount": 43,
-      "forksCount": 4,
-      "language": "Dart",
-      "topics": [
-        "nfc",
-        "nfc-card-reader",
-        "nfc-reader",
-        "transit",
-        "transit-card",
-        "transit-data",
-        "transition"
-      ],
-      "releasesUrl": "https://api.github.com/repos/TrafArch/TrafArch/releases{/id}",
-      "updatedAt": "2026-12-24T11:08:52Z",
-      "createdAt": "2026-10-12T04:30:22Z",
-      "pushedAt": "2026-12-24T14:12:55Z",
-      "downloadCount": 459,
-      "openIssuesCount": 1,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.0.0-beta.4",
-          "publishedAt": "2026-11-28T12:03:02Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.0.0-beta.4",
-        "fileName": "app-arm64-v8a-release.apk",
-        "apkUrl": "https://github.com/TrafArch/TrafArch/releases/download/v2.0.0-beta.4/app-arm64-v8a-release.apk",
-        "size": 36527262,
-        "publishedAt": "2026-11-28T12:03:02Z"
-      },
-      "latestReleaseDate": "2026-11-28T12:03:02Z",
-      "releaseRecency": 26,
-      "releaseRecencyText": "Released 26 days ago",
-      "trendingScore": 26.62,
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "connectivity",
         "public-transport",
         "trending"
       ]
@@ -607,7 +607,7 @@
       "updatedAt": "2026-12-21T09:48:23Z",
       "createdAt": "2026-11-11T05:18:08Z",
       "pushedAt": "2026-12-16T13:50:12Z",
-      "downloadCount": 172,
+      "downloadCount": 173,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -625,9 +625,9 @@
         "publishedAt": "2026-12-16T13:50:07Z"
       },
       "latestReleaseDate": "2026-12-16T13:50:07Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 76.91,
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 76.67,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",

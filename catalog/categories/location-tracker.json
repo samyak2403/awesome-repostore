@@ -4,7 +4,7 @@
   "name": "Location Tracker & Sharing",
   "stringKey": "cat_name_location_tracker",
   "platform": "android",
-  "lastUpdated": "2026-12-25T08:48:42.572013Z",
+  "lastUpdated": "2026-12-26T08:27:10.595196Z",
   "totalCount": 23,
   "repositories": [
     {
@@ -18,8 +18,8 @@
       "description": "Aves is a gallery and metadata explorer app, built for Android with Flutter.",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/deckerst/aves",
-      "stargazersCount": 5703,
-      "forksCount": 285,
+      "stargazersCount": 5709,
+      "forksCount": 286,
       "language": "Dart",
       "topics": [
         "android",
@@ -40,10 +40,10 @@
         "xmp"
       ],
       "releasesUrl": "https://api.github.com/repos/deckerst/aves/releases{/id}",
-      "updatedAt": "2026-12-25T06:27:46Z",
+      "updatedAt": "2026-12-26T04:40:58Z",
       "createdAt": "2019-08-04T08:30:52Z",
       "pushedAt": "2026-12-22T16:32:41Z",
-      "downloadCount": 666157,
+      "downloadCount": 670281,
       "openIssuesCount": 175,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -61,9 +61,9 @@
         "publishedAt": "2026-12-05T12:00:16Z"
       },
       "latestReleaseDate": "2026-12-05T12:00:16Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago",
-      "trendingScore": 87.24,
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 87.29,
       "iconUrl": "https://raw.githubusercontent.com/deckerst/aves/develop/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -99,8 +99,8 @@
       "description": "An offline multi-tool Android app for hiking, backpacking, camping, wilderness survival, foraging, and hunting.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/kylecorry31/Trail-Sense",
-      "stargazersCount": 3132,
-      "forksCount": 201,
+      "stargazersCount": 3133,
+      "forksCount": 204,
       "language": "Kotlin",
       "topics": [
         "altimeter",
@@ -125,11 +125,11 @@
         "wilderness"
       ],
       "releasesUrl": "https://api.github.com/repos/kylecorry31/Trail-Sense/releases{/id}",
-      "updatedAt": "2026-12-25T06:00:48Z",
+      "updatedAt": "2026-12-26T08:17:24Z",
       "createdAt": "2019-10-14T22:10:03Z",
-      "pushedAt": "2026-12-25T01:37:25Z",
-      "downloadCount": 157664,
-      "openIssuesCount": 309,
+      "pushedAt": "2026-12-25T18:43:24Z",
+      "downloadCount": 157965,
+      "openIssuesCount": 311,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -146,9 +146,9 @@
         "publishedAt": "2026-12-05T11:10:56Z"
       },
       "latestReleaseDate": "2026-12-05T11:10:56Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago",
-      "trendingScore": 95.84,
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 95.83,
       "iconUrl": "https://raw.githubusercontent.com/kylecorry31/Trail-Sense/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -186,34 +186,44 @@
       "description": "Visualize your year in travel using your Google Location History (Timeline) data",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mahlernim/google-timeline-visualizer",
-      "stargazersCount": 3080,
-      "forksCount": 416,
+      "stargazersCount": 3081,
+      "forksCount": 418,
       "language": "Kotlin",
-      "topics": [],
+      "topics": [
+        "android",
+        "google-maps-timeline",
+        "location-history",
+        "maps",
+        "privacy",
+        "pwa",
+        "timeline-visualizer",
+        "travel-video"
+      ],
       "releasesUrl": "https://api.github.com/repos/mahlernim/google-timeline-visualizer/releases{/id}",
-      "updatedAt": "2026-12-22T08:33:47Z",
+      "updatedAt": "2026-12-26T03:13:52Z",
       "createdAt": "2025-12-16T06:49:16Z",
-      "pushedAt": "2026-12-22T06:47:12Z",
-      "downloadCount": 468665,
-      "openIssuesCount": 7,
+      "pushedAt": "2026-12-25T15:04:47Z",
+      "downloadCount": 470141,
+      "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v3.1.3",
-          "publishedAt": "2026-12-13T01:10:35Z"
+          "tag": "v3.2.0",
+          "publishedAt": "2026-12-24T14:53:49Z"
         }
       },
       "androidApk": {
-        "tag": "v3.1.3",
-        "fileName": "TimelineVisualizer-v3.1.3.apk",
-        "apkUrl": "https://github.com/mahlernim/google-timeline-visualizer/releases/download/v3.1.3/TimelineVisualizer-v3.1.3.apk",
-        "size": 48346614,
-        "publishedAt": "2026-12-13T01:10:35Z"
+        "tag": "v3.2.0",
+        "fileName": "TimelineVisualizer-v3.2.0.apk",
+        "apkUrl": "https://github.com/mahlernim/google-timeline-visualizer/releases/download/v3.2.0/TimelineVisualizer-v3.2.0.apk",
+        "size": 48394618,
+        "publishedAt": "2026-12-24T14:53:49Z"
       },
-      "latestReleaseDate": "2026-12-13T01:10:35Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
+      "latestReleaseDate": "2026-12-24T14:53:49Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 216.32,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -232,6 +242,8 @@
       },
       "categories": [
         "location-tracker",
+        "navigation",
+        "security",
         "trending",
         "new-releases"
       ]
@@ -247,7 +259,7 @@
       "description": ":satellite: Lightweight GPS Logging Application For Android. ",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/mendhak/gpslogger",
-      "stargazersCount": 2660,
+      "stargazersCount": 2662,
       "forksCount": 670,
       "language": "Java",
       "topics": [
@@ -262,10 +274,10 @@
         "satellite"
       ],
       "releasesUrl": "https://api.github.com/repos/mendhak/gpslogger/releases{/id}",
-      "updatedAt": "2026-12-23T04:24:31Z",
+      "updatedAt": "2026-12-25T16:37:20Z",
       "createdAt": "2011-06-20T19:49:42Z",
-      "pushedAt": "2026-12-23T20:15:19Z",
-      "downloadCount": 61529,
+      "pushedAt": "2026-12-25T20:14:02Z",
+      "downloadCount": 61579,
       "openIssuesCount": 207,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -283,8 +295,8 @@
         "publishedAt": "2026-10-28T17:34:57Z"
       },
       "latestReleaseDate": "2026-10-28T17:34:57Z",
-      "releaseRecency": 57,
-      "releaseRecencyText": "Released 57 days ago",
+      "releaseRecency": 58,
+      "releaseRecencyText": "Released 58 days ago",
       "trendingScore": 73.39,
       "iconUrl": "https://raw.githubusercontent.com/mendhak/gpslogger/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
@@ -327,7 +339,7 @@
       "updatedAt": "2026-12-24T21:24:55Z",
       "createdAt": "2012-08-22T14:17:11Z",
       "pushedAt": "2026-12-24T19:00:10Z",
-      "downloadCount": 57823,
+      "downloadCount": 57920,
       "openIssuesCount": 125,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -345,10 +357,10 @@
         "publishedAt": "2026-11-28T00:03:44Z"
       },
       "latestReleaseDate": "2026-11-28T00:03:44Z",
-      "releaseRecency": 27,
-      "releaseRecencyText": "Released 27 days ago",
+      "releaseRecency": 28,
+      "releaseRecencyText": "Released 28 days ago",
       "trendingScore": 29.6,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/barbeau/gpstest/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -382,8 +394,8 @@
       "description": "伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/aquamarine5/ChaoxingSignFaker",
-      "stargazersCount": 2033,
-      "forksCount": 139,
+      "stargazersCount": 2035,
+      "forksCount": 140,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -396,10 +408,10 @@
         "xuexitong"
       ],
       "releasesUrl": "https://api.github.com/repos/aquamarine5/ChaoxingSignFaker/releases{/id}",
-      "updatedAt": "2026-12-25T07:17:48Z",
+      "updatedAt": "2026-12-26T07:53:11Z",
       "createdAt": "2025-03-11T12:03:37Z",
-      "pushedAt": "2026-12-25T05:43:44Z",
-      "downloadCount": 11427,
+      "pushedAt": "2026-12-26T05:38:32Z",
+      "downloadCount": 11482,
       "openIssuesCount": 37,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -417,9 +429,9 @@
         "publishedAt": "2026-12-21T13:04:52Z"
       },
       "latestReleaseDate": "2026-12-21T13:04:52Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 96.27,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 96.23,
       "iconUrl": "https://raw.githubusercontent.com/aquamarine5/ChaoxingSignFaker/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -454,8 +466,8 @@
       "description": "Android application for Meshtastic",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/meshtastic/Meshtastic-Android",
-      "stargazersCount": 2006,
-      "forksCount": 564,
+      "stargazersCount": 2010,
+      "forksCount": 563,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -476,30 +488,30 @@
         "radio"
       ],
       "releasesUrl": "https://api.github.com/repos/meshtastic/Meshtastic-Android/releases{/id}",
-      "updatedAt": "2026-12-25T05:56:25Z",
+      "updatedAt": "2026-12-26T06:52:19Z",
       "createdAt": "2020-01-20T23:55:32Z",
-      "pushedAt": "2026-12-25T07:06:35Z",
-      "downloadCount": 523027,
-      "openIssuesCount": 37,
+      "pushedAt": "2026-12-26T06:37:37Z",
+      "downloadCount": 532772,
+      "openIssuesCount": 38,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.8.5",
-          "publishedAt": "2026-11-27T16:20:53Z"
+          "tag": "v2.8.6",
+          "publishedAt": "2026-12-25T16:17:19Z"
         }
       },
       "androidApk": {
-        "tag": "v2.8.5",
-        "fileName": "androidApp-fdroid-universal-release.apk",
-        "apkUrl": "https://github.com/meshtastic/Meshtastic-Android/releases/download/v2.8.5/androidApp-fdroid-universal-release.apk",
-        "size": 41830761,
-        "publishedAt": "2026-11-27T16:20:53Z"
+        "tag": "v2.8.6",
+        "fileName": "androidApp-foss-universal-release.apk",
+        "apkUrl": "https://github.com/meshtastic/Meshtastic-Android/releases/download/v2.8.6/androidApp-foss-universal-release.apk",
+        "size": 68088202,
+        "publishedAt": "2026-12-25T16:17:19Z"
       },
-      "latestReleaseDate": "2026-11-27T16:20:53Z",
-      "releaseRecency": 27,
-      "releaseRecencyText": "Released 27 days ago",
-      "trendingScore": 67.86,
+      "latestReleaseDate": "2026-12-25T16:17:19Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 67.88,
       "iconUrl": "https://raw.githubusercontent.com/meshtastic/Meshtastic-Android/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -551,7 +563,7 @@
       "updatedAt": "2026-12-24T17:27:35Z",
       "createdAt": "2014-02-03T12:56:26Z",
       "pushedAt": "2026-12-21T10:54:06Z",
-      "downloadCount": 21485,
+      "downloadCount": 21511,
       "openIssuesCount": 112,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -569,10 +581,10 @@
         "publishedAt": "2026-11-26T15:49:57Z"
       },
       "latestReleaseDate": "2026-11-26T15:49:57Z",
-      "releaseRecency": 28,
-      "releaseRecencyText": "Released 28 days ago",
+      "releaseRecency": 29,
+      "releaseRecencyText": "Released 29 days ago",
       "trendingScore": 41.68,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/owntracks/android/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -606,7 +618,7 @@
       "description": "Android app which let you stream various phone's sensors to websocket clients ",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/UmerCodez/SensorServer",
-      "stargazersCount": 457,
+      "stargazersCount": 458,
       "forksCount": 55,
       "language": "Kotlin",
       "topics": [
@@ -632,10 +644,10 @@
         "websocket"
       ],
       "releasesUrl": "https://api.github.com/repos/UmerCodez/SensorServer/releases{/id}",
-      "updatedAt": "2026-12-23T00:18:13Z",
+      "updatedAt": "2026-12-26T06:39:50Z",
       "createdAt": "2021-11-01T18:16:16Z",
       "pushedAt": "2026-05-24T06:40:59Z",
-      "downloadCount": 8233,
+      "downloadCount": 8242,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -653,10 +665,10 @@
         "publishedAt": "2026-05-24T06:41:00Z"
       },
       "latestReleaseDate": "2026-05-24T06:41:00Z",
-      "releaseRecency": 215,
-      "releaseRecencyText": "Released 215 days ago",
-      "trendingScore": 36.86,
-      "iconUrl": null,
+      "releaseRecency": 216,
+      "releaseRecencyText": "Released 216 days ago",
+      "trendingScore": 36.87,
+      "iconUrl": "https://raw.githubusercontent.com/UmerCodez/SensorServer/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -717,7 +729,7 @@
       "updatedAt": "2026-12-21T17:33:35Z",
       "createdAt": "2020-10-20T20:37:08Z",
       "pushedAt": "2026-05-12T18:34:49Z",
-      "downloadCount": 5787,
+      "downloadCount": 5793,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -735,10 +747,10 @@
         "publishedAt": "2025-07-02T05:34:56Z"
       },
       "latestReleaseDate": "2025-07-02T05:34:56Z",
-      "releaseRecency": 541,
-      "releaseRecencyText": "Released 541 days ago",
+      "releaseRecency": 542,
+      "releaseRecencyText": "Released 542 days ago",
       "trendingScore": 42.64,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Hamza417/Positional/master/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -774,7 +786,7 @@
       "description": "Real-time GPS navigation & routing for ETS2 and ATS. Works on Desktop, Android, and Browser via live telemetry.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Rares-Muntean/TruckNav-Sim",
-      "stargazersCount": 244,
+      "stargazersCount": 245,
       "forksCount": 41,
       "language": "TypeScript",
       "topics": [
@@ -798,10 +810,10 @@
         "vue"
       ],
       "releasesUrl": "https://api.github.com/repos/Rares-Muntean/TruckNav-Sim/releases{/id}",
-      "updatedAt": "2026-12-23T07:59:31Z",
+      "updatedAt": "2026-12-25T13:24:46Z",
       "createdAt": "2025-11-11T22:19:15Z",
       "pushedAt": "2026-12-11T09:12:38Z",
-      "downloadCount": 35046,
+      "downloadCount": 35190,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -819,10 +831,10 @@
         "publishedAt": "2026-12-11T09:12:38Z"
       },
       "latestReleaseDate": "2026-12-11T09:12:38Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago",
-      "trendingScore": 41.96,
-      "iconUrl": null,
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 41.98,
+      "iconUrl": "https://raw.githubusercontent.com/Rares-Muntean/TruckNav-Sim/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -940,7 +952,7 @@
       "updatedAt": "2026-12-18T05:16:14Z",
       "createdAt": "2015-04-21T10:02:31Z",
       "pushedAt": "2026-10-02T15:49:23Z",
-      "downloadCount": 2323,
+      "downloadCount": 2327,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -958,9 +970,9 @@
         "publishedAt": "2026-02-16T17:58:02Z"
       },
       "latestReleaseDate": "2026-02-16T17:58:02Z",
-      "releaseRecency": 311,
-      "releaseRecencyText": "Released 311 days ago",
-      "trendingScore": 32.45,
+      "releaseRecency": 312,
+      "releaseRecencyText": "Released 312 days ago",
+      "trendingScore": 32.34,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -1023,7 +1035,7 @@
       "updatedAt": "2026-12-24T12:50:03Z",
       "createdAt": "2026-03-01T14:17:13Z",
       "pushedAt": "2026-09-23T10:13:20Z",
-      "downloadCount": 2704,
+      "downloadCount": 2729,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1041,9 +1053,9 @@
         "publishedAt": "2026-09-05T05:06:43Z"
       },
       "latestReleaseDate": "2026-09-05T05:06:43Z",
-      "releaseRecency": 111,
-      "releaseRecencyText": "Released 111 days ago",
-      "trendingScore": 58.24,
+      "releaseRecency": 112,
+      "releaseRecencyText": "Released 112 days ago",
+      "trendingScore": 58.22,
       "iconUrl": "https://raw.githubusercontent.com/theabhishekchandra/ZeroDroid/develop/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
       "apkSecurity": {
         "status": "pending",
@@ -1117,10 +1129,10 @@
         "publishedAt": "2026-11-23T02:44:06Z"
       },
       "latestReleaseDate": "2026-11-23T02:44:06Z",
-      "releaseRecency": 32,
-      "releaseRecencyText": "Released 32 days ago",
+      "releaseRecency": 33,
+      "releaseRecencyText": "Released 33 days ago",
       "trendingScore": 51.8,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/onloc-app/onloc-android/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1170,7 +1182,7 @@
       "updatedAt": "2026-12-23T05:44:32Z",
       "createdAt": "2020-09-20T23:34:34Z",
       "pushedAt": "2026-09-19T21:46:31Z",
-      "downloadCount": 2480,
+      "downloadCount": 2492,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1188,8 +1200,8 @@
         "publishedAt": "2024-02-21T21:22:12Z"
       },
       "latestReleaseDate": "2024-02-21T21:22:12Z",
-      "releaseRecency": 1037,
-      "releaseRecencyText": "Released 1037 days ago",
+      "releaseRecency": 1038,
+      "releaseRecencyText": "Released 1038 days ago",
       "trendingScore": 44.74,
       "iconUrl": null,
       "apkSecurity": {
@@ -1323,7 +1335,7 @@
       "updatedAt": "2026-12-20T22:27:01Z",
       "createdAt": "2026-01-16T12:53:26Z",
       "pushedAt": "2026-12-24T04:29:08Z",
-      "downloadCount": 15550,
+      "downloadCount": 15681,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1341,10 +1353,10 @@
         "publishedAt": "2026-12-24T04:29:24Z"
       },
       "latestReleaseDate": "2026-12-24T04:29:24Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 43.68,
-      "iconUrl": null,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 43.67,
+      "iconUrl": "https://raw.githubusercontent.com/The-DresOS-Foundation/DresSecureComms/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1429,7 +1441,7 @@
       "latestReleaseDate": "2026-12-11T15:01:09Z",
       "releaseRecency": 10,
       "releaseRecencyText": "Released 10 days ago",
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/jbinder/sprawlrun/main/docs/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,

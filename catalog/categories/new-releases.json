@@ -4,7 +4,7 @@
   "name": "New Releases",
   "stringKey": "cat_name_new_releases",
   "platform": "android",
-  "lastUpdated": "2026-12-26T08:27:10.595196Z",
+  "lastUpdated": "2026-12-27T08:32:12.250478Z",
   "totalCount": 1422,
   "repositories": [
     {
@@ -1220,7 +1220,7 @@
       "latestReleaseDate": "2026-12-22T08:27:00Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/brevityA/CoreBuildsApps/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -2797,7 +2797,7 @@
       "latestReleaseDate": "2026-12-22T08:09:07Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/zanjie1999/workdayAlarmClockAndroid/master/app/src/main/res/mipmap-xhdpi/ic_launcher.webp",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -3214,19 +3214,23 @@
       "releaseRecencyText": "Released today",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1"
+        ],
+        "sha256": "84a159bb27e6facbea4b3fd9ee7bb0cec510e9560e6068b28906145992067bcc",
         "adModules": [],
-        "analyticsModules": [],
+        "analyticsModules": [
+          "Firebase Analytics"
+        ],
         "paymentModules": [],
-        "trackerCount": 0,
+        "trackerCount": 1,
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:08Z"
       },
       "categories": [
         "browser",
@@ -10827,11 +10831,14 @@
       "releaseRecencyText": "Released today",
       "iconUrl": "https://raw.githubusercontent.com/akshit-bansal11/edgepad/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "c0d36232711b39373d1eb53d3bef10d54172be5f4b147ba2f8fe59f80fac49b3",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -10839,7 +10846,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:07Z"
       },
       "categories": [
         "connectivity",
@@ -11987,7 +11994,7 @@
       "latestReleaseDate": "2026-12-22T06:19:18Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/rdevz-ph/FPS-Meter-Android/main/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -13472,7 +13479,7 @@
       "latestReleaseDate": "2026-12-22T05:52:45Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/BlueWallet/BlueWallet/master/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -14605,11 +14612,13 @@
       "releaseRecencyText": "Released today",
       "iconUrl": "https://raw.githubusercontent.com/tanujnotes/Supernova/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "9f59f121aada1cb2db6dc725a7135c81d7f2af3861c60c082a73c6f1b076a754",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -14617,7 +14626,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:08Z"
       },
       "categories": [
         "launcher",
@@ -15189,11 +15198,13 @@
       "releaseRecencyText": "Released today",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "54eb0bc9d7d0ee26c21bcacafefc397f5763e9946a6c5a25574958375d01cc8f",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -15201,7 +15212,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:08Z"
       },
       "categories": [
         "file-transfer",
@@ -15410,6 +15421,7 @@
         "checkedAt": null
       },
       "categories": [
+        "trending",
         "new-releases"
       ]
     },
@@ -16656,11 +16668,13 @@
       "releaseRecencyText": "Released today",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "d31369c9ec91ce4d969129624421edc0867f34ffaa203b216bf92ca17b500e4f",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -16668,7 +16682,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:07Z"
       },
       "categories": [
         "new-releases"
@@ -21314,7 +21328,7 @@
       "latestReleaseDate": "2026-12-22T01:44:18Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/the-blue-alliance/the-blue-alliance-android/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -24691,7 +24705,7 @@
       "latestReleaseDate": "2026-12-21T22:23:49Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/leanbitlab-org/LtvLauncher/master/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -32163,7 +32177,7 @@
       "latestReleaseDate": "2026-12-21T15:18:52Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/ZeusLN/zeus/master/metadata/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
         "verified": null,
@@ -32310,7 +32324,7 @@
       "latestReleaseDate": "2026-12-21T15:11:50Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/Viciy2023/Onefilm/main/app/src/main/ic_launcher-playstore.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -34706,11 +34720,13 @@
       "releaseRecencyText": "Released today",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "c15becb2cde099c91593b8f2a3b367be18de51ece6c475e5c5a77724077ca11c",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -34718,7 +34734,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:08Z"
       },
       "categories": [
         "calendar-agenda",
@@ -36859,7 +36875,7 @@
       "latestReleaseDate": "2026-12-21T11:46:05Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/FliegendeWurst/TriliumDroid/master/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -41321,11 +41337,13 @@
       "releaseRecencyText": "Released yesterday",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "b3b7e6bf11e6dcfd9e95e506da345d679796f99ac987bc5f0b834d1382913209",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -41333,7 +41351,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:08Z"
       },
       "categories": [
         "launcher",
@@ -43863,7 +43881,7 @@
       "latestReleaseDate": "2026-12-21T04:57:18Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "iconUrl": "https://raw.githubusercontent.com/LuckyWDGS/YingShiCang/main/app/src/main/ic_launcher-playstore.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -45575,11 +45593,13 @@
       "releaseRecencyText": "Released yesterday",
       "iconUrl": "https://raw.githubusercontent.com/Hoshizuki723/FontFlow/main/icon.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "41cfd1f9aef844fda323b3628e09e08f4c1beda381eb8246a6243d0108ea58fe",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -45587,7 +45607,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:06Z"
       },
       "categories": [
         "app-manager",
@@ -46966,11 +46986,14 @@
       "releaseRecencyText": "Released yesterday",
       "iconUrl": "https://raw.githubusercontent.com/elhizazi1/ShizuCoreFetch/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "9a5782feee19fdad5999b9babdfbf7019354b4261dafefb6ac4360c7a7a72140",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -46978,7 +47001,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:07Z"
       },
       "categories": [
         "app-manager",
@@ -48014,7 +48037,7 @@
       "latestReleaseDate": "2026-12-20T20:09:13Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "iconUrl": "https://raw.githubusercontent.com/z0rats/freqcast/master/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -49147,7 +49170,7 @@
       "latestReleaseDate": "2026-12-20T18:53:13Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "iconUrl": "https://raw.githubusercontent.com/RyanYuuki/AnymeX/main/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -52324,7 +52347,7 @@
       "latestReleaseDate": "2026-12-20T13:46:30Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "iconUrl": "https://raw.githubusercontent.com/xiayu1987/noobot/main/noobot.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -52477,7 +52500,7 @@
       "latestReleaseDate": "2026-12-20T13:00:23Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "iconUrl": "https://raw.githubusercontent.com/AprDeci/bili-music/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -53761,11 +53784,13 @@
       "releaseRecencyText": "Released yesterday",
       "iconUrl": "https://raw.githubusercontent.com/mokshablr/gander/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "f7f40132cb1cb9ecd952958a94fc25be22535906275bc8a6b9cd135110c755c5",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -53773,7 +53798,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:08Z"
       },
       "categories": [
         "gallery",
@@ -53839,7 +53864,7 @@
       "latestReleaseDate": "2026-12-20T11:19:40Z",
       "releaseRecency": 1,
       "releaseRecencyText": "Released yesterday",
-      "iconUrl": "https://raw.githubusercontent.com/darkmoonight/Rain/main/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -56020,7 +56045,7 @@
       "latestReleaseDate": "2026-12-20T03:36:49Z",
       "releaseRecency": 2,
       "releaseRecencyText": "Released 2 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/Gingerbreadfork/lounge/main/docs/logo.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -57658,7 +57683,7 @@
       "latestReleaseDate": "2026-12-19T22:19:56Z",
       "releaseRecency": 2,
       "releaseRecencyText": "Released 2 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/aaronsuns/melarka/main/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -65458,7 +65483,7 @@
       "latestReleaseDate": "2026-12-19T04:43:09Z",
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/BS1388/GhostShare/main/app/src/main/res/drawable/ic_launcher.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -66251,7 +66276,7 @@
       "latestReleaseDate": "2026-12-18T22:27:09Z",
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/lendl/quiet-grid/main/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -66477,7 +66502,7 @@
       "latestReleaseDate": "2026-12-18T21:03:51Z",
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/invisiblelevel/canifol/main/docs/logo.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -66768,7 +66793,7 @@
       "latestReleaseDate": "2026-12-18T20:01:20Z",
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/Sztorm/NoteCalendar/master/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -68058,7 +68083,7 @@
       "latestReleaseDate": "2026-12-18T16:57:10Z",
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/paradox-kush/TuvoraTV/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -68142,7 +68167,7 @@
       "latestReleaseDate": "2026-12-18T16:29:32Z",
       "releaseRecency": 3,
       "releaseRecencyText": "Released 3 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/paradox-kush/TuvoraMobile/main/composeApp/src/androidMain/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -69540,11 +69565,14 @@
       "releaseRecencyText": "Released 3 days ago",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "1887c69e3b229b11a829175f844d9f72b80df96020a80ae086f4e3adaef89922",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -69552,7 +69580,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:08Z"
       },
       "categories": [
         "local-media-player",
@@ -71745,7 +71773,7 @@
       "latestReleaseDate": "2026-12-18T03:36:36Z",
       "releaseRecency": 4,
       "releaseRecencyText": "Released 4 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/dhs0319/Bills/main/app/src/main/ic_launcher-playstore.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -72649,7 +72677,7 @@
       "latestReleaseDate": "2026-12-17T23:41:20Z",
       "releaseRecency": 4,
       "releaseRecencyText": "Released 4 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/IamAndelib/Tally-android/main/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -73115,11 +73143,13 @@
       "releaseRecencyText": "Released 4 days ago",
       "iconUrl": "https://raw.githubusercontent.com/C-T-Y-V/Contact-Explorer/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "22203ae3613cab166f4d7148fedc7309b14dcf6e63dfe1928cd9a82a7f2b2664",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -73127,7 +73157,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:06Z"
       },
       "categories": [
         "contact",
@@ -73596,7 +73626,7 @@
       "latestReleaseDate": "2026-12-17T20:47:22Z",
       "releaseRecency": 4,
       "releaseRecencyText": "Released 4 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/Zain-Imam/just-player-pro/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -73976,11 +74006,13 @@
       "releaseRecencyText": "Released 4 days ago",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "a1e4d3a968c326e5e99a9e0ca714399ba81e1517a1d1ae1322383888370cb97a",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -73988,7 +74020,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:07Z"
       },
       "categories": [
         "new-releases"
@@ -74041,7 +74073,7 @@
       "latestReleaseDate": "2026-12-17T18:46:28Z",
       "releaseRecency": 4,
       "releaseRecencyText": "Released 4 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/Alchemist-Aloha/StashFlow/main/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -76132,11 +76164,13 @@
       "releaseRecencyText": "Released 4 days ago",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "fa2601949df61c8de8b227f1b5d8b63a27cdbb2c4472c1e78b7881f6a55e4112",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -76144,7 +76178,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:08Z"
       },
       "categories": [
         "security",
@@ -78580,7 +78614,7 @@
       "latestReleaseDate": "2026-12-17T02:14:06Z",
       "releaseRecency": 5,
       "releaseRecencyText": "Released 5 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/nonbili/Nora/main/metadata/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -78652,7 +78686,7 @@
       "latestReleaseDate": "2026-12-17T02:12:17Z",
       "releaseRecency": 5,
       "releaseRecencyText": "Released 5 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/Demizo/Daily_You/master/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -78817,7 +78851,7 @@
       "latestReleaseDate": "2026-12-17T01:17:43Z",
       "releaseRecency": 5,
       "releaseRecencyText": "Released 5 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/kaosZL/ZL_Musicos/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -79794,7 +79828,7 @@
       "latestReleaseDate": "2026-12-16T18:59:01Z",
       "releaseRecency": 5,
       "releaseRecencyText": "Released 5 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/chr0nzz/traefik-manager-mobile/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -80562,7 +80596,7 @@
       "latestReleaseDate": "2026-12-16T16:06:01Z",
       "releaseRecency": 5,
       "releaseRecencyText": "Released 5 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/nymtech/nym-vpn-client/develop/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
         "verified": null,
@@ -81225,7 +81259,7 @@
       "latestReleaseDate": "2026-12-16T14:34:50Z",
       "releaseRecency": 5,
       "releaseRecencyText": "Released 5 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/nextcloud/talk-android/master/app/src/main/ic_launcher-web.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -81525,7 +81559,7 @@
       "latestReleaseDate": "2026-12-16T13:37:59Z",
       "releaseRecency": 5,
       "releaseRecencyText": "Released 5 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/spacesarmat/omp/main/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -81612,11 +81646,13 @@
       "releaseRecencyText": "Released 5 days ago",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "13e2c3332a2c7c10d434fd070a2c56b71c5f803006d2e07ee0c031211148b4c0",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -81624,7 +81660,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:06Z"
       },
       "categories": [
         "file-encryption",
@@ -82335,7 +82371,7 @@
       "latestReleaseDate": "2026-12-16T09:21:03Z",
       "releaseRecency": 5,
       "releaseRecencyText": "Released 5 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/anasvhora284/input-leaf/master/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -82487,11 +82523,13 @@
       "releaseRecencyText": "Released 6 days ago",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "4f6c4bf0b26d94483886c22ae5e393bad882b01f17b0bf26207bafaf2419eec9",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -82499,7 +82537,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:07Z"
       },
       "categories": [
         "video-players",
@@ -85227,7 +85265,7 @@
       "latestReleaseDate": "2026-12-15T14:59:18Z",
       "releaseRecency": 6,
       "releaseRecencyText": "Released 6 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/devxrohan/SMusic/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -86364,7 +86402,7 @@
       "latestReleaseDate": "2026-12-15T08:47:26Z",
       "releaseRecency": 7,
       "releaseRecencyText": "Released 7 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/openfoodfacts/smooth-app/develop/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -87342,7 +87380,7 @@
       "latestReleaseDate": "2026-12-14T23:47:02Z",
       "releaseRecency": 7,
       "releaseRecencyText": "Released 7 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/fluxerapp/flutter_client/canary/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -88607,7 +88645,7 @@
       "latestReleaseDate": "2026-12-14T13:44:31Z",
       "releaseRecency": 7,
       "releaseRecencyText": "Released 7 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/ELowry/DNSToggle/main/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -93062,7 +93100,7 @@
       "latestReleaseDate": "2026-12-13T05:51:52Z",
       "releaseRecency": 9,
       "releaseRecencyText": "Released 9 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/azimul-kabir/actua/main/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -94318,7 +94356,7 @@
       "latestReleaseDate": "2026-12-12T15:33:20Z",
       "releaseRecency": 9,
       "releaseRecencyText": "Released 9 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/tigerduck-app/tigerduck-app-android/main/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -94508,7 +94546,7 @@
       "latestReleaseDate": "2026-12-12T14:18:34Z",
       "releaseRecency": 9,
       "releaseRecencyText": "Released 9 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/2bllw8/anemo/main/metadata/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -94671,11 +94709,13 @@
       "releaseRecencyText": "Released 9 days ago",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "df24b404014c9933e6146a4e60bce87ca91b87af2690d5c058362be9b380c582",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -94683,7 +94723,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:07Z"
       },
       "categories": [
         "location-tracker",
@@ -95291,11 +95331,13 @@
       "releaseRecencyText": "Released 10 days ago",
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "c0ee32e05d9955bcf6e2c710de69eb23cddc02ecb1e17f518773790569550029",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -95303,7 +95345,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:09Z"
       },
       "categories": [
         "new-releases"
@@ -97935,11 +97977,14 @@
       "releaseRecencyText": "Released 10 days ago",
       "iconUrl": "https://raw.githubusercontent.com/sdex/ActivityManager/main/metadata/en-US/images/icon.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "85e971e2bd081a4e1d7b6029ef7b66653a962852e01f7101d058e8662be64cf2",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -97947,7 +97992,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:07Z"
       },
       "categories": [
         "app-manager",
@@ -98226,7 +98271,7 @@
       "latestReleaseDate": "2026-12-11T12:07:19Z",
       "releaseRecency": 10,
       "releaseRecencyText": "Released 10 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/BOTPanzer/Coon-Gallery/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -98829,7 +98874,7 @@
       "latestReleaseDate": "2026-12-11T07:14:53Z",
       "releaseRecency": 11,
       "releaseRecencyText": "Released 11 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/Evilgodxu/EdgeGesture/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -98907,7 +98952,7 @@
       "latestReleaseDate": "2026-12-11T06:37:19Z",
       "releaseRecency": 11,
       "releaseRecencyText": "Released 11 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/matthew777777/RawLens/main/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -100822,7 +100867,7 @@
       "latestReleaseDate": "2026-12-10T06:36:43Z",
       "releaseRecency": 12,
       "releaseRecencyText": "Released 12 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/usetrmnl/trmnl-android/main/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -101053,11 +101098,13 @@
       "releaseRecencyText": "Released 12 days ago",
       "iconUrl": "https://raw.githubusercontent.com/chr56/Phonograph_Plus/dev/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "7a271f634ba7931f6358faf78d3e192e04d8176349bfbaa391f41d9cf44ff607",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -101065,7 +101112,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:08Z"
       },
       "categories": [
         "local-media-player",
@@ -101490,7 +101537,7 @@
       "latestReleaseDate": "2026-12-09T18:47:01Z",
       "releaseRecency": 12,
       "releaseRecencyText": "Released 12 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/Rywent/PixelHabit/main/app/src/main/ic_launcher-playstore.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -103122,7 +103169,7 @@
       "latestReleaseDate": "2026-12-08T19:53:55Z",
       "releaseRecency": 13,
       "releaseRecencyText": "Released 13 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/Markel15/FlowState/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -103261,7 +103308,7 @@
       "latestReleaseDate": "2026-12-08T14:35:22Z",
       "releaseRecency": 13,
       "releaseRecencyText": "Released 13 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/MetaMask/metamask-mobile/main/android/app/src/main/ic_launcher-playstore.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
         "verified": null,
@@ -103928,7 +103975,7 @@
       "latestReleaseDate": "2026-12-08T05:24:29Z",
       "releaseRecency": 14,
       "releaseRecencyText": "Released 14 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/dereferencex/prysm/main/assets/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
         "verified": null,

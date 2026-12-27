@@ -4,7 +4,7 @@
   "name": "App Store & Updater",
   "stringKey": "cat_name_app_store_updater",
   "platform": "android",
-  "lastUpdated": "2026-12-26T08:27:10.595196Z",
+  "lastUpdated": "2026-12-27T08:32:12.250478Z",
   "totalCount": 26,
   "repositories": [
     {
@@ -18,8 +18,8 @@
       "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/komi-store/komi-store",
-      "stargazersCount": 26950,
-      "forksCount": 986,
+      "stargazersCount": 27155,
+      "forksCount": 998,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -34,11 +34,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/komi-store/komi-store/releases{/id}",
-      "updatedAt": "2026-12-26T08:19:48Z",
+      "updatedAt": "2026-12-27T08:28:33Z",
       "createdAt": "2025-11-21T13:03:23Z",
-      "pushedAt": "2026-12-19T10:05:17Z",
-      "downloadCount": 1315255,
-      "openIssuesCount": 147,
+      "pushedAt": "2026-12-27T07:36:02Z",
+      "downloadCount": 1337607,
+      "openIssuesCount": 156,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -55,9 +55,9 @@
         "publishedAt": "2026-10-24T06:23:03Z"
       },
       "latestReleaseDate": "2026-10-24T06:23:03Z",
-      "releaseRecency": 63,
-      "releaseRecencyText": "Released 63 days ago",
-      "trendingScore": 1441.88,
+      "releaseRecency": 64,
+      "releaseRecencyText": "Released 64 days ago",
+      "trendingScore": 1448.75,
       "iconUrl": "https://raw.githubusercontent.com/komi-store/komi-store/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -93,8 +93,8 @@
       "description": "Get Android app updates straight from the source.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ImranR98/Obtainium",
-      "stargazersCount": 23093,
-      "forksCount": 790,
+      "stargazersCount": 23132,
+      "forksCount": 792,
       "language": "Dart",
       "topics": [
         "android",
@@ -115,11 +115,11 @@
         "updater"
       ],
       "releasesUrl": "https://api.github.com/repos/ImranR98/Obtainium/releases{/id}",
-      "updatedAt": "2026-12-26T07:55:09Z",
+      "updatedAt": "2026-12-27T08:27:51Z",
       "createdAt": "2022-08-11T00:16:36Z",
       "pushedAt": "2026-12-23T19:05:21Z",
-      "downloadCount": 9067278,
-      "openIssuesCount": 421,
+      "downloadCount": 9089541,
+      "openIssuesCount": 426,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -136,9 +136,9 @@
         "publishedAt": "2026-12-18T05:01:20Z"
       },
       "latestReleaseDate": "2026-12-18T05:01:20Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 338.02,
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 338.33,
       "iconUrl": "https://raw.githubusercontent.com/ImranR98/Obtainium/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -174,8 +174,8 @@
       "description": "Clutterfree F-Droid client, [mirror] https://codeberg.org/droidify/client",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Droid-ify/client",
-      "stargazersCount": 7970,
-      "forksCount": 249,
+      "stargazersCount": 7968,
+      "forksCount": 250,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -186,11 +186,11 @@
         "kotlin-flow"
       ],
       "releasesUrl": "https://api.github.com/repos/Droid-ify/client/releases{/id}",
-      "updatedAt": "2026-12-26T07:47:08Z",
+      "updatedAt": "2026-12-27T07:57:54Z",
       "createdAt": "2022-07-04T12:03:15Z",
       "pushedAt": "2026-12-26T06:00:54Z",
-      "downloadCount": 911129,
-      "openIssuesCount": 218,
+      "downloadCount": 920871,
+      "openIssuesCount": 219,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -207,16 +207,19 @@
         "publishedAt": "2026-12-26T06:19:24Z"
       },
       "latestReleaseDate": "2026-12-26T06:19:24Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 184.49,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 184.41,
       "iconUrl": "https://raw.githubusercontent.com/Droid-ify/client/main/metadata/en-US/images/icon.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "74e90a96db2100658f629fb3ac9101de83b69701d6d94edcd3c5b9e53f0ad260",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -224,7 +227,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:09Z"
       },
       "categories": [
         "app-store-updater",
@@ -242,7 +245,7 @@
       "description": "An F-Droid client with modern UI and an arsenal of extra features.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/NeoApplications/Neo-Store",
-      "stargazersCount": 5925,
+      "stargazersCount": 5930,
       "forksCount": 202,
       "language": "Kotlin",
       "topics": [
@@ -252,11 +255,11 @@
         "hacktoberfest"
       ],
       "releasesUrl": "https://api.github.com/repos/NeoApplications/Neo-Store/releases{/id}",
-      "updatedAt": "2026-12-26T05:57:43Z",
+      "updatedAt": "2026-12-27T06:17:51Z",
       "createdAt": "2021-03-07T12:56:05Z",
       "pushedAt": "2026-12-06T14:50:49Z",
-      "downloadCount": 414420,
-      "openIssuesCount": 127,
+      "downloadCount": 415104,
+      "openIssuesCount": 126,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -273,16 +276,18 @@
         "publishedAt": "2026-10-23T00:58:55Z"
       },
       "latestReleaseDate": "2026-10-23T00:58:55Z",
-      "releaseRecency": 64,
-      "releaseRecencyText": "Released 64 days ago",
-      "trendingScore": 107.92,
+      "releaseRecency": 65,
+      "releaseRecencyText": "Released 65 days ago",
+      "trendingScore": 107.94,
       "iconUrl": "https://raw.githubusercontent.com/NeoApplications/Neo-Store/master/metadata/en-US/images/icon.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "4bcdf96667fdc89c357ab4a3a3aea6fb22181e69783427982a2be0707dd347bf",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -290,7 +295,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:09Z"
       },
       "categories": [
         "app-store-updater",
@@ -308,8 +313,8 @@
       "description": "The ultimate home for Open Source and Cleaned apps. OrionStore offers instant access to handpicked FOSS apps by the community, and essential open-source tools without the clutter. No servers, no tracking, just a beautiful, modern gateway to the apps you love.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/RookieEnough/Orion-Store",
-      "stargazersCount": 5063,
-      "forksCount": 191,
+      "stargazersCount": 5085,
+      "forksCount": 194,
       "language": "Kotlin",
       "topics": [
         "foss",
@@ -326,11 +331,11 @@
         "store"
       ],
       "releasesUrl": "https://api.github.com/repos/RookieEnough/Orion-Store/releases{/id}",
-      "updatedAt": "2026-12-26T08:19:37Z",
+      "updatedAt": "2026-12-27T07:54:53Z",
       "createdAt": "2025-11-28T11:15:56Z",
       "pushedAt": "2026-12-25T08:33:14Z",
-      "downloadCount": 2367520,
-      "openIssuesCount": 75,
+      "downloadCount": 2379465,
+      "openIssuesCount": 77,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -347,9 +352,9 @@
         "publishedAt": "2026-12-16T00:03:58Z"
       },
       "latestReleaseDate": "2026-12-16T00:03:58Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago",
-      "trendingScore": 274.32,
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 274.78,
       "iconUrl": "https://raw.githubusercontent.com/RookieEnough/Orion-Store/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -385,7 +390,7 @@
       "description": "APKUpdater is an open source tool that simplifies the process of finding updates for your installed apps.",
       "defaultBranch": "3.x",
       "htmlUrl": "https://github.com/rumboalla/apkupdater",
-      "stargazersCount": 4133,
+      "stargazersCount": 4136,
       "forksCount": 291,
       "language": "Kotlin",
       "topics": [
@@ -409,10 +414,10 @@
         "workmanager"
       ],
       "releasesUrl": "https://api.github.com/repos/rumboalla/apkupdater/releases{/id}",
-      "updatedAt": "2026-12-26T07:41:04Z",
+      "updatedAt": "2026-12-27T06:12:25Z",
       "createdAt": "2016-08-21T09:18:13Z",
       "pushedAt": "2026-05-28T11:22:07Z",
-      "downloadCount": 1170592,
+      "downloadCount": 1170982,
       "openIssuesCount": 30,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -430,9 +435,9 @@
         "publishedAt": "2026-05-28T11:22:07Z"
       },
       "latestReleaseDate": "2026-05-28T11:22:07Z",
-      "releaseRecency": 211,
-      "releaseRecencyText": "Released 211 days ago",
-      "trendingScore": 74.88,
+      "releaseRecency": 212,
+      "releaseRecencyText": "Released 212 days ago",
+      "trendingScore": 74.89,
       "iconUrl": "https://raw.githubusercontent.com/rumboalla/apkupdater/3.x/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -486,7 +491,7 @@
       "updatedAt": "2026-12-25T17:16:28Z",
       "createdAt": "2021-12-15T06:17:20Z",
       "pushedAt": "2026-12-26T07:31:34Z",
-      "downloadCount": 105706,
+      "downloadCount": 106273,
       "openIssuesCount": 64,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -504,9 +509,9 @@
         "publishedAt": "2026-12-08T04:09:51Z"
       },
       "latestReleaseDate": "2026-12-08T04:09:51Z",
-      "releaseRecency": 18,
-      "releaseRecencyText": "Released 18 days ago",
-      "trendingScore": 125.18,
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "trendingScore": 125.17,
       "iconUrl": "https://raw.githubusercontent.com/accrescent/accrescent/main/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
@@ -541,7 +546,7 @@
       "description": "A app for managing, sharing, and exploring Magisk modules across repositories",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/MMRLApp/MMRL",
-      "stargazersCount": 2335,
+      "stargazersCount": 2337,
       "forksCount": 274,
       "language": "Kotlin",
       "topics": [
@@ -555,10 +560,10 @@
         "repo"
       ],
       "releasesUrl": "https://api.github.com/repos/MMRLApp/MMRL/releases{/id}",
-      "updatedAt": "2026-12-26T05:26:05Z",
+      "updatedAt": "2026-12-27T05:14:38Z",
       "createdAt": "2022-04-25T15:25:29Z",
       "pushedAt": "2026-12-13T14:22:14Z",
-      "downloadCount": 301128,
+      "downloadCount": 301701,
       "openIssuesCount": 14,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -576,9 +581,9 @@
         "publishedAt": "2026-12-13T14:22:14Z"
       },
       "latestReleaseDate": "2026-12-13T14:22:14Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago",
-      "trendingScore": 91.39,
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "trendingScore": 91.4,
       "iconUrl": "https://raw.githubusercontent.com/MMRLApp/MMRL/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -615,7 +620,7 @@
       "description": "Explore apps published on GitHub, view release details, and install APKs instantly — all in one place. Developed using pure Kotlin, optimized for modern Android devices.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/samyak2403/RepoStore",
-      "stargazersCount": 1468,
+      "stargazersCount": 1466,
       "forksCount": 105,
       "language": "Kotlin",
       "topics": [
@@ -632,30 +637,30 @@
         "open-source-project"
       ],
       "releasesUrl": "https://api.github.com/repos/samyak2403/RepoStore/releases{/id}",
-      "updatedAt": "2026-12-25T23:31:21Z",
+      "updatedAt": "2026-12-27T06:44:12Z",
       "createdAt": "2026-01-13T08:34:46Z",
-      "pushedAt": "2026-12-24T14:19:04Z",
-      "downloadCount": 49727,
+      "pushedAt": "2026-12-27T05:46:15Z",
+      "downloadCount": 50147,
       "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.0.24",
-          "publishedAt": "2026-12-17T17:58:30Z"
+          "tag": "v1.0.25",
+          "publishedAt": "2026-12-27T05:19:13Z"
         }
       },
       "androidApk": {
-        "tag": "v1.0.24",
+        "tag": "v1.0.25",
         "fileName": "app-release.apk",
-        "apkUrl": "https://github.com/samyak2403/RepoStore/releases/download/v1.0.24/app-release.apk",
-        "size": 14756669,
-        "publishedAt": "2026-12-17T17:58:30Z"
+        "apkUrl": "https://github.com/samyak2403/RepoStore/releases/download/v1.0.25/app-release.apk",
+        "size": 14803589,
+        "publishedAt": "2026-12-27T05:19:13Z"
       },
-      "latestReleaseDate": "2026-12-17T17:58:30Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 339.86,
+      "latestReleaseDate": "2026-12-27T05:19:13Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 339.25,
       "iconUrl": "https://raw.githubusercontent.com/samyak2403/RepoStore/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -750,8 +755,8 @@
       "description": "Open-source Xray-core client for iOS, macOS, Android, Windows, and Linux. Smart routing, subscription management, and custom JSON configs. Available on the App Store, Google Play, and Microsoft Store.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/YuanDevTeam/OneXray",
-      "stargazersCount": 960,
-      "forksCount": 131,
+      "stargazersCount": 959,
+      "forksCount": 130,
       "language": "Dart",
       "topics": [
         "android",
@@ -771,11 +776,11 @@
         "xray-core"
       ],
       "releasesUrl": "https://api.github.com/repos/YuanDevTeam/OneXray/releases{/id}",
-      "updatedAt": "2026-12-25T18:55:03Z",
+      "updatedAt": "2026-12-27T05:38:46Z",
       "createdAt": "2025-05-22T06:47:05Z",
-      "pushedAt": "2026-12-26T05:56:32Z",
-      "downloadCount": 94555,
-      "openIssuesCount": 8,
+      "pushedAt": "2026-12-27T07:29:40Z",
+      "downloadCount": 95220,
+      "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -792,9 +797,9 @@
         "publishedAt": "2026-12-23T09:58:31Z"
       },
       "latestReleaseDate": "2026-12-23T09:58:31Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 63.93,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 63.84,
       "iconUrl": "https://raw.githubusercontent.com/YuanDevTeam/OneXray/main/assets/logo.png",
       "apkSecurity": {
         "status": "pending",
@@ -845,7 +850,7 @@
       "updatedAt": "2026-12-25T03:26:36Z",
       "createdAt": "2025-12-05T20:25:59Z",
       "pushedAt": "2026-09-07T16:32:59Z",
-      "downloadCount": 36351,
+      "downloadCount": 36413,
       "openIssuesCount": 55,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -863,10 +868,10 @@
         "publishedAt": "2026-09-07T16:32:59Z"
       },
       "latestReleaseDate": "2026-09-07T16:32:59Z",
-      "releaseRecency": 109,
-      "releaseRecencyText": "Released 109 days ago",
-      "trendingScore": 44.84,
-      "iconUrl": "https://raw.githubusercontent.com/Nandanrmenon/florid/main/fastlane/metadata/android/en-US/images/icon.png",
+      "releaseRecency": 110,
+      "releaseRecencyText": "Released 110 days ago",
+      "trendingScore": 44.77,
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -916,10 +921,10 @@
         "novels"
       ],
       "releasesUrl": "https://api.github.com/repos/itsmechinmoy/dantotsu-updater/releases{/id}",
-      "updatedAt": "2026-12-20T09:59:13Z",
+      "updatedAt": "2026-12-26T10:40:10Z",
       "createdAt": "2025-06-10T04:06:56Z",
-      "pushedAt": "2026-12-25T07:44:28Z",
-      "downloadCount": 90752,
+      "pushedAt": "2026-12-26T21:20:39Z",
+      "downloadCount": 91075,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -937,9 +942,9 @@
         "publishedAt": "2026-12-25T07:43:38Z"
       },
       "latestReleaseDate": "2026-12-25T07:43:38Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 39.96,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 39.95,
       "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -1041,7 +1046,7 @@
       "description": "AppMarket - 基于 Kotlin Multiplatform 的多源 Android 应用商店聚合客户端（Android / Desktop），支持多线程分片下载、增量更新与多种静默安装方式",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/peacegm365/AppMarket",
-      "stargazersCount": 109,
+      "stargazersCount": 111,
       "forksCount": 3,
       "language": "Kotlin",
       "topics": [
@@ -1058,10 +1063,10 @@
         "shizuku"
       ],
       "releasesUrl": "https://api.github.com/repos/peacegm365/AppMarket/releases{/id}",
-      "updatedAt": "2026-12-26T08:23:58Z",
+      "updatedAt": "2026-12-27T07:29:08Z",
       "createdAt": "2026-11-21T12:53:15Z",
       "pushedAt": "2026-12-24T01:29:03Z",
-      "downloadCount": 1907,
+      "downloadCount": 1968,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1079,9 +1084,9 @@
         "publishedAt": "2026-12-24T01:29:04Z"
       },
       "latestReleaseDate": "2026-12-24T01:29:04Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 163.12,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 162.43,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -1147,7 +1152,7 @@
       "updatedAt": "2026-12-23T13:26:20Z",
       "createdAt": "2026-02-27T21:11:15Z",
       "pushedAt": "2026-12-03T23:26:08Z",
-      "downloadCount": 10233,
+      "downloadCount": 10266,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1165,10 +1170,10 @@
         "publishedAt": "2026-12-03T23:26:09Z"
       },
       "latestReleaseDate": "2026-12-03T23:26:09Z",
-      "releaseRecency": 22,
-      "releaseRecencyText": "Released 22 days ago",
-      "trendingScore": 49.91,
-      "iconUrl": "https://raw.githubusercontent.com/EikeiDev/apkupdateross/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "releaseRecency": 23,
+      "releaseRecencyText": "Released 23 days ago",
+      "trendingScore": 49.89,
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1223,7 +1228,7 @@
       "updatedAt": "2026-12-16T07:31:57Z",
       "createdAt": "2026-02-09T14:09:01Z",
       "pushedAt": "2026-04-26T18:59:47Z",
-      "downloadCount": 1213,
+      "downloadCount": 1216,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1241,9 +1246,9 @@
         "publishedAt": "2026-02-17T19:38:38Z"
       },
       "latestReleaseDate": "2026-02-17T19:38:38Z",
-      "releaseRecency": 311,
-      "releaseRecencyText": "Released 311 days ago",
-      "trendingScore": 59.39,
+      "releaseRecency": 312,
+      "releaseRecencyText": "Released 312 days ago",
+      "trendingScore": 59.38,
       "iconUrl": "https://raw.githubusercontent.com/Andrey4ik21pro1/apkgit/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "verified",
@@ -1384,7 +1389,7 @@
       "updatedAt": "2026-12-25T00:33:43Z",
       "createdAt": "2026-08-02T23:06:33Z",
       "pushedAt": "2026-12-12T23:48:18Z",
-      "downloadCount": 1273,
+      "downloadCount": 1279,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1402,10 +1407,10 @@
         "publishedAt": "2026-12-06T22:35:56Z"
       },
       "latestReleaseDate": "2026-12-06T22:35:56Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago",
-      "trendingScore": 33.31,
-      "iconUrl": "https://raw.githubusercontent.com/DigitalTechLab/Opi-Store/master/app/src/main/ic_launcher-playstore.png",
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "trendingScore": 33.29,
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1512,28 +1517,28 @@
       "releasesUrl": "https://api.github.com/repos/akiralereal/suoying/releases{/id}",
       "updatedAt": "2026-12-24T13:44:50Z",
       "createdAt": "2026-12-04T15:19:34Z",
-      "pushedAt": "2026-12-21T14:58:10Z",
-      "downloadCount": 387,
+      "pushedAt": "2026-12-27T07:39:52Z",
+      "downloadCount": 430,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.30",
-          "publishedAt": "2026-12-21T14:57:04Z"
+          "tag": "v0.31",
+          "publishedAt": "2026-12-27T07:38:50Z"
         }
       },
       "androidApk": {
-        "tag": "v0.30",
-        "fileName": "suoying-0.30-340-compat-universal.apk",
-        "apkUrl": "https://github.com/akiralereal/suoying/releases/download/v0.30/suoying-0.30-340-compat-universal.apk",
-        "size": 60499077,
-        "publishedAt": "2026-12-21T14:57:04Z"
+        "tag": "v0.31",
+        "fileName": "suoying-0.31-350-compat-universal.apk",
+        "apkUrl": "https://github.com/akiralereal/suoying/releases/download/v0.31/suoying-0.31-350-compat-universal.apk",
+        "size": 60515565,
+        "publishedAt": "2026-12-27T07:38:50Z"
       },
-      "latestReleaseDate": "2026-12-21T14:57:04Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 32.38,
+      "latestReleaseDate": "2026-12-27T07:38:50Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 31.82,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",

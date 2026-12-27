@@ -2797,11 +2797,14 @@
       "popularityScore": 8439,
       "iconUrl": "https://raw.githubusercontent.com/Droid-ify/client/main/metadata/en-US/images/icon.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "3e7934ff9b811c2f77794793381241095a02bac2d163bf922cb5a5a0ed25ca82",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -2809,7 +2812,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-27T08:45:09Z"
       },
       "categories": [
         "app-store-updater",

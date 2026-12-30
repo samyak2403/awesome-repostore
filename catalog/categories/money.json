@@ -4,7 +4,7 @@
   "name": "Money",
   "stringKey": "cat_name_money",
   "platform": "android",
-  "lastUpdated": "2026-12-29T09:20:03.245850Z",
+  "lastUpdated": "2026-12-30T09:09:42.571070Z",
   "totalCount": 23,
   "repositories": [
     {
@@ -18,8 +18,8 @@
       "description": "Bitcoin wallet for iOS & Android. Built with React Native ",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/BlueWallet/BlueWallet",
-      "stargazersCount": 3394,
-      "forksCount": 1106,
+      "stargazersCount": 3396,
+      "forksCount": 1107,
       "language": "TypeScript",
       "topics": [
         "bitcoin",
@@ -30,11 +30,11 @@
         "reactnative"
       ],
       "releasesUrl": "https://api.github.com/repos/BlueWallet/BlueWallet/releases{/id}",
-      "updatedAt": "2026-12-28T16:59:05Z",
+      "updatedAt": "2026-12-30T07:05:49Z",
       "createdAt": "2018-01-14T20:14:02Z",
-      "pushedAt": "2026-12-29T09:20:40Z",
-      "downloadCount": 141406,
-      "openIssuesCount": 510,
+      "pushedAt": "2026-12-30T08:32:19Z",
+      "downloadCount": 141797,
+      "openIssuesCount": 503,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -51,8 +51,8 @@
         "publishedAt": "2026-12-22T05:52:45Z"
       },
       "latestReleaseDate": "2026-12-22T05:52:45Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
       "trendingScore": 23.76,
       "iconUrl": null,
       "apkSecurity": {
@@ -115,9 +115,9 @@
       "releasesUrl": "https://api.github.com/repos/OneKeyHQ/app-monorepo/releases{/id}",
       "updatedAt": "2026-12-28T07:48:52Z",
       "createdAt": "2021-11-22T14:54:51Z",
-      "pushedAt": "2026-12-29T09:07:51Z",
-      "downloadCount": 397636,
-      "openIssuesCount": 190,
+      "pushedAt": "2026-12-30T09:00:05Z",
+      "downloadCount": 398332,
+      "openIssuesCount": 189,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -134,9 +134,9 @@
         "publishedAt": "2026-12-02T15:26:11Z"
       },
       "latestReleaseDate": "2026-12-02T15:26:11Z",
-      "releaseRecency": 26,
-      "releaseRecencyText": "Released 26 days ago",
-      "trendingScore": 60.82,
+      "releaseRecency": 27,
+      "releaseRecencyText": "Released 27 days ago",
+      "trendingScore": 60.81,
       "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -170,8 +170,8 @@
       "description": "A mobile Bitcoin wallet fit for the gods. ⚡️ Est. 563345",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/ZeusLN/zeus",
-      "stargazersCount": 1416,
-      "forksCount": 279,
+      "stargazersCount": 1417,
+      "forksCount": 278,
       "language": "TypeScript",
       "topics": [
         "android",
@@ -194,11 +194,11 @@
         "typescript"
       ],
       "releasesUrl": "https://api.github.com/repos/ZeusLN/zeus/releases{/id}",
-      "updatedAt": "2026-12-28T03:45:55Z",
+      "updatedAt": "2026-12-29T22:26:59Z",
       "createdAt": "2019-02-16T20:58:09Z",
-      "pushedAt": "2026-12-29T06:49:34Z",
-      "downloadCount": 118184,
-      "openIssuesCount": 652,
+      "pushedAt": "2026-12-29T22:09:18Z",
+      "downloadCount": 119149,
+      "openIssuesCount": 648,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -215,8 +215,8 @@
         "publishedAt": "2026-12-21T15:18:52Z"
       },
       "latestReleaseDate": "2026-12-21T15:18:52Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
       "trendingScore": 21.86,
       "iconUrl": null,
       "apkSecurity": {
@@ -363,7 +363,7 @@
       "updatedAt": "2026-12-24T00:56:03Z",
       "createdAt": "2022-06-06T03:24:36Z",
       "pushedAt": "2026-08-15T05:52:33Z",
-      "downloadCount": 10799,
+      "downloadCount": 10815,
       "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -381,16 +381,19 @@
         "publishedAt": "2026-05-24T09:07:54Z"
       },
       "latestReleaseDate": "2026-05-24T09:07:54Z",
-      "releaseRecency": 219,
-      "releaseRecencyText": "Released 219 days ago",
-      "trendingScore": 72.54,
+      "releaseRecency": 220,
+      "releaseRecencyText": "Released 220 days ago",
+      "trendingScore": 72.53,
       "iconUrl": "https://raw.githubusercontent.com/Pool-Of-Tears/GreenStash/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "81c272cde2dd28b3342f74774a30d6e7330b928a780562a4f0ab4283eddf51ea",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -398,7 +401,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-30T09:22:37Z"
       },
       "categories": [
         "finance-manager",
@@ -583,27 +586,27 @@
       "releasesUrl": "https://api.github.com/repos/DennisBauer/RecurringExpenseTracker/releases{/id}",
       "updatedAt": "2026-12-27T23:21:54Z",
       "createdAt": "2023-09-22T07:53:39Z",
-      "pushedAt": "2026-12-28T22:41:51Z",
-      "downloadCount": 15999,
+      "pushedAt": "2026-12-29T20:38:53Z",
+      "downloadCount": 16279,
       "openIssuesCount": 18,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.22.0",
-          "publishedAt": "2026-12-27T15:03:45Z"
+          "tag": "v0.23.0",
+          "publishedAt": "2026-12-29T20:36:34Z"
         }
       },
       "androidApk": {
-        "tag": "v0.22.0",
-        "fileName": "RecurringExpenseTracker_0.22.0.apk",
-        "apkUrl": "https://github.com/DennisBauer/RecurringExpenseTracker/releases/download/v0.22.0/RecurringExpenseTracker_0.22.0.apk",
-        "size": 4437104,
-        "publishedAt": "2026-12-27T15:03:45Z"
+        "tag": "v0.23.0",
+        "fileName": "RecurringExpenseTracker_0.23.0.apk",
+        "apkUrl": "https://github.com/DennisBauer/RecurringExpenseTracker/releases/download/v0.23.0/RecurringExpenseTracker_0.23.0.apk",
+        "size": 4497984,
+        "publishedAt": "2026-12-29T20:36:34Z"
       },
-      "latestReleaseDate": "2026-12-27T15:03:45Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
+      "latestReleaseDate": "2026-12-29T20:36:34Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "trendingScore": 70.88,
       "iconUrl": "https://raw.githubusercontent.com/DennisBauer/RecurringExpenseTracker/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
@@ -613,7 +616,7 @@
         "signatureSchemes": [
           "v2+"
         ],
-        "sha256": "1461b72606026a2374422cc1f95c9e61acd196023412ea5319f7cf68ea4d3dab",
+        "sha256": "f0ab40fa878cbc72b2e263235df2e318c5d862f030dbbf2a689029b96edee34e",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -621,7 +624,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": "2026-12-28T09:47:46Z"
+        "checkedAt": "2026-12-30T09:22:33Z"
       },
       "categories": [
         "finance-manager",
@@ -660,7 +663,7 @@
       "updatedAt": "2026-12-21T11:36:26Z",
       "createdAt": "2025-12-20T09:05:36Z",
       "pushedAt": "2026-09-29T18:04:55Z",
-      "downloadCount": 5249,
+      "downloadCount": 5263,
       "openIssuesCount": 113,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -678,10 +681,10 @@
         "publishedAt": "2026-04-11T19:53:24Z"
       },
       "latestReleaseDate": "2026-04-11T19:53:24Z",
-      "releaseRecency": 261,
-      "releaseRecencyText": "Released 261 days ago",
-      "trendingScore": 57.76,
-      "iconUrl": "https://raw.githubusercontent.com/ritesh-kanwar/Cashiro/main/fastlane/metadata/android/en-US/images/icon.png",
+      "releaseRecency": 262,
+      "releaseRecencyText": "Released 262 days ago",
+      "trendingScore": 54.8,
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -744,31 +747,31 @@
       "releasesUrl": "https://api.github.com/repos/xiayu1987/noobot/releases{/id}",
       "updatedAt": "2026-12-28T02:01:27Z",
       "createdAt": "2026-04-17T16:34:22Z",
-      "pushedAt": "2026-12-29T01:02:39Z",
-      "downloadCount": 503,
+      "pushedAt": "2026-12-30T03:18:22Z",
+      "downloadCount": 530,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v4.5.9",
-          "publishedAt": "2026-12-26T13:36:37Z"
+          "tag": "v4.6.0",
+          "publishedAt": "2026-12-29T12:45:28Z"
         }
       },
       "androidApk": {
-        "tag": "v4.5.9",
-        "fileName": "Noobot-4.5.9-android-arm64.apk",
-        "apkUrl": "https://github.com/xiayu1987/noobot/releases/download/v4.5.9/Noobot-4.5.9-android-arm64.apk",
-        "size": 154207067,
-        "publishedAt": "2026-12-26T13:36:37Z"
+        "tag": "v4.6.0",
+        "fileName": "Noobot-4.6.0-android-arm64.apk",
+        "apkUrl": "https://github.com/xiayu1987/noobot/releases/download/v4.6.0/Noobot-4.6.0-android-arm64.apk",
+        "size": 157963155,
+        "publishedAt": "2026-12-29T12:45:28Z"
       },
-      "latestReleaseDate": "2026-12-26T13:36:37Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 37.53,
-      "iconUrl": "https://raw.githubusercontent.com/xiayu1987/noobot/main/noobot.png",
+      "latestReleaseDate": "2026-12-29T12:45:28Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 37.47,
+      "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
+        "status": "skipped_oversize",
         "verified": null,
         "signed": null,
         "signatureSchemes": [],
@@ -779,7 +782,7 @@
         "trackerCount": 0,
         "vtDetected": null,
         "vtPermalink": null,
-        "reason": null,
+        "reason": "exceeds_size_cap",
         "checkedAt": null
       },
       "categories": [
@@ -803,7 +806,7 @@
       "description": "A pocket notebook for your money: one tap per expense, every currency, fully offline. No ads, no tracking, no internet permission.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/IamAndelib/Tally-android",
-      "stargazersCount": 101,
+      "stargazersCount": 103,
       "forksCount": 14,
       "language": "JavaScript",
       "topics": [
@@ -818,10 +821,10 @@
         "privacy"
       ],
       "releasesUrl": "https://api.github.com/repos/IamAndelib/Tally-android/releases{/id}",
-      "updatedAt": "2026-12-29T09:10:21Z",
+      "updatedAt": "2026-12-29T13:34:05Z",
       "createdAt": "2026-09-22T08:59:37Z",
       "pushedAt": "2026-12-28T22:37:34Z",
-      "downloadCount": 3119,
+      "downloadCount": 3162,
       "openIssuesCount": 22,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -839,10 +842,10 @@
         "publishedAt": "2026-12-25T20:09:19Z"
       },
       "latestReleaseDate": "2026-12-25T20:09:19Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 20.61,
-      "iconUrl": "https://raw.githubusercontent.com/IamAndelib/Tally-android/main/fastlane/metadata/android/en-US/images/icon.png",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 20.81,
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -902,7 +905,7 @@
       "updatedAt": "2026-12-20T17:13:00Z",
       "createdAt": "2022-07-09T15:17:02Z",
       "pushedAt": "2026-12-28T03:17:32Z",
-      "downloadCount": 4132,
+      "downloadCount": 4143,
       "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -920,10 +923,10 @@
         "publishedAt": "2026-12-09T14:29:30Z"
       },
       "latestReleaseDate": "2026-12-09T14:29:30Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago",
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
       "trendingScore": 40.71,
-      "iconUrl": "https://raw.githubusercontent.com/rajput-hemant/calculator/master/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1215,10 +1218,10 @@
         "publishedAt": "2019-09-25T19:14:35Z"
       },
       "latestReleaseDate": "2019-09-25T19:14:35Z",
-      "releaseRecency": 2651,
-      "releaseRecencyText": "Released 2651 days ago",
+      "releaseRecency": 2652,
+      "releaseRecencyText": "Released 2652 days ago",
       "trendingScore": 48.16,
-      "iconUrl": "https://raw.githubusercontent.com/xorum-io/open_money_tracker/dev/app/src/main/ic_launcher-playstore.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,

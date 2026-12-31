@@ -4,8 +4,8 @@
   "name": "Clock",
   "stringKey": "cat_name_clock",
   "platform": "android",
-  "lastUpdated": "2026-12-30T09:09:42.571070Z",
-  "totalCount": 44,
+  "lastUpdated": "2026-12-31T09:08:50.198325Z",
+  "totalCount": 35,
   "repositories": [
     {
       "id": 78243781,
@@ -18,8 +18,8 @@
       "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/super-productivity/super-productivity",
-      "stargazersCount": 25036,
-      "forksCount": 2529,
+      "stargazersCount": 25059,
+      "forksCount": 2544,
       "language": "TypeScript",
       "topics": [
         "android",
@@ -44,30 +44,30 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/super-productivity/super-productivity/releases{/id}",
-      "updatedAt": "2026-12-30T08:49:08Z",
+      "updatedAt": "2026-12-31T08:46:59Z",
       "createdAt": "2017-01-06T22:30:58Z",
-      "pushedAt": "2026-12-30T09:00:20Z",
-      "downloadCount": 1899627,
-      "openIssuesCount": 1321,
+      "pushedAt": "2026-12-31T04:00:22Z",
+      "downloadCount": 1907001,
+      "openIssuesCount": 1304,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v20.4.0",
-          "publishedAt": "2026-12-18T18:39:45Z"
+          "tag": "v21.0.0",
+          "publishedAt": "2026-12-30T19:47:48Z"
         }
       },
       "androidApk": {
-        "tag": "v20.4.0",
+        "tag": "v21.0.0",
         "fileName": "app-play-release.apk",
-        "apkUrl": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/app-play-release.apk",
-        "size": 19163929,
-        "publishedAt": "2026-12-18T18:39:45Z"
+        "apkUrl": "https://github.com/super-productivity/super-productivity/releases/download/v21.0.0/app-play-release.apk",
+        "size": 19612667,
+        "publishedAt": "2026-12-30T19:47:48Z"
       },
-      "latestReleaseDate": "2026-12-18T18:39:45Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 159.41,
+      "latestReleaseDate": "2026-12-30T19:47:48Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 159.5,
       "iconUrl": "https://raw.githubusercontent.com/super-productivity/super-productivity/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -91,8 +91,7 @@
         "task",
         "time",
         "productivity",
-        "trending",
-        "new-releases"
+        "trending"
       ]
     },
     {
@@ -106,8 +105,8 @@
       "description": "Customizable, privacy‑first, open-source clock app inspired by AOSP DeskClock",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/BlackyHawky/Clock",
-      "stargazersCount": 1272,
-      "forksCount": 115,
+      "stargazersCount": 1277,
+      "forksCount": 114,
       "language": "Java",
       "topics": [
         "alarm",
@@ -132,37 +131,39 @@
         "widget"
       ],
       "releasesUrl": "https://api.github.com/repos/BlackyHawky/Clock/releases{/id}",
-      "updatedAt": "2026-12-29T14:52:57Z",
+      "updatedAt": "2026-12-31T06:29:12Z",
       "createdAt": "2022-01-22T13:29:52Z",
-      "pushedAt": "2026-12-30T08:28:55Z",
-      "downloadCount": 119087,
+      "pushedAt": "2026-12-30T17:28:42Z",
+      "downloadCount": 121834,
       "openIssuesCount": 19,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "2.41",
-          "publishedAt": "2026-12-01T22:05:30Z"
+          "tag": "2.42",
+          "publishedAt": "2026-12-30T17:28:17Z"
         }
       },
       "androidApk": {
-        "tag": "2.41",
-        "fileName": "Clock_2.41-release.apk",
-        "apkUrl": "https://github.com/BlackyHawky/Clock/releases/download/2.41/Clock_2.41-release.apk",
-        "size": 7358629,
-        "publishedAt": "2026-12-01T22:05:30Z"
+        "tag": "2.42",
+        "fileName": "Clock_2.42-release.apk",
+        "apkUrl": "https://github.com/BlackyHawky/Clock/releases/download/2.42/Clock_2.42-release.apk",
+        "size": 7229042,
+        "publishedAt": "2026-12-30T17:28:17Z"
       },
-      "latestReleaseDate": "2026-12-01T22:05:30Z",
-      "releaseRecency": 28,
-      "releaseRecencyText": "Released 28 days ago",
-      "trendingScore": 52.12,
-      "iconUrl": null,
+      "latestReleaseDate": "2026-12-30T17:28:17Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 52.17,
+      "iconUrl": "https://raw.githubusercontent.com/BlackyHawky/Clock/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "7fc497b4bfa577850184ca14af599ddbe3ed86f7541e02914c9c5e17f4b88f1e",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -170,7 +171,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-31T09:23:05Z"
       },
       "categories": [
         "clock",
@@ -190,7 +191,7 @@
       "description": "Combination of a beautiful clock with widget, alarm, stopwatch & timer, no ads",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/FossifyOrg/Clock",
-      "stargazersCount": 750,
+      "stargazersCount": 752,
       "forksCount": 89,
       "language": "Kotlin",
       "topics": [
@@ -201,10 +202,10 @@
         "open-source"
       ],
       "releasesUrl": "https://api.github.com/repos/FossifyOrg/Clock/releases{/id}",
-      "updatedAt": "2026-12-28T11:59:23Z",
+      "updatedAt": "2026-12-30T14:08:24Z",
       "createdAt": "2022-06-28T06:09:40Z",
       "pushedAt": "2026-12-25T11:58:57Z",
-      "downloadCount": 50433,
+      "downloadCount": 50838,
       "openIssuesCount": 110,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -222,10 +223,10 @@
         "publishedAt": "2026-01-30T20:47:19Z"
       },
       "latestReleaseDate": "2026-01-30T20:47:19Z",
-      "releaseRecency": 333,
-      "releaseRecencyText": "Released 333 days ago",
-      "trendingScore": 52.11,
-      "iconUrl": null,
+      "releaseRecency": 334,
+      "releaseRecencyText": "Released 334 days ago",
+      "trendingScore": 52.13,
+      "iconUrl": "https://raw.githubusercontent.com/FossifyOrg/Clock/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -258,7 +259,7 @@
       "description": "Privacy focused clock app built with MD3",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/you-apps/ClockYou",
-      "stargazersCount": 727,
+      "stargazersCount": 728,
       "forksCount": 49,
       "language": "Kotlin",
       "topics": [
@@ -267,11 +268,11 @@
         "kotlin"
       ],
       "releasesUrl": "https://api.github.com/repos/you-apps/ClockYou/releases{/id}",
-      "updatedAt": "2026-12-30T03:04:21Z",
+      "updatedAt": "2026-12-31T03:35:35Z",
       "createdAt": "2023-04-06T10:09:33Z",
       "pushedAt": "2026-12-28T06:48:30Z",
-      "downloadCount": 35009,
-      "openIssuesCount": 21,
+      "downloadCount": 35148,
+      "openIssuesCount": 23,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -288,10 +289,10 @@
         "publishedAt": "2026-12-11T10:46:55Z"
       },
       "latestReleaseDate": "2026-12-11T10:46:55Z",
-      "releaseRecency": 18,
-      "releaseRecencyText": "Released 18 days ago",
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
       "trendingScore": 53.67,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/you-apps/ClockYou/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -351,7 +352,7 @@
       "updatedAt": "2026-12-27T06:04:10Z",
       "createdAt": "2020-12-22T13:40:27Z",
       "pushedAt": "2026-12-27T10:58:13Z",
-      "downloadCount": 4750,
+      "downloadCount": 4770,
       "openIssuesCount": 27,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -369,9 +370,9 @@
         "publishedAt": "2026-12-20T14:05:44Z"
       },
       "latestReleaseDate": "2026-12-20T14:05:44Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 118.08,
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 118.07,
       "iconUrl": "https://raw.githubusercontent.com/rozPierog/Cofi/main/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "verified",
@@ -393,8 +394,7 @@
       "categories": [
         "clock",
         "time",
-        "trending",
-        "new-releases"
+        "trending"
       ]
     },
     {
@@ -415,29 +415,29 @@
       "releasesUrl": "https://api.github.com/repos/sweakpl/qralarm-android/releases{/id}",
       "updatedAt": "2026-12-29T19:02:38Z",
       "createdAt": "2022-03-20T14:07:55Z",
-      "pushedAt": "2026-12-27T17:43:07Z",
-      "downloadCount": 15161,
+      "pushedAt": "2026-12-31T08:53:55Z",
+      "downloadCount": 15222,
       "openIssuesCount": 15,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "2.11.10",
-          "publishedAt": "2026-12-21T11:48:50Z"
+          "tag": "2.12.0",
+          "publishedAt": "2026-12-31T08:53:55Z"
         }
       },
       "androidApk": {
-        "tag": "2.11.10",
-        "fileName": "qralarm-2.11.10.apk",
-        "apkUrl": "https://github.com/sweakpl/qralarm-android/releases/download/2.11.10/qralarm-2.11.10.apk",
-        "size": 20954826,
-        "publishedAt": "2026-12-21T11:48:50Z"
+        "tag": "2.12.0",
+        "fileName": "qralarm-2.12.0.apk",
+        "apkUrl": "https://github.com/sweakpl/qralarm-android/releases/download/2.12.0/qralarm-2.12.0.apk",
+        "size": 20996633,
+        "publishedAt": "2026-12-31T08:53:55Z"
       },
-      "latestReleaseDate": "2026-12-21T11:48:50Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
+      "latestReleaseDate": "2026-12-31T08:53:55Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "trendingScore": 29.19,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/sweakpl/qralarm-android/master/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -470,7 +470,7 @@
       "description": "Launch any app or trigger quick actions from the status bar or anywhere on your screen.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Earendel-lab/Tapbar",
-      "stargazersCount": 356,
+      "stargazersCount": 357,
       "forksCount": 12,
       "language": "Kotlin",
       "topics": [
@@ -487,10 +487,10 @@
         "tasker"
       ],
       "releasesUrl": "https://api.github.com/repos/Earendel-lab/Tapbar/releases{/id}",
-      "updatedAt": "2026-12-30T08:41:40Z",
+      "updatedAt": "2026-12-30T20:46:44Z",
       "createdAt": "2026-09-21T12:48:24Z",
       "pushedAt": "2026-12-15T09:00:32Z",
-      "downloadCount": 16772,
+      "downloadCount": 16950,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -508,9 +508,9 @@
         "publishedAt": "2026-10-18T03:46:36Z"
       },
       "latestReleaseDate": "2026-10-18T03:46:36Z",
-      "releaseRecency": 73,
-      "releaseRecencyText": "Released 73 days ago",
-      "trendingScore": 114.92,
+      "releaseRecency": 74,
+      "releaseRecencyText": "Released 74 days ago",
+      "trendingScore": 114.4,
       "iconUrl": "https://raw.githubusercontent.com/Earendel-lab/Tapbar/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -574,7 +574,7 @@
       "updatedAt": "2026-12-29T23:25:33Z",
       "createdAt": "2020-10-20T20:37:08Z",
       "pushedAt": "2026-05-12T18:34:49Z",
-      "downloadCount": 5817,
+      "downloadCount": 5823,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -592,10 +592,10 @@
         "publishedAt": "2025-07-02T05:34:56Z"
       },
       "latestReleaseDate": "2025-07-02T05:34:56Z",
-      "releaseRecency": 546,
-      "releaseRecencyText": "Released 546 days ago",
+      "releaseRecency": 547,
+      "releaseRecencyText": "Released 547 days ago",
       "trendingScore": 42.63,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/Hamza417/Positional/master/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -639,7 +639,7 @@
       "updatedAt": "2026-12-29T20:21:54Z",
       "createdAt": "2026-11-06T00:06:20Z",
       "pushedAt": "2026-11-15T07:11:21Z",
-      "downloadCount": 5550,
+      "downloadCount": 5556,
       "openIssuesCount": 61,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -657,9 +657,9 @@
         "publishedAt": "2026-11-15T07:11:23Z"
       },
       "latestReleaseDate": "2026-11-15T07:11:23Z",
-      "releaseRecency": 45,
-      "releaseRecencyText": "Released 45 days ago",
-      "trendingScore": 103.89,
+      "releaseRecency": 46,
+      "releaseRecencyText": "Released 46 days ago",
+      "trendingScore": 102.45,
       "iconUrl": "https://raw.githubusercontent.com/linzin86/LinzinDeskClock/main/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "verified",
@@ -708,7 +708,7 @@
       "updatedAt": "2026-12-14T08:53:45Z",
       "createdAt": "2025-05-17T06:40:25Z",
       "pushedAt": "2026-06-15T01:14:21Z",
-      "downloadCount": 5396,
+      "downloadCount": 5437,
       "openIssuesCount": 23,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -726,16 +726,18 @@
         "publishedAt": "2025-07-30T06:22:03Z"
       },
       "latestReleaseDate": "2025-07-30T06:22:03Z",
-      "releaseRecency": 518,
-      "releaseRecencyText": "Released 518 days ago",
-      "trendingScore": 38.84,
-      "iconUrl": null,
+      "releaseRecency": 519,
+      "releaseRecencyText": "Released 519 days ago",
+      "trendingScore": 38.83,
+      "iconUrl": "https://raw.githubusercontent.com/Arijit-05/Fomodoro/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "e321b6f60f08d890af6900a61544ba8ff716474a33c173c41b26d179eb6ac362",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -743,7 +745,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-31T09:23:06Z"
       },
       "categories": [
         "clock",
@@ -763,7 +765,7 @@
       "description": "Fullscreen Clock Screensaver & Widget for Android Smartphone, Tablet & TV",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/schorschii/FsClock-Android",
-      "stargazersCount": 167,
+      "stargazersCount": 168,
       "forksCount": 57,
       "language": "Java",
       "topics": [
@@ -776,10 +778,10 @@
         "widget"
       ],
       "releasesUrl": "https://api.github.com/repos/schorschii/FsClock-Android/releases{/id}",
-      "updatedAt": "2026-12-22T07:11:10Z",
+      "updatedAt": "2026-12-31T08:12:21Z",
       "createdAt": "2021-09-28T21:02:20Z",
       "pushedAt": "2026-12-22T18:46:44Z",
-      "downloadCount": 8076,
+      "downloadCount": 8120,
       "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -797,10 +799,10 @@
         "publishedAt": "2026-11-17T16:22:35Z"
       },
       "latestReleaseDate": "2026-11-17T16:22:35Z",
-      "releaseRecency": 42,
-      "releaseRecencyText": "Released 42 days ago",
-      "trendingScore": 41.31,
-      "iconUrl": null,
+      "releaseRecency": 43,
+      "releaseRecencyText": "Released 43 days ago",
+      "trendingScore": 41.75,
+      "iconUrl": "https://raw.githubusercontent.com/schorschii/FsClock-Android/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -864,7 +866,7 @@
       "updatedAt": "2026-12-24T14:17:04Z",
       "createdAt": "2025-03-09T17:43:49Z",
       "pushedAt": "2026-11-23T19:30:41Z",
-      "downloadCount": 3694,
+      "downloadCount": 3715,
       "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -882,10 +884,10 @@
         "publishedAt": "2026-11-20T04:43:26Z"
       },
       "latestReleaseDate": "2026-11-20T04:43:26Z",
-      "releaseRecency": 40,
-      "releaseRecencyText": "Released 40 days ago",
-      "trendingScore": 23.0,
-      "iconUrl": null,
+      "releaseRecency": 41,
+      "releaseRecencyText": "Released 41 days ago",
+      "trendingScore": 22.99,
+      "iconUrl": "https://raw.githubusercontent.com/ronynn/karui/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -940,8 +942,8 @@
       "releasesUrl": "https://api.github.com/repos/nx-d1frnt/ClockDesk/releases{/id}",
       "updatedAt": "2026-12-10T17:40:59Z",
       "createdAt": "2025-05-27T21:11:30Z",
-      "pushedAt": "2026-12-30T03:48:29Z",
-      "downloadCount": 5258,
+      "pushedAt": "2026-12-31T09:05:35Z",
+      "downloadCount": 5267,
       "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -959,9 +961,9 @@
         "publishedAt": "2026-10-17T12:41:40Z"
       },
       "latestReleaseDate": "2026-10-17T12:41:40Z",
-      "releaseRecency": 73,
-      "releaseRecencyText": "Released 73 days ago",
-      "trendingScore": 78.59,
+      "releaseRecency": 74,
+      "releaseRecencyText": "Released 74 days ago",
+      "trendingScore": 78.58,
       "iconUrl": "https://raw.githubusercontent.com/nx-d1frnt/ClockDesk/master/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
@@ -1006,7 +1008,7 @@
       "updatedAt": "2026-11-23T09:32:03Z",
       "createdAt": "2024-02-04T05:09:35Z",
       "pushedAt": "2026-04-27T12:42:25Z",
-      "downloadCount": 10004,
+      "downloadCount": 10009,
       "openIssuesCount": 12,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1024,10 +1026,10 @@
         "publishedAt": "2026-01-08T22:31:43Z"
       },
       "latestReleaseDate": "2026-01-08T22:31:43Z",
-      "releaseRecency": 355,
-      "releaseRecencyText": "Released 355 days ago",
+      "releaseRecency": 356,
+      "releaseRecencyText": "Released 356 days ago",
       "trendingScore": 44.35,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/meenbeese/Chronos/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1089,8 +1091,8 @@
       "releasesUrl": "https://api.github.com/repos/Romaxa55/MegaV_Public/releases{/id}",
       "updatedAt": "2026-12-21T08:32:41Z",
       "createdAt": "2025-07-26T04:48:56Z",
-      "pushedAt": "2026-12-30T09:03:59Z",
-      "downloadCount": 17911,
+      "pushedAt": "2026-12-31T09:03:53Z",
+      "downloadCount": 17939,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1108,8 +1110,8 @@
         "publishedAt": "2026-12-26T15:42:23Z"
       },
       "latestReleaseDate": "2026-12-26T15:42:23Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
       "trendingScore": 23.3,
       "iconUrl": null,
       "apkSecurity": {
@@ -1154,7 +1156,7 @@
       "updatedAt": "2026-12-28T18:21:57Z",
       "createdAt": "2026-10-11T23:11:01Z",
       "pushedAt": "2026-12-30T09:02:59Z",
-      "downloadCount": 5197,
+      "downloadCount": 5418,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1172,9 +1174,9 @@
         "publishedAt": "2026-12-30T09:03:05Z"
       },
       "latestReleaseDate": "2026-12-30T09:03:05Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 52.09,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 51.75,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -1208,7 +1210,7 @@
       "description": "iOS-style depth effect live wallpapers for Android. AI subject cutout puts the clock behind your photo. Built with Kotlin, Jetpack Compose and ML Kit.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/dipesht16/Rift",
-      "stargazersCount": 87,
+      "stargazersCount": 89,
       "forksCount": 8,
       "language": "Kotlin",
       "topics": [
@@ -1223,11 +1225,11 @@
         "wallpaper-app"
       ],
       "releasesUrl": "https://api.github.com/repos/dipesht16/Rift/releases{/id}",
-      "updatedAt": "2026-12-30T05:46:32Z",
+      "updatedAt": "2026-12-31T08:00:40Z",
       "createdAt": "2026-06-30T05:18:55Z",
       "pushedAt": "2026-12-29T06:36:50Z",
-      "downloadCount": 73764,
-      "openIssuesCount": 2,
+      "downloadCount": 77732,
+      "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1244,9 +1246,9 @@
         "publishedAt": "2026-12-29T06:32:00Z"
       },
       "latestReleaseDate": "2026-12-29T06:32:00Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 78.51,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 78.67,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -1289,7 +1291,7 @@
       "updatedAt": "2026-12-27T01:19:57Z",
       "createdAt": "2018-04-29T03:05:26Z",
       "pushedAt": "2026-10-11T03:02:37Z",
-      "downloadCount": 2695,
+      "downloadCount": 2701,
       "openIssuesCount": 17,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1307,10 +1309,10 @@
         "publishedAt": "2026-10-11T03:02:38Z"
       },
       "latestReleaseDate": "2026-10-11T03:02:38Z",
-      "releaseRecency": 80,
-      "releaseRecencyText": "Released 80 days ago",
+      "releaseRecency": 81,
+      "releaseRecencyText": "Released 81 days ago",
       "trendingScore": 25.47,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/gabeg805/NFC-Alarm-Clock/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1374,7 +1376,7 @@
       "updatedAt": "2026-12-29T03:27:50Z",
       "createdAt": "2026-02-22T02:03:08Z",
       "pushedAt": "2026-12-27T22:19:31Z",
-      "downloadCount": 4180,
+      "downloadCount": 4249,
       "openIssuesCount": 9,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1392,9 +1394,9 @@
         "publishedAt": "2026-12-06T05:02:23Z"
       },
       "latestReleaseDate": "2026-12-06T05:02:23Z",
-      "releaseRecency": 24,
-      "releaseRecencyText": "Released 24 days ago",
-      "trendingScore": 70.37,
+      "releaseRecency": 25,
+      "releaseRecencyText": "Released 25 days ago",
+      "trendingScore": 70.36,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -1447,8 +1449,8 @@
       "updatedAt": "2026-12-29T03:25:01Z",
       "createdAt": "2026-10-10T01:31:05Z",
       "pushedAt": "2026-11-09T00:25:08Z",
-      "downloadCount": 2466,
-      "openIssuesCount": 10,
+      "downloadCount": 2500,
+      "openIssuesCount": 11,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1465,9 +1467,9 @@
         "publishedAt": "2026-11-09T00:25:09Z"
       },
       "latestReleaseDate": "2026-11-09T00:25:09Z",
-      "releaseRecency": 51,
-      "releaseRecencyText": "Released 51 days ago",
-      "trendingScore": 39.05,
+      "releaseRecency": 52,
+      "releaseRecencyText": "Released 52 days ago",
+      "trendingScore": 38.85,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -1518,7 +1520,7 @@
       "updatedAt": "2026-11-17T13:57:30Z",
       "createdAt": "2017-06-14T17:25:56Z",
       "pushedAt": "2026-06-05T10:20:54Z",
-      "downloadCount": 1686,
+      "downloadCount": 1687,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1536,10 +1538,10 @@
         "publishedAt": "2023-10-02T11:11:06Z"
       },
       "latestReleaseDate": "2023-10-02T11:11:06Z",
-      "releaseRecency": 1184,
-      "releaseRecencyText": "Released 1184 days ago",
+      "releaseRecency": 1185,
+      "releaseRecencyText": "Released 1185 days ago",
       "trendingScore": 38.21,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/ashutoshgngwr/10-bitClockWidget/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1561,6 +1563,85 @@
       "categories": [
         "clock",
         "time",
+        "trending"
+      ]
+    },
+    {
+      "id": 1344206937,
+      "name": "CleanBar",
+      "fullName": "sachinmandawi/CleanBar",
+      "owner": {
+        "login": "sachinmandawi",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/197530811?v=4"
+      },
+      "description": "1-Tap Status Bar & System Icon Hider for Android powered by Shizuku. Hide clock, battery, and icons with zero root.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/sachinmandawi/CleanBar",
+      "stargazersCount": 56,
+      "forksCount": 6,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "immersive-mode",
+        "jetpack-compose",
+        "kotlin",
+        "no-root",
+        "shizuku",
+        "status-bar",
+        "systemui"
+      ],
+      "releasesUrl": "https://api.github.com/repos/sachinmandawi/CleanBar/releases{/id}",
+      "updatedAt": "2026-12-30T14:55:36Z",
+      "createdAt": "2026-08-23T20:50:58Z",
+      "pushedAt": "2026-12-30T12:26:44Z",
+      "downloadCount": 8923,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.15.0",
+          "publishedAt": "2026-12-30T12:26:46Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.15.0",
+        "fileName": "CleanBar-v1.15.0.apk",
+        "apkUrl": "https://github.com/sachinmandawi/CleanBar/releases/download/v1.15.0/CleanBar-v1.15.0.apk",
+        "size": 3428832,
+        "publishedAt": "2026-12-30T12:26:46Z"
+      },
+      "latestReleaseDate": "2026-12-30T12:26:46Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 74.68,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "1935da96415654745d498b4d6d7534054d923a0dd24552a6f383b6a33127368a",
+        "adModules": [
+          "Google AdMob"
+        ],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 1,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-31T09:23:04Z"
+      },
+      "categories": [
+        "app-manager",
+        "battery",
+        "clock",
+        "icon-pack",
+        "system",
         "trending"
       ]
     },
@@ -1594,7 +1675,7 @@
       "updatedAt": "2026-12-28T15:56:46Z",
       "createdAt": "2026-07-28T15:13:00Z",
       "pushedAt": "2026-12-29T08:30:21Z",
-      "downloadCount": 3666,
+      "downloadCount": 3786,
       "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1612,10 +1693,10 @@
         "publishedAt": "2026-12-24T07:00:36Z"
       },
       "latestReleaseDate": "2026-12-24T07:00:36Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
-      "trendingScore": 55.27,
-      "iconUrl": null,
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "trendingScore": 55.23,
+      "iconUrl": "https://raw.githubusercontent.com/metehankaygsz/dashline/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1669,7 +1750,7 @@
       "updatedAt": "2026-10-21T16:26:05Z",
       "createdAt": "2020-10-10T08:41:36Z",
       "pushedAt": "2026-08-15T17:56:23Z",
-      "downloadCount": 2615,
+      "downloadCount": 2841,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1687,10 +1768,10 @@
         "publishedAt": "2026-08-15T18:07:30Z"
       },
       "latestReleaseDate": "2026-08-15T18:07:30Z",
-      "releaseRecency": 136,
-      "releaseRecencyText": "Released 136 days ago",
+      "releaseRecency": 137,
+      "releaseRecencyText": "Released 137 days ago",
       "trendingScore": 40.29,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/WrichikBasu/ShakeAlarmClock/master/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -1711,83 +1792,6 @@
       },
       "categories": [
         "clock",
-        "trending"
-      ]
-    },
-    {
-      "id": 1344206937,
-      "name": "CleanBar",
-      "fullName": "sachinmandawi/CleanBar",
-      "owner": {
-        "login": "sachinmandawi",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/197530811?v=4"
-      },
-      "description": "1-Tap Status Bar & System Icon Hider for Android powered by Shizuku. Hide clock, battery, and icons with zero root.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/sachinmandawi/CleanBar",
-      "stargazersCount": 53,
-      "forksCount": 6,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "immersive-mode",
-        "jetpack-compose",
-        "kotlin",
-        "no-root",
-        "shizuku",
-        "status-bar",
-        "systemui"
-      ],
-      "releasesUrl": "https://api.github.com/repos/sachinmandawi/CleanBar/releases{/id}",
-      "updatedAt": "2026-12-29T01:13:36Z",
-      "createdAt": "2026-08-23T20:50:58Z",
-      "pushedAt": "2026-12-30T04:08:15Z",
-      "downloadCount": 8605,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.14.7",
-          "publishedAt": "2026-12-25T00:03:43Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.14.7",
-        "fileName": "CleanBar-v1.14.7.apk",
-        "apkUrl": "https://github.com/sachinmandawi/CleanBar/releases/download/v1.14.7/CleanBar-v1.14.7.apk",
-        "size": 1492011,
-        "publishedAt": "2026-12-25T00:03:43Z"
-      },
-      "latestReleaseDate": "2026-12-25T00:03:43Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 74.28,
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v1",
-          "v2+"
-        ],
-        "sha256": "99de9c7f39134bd104b4905f5bc09aeedb3a4544f801d67e5d1f337397b82c2b",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-25T09:04:39Z"
-      },
-      "categories": [
-        "app-manager",
-        "battery",
-        "clock",
-        "icon-pack",
-        "system",
         "trending"
       ]
     },
@@ -1835,10 +1839,10 @@
         "publishedAt": "2025-04-30T14:16:30Z"
       },
       "latestReleaseDate": "2025-04-30T14:16:30Z",
-      "releaseRecency": 608,
-      "releaseRecencyText": "Released 608 days ago",
+      "releaseRecency": 609,
+      "releaseRecencyText": "Released 609 days ago",
       "trendingScore": 36.24,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/amitmerchant1990/night-clock/master/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1857,6 +1861,90 @@
       "categories": [
         "clock",
         "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 1346683510,
+      "name": "lululemon-mirror-repurpose",
+      "fullName": "TimStewartJ/lululemon-mirror-repurpose",
+      "owner": {
+        "login": "TimStewartJ",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/37033036?v=4"
+      },
+      "description": "Software-only revival of the discontinued Lululemon MIRROR fitness mirror (aka lululemon Studio Mirror, originally by Mirror.co): replacement Android home app with clock, weather and photo dashboards, phone web controls, Wi-Fi setup, LAN OTA updates with rollback, and FCast casting. Original Qualcomm units; no mainboard swap.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose",
+      "stargazersCount": 42,
+      "forksCount": 3,
+      "language": "Python",
+      "topics": [
+        "android",
+        "e-waste",
+        "fcast",
+        "home-assistant",
+        "ifc6309",
+        "lululemon-mirror",
+        "lululemon-mirror-smartmirror",
+        "lululemon-studio-mirror",
+        "magic-mirror",
+        "mirror-fitness",
+        "msm8916",
+        "repurpose",
+        "right-to-repair",
+        "smart-mirror"
+      ],
+      "releasesUrl": "https://api.github.com/repos/TimStewartJ/lululemon-mirror-repurpose/releases{/id}",
+      "updatedAt": "2026-12-30T17:50:57Z",
+      "createdAt": "2026-08-25T22:30:44Z",
+      "pushedAt": "2026-12-31T01:19:15Z",
+      "downloadCount": 205,
+      "openIssuesCount": 5,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.2.0",
+          "publishedAt": "2026-10-01T16:04:43Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.2.0",
+        "fileName": "mirror-home-2.2.0.apk",
+        "apkUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose/releases/download/v2.2.0/mirror-home-2.2.0.apk",
+        "size": 4435410,
+        "publishedAt": "2026-10-01T16:04:43Z"
+      },
+      "latestReleaseDate": "2026-10-01T16:04:43Z",
+      "releaseRecency": 90,
+      "releaseRecencyText": "Released 90 days ago",
+      "trendingScore": 26.61,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "e2646ef923999274f87317ecaa86a4e9c3908ff207b429cde9866ee9609465ea",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T11:44:49Z"
+      },
+      "categories": [
+        "clock",
+        "connectivity",
+        "remote-controller",
+        "sports-health",
+        "unit-converter",
+        "weather",
         "trending"
       ]
     },
@@ -1900,7 +1988,7 @@
       "updatedAt": "2026-12-28T17:22:36Z",
       "createdAt": "2026-10-26T18:59:47Z",
       "pushedAt": "2026-12-30T05:24:44Z",
-      "downloadCount": 1815,
+      "downloadCount": 1857,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1918,9 +2006,9 @@
         "publishedAt": "2026-12-29T11:24:48Z"
       },
       "latestReleaseDate": "2026-12-29T11:24:48Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 78.81,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 78.62,
       "iconUrl": "https://raw.githubusercontent.com/DarkAspect1/Lucid-Alarm/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -1940,90 +2028,6 @@
       "categories": [
         "clock",
         "time",
-        "trending"
-      ]
-    },
-    {
-      "id": 1346683510,
-      "name": "lululemon-mirror-repurpose",
-      "fullName": "TimStewartJ/lululemon-mirror-repurpose",
-      "owner": {
-        "login": "TimStewartJ",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/37033036?v=4"
-      },
-      "description": "Software-only revival of the discontinued Lululemon MIRROR fitness mirror (aka lululemon Studio Mirror, originally by Mirror.co): replacement Android home app with clock, weather and photo dashboards, phone web controls, Wi-Fi setup, LAN OTA updates with rollback, and FCast casting. Original Qualcomm units; no mainboard swap.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose",
-      "stargazersCount": 41,
-      "forksCount": 3,
-      "language": "Python",
-      "topics": [
-        "android",
-        "e-waste",
-        "fcast",
-        "home-assistant",
-        "ifc6309",
-        "lululemon-mirror",
-        "lululemon-mirror-smartmirror",
-        "lululemon-studio-mirror",
-        "magic-mirror",
-        "mirror-fitness",
-        "msm8916",
-        "repurpose",
-        "right-to-repair",
-        "smart-mirror"
-      ],
-      "releasesUrl": "https://api.github.com/repos/TimStewartJ/lululemon-mirror-repurpose/releases{/id}",
-      "updatedAt": "2026-12-26T23:08:03Z",
-      "createdAt": "2026-08-25T22:30:44Z",
-      "pushedAt": "2026-12-22T02:36:34Z",
-      "downloadCount": 198,
-      "openIssuesCount": 6,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.2.0",
-          "publishedAt": "2026-10-01T16:04:43Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.2.0",
-        "fileName": "mirror-home-2.2.0.apk",
-        "apkUrl": "https://github.com/TimStewartJ/lululemon-mirror-repurpose/releases/download/v2.2.0/mirror-home-2.2.0.apk",
-        "size": 4435410,
-        "publishedAt": "2026-10-01T16:04:43Z"
-      },
-      "latestReleaseDate": "2026-10-01T16:04:43Z",
-      "releaseRecency": 89,
-      "releaseRecencyText": "Released 89 days ago",
-      "trendingScore": 26.51,
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v1",
-          "v2+"
-        ],
-        "sha256": "e2646ef923999274f87317ecaa86a4e9c3908ff207b429cde9866ee9609465ea",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-21T11:44:49Z"
-      },
-      "categories": [
-        "clock",
-        "connectivity",
-        "remote-controller",
-        "sports-health",
-        "unit-converter",
-        "weather",
         "trending"
       ]
     },
@@ -2061,7 +2065,7 @@
       "updatedAt": "2026-12-01T07:53:26Z",
       "createdAt": "2022-04-05T18:17:06Z",
       "pushedAt": "2026-03-12T07:51:34Z",
-      "downloadCount": 238,
+      "downloadCount": 243,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2079,8 +2083,8 @@
         "publishedAt": "2026-03-06T06:53:25Z"
       },
       "latestReleaseDate": "2026-03-06T06:53:25Z",
-      "releaseRecency": 299,
-      "releaseRecencyText": "Released 299 days ago",
+      "releaseRecency": 300,
+      "releaseRecencyText": "Released 300 days ago",
       "trendingScore": 60.33,
       "iconUrl": "https://raw.githubusercontent.com/RajashekarRaju/hangman-compose/development/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
@@ -2144,7 +2148,7 @@
       "updatedAt": "2026-12-21T07:07:45Z",
       "createdAt": "2026-08-14T11:36:20Z",
       "pushedAt": "2026-08-14T11:52:16Z",
-      "downloadCount": 335,
+      "downloadCount": 338,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2162,9 +2166,9 @@
         "publishedAt": "2026-08-14T11:52:18Z"
       },
       "latestReleaseDate": "2026-08-14T11:52:18Z",
-      "releaseRecency": 137,
-      "releaseRecencyText": "Released 137 days ago",
-      "trendingScore": 62.05,
+      "releaseRecency": 138,
+      "releaseRecencyText": "Released 138 days ago",
+      "trendingScore": 62.02,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -2218,7 +2222,7 @@
       "updatedAt": "2026-12-26T02:04:57Z",
       "createdAt": "2026-10-15T14:20:44Z",
       "pushedAt": "2026-12-25T07:17:59Z",
-      "downloadCount": 2348,
+      "downloadCount": 2377,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2236,10 +2240,10 @@
         "publishedAt": "2026-12-25T07:18:12Z"
       },
       "latestReleaseDate": "2026-12-25T07:18:12Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 44.07,
-      "iconUrl": null,
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 43.95,
+      "iconUrl": "https://raw.githubusercontent.com/kelebao/ClockSeconds/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -2292,7 +2296,7 @@
       "updatedAt": "2026-12-30T00:24:35Z",
       "createdAt": "2026-10-21T11:19:09Z",
       "pushedAt": "2026-12-14T12:54:07Z",
-      "downloadCount": 1115,
+      "downloadCount": 1127,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2310,9 +2314,9 @@
         "publishedAt": "2026-11-01T17:53:46Z"
       },
       "latestReleaseDate": "2026-11-01T17:53:46Z",
-      "releaseRecency": 58,
-      "releaseRecencyText": "Released 58 days ago",
-      "trendingScore": 34.57,
+      "releaseRecency": 59,
+      "releaseRecencyText": "Released 59 days ago",
+      "trendingScore": 34.43,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -2383,9 +2387,9 @@
         "publishedAt": "2026-12-14T02:48:36Z"
       },
       "latestReleaseDate": "2026-12-14T02:48:36Z",
-      "releaseRecency": 16,
-      "releaseRecencyText": "Released 16 days ago",
-      "trendingScore": 33.33,
+      "releaseRecency": 17,
+      "releaseRecencyText": "Released 17 days ago",
+      "trendingScore": 32.97,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -2430,7 +2434,7 @@
       "updatedAt": "2026-12-02T10:35:28Z",
       "createdAt": "2024-02-20T10:18:39Z",
       "pushedAt": "2026-11-26T11:14:34Z",
-      "downloadCount": 3806,
+      "downloadCount": 3808,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2448,10 +2452,10 @@
         "publishedAt": "2026-11-21T17:42:28Z"
       },
       "latestReleaseDate": "2026-11-21T17:42:28Z",
-      "releaseRecency": 38,
-      "releaseRecencyText": "Released 38 days ago",
+      "releaseRecency": 39,
+      "releaseRecencyText": "Released 39 days ago",
       "trendingScore": 25.46,
-      "iconUrl": null,
+      "iconUrl": "https://raw.githubusercontent.com/ldeso/blitz/master/metadata/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -2526,9 +2530,9 @@
         "publishedAt": "2026-10-17T14:01:35Z"
       },
       "latestReleaseDate": "2026-10-17T14:01:35Z",
-      "releaseRecency": 73,
-      "releaseRecencyText": "Released 73 days ago",
-      "trendingScore": 70.27,
+      "releaseRecency": 74,
+      "releaseRecencyText": "Released 74 days ago",
+      "trendingScore": 70.24,
       "iconUrl": "https://raw.githubusercontent.com/mukunjin/virgube/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -2590,7 +2594,7 @@
       "updatedAt": "2026-12-19T20:17:57Z",
       "createdAt": "2026-06-23T08:04:29Z",
       "pushedAt": "2026-07-15T18:11:10Z",
-      "downloadCount": 701,
+      "downloadCount": 708,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2608,9 +2612,9 @@
         "publishedAt": "2026-06-28T09:32:28Z"
       },
       "latestReleaseDate": "2026-06-28T09:32:28Z",
-      "releaseRecency": 184,
-      "releaseRecencyText": "Released 184 days ago",
-      "trendingScore": 62.82,
+      "releaseRecency": 185,
+      "releaseRecencyText": "Released 185 days ago",
+      "trendingScore": 62.81,
       "iconUrl": "https://raw.githubusercontent.com/agupta07505/Tsuzuku/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -2633,751 +2637,6 @@
         "launcher",
         "productivity",
         "trending"
-      ]
-    },
-    {
-      "id": 1428166854,
-      "name": "WakeNudge",
-      "fullName": "riyadmondol2006/WakeNudge",
-      "owner": {
-        "login": "riyadmondol2006",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/71279502?v=4"
-      },
-      "description": "Free, open-source Android alarm clock with wake-up missions (math, QR code, NFC, steps, squats), a still-awake check and a reliable lock-screen alarm. Offline, no ads, no tracking. Kotlin, Jetpack Compose and Material You.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/riyadmondol2006/WakeNudge",
-      "stargazersCount": 21,
-      "forksCount": 3,
-      "language": "Kotlin",
-      "topics": [
-        "alarm",
-        "alarm-app",
-        "alarm-clock",
-        "android",
-        "android-app",
-        "clock",
-        "foss",
-        "jetpack-compose",
-        "kotlin",
-        "material-design-3",
-        "material-you",
-        "nfc",
-        "no-ads",
-        "offline-first",
-        "open-source",
-        "privacy",
-        "productivity",
-        "qr-code",
-        "sleep",
-        "wake-up"
-      ],
-      "releasesUrl": "https://api.github.com/repos/riyadmondol2006/WakeNudge/releases{/id}",
-      "updatedAt": "2026-12-21T16:38:35Z",
-      "createdAt": "2026-10-21T09:33:54Z",
-      "pushedAt": "2026-12-21T06:37:22Z",
-      "downloadCount": 3050,
-      "openIssuesCount": 8,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.0.170",
-          "publishedAt": "2026-12-09T14:39:24Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.0.170",
-        "fileName": "WakeNudge-1.0.170.apk",
-        "apkUrl": "https://github.com/riyadmondol2006/WakeNudge/releases/download/v1.0.170/WakeNudge-1.0.170.apk",
-        "size": 6578767,
-        "publishedAt": "2026-12-09T14:39:24Z"
-      },
-      "latestReleaseDate": "2026-12-09T14:39:24Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/riyadmondol2006/WakeNudge/main/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v2+"
-        ],
-        "sha256": "25ab8f5fdbe2e1928a71ef4e47dea5c12b9c1e0e225e8e7917f0375b39f11d69",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-29T09:35:55Z"
-      },
-      "categories": [
-        "clock",
-        "connectivity",
-        "science-education",
-        "security",
-        "sports-health",
-        "theming",
-        "tools",
-        "productivity",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1062412227,
-      "name": "noir-music-player-android",
-      "fullName": "Abdullah-Masood-05/noir-music-player-android",
-      "owner": {
-        "login": "Abdullah-Masood-05",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/129613718?v=4"
-      },
-      "description": "Noir Player: a lightweight offline music player for Android and iOS, built with Flutter. Background playback of your local library, playlists, an equalizer, a sleep timer and Discover.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Abdullah-Masood-05/noir-music-player-android",
-      "stargazersCount": 17,
-      "forksCount": 0,
-      "language": "Dart",
-      "topics": [
-        "android",
-        "android-music-player",
-        "audio-player",
-        "audio-service",
-        "background-audio",
-        "dart",
-        "equalizer",
-        "flutter",
-        "flutter-app",
-        "flutter-music-player",
-        "ios",
-        "just-audio",
-        "local-music",
-        "mp3-player",
-        "music",
-        "music-player",
-        "offline-music",
-        "open-source",
-        "playlist",
-        "sleep-timer"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Abdullah-Masood-05/noir-music-player-android/releases{/id}",
-      "updatedAt": "2026-12-20T23:21:43Z",
-      "createdAt": "2025-09-23T08:14:57Z",
-      "pushedAt": "2026-12-20T19:32:25Z",
-      "downloadCount": 788,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.5.2",
-          "publishedAt": "2026-12-20T19:38:59Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.5.2",
-        "fileName": "NoirPlayer-v2.5.2-arm64-v8a.apk",
-        "apkUrl": "https://github.com/Abdullah-Masood-05/noir-music-player-android/releases/download/v2.5.2/NoirPlayer-v2.5.2-arm64-v8a.apk",
-        "size": 21995558,
-        "publishedAt": "2026-12-20T19:38:59Z"
-      },
-      "latestReleaseDate": "2026-12-20T19:38:59Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "iconUrl": "https://raw.githubusercontent.com/Abdullah-Masood-05/noir-music-player-android/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "clock",
-        "local-media-player",
-        "music-audio",
-        "sports-health",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1480956473,
-      "name": "folven-day",
-      "fullName": "jzhoucdt/folven-day",
-      "owner": {
-        "login": "jzhoucdt",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/361943157?v=4"
-      },
-      "description": "Folven Day · 行板 | Local-first calendar, tasks, habits & focus timer. Optional self-hosted sync. 42 MCP tools for AI · 日程、待办、习惯与专注，支持 Windows、Android、Web。",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/jzhoucdt/folven-day",
-      "stargazersCount": 16,
-      "forksCount": 1,
-      "language": "TypeScript",
-      "topics": [
-        "ai-agents",
-        "android",
-        "calendar",
-        "docker",
-        "focus-timer",
-        "habit-tracker",
-        "local-first",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "offline-first",
-        "productivity",
-        "rust",
-        "self-hosted",
-        "task-management",
-        "tauri",
-        "ticktick-alternative",
-        "time-management",
-        "todo",
-        "typescript"
-      ],
-      "releasesUrl": "https://api.github.com/repos/jzhoucdt/folven-day/releases{/id}",
-      "updatedAt": "2026-12-21T18:39:37Z",
-      "createdAt": "2026-12-02T15:54:51Z",
-      "pushedAt": "2026-12-22T08:38:05Z",
-      "downloadCount": 457,
-      "openIssuesCount": 27,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.0.0",
-          "publishedAt": "2026-12-22T08:27:48Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.0.0",
-        "fileName": "FolvenDay-v1.0.0-android.apk",
-        "apkUrl": "https://github.com/jzhoucdt/folven-day/releases/download/v1.0.0/FolvenDay-v1.0.0-android.apk",
-        "size": 4697985,
-        "publishedAt": "2026-12-22T08:27:48Z"
-      },
-      "latestReleaseDate": "2026-12-22T08:27:48Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v1",
-          "v2+"
-        ],
-        "sha256": "ab551def65cb44b82edc24c78c1b39bbafb769ba54f3920b035ffa46b66209c1",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-26T08:42:52Z"
-      },
-      "categories": [
-        "ai-chat",
-        "calendar-agenda",
-        "clock",
-        "habit-tracker",
-        "task",
-        "tools",
-        "productivity",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1490043748,
-      "name": "Emi-Widget",
-      "fullName": "White-Wolf-dv/Emi-Widget",
-      "owner": {
-        "login": "White-Wolf-dv",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/125697703?v=4"
-      },
-      "description": "Minimalist dark-themed Android home screen widgets featuring an analog/digital clock, dual Gregorian & Persian calendar, app-locked music player, and dynamic battery wave.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/White-Wolf-dv/Emi-Widget",
-      "stargazersCount": 6,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-widgets",
-        "appwidget",
-        "battery-widget",
-        "bento-ui",
-        "dark-theme",
-        "jalali-calendar",
-        "kotlin",
-        "kotlin-android",
-        "minimal-ui",
-        "music-widget",
-        "persian-calendar"
-      ],
-      "releasesUrl": "https://api.github.com/repos/White-Wolf-dv/Emi-Widget/releases{/id}",
-      "updatedAt": "2026-12-16T15:48:23Z",
-      "createdAt": "2026-12-09T14:56:04Z",
-      "pushedAt": "2026-12-09T16:04:24Z",
-      "downloadCount": 20,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.0.0",
-          "publishedAt": "2026-12-09T15:06:22Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.0.0",
-        "fileName": "Emi.v1.0.0.apk",
-        "apkUrl": "https://github.com/White-Wolf-dv/Emi-Widget/releases/download/v1.0.0/Emi.v1.0.0.apk",
-        "size": 2868651,
-        "publishedAt": "2026-12-09T15:06:22Z"
-      },
-      "latestReleaseDate": "2026-12-09T15:06:22Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v2+"
-        ],
-        "sha256": "9c0ba7dfc5f7f292263628eb68faa144fa54d09718ab9c63b7412f8dc45a095f",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-23T08:51:54Z"
-      },
-      "categories": [
-        "battery",
-        "calendar-agenda",
-        "clock",
-        "music-audio",
-        "productivity",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1475605818,
-      "name": "Yike",
-      "fullName": "AABCD233/Yike",
-      "owner": {
-        "login": "AABCD233",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/196596897?v=4"
-      },
-      "description": "一个番茄类学习app，有待办、专注计时、锁机、统计等功能，离线不联网。   A Pomodoro-style study app featuring to-do lists, focus timer, app blocking, and statistics. Fully offline.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/AABCD233/Yike",
-      "stargazersCount": 3,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android-app",
-        "lerning",
-        "pomodoro",
-        "productivity",
-        "time-management"
-      ],
-      "releasesUrl": "https://api.github.com/repos/AABCD233/Yike/releases{/id}",
-      "updatedAt": "2026-12-11T05:41:24Z",
-      "createdAt": "2026-11-28T13:26:50Z",
-      "pushedAt": "2026-12-21T10:12:04Z",
-      "downloadCount": 248,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.2.0",
-          "publishedAt": "2026-12-18T11:09:43Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.2.0",
-        "fileName": "yike-2.2.0.apk",
-        "apkUrl": "https://github.com/AABCD233/Yike/releases/download/v2.2.0/yike-2.2.0.apk",
-        "size": 4058300,
-        "publishedAt": "2026-12-18T11:09:43Z"
-      },
-      "latestReleaseDate": "2026-12-18T11:09:43Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v2+"
-        ],
-        "sha256": "0d3a02ba0a09a639959be4b1df538c7eeb7398659be8f4462380b4b60761b343",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-25T09:04:40Z"
-      },
-      "categories": [
-        "clock",
-        "science-education",
-        "task",
-        "productivity",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1441281222,
-      "name": "Pin",
-      "fullName": "Sonnik73/Pin",
-      "owner": {
-        "login": "Sonnik73",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/32054894?v=4"
-      },
-      "description": "Personal productivity app for Android and Windows: tasks, habits, focus timer and plans. Offline-first, stored as Markdown files you own, with optional sync through Google Drive or a shared folder. Kotlin, Jetpack Compose, Compose Desktop.",
-      "defaultBranch": "dev",
-      "htmlUrl": "https://github.com/Sonnik73/Pin",
-      "stargazersCount": 2,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "compose-desktop",
-        "cross-platform",
-        "google-drive",
-        "habit-tracker",
-        "jetpack-compose",
-        "kotlin",
-        "markdown",
-        "offline-first",
-        "personal-organizer",
-        "planner",
-        "pomodoro",
-        "productivity",
-        "task-manager",
-        "task-tracker",
-        "todo",
-        "todo-app",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Sonnik73/Pin/releases{/id}",
-      "updatedAt": "2026-12-21T20:09:26Z",
-      "createdAt": "2026-10-31T21:49:07Z",
-      "pushedAt": "2026-12-22T08:21:57Z",
-      "downloadCount": 829,
-      "openIssuesCount": 2,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.28.1",
-          "publishedAt": "2026-12-22T08:15:30Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.28.1",
-        "fileName": "Pin-1.28.1.apk",
-        "apkUrl": "https://github.com/Sonnik73/Pin/releases/download/v1.28.1/Pin-1.28.1.apk",
-        "size": 2878072,
-        "publishedAt": "2026-12-22T08:15:30Z"
-      },
-      "latestReleaseDate": "2026-12-22T08:15:30Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/Sonnik73/Pin/dev/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v2+"
-        ],
-        "sha256": "8be204f281e12947037be093c49712f785a4491da69da4b18d69832fb9cf16a7",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-24T08:50:30Z"
-      },
-      "categories": [
-        "clock",
-        "cloud-storage",
-        "habit-tracker",
-        "task",
-        "writing",
-        "productivity",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1438175658,
-      "name": "Lunera",
-      "fullName": "Grimmoir-Organization/Lunera",
-      "owner": {
-        "login": "Grimmoir-Organization",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/345764413?v=4"
-      },
-      "description": "An open-source local music player for Android with playlists, lyrics, a sleep timer and a customizable interface. Maintained within Grimmoir Organization.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Grimmoir-Organization/Lunera",
-      "stargazersCount": 2,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "audio-player",
-        "jetpack-compose",
-        "kotlin",
-        "local-music-player",
-        "lyrics",
-        "music-player",
-        "offline-music",
-        "open-soruce-lunera",
-        "open-source",
-        "playlists",
-        "sleep-timer"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Grimmoir-Organization/Lunera/releases{/id}",
-      "updatedAt": "2026-11-29T17:39:13Z",
-      "createdAt": "2026-10-29T09:01:00Z",
-      "pushedAt": "2026-12-22T02:47:27Z",
-      "downloadCount": 214,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.2.0.3",
-          "publishedAt": "2026-12-21T16:23:33Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.2.0.3",
-        "fileName": "Lunera-2.2.0.3.apk",
-        "apkUrl": "https://github.com/Grimmoir-Organization/Lunera/releases/download/v2.2.0.3/Lunera-2.2.0.3.apk",
-        "size": 89565951,
-        "publishedAt": "2026-12-21T16:23:33Z"
-      },
-      "latestReleaseDate": "2026-12-21T16:23:33Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/Grimmoir-Organization/Lunera/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "clock",
-        "local-media-player",
-        "music-audio",
-        "sports-health",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1501025018,
-      "name": "Apple-Music",
-      "fullName": "AlexJamesHQ/Apple-Music",
-      "owner": {
-        "login": "AlexJamesHQ",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/169815417?v=4"
-      },
-      "description": "Apple Music for Android — a clean, ad-free player with YouTube-powered search & playlists, synced lyrics, sleep timer and a Material 3 UI. GMS-only APK, GPL-3.0.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/AlexJamesHQ/Apple-Music",
-      "stargazersCount": 2,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "apple-music",
-        "dark-theme",
-        "exoplayer",
-        "gplv3",
-        "jetpack-compose",
-        "kotlin",
-        "lyrics",
-        "material3",
-        "media3",
-        "music-player",
-        "offline-music",
-        "youtube-music"
-      ],
-      "releasesUrl": "https://api.github.com/repos/AlexJamesHQ/Apple-Music/releases{/id}",
-      "updatedAt": "2026-12-18T18:37:11Z",
-      "createdAt": "2026-12-17T17:50:14Z",
-      "pushedAt": "2026-12-21T19:15:53Z",
-      "downloadCount": 16,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "Apple-Music-v2.4",
-          "publishedAt": "2026-12-21T15:32:02Z"
-        }
-      },
-      "androidApk": {
-        "tag": "Apple-Music-v2.4",
-        "fileName": "Apple-Music.apk",
-        "apkUrl": "https://github.com/AlexJamesHQ/Apple-Music/releases/download/Apple-Music-v2.4/Apple-Music.apk",
-        "size": 19224968,
-        "publishedAt": "2026-12-21T15:32:02Z"
-      },
-      "latestReleaseDate": "2026-12-21T15:32:02Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/AlexJamesHQ/Apple-Music/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "clock",
-        "local-media-player",
-        "music-audio",
-        "video-players",
-        "online-media-player",
-        "sports-health",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1497577278,
-      "name": "VALStudioTV",
-      "fullName": "rawiqa/VALStudioTV",
-      "owner": {
-        "login": "rawiqa",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/205626459?v=4"
-      },
-      "description": "VAL STUDIO TV — нативный лаунчер для Android TV / Google TV на Kotlin + Jetpack Compose (часы, погода, панель приложений, обои) | Glass-style Android TV launcher: clock, weather, app dock, season wallpapers, self-update",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/rawiqa/VALStudioTV",
-      "stargazersCount": 1,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-tv",
-        "android-tv-launcher",
-        "apk",
-        "compose-for-tv",
-        "custom-launcher",
-        "glassmorphism",
-        "google-tv",
-        "home-screen",
-        "jetpack-compose",
-        "kotlin",
-        "launcher",
-        "leanback",
-        "mi-tv",
-        "open-source",
-        "russian",
-        "self-update",
-        "smart-tv",
-        "tv-launcher",
-        "xiaomi-tv"
-      ],
-      "releasesUrl": "https://api.github.com/repos/rawiqa/VALStudioTV/releases{/id}",
-      "updatedAt": "2026-12-22T08:29:42Z",
-      "createdAt": "2026-12-15T09:50:55Z",
-      "pushedAt": "2026-12-22T08:15:15Z",
-      "downloadCount": 106,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.0.33",
-          "publishedAt": "2026-12-22T08:15:16Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.0.33",
-        "fileName": "VALStudioTV-1.0.33.apk",
-        "apkUrl": "https://github.com/rawiqa/VALStudioTV/releases/download/v1.0.33/VALStudioTV-1.0.33.apk",
-        "size": 3597720,
-        "publishedAt": "2026-12-22T08:15:16Z"
-      },
-      "latestReleaseDate": "2026-12-22T08:15:16Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v1",
-          "v2+"
-        ],
-        "sha256": "cf9b2b3762ef7875be7d613f067ccfb2d03e6706bd3d8b01bf7e0af3bca2a029",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-24T08:50:33Z"
-      },
-      "categories": [
-        "clock",
-        "launcher",
-        "wallpaper",
-        "weather",
-        "productivity",
-        "new-releases"
       ]
     }
   ]

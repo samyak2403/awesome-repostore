@@ -4,8 +4,8 @@
   "name": "Recipe Manager",
   "stringKey": "cat_name_recipe_manager",
   "platform": "android",
-  "lastUpdated": "2026-12-30T09:09:42.571070Z",
-  "totalCount": 5,
+  "lastUpdated": "2026-12-31T09:08:50.198325Z",
+  "totalCount": 4,
   "repositories": [
     {
       "id": 335558932,
@@ -19,7 +19,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/TomBursch/kitchenowl",
       "stargazersCount": 3971,
-      "forksCount": 312,
+      "forksCount": 313,
       "language": "Dart",
       "topics": [
         "android",
@@ -34,11 +34,11 @@
         "self-hosted"
       ],
       "releasesUrl": "https://api.github.com/repos/TomBursch/kitchenowl/releases{/id}",
-      "updatedAt": "2026-12-30T05:53:28Z",
+      "updatedAt": "2026-12-31T06:12:24Z",
       "createdAt": "2021-02-03T08:39:06Z",
       "pushedAt": "2026-11-30T00:02:14Z",
-      "downloadCount": 31854,
-      "openIssuesCount": 416,
+      "downloadCount": 31915,
+      "openIssuesCount": 421,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -55,9 +55,9 @@
         "publishedAt": "2026-11-30T00:17:09Z"
       },
       "latestReleaseDate": "2026-11-30T00:17:09Z",
-      "releaseRecency": 30,
-      "releaseRecencyText": "Released 30 days ago",
-      "trendingScore": 96.84,
+      "releaseRecency": 31,
+      "releaseRecencyText": "Released 31 days ago",
+      "trendingScore": 76.82,
       "iconUrl": "https://raw.githubusercontent.com/TomBursch/kitchenowl/main/metadata/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -110,7 +110,7 @@
       "updatedAt": "2026-12-25T13:33:07Z",
       "createdAt": "2021-08-17T19:45:27Z",
       "pushedAt": "2026-11-15T20:09:05Z",
-      "downloadCount": 4373,
+      "downloadCount": 4385,
       "openIssuesCount": 25,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -128,8 +128,8 @@
         "publishedAt": "2026-11-15T17:38:44Z"
       },
       "latestReleaseDate": "2026-11-15T17:38:44Z",
-      "releaseRecency": 44,
-      "releaseRecencyText": "Released 44 days ago",
+      "releaseRecency": 45,
+      "releaseRecencyText": "Released 45 days ago",
       "trendingScore": 64.15,
       "iconUrl": "https://raw.githubusercontent.com/lneugebauer/nextcloud-cookbook/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
@@ -154,57 +154,65 @@
       ]
     },
     {
-      "id": 1236846838,
-      "name": "AvoCook",
-      "fullName": "Logarex/AvoCook",
+      "id": 1322271914,
+      "name": "Annapurna",
+      "fullName": "ShashankS1011/Annapurna",
       "owner": {
-        "login": "Logarex",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/95475400?v=4"
+        "login": "ShashankS1011",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/90891533?v=4"
       },
-      "description": "A privacy-first, offline mobile recipe notebook with Nextcloud Cookbook sync, cooking timers, and AI recipe import.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Logarex/AvoCook",
-      "stargazersCount": 46,
-      "forksCount": 4,
-      "language": "TypeScript",
+      "description": "Your private, ad free Android recipe vault and kitchen assistant. Easily save recipes from YouTube, Instagram, or food blogs with a single link, plan weekly meals, organize groceries, and cook hands free with voice guides and timers!",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/ShashankS1011/Annapurna",
+      "stargazersCount": 16,
+      "forksCount": 61,
+      "language": "Java",
       "topics": [
         "android",
-        "cooking",
-        "expo",
-        "ios",
-        "nextcloud-cookbook",
+        "android-app",
+        "android-widget",
+        "cookbook",
+        "exoplayer",
+        "grocery-list",
+        "hindi",
+        "java",
+        "material-design",
+        "meal-planner",
+        "mvvm",
         "offline-first",
-        "react-native",
+        "pantry",
+        "privacy",
+        "recipe-app",
         "recipe-manager",
-        "typescript"
+        "room-database"
       ],
-      "releasesUrl": "https://api.github.com/repos/Logarex/AvoCook/releases{/id}",
-      "updatedAt": "2026-12-12T16:24:51Z",
-      "createdAt": "2026-05-12T16:19:48Z",
-      "pushedAt": "2026-12-22T04:33:04Z",
-      "downloadCount": 2242,
-      "openIssuesCount": 2,
+      "releasesUrl": "https://api.github.com/repos/ShashankS1011/Annapurna/releases{/id}",
+      "updatedAt": "2026-12-31T09:17:44Z",
+      "createdAt": "2026-08-03T22:07:12Z",
+      "pushedAt": "2026-12-31T09:15:17Z",
+      "downloadCount": 353,
+      "openIssuesCount": 102,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v6.1.0",
-          "publishedAt": "2026-12-20T11:56:04Z"
+          "tag": "v2.18.1",
+          "publishedAt": "2026-12-31T07:39:37Z"
         }
       },
       "androidApk": {
-        "tag": "v6.1.0",
-        "fileName": "AvoCook.apk",
-        "apkUrl": "https://github.com/Logarex/AvoCook/releases/download/v6.1.0/AvoCook.apk",
-        "size": 178553963,
-        "publishedAt": "2026-12-20T11:56:04Z"
+        "tag": "v2.18.1",
+        "fileName": "Annapurna-arm64-v8a.apk",
+        "apkUrl": "https://github.com/ShashankS1011/Annapurna/releases/download/v2.18.1/Annapurna-arm64-v8a.apk",
+        "size": 36935899,
+        "publishedAt": "2026-12-31T07:39:37Z"
       },
-      "latestReleaseDate": "2026-12-20T11:56:04Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "iconUrl": "https://raw.githubusercontent.com/Logarex/AvoCook/main/assets/icon.png",
+      "latestReleaseDate": "2026-12-31T07:39:37Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "iconUrl": "https://raw.githubusercontent.com/ShashankS1011/Annapurna/master/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
       "apkSecurity": {
-        "status": "skipped_oversize",
+        "status": "pending",
         "verified": null,
         "signed": null,
         "signatureSchemes": [],
@@ -215,15 +223,17 @@
         "trackerCount": 0,
         "vtDetected": null,
         "vtPermalink": null,
-        "reason": "exceeds_size_cap",
+        "reason": null,
         "checkedAt": null
       },
       "categories": [
-        "ai-chat",
-        "cloud-storage",
-        "note",
+        "file-encryption",
+        "inventory",
+        "video-players",
+        "online-media-player",
         "recipe-manager",
         "security",
+        "shopping-list",
         "new-releases"
       ]
     },
@@ -238,7 +248,7 @@
       "description": "Phone & tablet companion for Toque (Lidl Monsieur Cuisine robots): follow cooking over home Wi-Fi, recipes, shopping list.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Wuki60/ToqueCompagnon",
-      "stargazersCount": 7,
+      "stargazersCount": 8,
       "forksCount": 3,
       "language": "Kotlin",
       "topics": [
@@ -254,10 +264,10 @@
         "toque"
       ],
       "releasesUrl": "https://api.github.com/repos/Wuki60/ToqueCompagnon/releases{/id}",
-      "updatedAt": "2026-12-27T15:50:24Z",
+      "updatedAt": "2026-12-30T22:53:46Z",
       "createdAt": "2026-11-24T16:26:16Z",
       "pushedAt": "2026-12-29T12:40:33Z",
-      "downloadCount": 482,
+      "downloadCount": 503,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -275,9 +285,9 @@
         "publishedAt": "2026-12-29T12:40:34Z"
       },
       "latestReleaseDate": "2026-12-29T12:40:34Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 47.0,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 47.44,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -301,88 +311,6 @@
         "recipe-manager",
         "shopping-list",
         "trending"
-      ]
-    },
-    {
-      "id": 1502147085,
-      "name": "zhangshao",
-      "fullName": "hanlaisheng/zhangshao",
-      "owner": {
-        "login": "hanlaisheng",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/264203067?v=4"
-      },
-      "description": "掌勺（Zhangshao）是一个免费开源、完全离线的中文家常菜谱 App：60 道家常菜一步一图一语音，含蒸米饭/煮面条/熬粥与早午晚饭指南，支持离线朗读、微软 Edge 神经语音、成果打卡、三语言和在线内容包；Android 安装包可直接下载，也可当网页版/PWA 使用。作者：韩赉圣（hanlaisheng）。",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/hanlaisheng/zhangshao",
-      "stargazersCount": 1,
-      "forksCount": 0,
-      "language": "HTML",
-      "topics": [
-        "android",
-        "android-app",
-        "chinese-food",
-        "chinese-recipes",
-        "cooking",
-        "cooking-app",
-        "edge-tts",
-        "home-cooking",
-        "java",
-        "javascript",
-        "offline-first",
-        "open-source",
-        "pwa",
-        "recipe",
-        "recipe-app",
-        "recipes",
-        "text-to-speech",
-        "tts",
-        "webview",
-        "zh-cn"
-      ],
-      "releasesUrl": "https://api.github.com/repos/hanlaisheng/zhangshao/releases{/id}",
-      "updatedAt": "2026-12-21T12:41:27Z",
-      "createdAt": "2026-12-18T14:35:40Z",
-      "pushedAt": "2026-12-21T15:41:58Z",
-      "downloadCount": 53,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.4.2",
-          "publishedAt": "2026-12-21T15:38:44Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.4.2",
-        "fileName": "zhangshao-2.4.2.apk",
-        "apkUrl": "https://github.com/hanlaisheng/zhangshao/releases/download/v2.4.2/zhangshao-2.4.2.apk",
-        "size": 173314013,
-        "publishedAt": "2026-12-21T15:38:44Z"
-      },
-      "latestReleaseDate": "2026-12-21T15:38:44Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "skipped_oversize",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": "exceeds_size_cap",
-        "checkedAt": null
-      },
-      "categories": [
-        "browser",
-        "recipe-manager",
-        "new-releases"
       ]
     }
   ]

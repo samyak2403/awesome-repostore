@@ -1,9 +1,80 @@
 {
   "category": "most-popular",
   "platform": "android",
-  "lastUpdated": "2026-12-21T11:31:04.583770Z",
-  "totalCount": 38,
+  "lastUpdated": "2026-12-31T09:08:50.198325Z",
+  "totalCount": 48,
   "repositories": [
+    {
+      "id": 1103012935,
+      "name": "openclaw",
+      "fullName": "openclaw/openclaw",
+      "owner": {
+        "login": "openclaw",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/252820863?v=4"
+      },
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/openclaw/openclaw",
+      "stargazersCount": 397178,
+      "forksCount": 83327,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "assistant",
+        "crustacean",
+        "molty",
+        "openclaw",
+        "own-your-data",
+        "personal"
+      ],
+      "releasesUrl": "https://api.github.com/repos/openclaw/openclaw/releases{/id}",
+      "updatedAt": "2026-12-31T09:19:25Z",
+      "createdAt": "2025-11-24T10:16:47Z",
+      "pushedAt": "2026-12-31T09:17:55Z",
+      "downloadCount": 2657266,
+      "openIssuesCount": 10034,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2026.8.2",
+          "publishedAt": "2026-09-01T16:00:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2026.8.2",
+        "fileName": "OpenClaw-Android.apk",
+        "apkUrl": "https://github.com/openclaw/openclaw/releases/download/v2026.8.2/OpenClaw-Android.apk",
+        "size": 36551097,
+        "publishedAt": "2026-09-01T16:00:56Z"
+      },
+      "latestReleaseDate": "2026-09-01T16:00:56Z",
+      "releaseRecency": 120,
+      "releaseRecencyText": "Released 120 days ago",
+      "popularityScore": 563832,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "e5e528488d50bd2a0fd1813ab4260ecbb5973de8c1b6936f39eeb0ba4e648e19",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T08:51:52Z"
+      },
+      "categories": [
+        "ai-chat",
+        "trending"
+      ]
+    },
     {
       "id": 299354207,
       "name": "rustdesk",
@@ -15,8 +86,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/rustdesk/rustdesk",
-      "stargazersCount": 136692,
-      "forksCount": 22582,
+      "stargazersCount": 138822,
+      "forksCount": 22936,
       "language": "Rust",
       "topics": [
         "android",
@@ -40,11 +111,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/rustdesk/rustdesk/releases{/id}",
-      "updatedAt": "2026-12-21T11:37:40Z",
+      "updatedAt": "2026-12-31T09:08:41Z",
       "createdAt": "2020-09-28T15:36:08Z",
-      "pushedAt": "2026-12-21T11:38:02Z",
-      "downloadCount": 92781074,
-      "openIssuesCount": 276,
+      "pushedAt": "2026-12-31T03:52:42Z",
+      "downloadCount": 95121729,
+      "openIssuesCount": 323,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -61,9 +132,9 @@
         "publishedAt": "2026-12-08T11:40:02Z"
       },
       "latestReleaseDate": "2026-12-08T11:40:02Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago",
-      "popularityScore": 181856,
+      "releaseRecency": 22,
+      "releaseRecencyText": "Released 22 days ago",
+      "popularityScore": 184694,
       "iconUrl": "https://raw.githubusercontent.com/rustdesk/rustdesk/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -85,64 +156,70 @@
       },
       "categories": [
         "remote-controller",
-        "trending",
-        "new-releases"
+        "trending"
       ]
     },
     {
-      "id": 186733095,
-      "name": "v2rayNG",
-      "fullName": "2dust/v2rayNG",
+      "id": 1206390571,
+      "name": "VoiceStudio",
+      "fullName": "debpalash/VoiceStudio",
       "owner": {
-        "login": "2dust",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/31833384?v=4"
+        "login": "debpalash",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/4178343?v=4"
       },
-      "description": "A V2Ray client for Android, support Xray core and v2fly core",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/2dust/v2rayNG",
-      "stargazersCount": 68157,
-      "forksCount": 8953,
-      "language": "Kotlin",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/debpalash/VoiceStudio",
+      "stargazersCount": 138549,
+      "forksCount": 15547,
+      "language": "Python",
       "topics": [
-        "android",
-        "proxy",
-        "shadowsocks",
-        "socks5",
-        "trojan",
-        "v2fly",
-        "v2ray",
-        "vless",
-        "vmess",
-        "vpn",
-        "xray",
-        "xtls"
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
       ],
-      "releasesUrl": "https://api.github.com/repos/2dust/v2rayNG/releases{/id}",
-      "updatedAt": "2026-12-21T11:39:58Z",
-      "createdAt": "2019-05-15T02:15:31Z",
-      "pushedAt": "2026-12-18T09:19:20Z",
-      "downloadCount": 48911289,
-      "openIssuesCount": 32,
+      "releasesUrl": "https://api.github.com/repos/debpalash/VoiceStudio/releases{/id}",
+      "updatedAt": "2026-12-31T09:20:07Z",
+      "createdAt": "2026-04-09T21:40:26Z",
+      "pushedAt": "2026-12-31T05:48:45Z",
+      "downloadCount": 6514350,
+      "openIssuesCount": 18,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "2.3.15",
-          "publishedAt": "2026-11-01T06:59:32Z"
+          "tag": "v0.6.3",
+          "publishedAt": "2026-12-24T11:13:28Z"
         }
       },
       "androidApk": {
-        "tag": "2.3.15",
-        "fileName": "v2rayNG_2.3.15-fdroid_universal.apk",
-        "apkUrl": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_universal.apk",
-        "size": 71869421,
-        "publishedAt": "2026-11-01T06:59:32Z"
+        "tag": "v0.6.3",
+        "fileName": "VoiceStudio-0.6.3-android.apk",
+        "apkUrl": "https://github.com/debpalash/VoiceStudio/releases/download/v0.6.3/VoiceStudio-0.6.3-android.apk",
+        "size": 141023312,
+        "publishedAt": "2026-12-24T11:13:28Z"
       },
-      "latestReleaseDate": "2026-11-01T06:59:32Z",
-      "releaseRecency": 50,
-      "releaseRecencyText": "Released 50 days ago",
-      "popularityScore": 86063,
-      "iconUrl": "https://raw.githubusercontent.com/2dust/v2rayNG/master/fastlane/metadata/android/en-US/images/icon.png",
+      "latestReleaseDate": "2026-12-24T11:13:28Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "popularityScore": 169643,
+      "iconUrl": "https://raw.githubusercontent.com/debpalash/VoiceStudio/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -159,7 +236,228 @@
         "checkedAt": null
       },
       "categories": [
-        "vpn",
+        "ai-chat",
+        "music-audio",
+        "video-players",
+        "reading",
+        "productivity",
+        "trending"
+      ]
+    },
+    {
+      "id": 455229168,
+      "name": "immich",
+      "fullName": "immich-app/immich",
+      "owner": {
+        "login": "immich-app",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/109746326?v=4"
+      },
+      "description": "High performance self-hosted photo and video management solution.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/immich-app/immich",
+      "stargazersCount": 124904,
+      "forksCount": 8154,
+      "language": "TypeScript",
+      "topics": [
+        "backup-tool",
+        "flutter",
+        "google-photos",
+        "google-photos-alternative",
+        "javascript",
+        "mobile-app",
+        "nestjs",
+        "nodejs",
+        "photo-gallery",
+        "photos",
+        "photos-management",
+        "self-hosted",
+        "svelte",
+        "sveltekit",
+        "typescript",
+        "videos"
+      ],
+      "releasesUrl": "https://api.github.com/repos/immich-app/immich/releases{/id}",
+      "updatedAt": "2026-12-31T08:50:11Z",
+      "createdAt": "2022-02-03T15:56:27Z",
+      "pushedAt": "2026-12-31T06:18:10Z",
+      "downloadCount": 7273847,
+      "openIssuesCount": 717,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.0.1",
+          "publishedAt": "2026-12-21T18:21:58Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.0.1",
+        "fileName": "app-arm64-v8a-release.apk",
+        "apkUrl": "https://github.com/immich-app/immich/releases/download/v4.0.1/app-arm64-v8a-release.apk",
+        "size": 73990043,
+        "publishedAt": "2026-12-21T18:21:58Z"
+      },
+      "latestReleaseDate": "2026-12-21T18:21:58Z",
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "popularityScore": 141212,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "gallery",
+        "video-players",
+        "trending"
+      ]
+    },
+    {
+      "id": 15634981,
+      "name": "godot",
+      "fullName": "godotengine/godot",
+      "owner": {
+        "login": "godotengine",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/6318500?v=4"
+      },
+      "description": "Godot Engine – Multi-platform 2D and 3D game engine",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/godotengine/godot",
+      "stargazersCount": 123283,
+      "forksCount": 28227,
+      "language": "C++",
+      "topics": [
+        "game-development",
+        "game-engine",
+        "gamedev",
+        "godot",
+        "godotengine",
+        "multi-platform",
+        "open-source"
+      ],
+      "releasesUrl": "https://api.github.com/repos/godotengine/godot/releases{/id}",
+      "updatedAt": "2026-12-31T09:11:03Z",
+      "createdAt": "2014-01-04T16:05:36Z",
+      "pushedAt": "2026-12-27T14:14:55Z",
+      "downloadCount": 33934794,
+      "openIssuesCount": 19462,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "4.8-stable",
+          "publishedAt": "2026-12-10T19:16:23Z"
+        }
+      },
+      "androidApk": {
+        "tag": "4.8-stable",
+        "fileName": "Godot_v4.8-stable_android_editor.apk",
+        "apkUrl": "https://github.com/godotengine/godot/releases/download/4.8-stable/Godot_v4.8-stable_android_editor.apk",
+        "size": 627086184,
+        "publishedAt": "2026-12-10T19:16:23Z"
+      },
+      "latestReleaseDate": "2026-12-10T19:16:23Z",
+      "releaseRecency": 20,
+      "releaseRecencyText": "Released 20 days ago",
+      "popularityScore": 179737,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "development",
+        "graphics",
+        "trending"
+      ]
+    },
+    {
+      "id": 578822531,
+      "name": "localsend",
+      "fullName": "localsend/localsend",
+      "owner": {
+        "login": "localsend",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/120677616?v=4"
+      },
+      "description": "An open-source cross-platform alternative to AirDrop",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/localsend/localsend",
+      "stargazersCount": 107520,
+      "forksCount": 6343,
+      "language": "Dart",
+      "topics": [
+        "dart",
+        "file-sharing",
+        "flutter",
+        "flutter-apps"
+      ],
+      "releasesUrl": "https://api.github.com/repos/localsend/localsend/releases{/id}",
+      "updatedAt": "2026-12-31T09:19:53Z",
+      "createdAt": "2022-12-16T00:46:07Z",
+      "pushedAt": "2026-12-25T20:56:49Z",
+      "downloadCount": 18989801,
+      "openIssuesCount": 1236,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.19.1",
+          "publishedAt": "2026-12-12T13:22:09Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.19.1",
+        "fileName": "LocalSend-1.19.1-android-arm64v8.apk",
+        "apkUrl": "https://github.com/localsend/localsend/releases/download/v1.19.1/LocalSend-1.19.1-android-arm64v8.apk",
+        "size": 46890169,
+        "publishedAt": "2026-12-12T13:22:09Z"
+      },
+      "latestReleaseDate": "2026-12-12T13:22:09Z",
+      "releaseRecency": 18,
+      "releaseRecencyText": "Released 18 days ago",
+      "popularityScore": 120206,
+      "iconUrl": "https://raw.githubusercontent.com/localsend/localsend/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "9e392521bab55d38a893b506da66700a5712b874fea63182932ed0b8aa8ccf2d",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T08:51:56Z"
+      },
+      "categories": [
+        "file-transfer",
         "trending"
       ]
     },
@@ -171,11 +469,11 @@
         "login": "ccch1mneyyy",
         "avatarUrl": "https://avatars.githubusercontent.com/u/268149062?v=4"
       },
-      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ccch1mneyyy/dsh-Go",
-      "stargazersCount": 68142,
-      "forksCount": 2582,
+      "stargazersCount": 86619,
+      "forksCount": 3577,
       "language": "Dart",
       "topics": [
         "ai-agent",
@@ -191,30 +489,30 @@
         "llm"
       ],
       "releasesUrl": "https://api.github.com/repos/ccch1mneyyy/dsh-Go/releases{/id}",
-      "updatedAt": "2026-12-21T11:41:29Z",
+      "updatedAt": "2026-12-31T09:19:09Z",
       "createdAt": "2026-10-25T08:09:52Z",
-      "pushedAt": "2026-12-21T07:36:21Z",
-      "downloadCount": 2219050,
-      "openIssuesCount": 1911,
+      "pushedAt": "2026-12-30T18:43:01Z",
+      "downloadCount": 2733509,
+      "openIssuesCount": 2291,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.2.0",
-          "publishedAt": "2026-12-20T14:20:57Z"
+          "tag": "v2.3.3",
+          "publishedAt": "2026-12-23T10:23:40Z"
         }
       },
       "androidApk": {
-        "tag": "v2.2.0",
-        "fileName": "dsh-go-2.2.0-arm64.apk",
-        "apkUrl": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.2.0/dsh-go-2.2.0-arm64.apk",
-        "size": 292019543,
-        "publishedAt": "2026-12-20T14:20:57Z"
+        "tag": "v2.3.3",
+        "fileName": "dsh-go-2.3.3-arm64.apk",
+        "apkUrl": "https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.3.3/dsh-go-2.3.3-arm64.apk",
+        "size": 292922234,
+        "publishedAt": "2026-12-23T10:23:40Z"
       },
-      "latestReleaseDate": "2026-12-20T14:20:57Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "popularityScore": 73306,
+      "latestReleaseDate": "2026-12-23T10:23:40Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "popularityScore": 93773,
       "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -238,6 +536,229 @@
       ]
     },
     {
+      "id": 377496562,
+      "name": "AppFlowy",
+      "fullName": "AppFlowy-IO/AppFlowy",
+      "owner": {
+        "login": "AppFlowy-IO",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/86002201?v=4"
+      },
+      "description": "Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/AppFlowy-IO/AppFlowy",
+      "stargazersCount": 81124,
+      "forksCount": 6557,
+      "language": "Dart",
+      "topics": [
+        "blog",
+        "confluence-alternative",
+        "content-management",
+        "content-services",
+        "documentation",
+        "flutter",
+        "note-taking",
+        "notion-alternative",
+        "project-management",
+        "task-management",
+        "team-collaboration",
+        "wiki"
+      ],
+      "releasesUrl": "https://api.github.com/repos/AppFlowy-IO/AppFlowy/releases{/id}",
+      "updatedAt": "2026-12-31T09:18:54Z",
+      "createdAt": "2021-06-16T12:56:48Z",
+      "pushedAt": "2026-12-23T00:41:54Z",
+      "downloadCount": 7787823,
+      "openIssuesCount": 821,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "0.16.0",
+          "publishedAt": "2026-12-23T00:41:54Z"
+        }
+      },
+      "androidApk": {
+        "tag": "0.16.0",
+        "fileName": "AppFlowy-0.16.0-android.apk",
+        "apkUrl": "https://github.com/AppFlowy-IO/AppFlowy/releases/download/0.16.0/AppFlowy-0.16.0-android.apk",
+        "size": 246851828,
+        "publishedAt": "2026-12-23T00:41:54Z"
+      },
+      "latestReleaseDate": "2026-12-23T00:41:54Z",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "popularityScore": 94238,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "note",
+        "writing",
+        "trending"
+      ]
+    },
+    {
+      "id": 678716433,
+      "name": "FlClash",
+      "fullName": "concord-net/FlClash",
+      "owner": {
+        "login": "concord-net",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/361377415?v=4"
+      },
+      "description": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/concord-net/FlClash",
+      "stargazersCount": 74842,
+      "forksCount": 4985,
+      "language": "Dart",
+      "topics": [
+        "clash",
+        "clash-meta",
+        "flutter",
+        "hysteria",
+        "multi-platform",
+        "proxy",
+        "v2ray",
+        "vless",
+        "vpn"
+      ],
+      "releasesUrl": "https://api.github.com/repos/concord-net/FlClash/releases{/id}",
+      "updatedAt": "2026-12-31T09:18:52Z",
+      "createdAt": "2023-08-15T07:47:22Z",
+      "pushedAt": "2026-12-23T07:27:31Z",
+      "downloadCount": 23091334,
+      "openIssuesCount": 251,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.9.7",
+          "publishedAt": "2026-12-20T19:27:15Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.9.7",
+        "fileName": "FlClash-0.9.7-android-arm64.apk",
+        "apkUrl": "https://github.com/concord-net/FlClash/releases/download/v0.9.7/FlClash-0.9.7-android-arm64.apk",
+        "size": 49893320,
+        "publishedAt": "2026-12-20T19:27:15Z"
+      },
+      "latestReleaseDate": "2026-12-20T19:27:15Z",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "popularityScore": 84812,
+      "iconUrl": "https://raw.githubusercontent.com/concord-net/FlClash/main/android/app/src/main/ic_launcher-playstore.png",
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "691d481b8d6737070501470db54590cee123d3730170466b35f1615f61a8d5ce",
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T08:51:57Z"
+      },
+      "categories": [
+        "vpn",
+        "trending"
+      ]
+    },
+    {
+      "id": 186733095,
+      "name": "v2rayNG",
+      "fullName": "2dust/v2rayNG",
+      "owner": {
+        "login": "2dust",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/31833384?v=4"
+      },
+      "description": "A V2Ray client for Android, support Xray core and v2fly core",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/2dust/v2rayNG",
+      "stargazersCount": 68897,
+      "forksCount": 9045,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "proxy",
+        "shadowsocks",
+        "socks5",
+        "trojan",
+        "v2fly",
+        "v2ray",
+        "vless",
+        "vmess",
+        "vpn",
+        "xray",
+        "xtls"
+      ],
+      "releasesUrl": "https://api.github.com/repos/2dust/v2rayNG/releases{/id}",
+      "updatedAt": "2026-12-31T09:04:45Z",
+      "createdAt": "2019-05-15T02:15:31Z",
+      "pushedAt": "2026-12-31T09:00:22Z",
+      "downloadCount": 49184737,
+      "openIssuesCount": 23,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.3.15",
+          "publishedAt": "2026-11-01T06:59:32Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.3.15",
+        "fileName": "v2rayNG_2.3.15-fdroid_universal.apk",
+        "apkUrl": "https://github.com/2dust/v2rayNG/releases/download/2.3.15/v2rayNG_2.3.15-fdroid_universal.apk",
+        "size": 71869421,
+        "publishedAt": "2026-11-01T06:59:32Z"
+      },
+      "latestReleaseDate": "2026-11-01T06:59:32Z",
+      "releaseRecency": 60,
+      "releaseRecencyText": "Released 60 days ago",
+      "popularityScore": 86987,
+      "iconUrl": "https://raw.githubusercontent.com/2dust/v2rayNG/master/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "trending"
+      ]
+    },
+    {
       "id": 44804216,
       "name": "termux-app",
       "fullName": "termux/termux-app",
@@ -248,8 +769,8 @@
       "description": "Termux - a terminal emulator application for Android OS extendible by variety of packages.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/termux/termux-app",
-      "stargazersCount": 67569,
-      "forksCount": 8801,
+      "stargazersCount": 68302,
+      "forksCount": 8935,
       "language": "Java",
       "topics": [
         "android",
@@ -259,11 +780,11 @@
         "termux"
       ],
       "releasesUrl": "https://api.github.com/repos/termux/termux-app/releases{/id}",
-      "updatedAt": "2026-12-21T11:21:15Z",
+      "updatedAt": "2026-12-31T09:03:03Z",
       "createdAt": "2015-10-23T09:42:46Z",
       "pushedAt": "2026-12-19T23:24:42Z",
-      "downloadCount": 12018694,
-      "openIssuesCount": 664,
+      "downloadCount": 12228207,
+      "openIssuesCount": 686,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -280,9 +801,9 @@
         "publishedAt": "2025-05-22T22:47:26Z"
       },
       "latestReleaseDate": "2025-05-22T22:47:26Z",
-      "releaseRecency": 577,
-      "releaseRecencyText": "Released 577 days ago",
-      "popularityScore": 85171,
+      "releaseRecency": 587,
+      "releaseRecencyText": "Released 587 days ago",
+      "popularityScore": 86172,
       "iconUrl": "https://raw.githubusercontent.com/termux/termux-app/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -305,6 +826,283 @@
       ]
     },
     {
+      "id": 620936652,
+      "name": "gpt4free",
+      "fullName": "xtekky/gpt4free",
+      "owner": {
+        "login": "xtekky",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/98614666?v=4"
+      },
+      "description": "The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/xtekky/gpt4free",
+      "stargazersCount": 67282,
+      "forksCount": 13397,
+      "language": "Python",
+      "topics": [
+        "chatbot",
+        "chatbots",
+        "chatgpt",
+        "chatgpt-4",
+        "chatgpt-api",
+        "chatgpt-free",
+        "chatgpt4",
+        "deepseek",
+        "deepseek-api",
+        "deepseek-r1",
+        "gpt",
+        "gpt-4",
+        "gpt-4o",
+        "gpt4",
+        "gpt4-api",
+        "language-model",
+        "openai",
+        "openai-api",
+        "openai-chatgpt",
+        "reverse-engineering"
+      ],
+      "releasesUrl": "https://api.github.com/repos/xtekky/gpt4free/releases{/id}",
+      "updatedAt": "2026-12-31T08:31:34Z",
+      "createdAt": "2023-03-29T17:00:43Z",
+      "pushedAt": "2026-12-30T21:54:06Z",
+      "downloadCount": 72162,
+      "openIssuesCount": 6,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v9.3.4",
+          "publishedAt": "2026-12-28T02:26:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v9.3.4",
+        "fileName": "g4f-app-v9.3.4.apk",
+        "apkUrl": "https://github.com/xtekky/gpt4free/releases/download/v9.3.4/g4f-app-v9.3.4.apk",
+        "size": 20712161,
+        "publishedAt": "2026-12-28T02:26:38Z"
+      },
+      "latestReleaseDate": "2026-12-28T02:26:38Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "popularityScore": 94076,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "trending"
+      ]
+    },
+    {
+      "id": 67702184,
+      "name": "Magisk",
+      "fullName": "topjohnwu/Magisk",
+      "owner": {
+        "login": "topjohnwu",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/7337301?v=4"
+      },
+      "description": "The Magic Mask for Android",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/topjohnwu/Magisk",
+      "stargazersCount": 65257,
+      "forksCount": 20054,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/topjohnwu/Magisk/releases{/id}",
+      "updatedAt": "2026-12-31T08:16:26Z",
+      "createdAt": "2016-09-08T12:42:53Z",
+      "pushedAt": "2026-12-27T15:39:19Z",
+      "downloadCount": 175376086,
+      "openIssuesCount": 71,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v31.1",
+          "publishedAt": "2026-10-25T02:03:45Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v31.1",
+        "fileName": "Magisk-v31.1.apk",
+        "apkUrl": "https://github.com/topjohnwu/Magisk/releases/download/v31.1/Magisk-v31.1.apk",
+        "size": 10679283,
+        "publishedAt": "2026-10-25T02:03:45Z"
+      },
+      "latestReleaseDate": "2026-10-25T02:03:45Z",
+      "releaseRecency": 67,
+      "releaseRecencyText": "Released 67 days ago",
+      "popularityScore": 105365,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "app-manager",
+        "system",
+        "trending"
+      ]
+    },
+    {
+      "id": 29219243,
+      "name": "fanqiang",
+      "fullName": "bannedbook/fanqiang",
+      "owner": {
+        "login": "bannedbook",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/4361923?v=4"
+      },
+      "description": "翻墙-科学上网",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/bannedbook/fanqiang",
+      "stargazersCount": 59685,
+      "forksCount": 8913,
+      "language": "Kotlin",
+      "topics": [
+        "brook",
+        "daze",
+        "fanqiang",
+        "goflyway",
+        "lightsocks",
+        "proxy",
+        "psiphon",
+        "shadowsocks",
+        "ssr",
+        "trojan",
+        "v2ray"
+      ],
+      "releasesUrl": "https://api.github.com/repos/bannedbook/fanqiang/releases{/id}",
+      "updatedAt": "2026-12-31T09:15:24Z",
+      "createdAt": "2015-01-14T00:34:25Z",
+      "pushedAt": "2026-12-01T06:56:06Z",
+      "downloadCount": 42372,
+      "openIssuesCount": 331,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "FQNews-v1.3.8",
+          "publishedAt": "2024-08-18T07:10:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "FQNews-v1.3.8",
+        "fileName": "fqnews2.apk",
+        "apkUrl": "https://github.com/bannedbook/fanqiang/releases/download/FQNews-v1.3.8/fqnews2.apk",
+        "size": 46311688,
+        "publishedAt": "2024-08-18T07:10:04Z"
+      },
+      "latestReleaseDate": "2024-08-18T07:10:04Z",
+      "releaseRecency": 865,
+      "releaseRecencyText": "Released 865 days ago",
+      "popularityScore": 77511,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "vpn",
+        "trending"
+      ]
+    },
+    {
+      "id": 500719319,
+      "name": "ClashMetaForAndroid",
+      "fullName": "MetaCubeX/ClashMetaForAndroid",
+      "owner": {
+        "login": "MetaCubeX",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/84378451?v=4"
+      },
+      "description": "A rule-based tunnel for Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid",
+      "stargazersCount": 52728,
+      "forksCount": 3238,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/MetaCubeX/ClashMetaForAndroid/releases{/id}",
+      "updatedAt": "2026-12-31T09:10:44Z",
+      "createdAt": "2022-06-07T06:38:00Z",
+      "pushedAt": "2026-12-31T07:31:34Z",
+      "downloadCount": 11500851,
+      "openIssuesCount": 69,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.11.39",
+          "publishedAt": "2026-12-24T13:35:55Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.11.39",
+        "fileName": "cmfa-2.11.39-meta-universal-release.apk",
+        "apkUrl": "https://github.com/MetaCubeX/ClashMetaForAndroid/releases/download/v2.11.39/cmfa-2.11.39-meta-universal-release.apk",
+        "size": 131599159,
+        "publishedAt": "2026-12-24T13:35:55Z"
+      },
+      "latestReleaseDate": "2026-12-24T13:35:55Z",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "popularityScore": 59204,
+      "iconUrl": "https://raw.githubusercontent.com/MetaCubeX/ClashMetaForAndroid/main/app/src/main/ic_launcher-playstore.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "trending"
+      ]
+    },
+    {
       "id": 338719962,
       "name": "spotube",
       "fullName": "team-spotube/spotube",
@@ -315,49 +1113,51 @@
       "description": "🎧 Open source music streaming app! Available for both desktop & mobile!",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/team-spotube/spotube",
-      "stargazersCount": 51465,
-      "forksCount": 2468,
+      "stargazersCount": 51665,
+      "forksCount": 2497,
       "language": "Kotlin",
       "topics": [
         "android",
         "android-client",
         "android-music-player",
+        "compose-multiplatform",
         "desktop-client",
         "fdroid",
-        "flutter",
-        "flutter-desktop",
+        "ios",
+        "kotlin",
         "linux",
         "macos",
         "music",
         "music-player",
+        "nucleus",
         "windows",
         "youtube"
       ],
       "releasesUrl": "https://api.github.com/repos/team-spotube/spotube/releases{/id}",
-      "updatedAt": "2026-12-21T09:54:41Z",
+      "updatedAt": "2026-12-31T09:11:19Z",
       "createdAt": "2021-02-14T03:17:58Z",
-      "pushedAt": "2026-12-20T12:48:33Z",
-      "downloadCount": 5680119,
-      "openIssuesCount": 463,
+      "pushedAt": "2026-12-27T10:13:25Z",
+      "downloadCount": 5741401,
+      "openIssuesCount": 492,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v6.2.0",
-          "publishedAt": "2026-12-08T03:28:41Z"
+          "tag": "v6.3.0",
+          "publishedAt": "2026-12-25T16:44:32Z"
         }
       },
       "androidApk": {
-        "tag": "v6.2.0",
+        "tag": "v6.3.0",
         "fileName": "Spotube-android-all-arch.apk",
-        "apkUrl": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-android-all-arch.apk",
-        "size": 94834905,
-        "publishedAt": "2026-12-08T03:28:41Z"
+        "apkUrl": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-android-all-arch.apk",
+        "size": 98132986,
+        "publishedAt": "2026-12-25T16:44:32Z"
       },
-      "latestReleaseDate": "2026-12-08T03:28:41Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago",
-      "popularityScore": 56401,
+      "latestReleaseDate": "2026-12-25T16:44:32Z",
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "popularityScore": 56659,
       "iconUrl": "https://raw.githubusercontent.com/team-spotube/spotube/master/metadata/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -380,8 +1180,158 @@
         "video-players",
         "online-media-player",
         "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 615869301,
+      "name": "LocalAI",
+      "fullName": "mudler/LocalAI",
+      "owner": {
+        "login": "mudler",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/2420543?v=4"
+      },
+      "description": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/mudler/LocalAI",
+      "stargazersCount": 51247,
+      "forksCount": 4762,
+      "language": "Go",
+      "topics": [
+        "agents",
+        "ai",
+        "api",
+        "audio-generation",
+        "decentralized",
+        "distributed",
+        "image-generation",
+        "libp2p",
+        "llama",
+        "llm",
+        "mcp",
+        "musicgen",
+        "object-detection",
+        "rerank",
+        "stable-diffusion",
+        "text-generation",
+        "tts"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mudler/LocalAI/releases{/id}",
+      "updatedAt": "2026-12-31T09:18:59Z",
+      "createdAt": "2023-03-18T22:58:02Z",
+      "pushedAt": "2026-12-31T09:10:04Z",
+      "downloadCount": 1042931,
+      "openIssuesCount": 316,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.3.1",
+          "publishedAt": "2026-12-23T17:11:33Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.3.1",
+        "fileName": "LocalAI-Android-experimental-debug-key.apk",
+        "apkUrl": "https://github.com/mudler/LocalAI/releases/download/v5.3.1/LocalAI-Android-experimental-debug-key.apk",
+        "size": 31810444,
+        "publishedAt": "2026-12-23T17:11:33Z"
+      },
+      "latestReleaseDate": "2026-12-23T17:11:33Z",
+      "releaseRecency": 7,
+      "releaseRecencyText": "Released 7 days ago",
+      "popularityScore": 60771,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ai-chat",
+        "video-players",
         "trending",
         "new-releases"
+      ]
+    },
+    {
+      "id": 798049841,
+      "name": "Kazumi",
+      "fullName": "Predidit/Kazumi",
+      "owner": {
+        "login": "Predidit",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/34627277?v=4"
+      },
+      "description": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/Predidit/Kazumi",
+      "stargazersCount": 47354,
+      "forksCount": 1646,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "cross-platform",
+        "danmaku",
+        "flutter",
+        "ios",
+        "linux-desktop",
+        "macos",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/Predidit/Kazumi/releases{/id}",
+      "updatedAt": "2026-12-31T08:50:47Z",
+      "createdAt": "2024-05-09T01:56:22Z",
+      "pushedAt": "2026-12-30T02:58:23Z",
+      "downloadCount": 8492568,
+      "openIssuesCount": 726,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.5.2",
+          "publishedAt": "2026-12-28T12:51:57Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.5.2",
+        "fileName": "Kazumi_android_2.5.2.apk",
+        "apkUrl": "https://github.com/Predidit/Kazumi/releases/download/2.5.2/Kazumi_android_2.5.2.apk",
+        "size": 32792812,
+        "publishedAt": "2026-12-28T12:51:57Z"
+      },
+      "latestReleaseDate": "2026-12-28T12:51:57Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "popularityScore": 50646,
+      "iconUrl": "https://raw.githubusercontent.com/Predidit/Kazumi/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "streaming-app",
+        "trending"
       ]
     },
     {
@@ -395,8 +1345,8 @@
       "description": "基于无障碍，高级选择器，订阅规则的自定义屏幕点击安卓应用 | An Android APP with custom screen tapping based on Accessibility, Advanced Selectors, and Subscription Rules",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/gkd-kit/gkd",
-      "stargazersCount": 46673,
-      "forksCount": 2196,
+      "stargazersCount": 47064,
+      "forksCount": 2209,
       "language": "Kotlin",
       "topics": [
         "accessibility",
@@ -412,11 +1362,11 @@
         "webassembly"
       ],
       "releasesUrl": "https://api.github.com/repos/gkd-kit/gkd/releases{/id}",
-      "updatedAt": "2026-12-21T11:20:02Z",
+      "updatedAt": "2026-12-31T09:06:37Z",
       "createdAt": "2023-07-04T03:59:15Z",
       "pushedAt": "2026-11-13T07:36:02Z",
-      "downloadCount": 719082,
-      "openIssuesCount": 15,
+      "downloadCount": 732492,
+      "openIssuesCount": 18,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -433,9 +1383,9 @@
         "publishedAt": "2026-11-13T07:44:00Z"
       },
       "latestReleaseDate": "2026-11-13T07:44:00Z",
-      "releaseRecency": 38,
-      "releaseRecencyText": "Released 38 days ago",
-      "popularityScore": 51065,
+      "releaseRecency": 48,
+      "releaseRecencyText": "Released 48 days ago",
+      "popularityScore": 51482,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -460,80 +1410,6 @@
       ]
     },
     {
-      "id": 798049841,
-      "name": "Kazumi",
-      "fullName": "Predidit/Kazumi",
-      "owner": {
-        "login": "Predidit",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/34627277?v=4"
-      },
-      "description": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Predidit/Kazumi",
-      "stargazersCount": 46638,
-      "forksCount": 1631,
-      "language": "Dart",
-      "topics": [
-        "android",
-        "cross-platform",
-        "danmaku",
-        "flutter",
-        "ios",
-        "linux-desktop",
-        "macos",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Predidit/Kazumi/releases{/id}",
-      "updatedAt": "2026-12-21T11:35:30Z",
-      "createdAt": "2024-05-09T01:56:22Z",
-      "pushedAt": "2026-12-21T06:02:14Z",
-      "downloadCount": 8288914,
-      "openIssuesCount": 715,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "2.5.0",
-          "publishedAt": "2026-12-13T11:51:25Z"
-        }
-      },
-      "androidApk": {
-        "tag": "2.5.0",
-        "fileName": "Kazumi_android_2.5.0.apk",
-        "apkUrl": "https://github.com/Predidit/Kazumi/releases/download/2.5.0/Kazumi_android_2.5.0.apk",
-        "size": 32862444,
-        "publishedAt": "2026-12-13T11:51:25Z"
-      },
-      "latestReleaseDate": "2026-12-13T11:51:25Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
-      "popularityScore": 49900,
-      "iconUrl": "https://raw.githubusercontent.com/Predidit/Kazumi/main/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v1",
-          "v2+"
-        ],
-        "sha256": "786f9b6d67ce74e423ee8baf6a00991d735541874baf46ff223fe3995f63ea6f",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-21T08:51:57Z"
-      },
-      "categories": [
-        "streaming-app",
-        "trending",
-        "new-releases"
-      ]
-    },
-    {
       "id": 41889031,
       "name": "NewPipe",
       "fullName": "TeamNewPipe/NewPipe",
@@ -544,8 +1420,8 @@
       "description": "A libre lightweight streaming front-end for Android.",
       "defaultBranch": "dev",
       "htmlUrl": "https://github.com/TeamNewPipe/NewPipe",
-      "stargazersCount": 41541,
-      "forksCount": 4132,
+      "stargazersCount": 41729,
+      "forksCount": 4181,
       "language": "Java",
       "topics": [
         "4k",
@@ -561,30 +1437,30 @@
         "youtube-video"
       ],
       "releasesUrl": "https://api.github.com/repos/TeamNewPipe/NewPipe/releases{/id}",
-      "updatedAt": "2026-12-21T11:31:50Z",
+      "updatedAt": "2026-12-31T08:34:29Z",
       "createdAt": "2015-09-03T23:39:26Z",
-      "pushedAt": "2026-12-19T17:42:18Z",
-      "downloadCount": 19058605,
+      "pushedAt": "2026-12-31T00:27:00Z",
+      "downloadCount": 19115491,
       "openIssuesCount": 1451,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.29.3",
-          "publishedAt": "2026-11-10T09:52:10Z"
+          "tag": "v0.29.4",
+          "publishedAt": "2026-12-30T20:58:57Z"
         }
       },
       "androidApk": {
-        "tag": "v0.29.3",
-        "fileName": "NewPipe_v0.29.3.apk",
-        "apkUrl": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.3/NewPipe_v0.29.3.apk",
-        "size": 16980865,
-        "publishedAt": "2026-11-10T09:52:10Z"
+        "tag": "v0.29.4",
+        "fileName": "NewPipe_v0.29.4.apk",
+        "apkUrl": "https://github.com/TeamNewPipe/NewPipe/releases/download/v0.29.4/NewPipe_v0.29.4.apk",
+        "size": 17554749,
+        "publishedAt": "2026-12-30T20:58:57Z"
       },
-      "latestReleaseDate": "2026-11-10T09:52:10Z",
-      "releaseRecency": 41,
-      "releaseRecencyText": "Released 41 days ago",
-      "popularityScore": 49805,
+      "latestReleaseDate": "2026-12-30T20:58:57Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "popularityScore": 50091,
       "iconUrl": "https://raw.githubusercontent.com/TeamNewPipe/NewPipe/dev/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -620,8 +1496,8 @@
       "description": "Browse media content with your own rules on Android TV",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/yuliskov/SmartTube",
-      "stargazersCount": 37421,
-      "forksCount": 2441,
+      "stargazersCount": 37731,
+      "forksCount": 2483,
       "language": "Java",
       "topics": [
         "android",
@@ -633,30 +1509,30 @@
         "rxjava-android"
       ],
       "releasesUrl": "https://api.github.com/repos/yuliskov/SmartTube/releases{/id}",
-      "updatedAt": "2026-12-21T11:36:18Z",
+      "updatedAt": "2026-12-31T09:09:32Z",
       "createdAt": "2020-07-28T12:53:52Z",
-      "pushedAt": "2026-12-20T23:14:59Z",
-      "downloadCount": 4235211,
-      "openIssuesCount": 904,
+      "pushedAt": "2026-12-29T23:20:46Z",
+      "downloadCount": 4387780,
+      "openIssuesCount": 924,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "32.99s",
-          "publishedAt": "2026-12-18T10:20:27Z"
+          "tag": "33.07s",
+          "publishedAt": "2026-12-29T17:15:40Z"
         }
       },
       "androidApk": {
-        "tag": "32.99s",
-        "fileName": "SmartTube_stable_32.99_universal.apk",
-        "apkUrl": "https://github.com/yuliskov/SmartTube/releases/download/32.99s/SmartTube_stable_32.99_universal.apk",
-        "size": 35557414,
-        "publishedAt": "2026-12-18T10:20:27Z"
+        "tag": "33.07s",
+        "fileName": "SmartTube_stable_33.07_universal.apk",
+        "apkUrl": "https://github.com/yuliskov/SmartTube/releases/download/33.07s/SmartTube_stable_33.07_universal.apk",
+        "size": 35602168,
+        "publishedAt": "2026-12-29T17:15:40Z"
       },
-      "latestReleaseDate": "2026-12-18T10:20:27Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "popularityScore": 42303,
+      "latestReleaseDate": "2026-12-29T17:15:40Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "popularityScore": 42697,
       "iconUrl": "https://raw.githubusercontent.com/yuliskov/SmartTube/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -689,18 +1565,18 @@
       "description": "A shadowsocks client for Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/shadowsocks/shadowsocks-android",
-      "stargazersCount": 36899,
-      "forksCount": 11356,
+      "stargazersCount": 36920,
+      "forksCount": 11343,
       "language": "Kotlin",
       "topics": [
         "android",
         "shadowsocks"
       ],
       "releasesUrl": "https://api.github.com/repos/shadowsocks/shadowsocks-android/releases{/id}",
-      "updatedAt": "2026-12-21T08:06:02Z",
+      "updatedAt": "2026-12-31T07:41:08Z",
       "createdAt": "2012-12-16T13:40:29Z",
       "pushedAt": "2026-08-09T11:06:54Z",
-      "downloadCount": 7930995,
+      "downloadCount": 7936097,
       "openIssuesCount": 77,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -718,9 +1594,9 @@
         "publishedAt": "2026-02-10T06:47:17Z"
       },
       "latestReleaseDate": "2026-02-10T06:47:17Z",
-      "releaseRecency": 314,
-      "releaseRecencyText": "Released 314 days ago",
-      "popularityScore": 59611,
+      "releaseRecency": 324,
+      "releaseRecencyText": "Released 324 days ago",
+      "popularityScore": 59606,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -743,6 +1619,87 @@
       ]
     },
     {
+      "id": 643504282,
+      "name": "hiddify-app",
+      "fullName": "hiddify/hiddify-app",
+      "owner": {
+        "login": "hiddify",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/126981719?v=4"
+      },
+      "description": "Multi-platform auto-proxy client, supporting Sing-box, X-ray, TUIC, Hysteria, Reality, Trojan, SSH etc. It’s an open-source, secure and ad-free.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/hiddify/hiddify-app",
+      "stargazersCount": 35602,
+      "forksCount": 3409,
+      "language": "Dart",
+      "topics": [
+        "clash",
+        "clashmeta",
+        "ech",
+        "hysteria",
+        "hysteria2",
+        "proxy",
+        "reality",
+        "shadowsocks",
+        "shadowtls",
+        "sing-box",
+        "singbox",
+        "ssh",
+        "tuic",
+        "v2ray",
+        "vless",
+        "vmess",
+        "wireguard",
+        "xray"
+      ],
+      "releasesUrl": "https://api.github.com/repos/hiddify/hiddify-app/releases{/id}",
+      "updatedAt": "2026-12-31T09:18:26Z",
+      "createdAt": "2023-05-21T11:30:14Z",
+      "pushedAt": "2026-12-31T09:06:56Z",
+      "downloadCount": 25759977,
+      "openIssuesCount": 69,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v5.9.15",
+          "publishedAt": "2026-11-19T07:44:59Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v5.9.15",
+        "fileName": "Hiddify-Android-universal.apk",
+        "apkUrl": "https://github.com/hiddify/hiddify-app/releases/download/v5.9.15/Hiddify-Android-universal.apk",
+        "size": 187973042,
+        "publishedAt": "2026-11-19T07:44:59Z"
+      },
+      "latestReleaseDate": "2026-11-19T07:44:59Z",
+      "releaseRecency": 42,
+      "releaseRecencyText": "Released 42 days ago",
+      "popularityScore": 42420,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "skipped_oversize",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": "exceeds_size_cap",
+        "checkedAt": null
+      },
+      "categories": [
+        "development",
+        "remote-controller",
+        "vpn"
+      ]
+    },
+    {
       "id": 481797111,
       "name": "Seal",
       "fullName": "JunkFood02/Seal",
@@ -753,8 +1710,8 @@
       "description": "🦭 Video/Audio Downloader for Android, based on yt-dlp",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/JunkFood02/Seal",
-      "stargazersCount": 31842,
-      "forksCount": 1676,
+      "stargazersCount": 32178,
+      "forksCount": 1701,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -767,11 +1724,11 @@
         "yt-dlp"
       ],
       "releasesUrl": "https://api.github.com/repos/JunkFood02/Seal/releases{/id}",
-      "updatedAt": "2026-12-21T11:20:53Z",
+      "updatedAt": "2026-12-31T08:46:48Z",
       "createdAt": "2022-04-15T01:15:25Z",
-      "pushedAt": "2026-11-25T15:32:33Z",
-      "downloadCount": 10557295,
-      "openIssuesCount": 766,
+      "pushedAt": "2026-12-25T15:32:23Z",
+      "downloadCount": 10623024,
+      "openIssuesCount": 780,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -788,9 +1745,9 @@
         "publishedAt": "2024-10-16T17:00:00Z"
       },
       "latestReleaseDate": "2024-10-16T17:00:00Z",
-      "releaseRecency": 795,
-      "releaseRecencyText": "Released 795 days ago",
-      "popularityScore": 35194,
+      "releaseRecency": 805,
+      "releaseRecencyText": "Released 805 days ago",
+      "popularityScore": 35580,
       "iconUrl": "https://raw.githubusercontent.com/JunkFood02/Seal/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -826,8 +1783,8 @@
       "description": "AirPods liberated from Apple's ecosystem.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/librepods-org/librepods",
-      "stargazersCount": 31340,
-      "forksCount": 1967,
+      "stargazersCount": 31504,
+      "forksCount": 2032,
       "language": "Kotlin",
       "topics": [
         "accessiblity",
@@ -842,11 +1799,11 @@
         "reverse-engineering"
       ],
       "releasesUrl": "https://api.github.com/repos/librepods-org/librepods/releases{/id}",
-      "updatedAt": "2026-12-21T11:28:36Z",
+      "updatedAt": "2026-12-31T07:27:59Z",
       "createdAt": "2024-09-26T19:31:11Z",
       "pushedAt": "2026-12-07T18:48:59Z",
-      "downloadCount": 274009,
-      "openIssuesCount": 420,
+      "downloadCount": 283488,
+      "openIssuesCount": 490,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -863,9 +1820,9 @@
         "publishedAt": "2026-10-16T17:32:45Z"
       },
       "latestReleaseDate": "2026-10-16T17:32:45Z",
-      "releaseRecency": 65,
-      "releaseRecencyText": "Released 65 days ago",
-      "popularityScore": 35274,
+      "releaseRecency": 75,
+      "releaseRecencyText": "Released 75 days ago",
+      "popularityScore": 35568,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -902,8 +1859,8 @@
       "description": "💚 End-to-end encrypted cloud for everything.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ente/ente",
-      "stargazersCount": 31214,
-      "forksCount": 2007,
+      "stargazersCount": 31497,
+      "forksCount": 2053,
       "language": "Dart",
       "topics": [
         "2fa",
@@ -925,30 +1882,30 @@
         "zero-knowledge"
       ],
       "releasesUrl": "https://api.github.com/repos/ente/ente/releases{/id}",
-      "updatedAt": "2026-12-21T10:43:38Z",
+      "updatedAt": "2026-12-31T08:58:43Z",
       "createdAt": "2022-11-01T06:10:25Z",
-      "pushedAt": "2026-12-21T11:27:00Z",
-      "downloadCount": 1568273,
-      "openIssuesCount": 193,
+      "pushedAt": "2026-12-31T08:55:02Z",
+      "downloadCount": 1608267,
+      "openIssuesCount": 200,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "locker-v1.0.15",
-          "publishedAt": "2026-12-21T09:33:32Z"
+          "tag": "photos-v1.3.73",
+          "publishedAt": "2026-12-28T12:04:16Z"
         }
       },
       "androidApk": {
-        "tag": "locker-v1.0.15",
-        "fileName": "ente-locker-v1.0.15.apk",
-        "apkUrl": "https://github.com/ente/ente/releases/download/locker-v1.0.15/ente-locker-v1.0.15.apk",
-        "size": 232249965,
-        "publishedAt": "2026-12-21T09:33:32Z"
+        "tag": "photos-v1.3.73",
+        "fileName": "ente-photos-v1.3.73.apk",
+        "apkUrl": "https://github.com/ente/ente/releases/download/photos-v1.3.73/ente-photos-v1.3.73.apk",
+        "size": 336976712,
+        "publishedAt": "2026-12-28T12:04:16Z"
       },
-      "latestReleaseDate": "2026-12-21T09:33:32Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "popularityScore": 35228,
+      "latestReleaseDate": "2026-12-28T12:04:16Z",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "popularityScore": 35603,
       "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -970,58 +1927,58 @@
         "gallery",
         "password-2fa",
         "security",
-        "trending",
-        "new-releases"
+        "trending"
       ]
     },
     {
-      "id": 471494981,
-      "name": "revanced-manager",
-      "fullName": "ReVanced/revanced-manager",
+      "id": 527600676,
+      "name": "MusicFree",
+      "fullName": "maotoumao/MusicFree",
       "owner": {
-        "login": "ReVanced",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/101597779?v=4"
+        "login": "maotoumao",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/31655147?v=4"
       },
-      "description": "💊 Application to use ReVanced on Android ",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ReVanced/revanced-manager",
-      "stargazersCount": 30520,
-      "forksCount": 1204,
-      "language": "Kotlin",
+      "description": "插件化、定制化、无广告的免费音乐播放器",
+      "defaultBranch": "master",
+      "htmlUrl": "https://github.com/maotoumao/MusicFree",
+      "stargazersCount": 30822,
+      "forksCount": 2179,
+      "language": "TypeScript",
       "topics": [
-        "android",
-        "jetpack-compose",
-        "manager",
-        "modding",
-        "patching",
-        "revanced"
+        "free",
+        "music-player",
+        "musicfree",
+        "plugin",
+        "react",
+        "react-native",
+        "typescript"
       ],
-      "releasesUrl": "https://api.github.com/repos/ReVanced/revanced-manager/releases{/id}",
-      "updatedAt": "2026-12-21T09:54:26Z",
-      "createdAt": "2022-03-18T19:38:55Z",
-      "pushedAt": "2026-07-29T18:18:23Z",
-      "downloadCount": 29107849,
-      "openIssuesCount": 252,
+      "releasesUrl": "https://api.github.com/repos/maotoumao/MusicFree/releases{/id}",
+      "updatedAt": "2026-12-31T08:42:32Z",
+      "createdAt": "2022-08-22T14:29:32Z",
+      "pushedAt": "2026-12-26T14:21:11Z",
+      "downloadCount": 406912,
+      "openIssuesCount": 16,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.6.0",
-          "publishedAt": "2026-04-26T13:06:56Z"
+          "tag": "v1.0.2",
+          "publishedAt": "2026-12-20T08:36:13Z"
         }
       },
       "androidApk": {
-        "tag": "v2.6.0",
-        "fileName": "revanced-manager-2.6.0.apk",
-        "apkUrl": "https://github.com/ReVanced/revanced-manager/releases/download/v2.6.0/revanced-manager-2.6.0.apk",
-        "size": 46860298,
-        "publishedAt": "2026-04-26T13:06:56Z"
+        "tag": "v1.0.2",
+        "fileName": "MusicFree-v1.0.2-universal.apk",
+        "apkUrl": "https://github.com/maotoumao/MusicFree/releases/download/v1.0.2/MusicFree-v1.0.2-universal.apk",
+        "size": 71514912,
+        "publishedAt": "2026-12-20T08:36:13Z"
       },
-      "latestReleaseDate": "2026-04-26T13:06:56Z",
-      "releaseRecency": 238,
-      "releaseRecencyText": "Released 238 days ago",
-      "popularityScore": 32928,
-      "iconUrl": null,
+      "latestReleaseDate": "2026-12-20T08:36:13Z",
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "popularityScore": 35180,
+      "iconUrl": "https://raw.githubusercontent.com/maotoumao/MusicFree/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1038,6 +1995,7 @@
         "checkedAt": null
       },
       "categories": [
+        "local-media-player",
         "trending"
       ]
     },
@@ -1052,8 +2010,8 @@
       "description": "  A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/GopeedLab/gopeed",
-      "stargazersCount": 30257,
-      "forksCount": 1984,
+      "stargazersCount": 30719,
+      "forksCount": 2012,
       "language": "Go",
       "topics": [
         "android",
@@ -1078,11 +2036,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/GopeedLab/gopeed/releases{/id}",
-      "updatedAt": "2026-12-21T11:33:02Z",
+      "updatedAt": "2026-12-31T08:53:03Z",
       "createdAt": "2019-04-21T07:23:32Z",
-      "pushedAt": "2026-12-21T01:52:58Z",
-      "downloadCount": 3250451,
-      "openIssuesCount": 394,
+      "pushedAt": "2026-12-31T04:40:40Z",
+      "downloadCount": 3363609,
+      "openIssuesCount": 380,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1099,9 +2057,9 @@
         "publishedAt": "2026-11-25T23:38:28Z"
       },
       "latestReleaseDate": "2026-11-25T23:38:28Z",
-      "releaseRecency": 25,
-      "releaseRecencyText": "Released 25 days ago",
-      "popularityScore": 34225,
+      "releaseRecency": 35,
+      "releaseRecencyText": "Released 35 days ago",
+      "popularityScore": 34743,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -1127,6 +2085,73 @@
       ]
     },
     {
+      "id": 471494981,
+      "name": "revanced-manager",
+      "fullName": "ReVanced/revanced-manager",
+      "owner": {
+        "login": "ReVanced",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/101597779?v=4"
+      },
+      "description": "💊 Application to use ReVanced on Android ",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/ReVanced/revanced-manager",
+      "stargazersCount": 30593,
+      "forksCount": 1214,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "jetpack-compose",
+        "manager",
+        "modding",
+        "patching",
+        "revanced"
+      ],
+      "releasesUrl": "https://api.github.com/repos/ReVanced/revanced-manager/releases{/id}",
+      "updatedAt": "2026-12-31T06:26:35Z",
+      "createdAt": "2022-03-18T19:38:55Z",
+      "pushedAt": "2026-07-29T18:18:23Z",
+      "downloadCount": 29307665,
+      "openIssuesCount": 255,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v2.6.0",
+          "publishedAt": "2026-04-26T13:06:56Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v2.6.0",
+        "fileName": "revanced-manager-2.6.0.apk",
+        "apkUrl": "https://github.com/ReVanced/revanced-manager/releases/download/v2.6.0/revanced-manager-2.6.0.apk",
+        "size": 46860298,
+        "publishedAt": "2026-04-26T13:06:56Z"
+      },
+      "latestReleaseDate": "2026-04-26T13:06:56Z",
+      "releaseRecency": 248,
+      "releaseRecencyText": "Released 248 days ago",
+      "popularityScore": 33021,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "trending"
+      ]
+    },
+    {
       "id": 337594329,
       "name": "SmsForwarder",
       "fullName": "pppscn/SmsForwarder",
@@ -1137,8 +2162,8 @@
       "description": "短信转发器——监控Android手机短信、来电、APP通知，并根据指定规则转发到其他手机：钉钉群自定义机器人、钉钉企业内机器人、企业微信群机器人、飞书机器人、企业微信应用消息、邮箱、bark、webhook、Telegram机器人、Server酱、PushPlus、手机短信等。包括主动控制服务端与客户端，让你轻松远程发短信、查短信、查通话、查话簿、查电量等。（V3.0 新增）PS.这个APK主要是学习与自用，如有BUG请提ISSUE，同时欢迎大家提PR指正",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/pppscn/SmsForwarder",
-      "stargazersCount": 29732,
-      "forksCount": 3625,
+      "stargazersCount": 29921,
+      "forksCount": 3652,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -1160,10 +2185,10 @@
         "wechatapp"
       ],
       "releasesUrl": "https://api.github.com/repos/pppscn/SmsForwarder/releases{/id}",
-      "updatedAt": "2026-12-21T10:25:18Z",
+      "updatedAt": "2026-12-31T07:24:44Z",
       "createdAt": "2021-02-10T02:23:07Z",
-      "pushedAt": "2026-12-21T01:23:39Z",
-      "downloadCount": 321158,
+      "pushedAt": "2026-12-31T01:18:29Z",
+      "downloadCount": 329786,
       "openIssuesCount": 29,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1181,9 +2206,9 @@
         "publishedAt": "2026-02-14T01:03:00Z"
       },
       "latestReleaseDate": "2026-02-14T01:03:00Z",
-      "releaseRecency": 310,
-      "releaseRecencyText": "Released 310 days ago",
-      "popularityScore": 36982,
+      "releaseRecency": 320,
+      "releaseRecencyText": "Released 320 days ago",
+      "popularityScore": 37225,
       "iconUrl": "https://raw.githubusercontent.com/pppscn/SmsForwarder/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -1210,6 +2235,67 @@
       ]
     },
     {
+      "id": 2990192,
+      "name": "Signal-Android",
+      "fullName": "signalapp/Signal-Android",
+      "owner": {
+        "login": "signalapp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/702459?v=4"
+      },
+      "description": "A private messenger for Android.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/signalapp/Signal-Android",
+      "stargazersCount": 29881,
+      "forksCount": 7009,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/signalapp/Signal-Android/releases{/id}",
+      "updatedAt": "2026-12-31T05:13:18Z",
+      "createdAt": "2011-12-15T20:01:12Z",
+      "pushedAt": "2026-12-18T19:49:00Z",
+      "downloadCount": 1353582,
+      "openIssuesCount": 489,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v8.39.5",
+          "publishedAt": "2026-12-16T22:09:04Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v8.39.5",
+        "fileName": "Signal-Android-github-prod-universal-release-8.39.5.apk",
+        "apkUrl": "https://github.com/signalapp/Signal-Android/releases/download/v8.39.5/Signal-Android-github-prod-universal-release-8.39.5.apk",
+        "size": 118624991,
+        "publishedAt": "2026-12-16T22:09:04Z"
+      },
+      "latestReleaseDate": "2026-12-16T22:09:04Z",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "popularityScore": 43899,
+      "iconUrl": "https://raw.githubusercontent.com/signalapp/Signal-Android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "messaging",
+        "trending"
+      ]
+    },
+    {
       "id": 1075381375,
       "name": "paseo",
       "fullName": "getpaseo/paseo",
@@ -1220,8 +2306,8 @@
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/getpaseo/paseo",
-      "stargazersCount": 28547,
-      "forksCount": 3575,
+      "stargazersCount": 29467,
+      "forksCount": 3707,
       "language": "TypeScript",
       "topics": [
         "ade",
@@ -1241,30 +2327,30 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/getpaseo/paseo/releases{/id}",
-      "updatedAt": "2026-12-21T11:28:12Z",
+      "updatedAt": "2026-12-31T09:11:46Z",
       "createdAt": "2025-10-13T12:27:02Z",
-      "pushedAt": "2026-12-21T11:37:31Z",
-      "downloadCount": 27715559,
-      "openIssuesCount": 2077,
+      "pushedAt": "2026-12-31T07:35:43Z",
+      "downloadCount": 28983198,
+      "openIssuesCount": 2203,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.22.2",
-          "publishedAt": "2026-12-21T07:27:52Z"
+          "tag": "v0.23.2",
+          "publishedAt": "2026-12-30T05:11:18Z"
         }
       },
       "androidApk": {
-        "tag": "v0.22.2",
-        "fileName": "paseo-v0.22.2-android.apk",
-        "apkUrl": "https://github.com/getpaseo/paseo/releases/download/v0.22.2/paseo-v0.22.2-android.apk",
-        "size": 356011393,
-        "publishedAt": "2026-12-21T07:27:52Z"
+        "tag": "v0.23.2",
+        "fileName": "paseo-v0.23.2-android.apk",
+        "apkUrl": "https://github.com/getpaseo/paseo/releases/download/v0.23.2/paseo-v0.23.2-android.apk",
+        "size": 356324129,
+        "publishedAt": "2026-12-30T05:11:18Z"
       },
-      "latestReleaseDate": "2026-12-21T07:27:52Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "popularityScore": 35697,
+      "latestReleaseDate": "2026-12-30T05:11:18Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "popularityScore": 36881,
       "iconUrl": "https://raw.githubusercontent.com/getpaseo/paseo/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -1284,79 +2370,6 @@
       "categories": [
         "ai-chat",
         "development",
-        "trending",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 743704912,
-      "name": "mihon",
-      "fullName": "mihonapp/mihon",
-      "owner": {
-        "login": "mihonapp",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/156513628?v=4"
-      },
-      "description": "Free and open source manga reader for Android",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/mihonapp/mihon",
-      "stargazersCount": 26395,
-      "forksCount": 2016,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "kotlin",
-        "manga",
-        "manga-downloader",
-        "manga-reader",
-        "mangadownloader",
-        "mangareader",
-        "tachiyomi",
-        "tachiyomi-alternative"
-      ],
-      "releasesUrl": "https://api.github.com/repos/mihonapp/mihon/releases{/id}",
-      "updatedAt": "2026-12-21T11:41:18Z",
-      "createdAt": "2024-01-15T20:03:57Z",
-      "pushedAt": "2026-12-21T03:51:40Z",
-      "downloadCount": 24618709,
-      "openIssuesCount": 796,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.21.3",
-          "publishedAt": "2026-10-25T21:53:00Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.21.3",
-        "fileName": "mihon-arm64-v8a-v0.21.3.apk",
-        "apkUrl": "https://github.com/mihonapp/mihon/releases/download/v0.21.3/mihon-arm64-v8a-v0.21.3.apk",
-        "size": 27755052,
-        "publishedAt": "2026-10-25T21:53:00Z"
-      },
-      "latestReleaseDate": "2026-10-25T21:53:00Z",
-      "releaseRecency": 56,
-      "releaseRecencyText": "Released 56 days ago",
-      "popularityScore": 30427,
-      "iconUrl": "https://raw.githubusercontent.com/mihonapp/mihon/main/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "reading",
         "trending"
       ]
     },
@@ -1371,8 +2384,8 @@
       "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/komi-store/komi-store",
-      "stargazersCount": 26041,
-      "forksCount": 939,
+      "stargazersCount": 28650,
+      "forksCount": 1050,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -1387,11 +2400,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/komi-store/komi-store/releases{/id}",
-      "updatedAt": "2026-12-21T11:31:59Z",
+      "updatedAt": "2026-12-31T09:19:55Z",
       "createdAt": "2025-11-21T13:03:23Z",
-      "pushedAt": "2026-12-19T10:05:17Z",
-      "downloadCount": 1226194,
-      "openIssuesCount": 172,
+      "pushedAt": "2026-12-31T07:19:24Z",
+      "downloadCount": 1445258,
+      "openIssuesCount": 123,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1408,9 +2421,9 @@
         "publishedAt": "2026-10-24T06:23:03Z"
       },
       "latestReleaseDate": "2026-10-24T06:23:03Z",
-      "releaseRecency": 58,
-      "releaseRecencyText": "Released 58 days ago",
-      "popularityScore": 27919,
+      "releaseRecency": 68,
+      "releaseRecencyText": "Released 68 days ago",
+      "popularityScore": 30750,
       "iconUrl": "https://raw.githubusercontent.com/komi-store/komi-store/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
@@ -1436,6 +2449,312 @@
       ]
     },
     {
+      "id": 871781831,
+      "name": "readest",
+      "fullName": "readest/readest",
+      "owner": {
+        "login": "readest",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/190965649?v=4"
+      },
+      "description": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/readest/readest",
+      "stargazersCount": 27983,
+      "forksCount": 2148,
+      "language": "TypeScript",
+      "topics": [
+        "calibre",
+        "calibre-plugin",
+        "cross-platform",
+        "crosspoint-plugin",
+        "ebook",
+        "ebook-reader",
+        "epub",
+        "foliate",
+        "kindle",
+        "koreader",
+        "koreader-plugin",
+        "mobi",
+        "nextjs",
+        "opds",
+        "pdf",
+        "reader",
+        "sync",
+        "tauri",
+        "tts",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/readest/readest/releases{/id}",
+      "updatedAt": "2026-12-31T09:02:58Z",
+      "createdAt": "2024-10-12T23:16:55Z",
+      "pushedAt": "2026-12-31T06:23:50Z",
+      "downloadCount": 2324827,
+      "openIssuesCount": 88,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.12.36",
+          "publishedAt": "2026-12-30T20:36:51Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.12.36",
+        "fileName": "Readest_0.12.36_arm64.apk",
+        "apkUrl": "https://github.com/readest/readest/releases/download/v0.12.36/Readest_0.12.36_arm64.apk",
+        "size": 76891759,
+        "publishedAt": "2026-12-30T20:36:51Z"
+      },
+      "latestReleaseDate": "2026-12-30T20:36:51Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "popularityScore": 32279,
+      "iconUrl": "https://raw.githubusercontent.com/readest/readest/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "ebook-reader",
+        "reading",
+        "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 679086250,
+      "name": "Ghost-Downloader-3",
+      "fullName": "XiaoYouChR/Ghost-Downloader-3",
+      "owner": {
+        "login": "XiaoYouChR",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/87308195?v=4"
+      },
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "stargazersCount": 26702,
+      "forksCount": 1621,
+      "language": "Python",
+      "topics": [
+        "async",
+        "asyncio",
+        "bittorent",
+        "bt",
+        "cross-platform",
+        "download-manager",
+        "downloader",
+        "fluent-design",
+        "ftp",
+        "http3",
+        "magnet",
+        "pyqt",
+        "pyside6",
+        "python",
+        "qt",
+        "quic",
+        "react",
+        "software",
+        "streaming"
+      ],
+      "releasesUrl": "https://api.github.com/repos/XiaoYouChR/Ghost-Downloader-3/releases{/id}",
+      "updatedAt": "2026-12-31T09:14:00Z",
+      "createdAt": "2023-08-16T04:23:44Z",
+      "pushedAt": "2026-12-28T02:08:18Z",
+      "downloadCount": 1067479,
+      "openIssuesCount": 124,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v4.7.3",
+          "publishedAt": "2026-12-27T15:07:02Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v4.7.3",
+        "fileName": "Ghost-Downloader-v4.7.3-Android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/XiaoYouChR/Ghost-Downloader-3/releases/download/v4.7.3/Ghost-Downloader-v4.7.3-Android-arm64-v8a.apk",
+        "size": 47973288,
+        "publishedAt": "2026-12-27T15:07:02Z"
+      },
+      "latestReleaseDate": "2026-12-27T15:07:02Z",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "popularityScore": 29944,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "file-transfer",
+        "online-media-player",
+        "streaming-app",
+        "trending"
+      ]
+    },
+    {
+      "id": 743704912,
+      "name": "mihon",
+      "fullName": "mihonapp/mihon",
+      "owner": {
+        "login": "mihonapp",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/156513628?v=4"
+      },
+      "description": "Free and open source manga reader for Android",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/mihonapp/mihon",
+      "stargazersCount": 26686,
+      "forksCount": 2088,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "kotlin",
+        "manga",
+        "manga-downloader",
+        "manga-reader",
+        "mangadownloader",
+        "mangareader",
+        "tachiyomi",
+        "tachiyomi-alternative"
+      ],
+      "releasesUrl": "https://api.github.com/repos/mihonapp/mihon/releases{/id}",
+      "updatedAt": "2026-12-31T08:43:04Z",
+      "createdAt": "2024-01-15T20:03:57Z",
+      "pushedAt": "2026-12-31T06:52:28Z",
+      "downloadCount": 24835988,
+      "openIssuesCount": 792,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.21.3",
+          "publishedAt": "2026-10-25T21:53:00Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.21.3",
+        "fileName": "mihon-arm64-v8a-v0.21.3.apk",
+        "apkUrl": "https://github.com/mihonapp/mihon/releases/download/v0.21.3/mihon-arm64-v8a-v0.21.3.apk",
+        "size": 27755052,
+        "publishedAt": "2026-10-25T21:53:00Z"
+      },
+      "latestReleaseDate": "2026-10-25T21:53:00Z",
+      "releaseRecency": 66,
+      "releaseRecencyText": "Released 66 days ago",
+      "popularityScore": 30862,
+      "iconUrl": "https://raw.githubusercontent.com/mihonapp/mihon/main/fastlane/metadata/android/en-US/images/icon.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "ebook-reader",
+        "reading",
+        "trending"
+      ]
+    },
+    {
+      "id": 958136139,
+      "name": "gallery",
+      "fullName": "google-ai-edge/gallery",
+      "owner": {
+        "login": "google-ai-edge",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/150697620?v=4"
+      },
+      "description": "A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/google-ai-edge/gallery",
+      "stargazersCount": 25962,
+      "forksCount": 2952,
+      "language": "Kotlin",
+      "topics": [],
+      "releasesUrl": "https://api.github.com/repos/google-ai-edge/gallery/releases{/id}",
+      "updatedAt": "2026-12-31T07:34:34Z",
+      "createdAt": "2025-03-31T17:47:28Z",
+      "pushedAt": "2026-12-23T16:54:36Z",
+      "downloadCount": 820421,
+      "openIssuesCount": 487,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "1.0.25",
+          "publishedAt": "2026-12-17T18:11:29Z"
+        }
+      },
+      "androidApk": {
+        "tag": "1.0.25",
+        "fileName": "ai_edge_gallery_app.apk",
+        "apkUrl": "https://github.com/google-ai-edge/gallery/releases/download/1.0.25/ai_edge_gallery_app.apk",
+        "size": 101804156,
+        "publishedAt": "2026-12-17T18:11:29Z"
+      },
+      "latestReleaseDate": "2026-12-17T18:11:29Z",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "popularityScore": 31866,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "3973d6abc44396e7c629fee2300a7e7c0a69e9a21818be5cc805160e20823b6a",
+        "adModules": [],
+        "analyticsModules": [
+          "Firebase Analytics"
+        ],
+        "paymentModules": [],
+        "trackerCount": 1,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": "2026-12-21T08:52:01Z"
+      },
+      "categories": [
+        "gallery",
+        "trending"
+      ]
+    },
+    {
       "id": 78243781,
       "name": "super-productivity",
       "fullName": "super-productivity/super-productivity",
@@ -1446,8 +2765,8 @@
       "description": "A to-do list, time tracker and daily planner for focused personal work. Private, offline-first and open source.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/super-productivity/super-productivity",
-      "stargazersCount": 24821,
-      "forksCount": 2515,
+      "stargazersCount": 25059,
+      "forksCount": 2544,
       "language": "TypeScript",
       "topics": [
         "android",
@@ -1472,30 +2791,30 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/super-productivity/super-productivity/releases{/id}",
-      "updatedAt": "2026-12-21T10:13:07Z",
+      "updatedAt": "2026-12-31T08:46:59Z",
       "createdAt": "2017-01-06T22:30:58Z",
-      "pushedAt": "2026-12-21T11:08:37Z",
-      "downloadCount": 1869072,
-      "openIssuesCount": 1346,
+      "pushedAt": "2026-12-31T04:00:22Z",
+      "downloadCount": 1907001,
+      "openIssuesCount": 1305,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v20.4.0",
-          "publishedAt": "2026-12-18T18:39:45Z"
+          "tag": "v21.0.0",
+          "publishedAt": "2026-12-30T19:47:48Z"
         }
       },
       "androidApk": {
-        "tag": "v20.4.0",
+        "tag": "v21.0.0",
         "fileName": "app-play-release.apk",
-        "apkUrl": "https://github.com/super-productivity/super-productivity/releases/download/v20.4.0/app-play-release.apk",
-        "size": 19163929,
-        "publishedAt": "2026-12-18T18:39:45Z"
+        "apkUrl": "https://github.com/super-productivity/super-productivity/releases/download/v21.0.0/app-play-release.apk",
+        "size": 19612667,
+        "publishedAt": "2026-12-30T19:47:48Z"
       },
-      "latestReleaseDate": "2026-12-18T18:39:45Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "popularityScore": 29851,
+      "latestReleaseDate": "2026-12-30T19:47:48Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "popularityScore": 30147,
       "iconUrl": "https://raw.githubusercontent.com/super-productivity/super-productivity/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1519,8 +2838,76 @@
         "task",
         "time",
         "productivity",
-        "trending",
-        "new-releases"
+        "trending"
+      ]
+    },
+    {
+      "id": 1489890511,
+      "name": "iDroid",
+      "fullName": "tiann/iDroid",
+      "owner": {
+        "login": "tiann",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/4233744?v=4"
+      },
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/tiann/iDroid",
+      "stargazersCount": 24475,
+      "forksCount": 2669,
+      "language": "C++",
+      "topics": [
+        "android",
+        "homeview",
+        "ios",
+        "ios-on-android",
+        "ipados",
+        "macos",
+        "tvos",
+        "watchos"
+      ],
+      "releasesUrl": "https://api.github.com/repos/tiann/iDroid/releases{/id}",
+      "updatedAt": "2026-12-31T09:19:00Z",
+      "createdAt": "2026-12-09T12:52:57Z",
+      "pushedAt": "2026-12-31T08:52:39Z",
+      "downloadCount": 2167464,
+      "openIssuesCount": 356,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.14.1",
+          "publishedAt": "2026-12-30T06:41:27Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.14.1",
+        "fileName": "iDroid-v0.14.1.apk",
+        "apkUrl": "https://github.com/tiann/iDroid/releases/download/v0.14.1/iDroid-v0.14.1.apk",
+        "size": 43142915,
+        "publishedAt": "2026-12-30T06:41:27Z"
+      },
+      "latestReleaseDate": "2026-12-30T06:41:27Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "popularityScore": 29813,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "trending"
       ]
     },
     {
@@ -1534,8 +2921,8 @@
       "description": "Get Android app updates straight from the source.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ImranR98/Obtainium",
-      "stargazersCount": 22896,
-      "forksCount": 768,
+      "stargazersCount": 23322,
+      "forksCount": 804,
       "language": "Dart",
       "topics": [
         "android",
@@ -1556,11 +2943,11 @@
         "updater"
       ],
       "releasesUrl": "https://api.github.com/repos/ImranR98/Obtainium/releases{/id}",
-      "updatedAt": "2026-12-21T11:11:42Z",
+      "updatedAt": "2026-12-31T08:54:04Z",
       "createdAt": "2022-08-11T00:16:36Z",
-      "pushedAt": "2026-12-18T03:35:16Z",
-      "downloadCount": 8950170,
-      "openIssuesCount": 393,
+      "pushedAt": "2026-12-23T19:05:21Z",
+      "downloadCount": 9166177,
+      "openIssuesCount": 446,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1577,9 +2964,9 @@
         "publishedAt": "2026-12-18T05:01:20Z"
       },
       "latestReleaseDate": "2026-12-18T05:01:20Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "popularityScore": 24432,
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
+      "popularityScore": 24930,
       "iconUrl": "https://raw.githubusercontent.com/ImranR98/Obtainium/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1605,6 +2992,73 @@
       ]
     },
     {
+      "id": 845829920,
+      "name": "PiliPlus",
+      "fullName": "bggRGjQaUbCoE/PiliPlus",
+      "owner": {
+        "login": "bggRGjQaUbCoE",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/114972867?v=4"
+      },
+      "description": "PiliPlus",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus",
+      "stargazersCount": 23004,
+      "forksCount": 2026,
+      "language": "Dart",
+      "topics": [
+        "android",
+        "flutter",
+        "ios",
+        "linux-desktop",
+        "macos",
+        "windows"
+      ],
+      "releasesUrl": "https://api.github.com/repos/bggRGjQaUbCoE/PiliPlus/releases{/id}",
+      "updatedAt": "2026-12-31T09:13:54Z",
+      "createdAt": "2024-08-22T02:24:56Z",
+      "pushedAt": "2026-12-31T06:14:33Z",
+      "downloadCount": 3056741,
+      "openIssuesCount": 613,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "2.2.2-pre3",
+          "publishedAt": "2026-12-30T06:08:53Z"
+        }
+      },
+      "androidApk": {
+        "tag": "2.2.2-pre3",
+        "fileName": "PiliPlus_android_2.2.2-948adfe5b+5765_arm64-v8a.apk",
+        "apkUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.2-pre3/PiliPlus_android_2.2.2-948adfe5b%2B5765_arm64-v8a.apk",
+        "size": 25453650,
+        "publishedAt": "2026-12-30T06:08:53Z"
+      },
+      "latestReleaseDate": "2026-12-30T06:08:53Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "popularityScore": 27056,
+      "iconUrl": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/android/app/src/main/ic_launcher-playstore.png",
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "trending"
+      ]
+    },
+    {
       "id": 519845229,
       "name": "animeko",
       "fullName": "open-ani/animeko",
@@ -1615,8 +3069,8 @@
       "description": "集找番、追番、看番的一站式弹幕追番平台，云收藏同步 (Bangumi)，离线缓存，BitTorrent，弹幕云过滤。100% Kotlin/Compose Multiplatform",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/open-ani/animeko",
-      "stargazersCount": 22722,
-      "forksCount": 705,
+      "stargazersCount": 22949,
+      "forksCount": 707,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -1640,30 +3094,30 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/open-ani/animeko/releases{/id}",
-      "updatedAt": "2026-12-21T11:19:41Z",
+      "updatedAt": "2026-12-31T08:32:00Z",
       "createdAt": "2022-07-31T17:38:49Z",
-      "pushedAt": "2026-12-13T07:45:26Z",
-      "downloadCount": 1379529,
-      "openIssuesCount": 628,
+      "pushedAt": "2026-12-31T09:09:30Z",
+      "downloadCount": 1407186,
+      "openIssuesCount": 425,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v6.4.1",
-          "publishedAt": "2026-11-18T14:44:06Z"
+          "tag": "v6.5.1",
+          "publishedAt": "2026-12-30T00:22:07Z"
         }
       },
       "androidApk": {
-        "tag": "v6.4.1",
-        "fileName": "ani-6.4.1-universal.apk",
-        "apkUrl": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1-universal.apk",
-        "size": 67614277,
-        "publishedAt": "2026-11-18T14:44:06Z"
+        "tag": "v6.5.1",
+        "fileName": "ani-6.5.1-universal.apk",
+        "apkUrl": "https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1-universal.apk",
+        "size": 69178519,
+        "publishedAt": "2026-12-30T00:22:07Z"
       },
-      "latestReleaseDate": "2026-11-18T14:44:06Z",
-      "releaseRecency": 32,
-      "releaseRecencyText": "Released 32 days ago",
-      "popularityScore": 24132,
+      "latestReleaseDate": "2026-12-30T00:22:07Z",
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "popularityScore": 24363,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -1689,73 +3143,6 @@
       ]
     },
     {
-      "id": 845829920,
-      "name": "PiliPlus",
-      "fullName": "bggRGjQaUbCoE/PiliPlus",
-      "owner": {
-        "login": "bggRGjQaUbCoE",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/114972867?v=4"
-      },
-      "description": "PiliPlus",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus",
-      "stargazersCount": 22393,
-      "forksCount": 1919,
-      "language": "Dart",
-      "topics": [
-        "android",
-        "flutter",
-        "ios",
-        "linux-desktop",
-        "macos",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/bggRGjQaUbCoE/PiliPlus/releases{/id}",
-      "updatedAt": "2026-12-21T11:11:27Z",
-      "createdAt": "2024-08-22T02:24:56Z",
-      "pushedAt": "2026-12-18T07:01:27Z",
-      "downloadCount": 2908040,
-      "openIssuesCount": 581,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "2.2.1",
-          "publishedAt": "2026-11-14T08:11:53Z"
-        }
-      },
-      "androidApk": {
-        "tag": "2.2.1",
-        "fileName": "PiliPlus_android_2.2.1-217fb54f5+5655_arm64-v8a.apk",
-        "apkUrl": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_android_2.2.1-217fb54f5%2B5655_arm64-v8a.apk",
-        "size": 25335911,
-        "publishedAt": "2026-11-14T08:11:53Z"
-      },
-      "latestReleaseDate": "2026-11-14T08:11:53Z",
-      "releaseRecency": 37,
-      "releaseRecencyText": "Released 37 days ago",
-      "popularityScore": 26231,
-      "iconUrl": "https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/main/android/app/src/main/ic_launcher-playstore.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "trending"
-      ]
-    },
-    {
       "id": 576303915,
       "name": "KernelSU",
       "fullName": "tiann/KernelSU",
@@ -1766,8 +3153,8 @@
       "description": "A Kernel based root solution for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/tiann/KernelSU",
-      "stargazersCount": 22389,
-      "forksCount": 5700,
+      "stargazersCount": 22888,
+      "forksCount": 5878,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -1777,11 +3164,11 @@
         "su"
       ],
       "releasesUrl": "https://api.github.com/repos/tiann/KernelSU/releases{/id}",
-      "updatedAt": "2026-12-21T11:06:33Z",
+      "updatedAt": "2026-12-31T08:25:10Z",
       "createdAt": "2022-12-09T14:03:54Z",
-      "pushedAt": "2026-12-21T09:38:58Z",
-      "downloadCount": 9750978,
-      "openIssuesCount": 94,
+      "pushedAt": "2026-12-31T03:23:52Z",
+      "downloadCount": 10138364,
+      "openIssuesCount": 114,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1798,9 +3185,9 @@
         "publishedAt": "2026-12-12T11:05:56Z"
       },
       "latestReleaseDate": "2026-12-12T11:05:56Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
-      "popularityScore": 33789,
+      "releaseRecency": 18,
+      "releaseRecencyText": "Released 18 days ago",
+      "popularityScore": 34644,
       "iconUrl": "https://raw.githubusercontent.com/tiann/KernelSU/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1824,6 +3211,82 @@
       ]
     },
     {
+      "id": 143455116,
+      "name": "filament",
+      "fullName": "google/filament",
+      "owner": {
+        "login": "google",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4"
+      },
+      "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/google/filament",
+      "stargazersCount": 21540,
+      "forksCount": 2400,
+      "language": "C++",
+      "topics": [
+        "3d-graphics",
+        "android",
+        "gltf",
+        "gltf-viewer",
+        "graphics",
+        "metal",
+        "opengl",
+        "opengl-es",
+        "pbr",
+        "real-time",
+        "vulkan",
+        "wasm",
+        "webgl"
+      ],
+      "releasesUrl": "https://api.github.com/repos/google/filament/releases{/id}",
+      "updatedAt": "2026-12-31T08:41:07Z",
+      "createdAt": "2018-08-03T17:26:00Z",
+      "pushedAt": "2026-12-31T06:17:33Z",
+      "downloadCount": 659669,
+      "openIssuesCount": 262,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.82.0",
+          "publishedAt": "2026-12-14T20:46:42Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.82.0",
+        "fileName": "filament-gltf-viewer-v1.82.0-android.apk",
+        "apkUrl": "https://github.com/google/filament/releases/download/v1.82.0/filament-gltf-viewer-v1.82.0-android.apk",
+        "size": 40776605,
+        "publishedAt": "2026-12-14T20:46:42Z"
+      },
+      "latestReleaseDate": "2026-12-14T20:46:42Z",
+      "releaseRecency": 16,
+      "releaseRecencyText": "Released 16 days ago",
+      "popularityScore": 26340,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "graphics",
+        "time",
+        "trending"
+      ]
+    },
+    {
       "id": 73614722,
       "name": "GSYVideoPlayer",
       "fullName": "CarGuo/GSYVideoPlayer",
@@ -1834,8 +3297,8 @@
       "description": "Video players (IJKplayer, ExoPlayer, MediaPlayer), HTTPS, 16k page size, danmaku (bullet chat) support, external subtitles, support for filters, watermarks, and GIF screenshots, pre-roll and mid-roll ads, multiple simultaneous playback, basic seeking/dragging, volume and brightness adjustment, play-while-cache support",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/CarGuo/GSYVideoPlayer",
-      "stargazersCount": 21527,
-      "forksCount": 4309,
+      "stargazersCount": 21529,
+      "forksCount": 4307,
       "language": "Java",
       "topics": [
         "16k",
@@ -1850,30 +3313,30 @@
         "videocache"
       ],
       "releasesUrl": "https://api.github.com/repos/CarGuo/GSYVideoPlayer/releases{/id}",
-      "updatedAt": "2026-12-21T10:36:23Z",
+      "updatedAt": "2026-12-30T01:20:32Z",
       "createdAt": "2016-11-13T12:34:31Z",
-      "pushedAt": "2026-12-16T09:44:14Z",
-      "downloadCount": 75612,
-      "openIssuesCount": 16,
+      "pushedAt": "2026-12-28T03:53:19Z",
+      "downloadCount": 77079,
+      "openIssuesCount": 15,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v15.0.0",
-          "publishedAt": "2026-12-16T06:46:52Z"
+          "tag": "v16.0.0",
+          "publishedAt": "2026-12-27T02:37:00Z"
         }
       },
       "androidApk": {
-        "tag": "v15.0.0",
+        "tag": "v16.0.0",
         "fileName": "app-release.apk",
-        "apkUrl": "https://github.com/CarGuo/GSYVideoPlayer/releases/download/v15.0.0/app-release.apk",
-        "size": 93447518,
-        "publishedAt": "2026-12-16T06:46:52Z"
+        "apkUrl": "https://github.com/CarGuo/GSYVideoPlayer/releases/download/v16.0.0/app-release.apk",
+        "size": 86059599,
+        "publishedAt": "2026-12-27T02:37:00Z"
       },
-      "latestReleaseDate": "2026-12-16T06:46:52Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "popularityScore": 30145,
+      "latestReleaseDate": "2026-12-27T02:37:00Z",
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "popularityScore": 30143,
       "iconUrl": "https://raw.githubusercontent.com/CarGuo/GSYVideoPlayer/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -1899,82 +3362,6 @@
       ]
     },
     {
-      "id": 143455116,
-      "name": "filament",
-      "fullName": "google/filament",
-      "owner": {
-        "login": "google",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4"
-      },
-      "description": "Filament is a real-time physically based rendering engine for Android, iOS, Windows, Linux, macOS, WebGPU, and WebGL2",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/google/filament",
-      "stargazersCount": 20926,
-      "forksCount": 2337,
-      "language": "C++",
-      "topics": [
-        "3d-graphics",
-        "android",
-        "gltf",
-        "gltf-viewer",
-        "graphics",
-        "metal",
-        "opengl",
-        "opengl-es",
-        "pbr",
-        "real-time",
-        "vulkan",
-        "wasm",
-        "webgl"
-      ],
-      "releasesUrl": "https://api.github.com/repos/google/filament/releases{/id}",
-      "updatedAt": "2026-12-21T10:10:29Z",
-      "createdAt": "2018-08-03T17:26:00Z",
-      "pushedAt": "2026-12-18T18:49:11Z",
-      "downloadCount": 616111,
-      "openIssuesCount": 217,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.82.0",
-          "publishedAt": "2026-12-14T20:46:42Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.82.0",
-        "fileName": "filament-gltf-viewer-v1.82.0-android.apk",
-        "apkUrl": "https://github.com/google/filament/releases/download/v1.82.0/filament-gltf-viewer-v1.82.0-android.apk",
-        "size": 40776605,
-        "publishedAt": "2026-12-14T20:46:42Z"
-      },
-      "latestReleaseDate": "2026-12-14T20:46:42Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
-      "popularityScore": 25600,
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "graphics",
-        "time",
-        "trending"
-      ]
-    },
-    {
       "id": 1449548089,
       "name": "phonebox",
       "fullName": "ersinkoc/phonebox",
@@ -1985,8 +3372,8 @@
       "description": "Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ersinkoc/phonebox",
-      "stargazersCount": 18809,
-      "forksCount": 1848,
+      "stargazersCount": 21357,
+      "forksCount": 2007,
       "language": "JavaScript",
       "topics": [
         "ai-coding",
@@ -2011,30 +3398,30 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/ersinkoc/phonebox/releases{/id}",
-      "updatedAt": "2026-12-21T11:40:18Z",
+      "updatedAt": "2026-12-31T09:08:56Z",
       "createdAt": "2026-11-07T16:45:16Z",
-      "pushedAt": "2026-12-21T11:04:20Z",
-      "downloadCount": 2303292,
-      "openIssuesCount": 12,
+      "pushedAt": "2026-12-30T22:41:05Z",
+      "downloadCount": 3460029,
+      "openIssuesCount": 38,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.11.8",
-          "publishedAt": "2026-12-19T14:50:28Z"
+          "tag": "v0.13.10",
+          "publishedAt": "2026-12-30T22:37:31Z"
         }
       },
       "androidApk": {
-        "tag": "v0.11.8",
-        "fileName": "PhoneBox-0.11.8.apk",
-        "apkUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.11.8/PhoneBox-0.11.8.apk",
-        "size": 5114463,
-        "publishedAt": "2026-12-19T14:50:28Z"
+        "tag": "v0.13.10",
+        "fileName": "PhoneBox-0.13.10.apk",
+        "apkUrl": "https://github.com/ersinkoc/phonebox/releases/download/v0.13.10/PhoneBox-0.13.10.apk",
+        "size": 5014254,
+        "publishedAt": "2026-12-30T22:37:31Z"
       },
-      "latestReleaseDate": "2026-12-19T14:50:28Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "popularityScore": 22505,
+      "latestReleaseDate": "2026-12-30T22:37:31Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "popularityScore": 25371,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -2044,7 +3431,7 @@
           "v1",
           "v2+"
         ],
-        "sha256": "4a21c6046e7f049f7b0ff8a4b1595aa73a8459dbbda143c7ebb5bc3e966785e0",
+        "sha256": "ea5adfd8a609853fa95f963d49bd853acf3857891ea4fb9c7719b3e833709e02",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -2052,7 +3439,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": "2026-12-21T08:51:51Z"
+        "checkedAt": "2026-12-31T09:23:05Z"
       },
       "categories": [
         "ai-chat",
@@ -2063,280 +3450,66 @@
         "system",
         "tools",
         "vpn",
-        "trending",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1489890511,
-      "name": "iDroid",
-      "fullName": "tiann/iDroid",
-      "owner": {
-        "login": "tiann",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/4233744?v=4"
-      },
-      "description": "Open an app. You're in iOS.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/tiann/iDroid",
-      "stargazersCount": 18022,
-      "forksCount": 2051,
-      "language": "C++",
-      "topics": [
-        "android",
-        "ios",
-        "ios-on-android"
-      ],
-      "releasesUrl": "https://api.github.com/repos/tiann/iDroid/releases{/id}",
-      "updatedAt": "2026-12-21T11:39:41Z",
-      "createdAt": "2026-12-09T12:52:57Z",
-      "pushedAt": "2026-12-21T07:35:30Z",
-      "downloadCount": 1213385,
-      "openIssuesCount": 465,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.11.0",
-          "publishedAt": "2026-12-19T11:10:20Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.11.0",
-        "fileName": "iDroid-v0.11.0.apk",
-        "apkUrl": "https://github.com/tiann/iDroid/releases/download/v0.11.0/iDroid-v0.11.0.apk",
-        "size": 37173448,
-        "publishedAt": "2026-12-19T11:10:20Z"
-      },
-      "latestReleaseDate": "2026-12-19T11:10:20Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "popularityScore": 22124,
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v1",
-          "v2+"
-        ],
-        "sha256": "27369108944b10dbbcd2ed744eb497fe0f6a691b36a92b3a4f38b01d12616e7c",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-21T08:51:52Z"
-      },
-      "categories": [
-        "trending",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 75643096,
-      "name": "material-components-android",
-      "fullName": "material-components/material-components-android",
-      "owner": {
-        "login": "material-components",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/19478152?v=4"
-      },
-      "description": "[MAINTENANCE MODE] Modular and customizable Material Design UI components for Android",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/material-components/material-components-android",
-      "stargazersCount": 17515,
-      "forksCount": 3224,
-      "language": "Java",
-      "topics": [
-        "android",
-        "material-components",
-        "material-design"
-      ],
-      "releasesUrl": "https://api.github.com/repos/material-components/material-components-android/releases{/id}",
-      "updatedAt": "2026-12-20T17:04:40Z",
-      "createdAt": "2016-12-05T16:11:29Z",
-      "pushedAt": "2026-12-14T16:24:31Z",
-      "downloadCount": 42503,
-      "openIssuesCount": 805,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "1.14.0",
-          "publishedAt": "2026-05-13T15:02:52Z"
-        }
-      },
-      "androidApk": {
-        "tag": "1.14.0",
-        "fileName": "catalog-debug.apk",
-        "apkUrl": "https://github.com/material-components/material-components-android/releases/download/1.14.0/catalog-debug.apk",
-        "size": 35799987,
-        "publishedAt": "2026-05-13T15:02:52Z"
-      },
-      "latestReleaseDate": "2026-05-13T15:02:52Z",
-      "releaseRecency": 221,
-      "releaseRecencyText": "Released 221 days ago",
-      "popularityScore": 23963,
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
         "trending"
       ]
     },
     {
-      "id": 531380835,
-      "name": "sherpa-onnx",
-      "fullName": "k2-fsa/sherpa-onnx",
+      "id": 825187044,
+      "name": "ab-download-manager",
+      "fullName": "amir1376/ab-download-manager",
       "owner": {
-        "login": "k2-fsa",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/71431748?v=4"
+        "login": "amir1376",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/38394888?v=4"
       },
-      "description": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, RK NPU, Axera NPU, Ascend NPU, x86_64 servers, websocket server/client, support 12 programming languages",
+      "description": "A Download Manager that speeds up your downloads",
       "defaultBranch": "master",
-      "htmlUrl": "https://github.com/k2-fsa/sherpa-onnx",
-      "stargazersCount": 16752,
-      "forksCount": 2042,
-      "language": "C++",
-      "topics": [
-        "aarch64",
-        "android",
-        "arm32",
-        "asr",
-        "cpp",
-        "csharp",
-        "dotnet",
-        "ios",
-        "lazarus",
-        "linux",
-        "macos",
-        "mfc",
-        "object-pascal",
-        "onnx",
-        "raspberry-pi",
-        "risc-v",
-        "speech-to-text",
-        "text-to-speech",
-        "vits",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/k2-fsa/sherpa-onnx/releases{/id}",
-      "updatedAt": "2026-12-21T10:14:40Z",
-      "createdAt": "2022-09-01T05:47:33Z",
-      "pushedAt": "2026-12-20T08:30:52Z",
-      "downloadCount": 52969489,
-      "openIssuesCount": 718,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "mt-models",
-          "publishedAt": "2026-12-17T06:00:25Z"
-        }
-      },
-      "androidApk": {
-        "tag": "mt-models",
-        "fileName": "sherpa-onnx-voxnexus-mt-0.6b-int4-arm64-v8a.apk",
-        "apkUrl": "https://github.com/k2-fsa/sherpa-onnx/releases/download/mt-models/sherpa-onnx-voxnexus-mt-0.6b-int4-arm64-v8a.apk",
-        "size": 434131845,
-        "publishedAt": "2026-12-17T06:00:25Z"
-      },
-      "latestReleaseDate": "2026-12-17T06:00:25Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "popularityScore": 20836,
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "skipped_oversize",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": "exceeds_size_cap",
-        "checkedAt": null
-      },
-      "categories": [
-        "development",
-        "internet",
-        "trending",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 677376114,
-      "name": "Metrolist",
-      "fullName": "MetrolistGroup/Metrolist",
-      "owner": {
-        "login": "MetrolistGroup",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/260068764?v=4"
-      },
-      "description": "Material Design YouTube Music client for Android, iOS and desktop",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/MetrolistGroup/Metrolist",
-      "stargazersCount": 16468,
-      "forksCount": 1695,
+      "htmlUrl": "https://github.com/amir1376/ab-download-manager",
+      "stargazersCount": 20162,
+      "forksCount": 1077,
       "language": "Kotlin",
       "topics": [
-        "android",
-        "ios-app",
+        "chrome",
+        "compose",
+        "compose-desktop",
+        "compose-multiplatform",
+        "desktop",
+        "desktop-app",
+        "download",
+        "download-manager",
+        "downloader",
+        "downloadmanager",
+        "firefox",
         "kotlin",
         "kotlin-multiplatform",
-        "linux-app",
-        "macos-app",
-        "material-design",
-        "material-ui",
-        "music",
-        "music-player",
-        "windows-app",
-        "youtube-player"
+        "linux",
+        "windows"
       ],
-      "releasesUrl": "https://api.github.com/repos/MetrolistGroup/Metrolist/releases{/id}",
-      "updatedAt": "2026-12-21T11:41:36Z",
-      "createdAt": "2023-08-11T12:19:23Z",
-      "pushedAt": "2026-12-21T11:34:08Z",
-      "downloadCount": 10806976,
-      "openIssuesCount": 180,
+      "releasesUrl": "https://api.github.com/repos/amir1376/ab-download-manager/releases{/id}",
+      "updatedAt": "2026-12-31T08:41:58Z",
+      "createdAt": "2024-07-07T03:56:25Z",
+      "pushedAt": "2026-12-14T07:22:45Z",
+      "downloadCount": 4415728,
+      "openIssuesCount": 511,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v14.2.0",
-          "publishedAt": "2026-12-18T02:03:20Z"
+          "tag": "v1.12.0",
+          "publishedAt": "2026-12-11T10:10:45Z"
         }
       },
       "androidApk": {
-        "tag": "v14.2.0",
-        "fileName": "Metrolist-foss.apk",
-        "apkUrl": "https://github.com/MetrolistGroup/Metrolist/releases/download/v14.2.0/Metrolist-foss.apk",
-        "size": 17420527,
-        "publishedAt": "2026-12-18T02:03:20Z"
+        "tag": "v1.12.0",
+        "fileName": "ABDownloadManager_1.12.0_android_universal.apk",
+        "apkUrl": "https://github.com/amir1376/ab-download-manager/releases/download/v1.12.0/ABDownloadManager_1.12.0_android_universal.apk",
+        "size": 14775645,
+        "publishedAt": "2026-12-11T10:10:45Z"
       },
-      "latestReleaseDate": "2026-12-18T02:03:20Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "popularityScore": 19858,
-      "iconUrl": "https://raw.githubusercontent.com/MetrolistGroup/Metrolist/main/fastlane/metadata/android/en-US/images/icon.png",
+      "latestReleaseDate": "2026-12-11T10:10:45Z",
+      "releaseRecency": 19,
+      "releaseRecencyText": "Released 19 days ago",
+      "popularityScore": 22316,
+      "iconUrl": "https://raw.githubusercontent.com/amir1376/ab-download-manager/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2353,159 +3526,60 @@
         "checkedAt": null
       },
       "categories": [
-        "local-media-player",
-        "music-audio",
-        "video-players",
-        "online-media-player",
-        "trending",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 324829379,
-      "name": "organicmaps",
-      "fullName": "organicmaps/organicmaps",
-      "owner": {
-        "login": "organicmaps",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/76659619?v=4"
-      },
-      "description": "🍃 Organic Maps is a free Android & iOS offline maps app for more than 12M travelers, tourists, hikers, and cyclists. It uses crowd-sourced OpenStreetMap data and is developed with love by the community. No ads, no tracking, no data collection, no crapware. Please donate to support the development!",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/organicmaps/organicmaps",
-      "stargazersCount": 16395,
-      "forksCount": 1812,
-      "language": "C++",
-      "topics": [
-        "android",
-        "app",
-        "cpp",
-        "cyclists",
-        "hacktoberfest",
-        "hikers",
-        "ios",
-        "java",
-        "maps",
-        "mobile",
-        "mobile-app",
-        "navigation",
-        "objective-c",
-        "offline",
-        "offline-maps",
-        "openstreetmap",
-        "privacy",
-        "routing",
-        "tourists",
-        "travelers"
-      ],
-      "releasesUrl": "https://api.github.com/repos/organicmaps/organicmaps/releases{/id}",
-      "updatedAt": "2026-12-21T11:31:59Z",
-      "createdAt": "2020-12-27T19:02:26Z",
-      "pushedAt": "2026-12-21T11:16:52Z",
-      "downloadCount": 811100,
-      "openIssuesCount": 3883,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "2026.12.02-5-android",
-          "publishedAt": "2026-12-02T23:48:55Z"
-        }
-      },
-      "androidApk": {
-        "tag": "2026.12.02-5-android",
-        "fileName": "OrganicMaps-26120205-web-release.apk",
-        "apkUrl": "https://github.com/organicmaps/organicmaps/releases/download/2026.12.02-5-android/OrganicMaps-26120205-web-release.apk",
-        "size": 66071726,
-        "publishedAt": "2026-12-02T23:48:55Z"
-      },
-      "latestReleaseDate": "2026-12-02T23:48:55Z",
-      "releaseRecency": 18,
-      "releaseRecencyText": "Released 18 days ago",
-      "popularityScore": 20019,
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "navigation",
-        "security",
+        "browser",
+        "file-transfer",
         "trending"
       ]
     },
     {
-      "id": 478710402,
-      "name": "ImageToolbox",
-      "fullName": "T8RIN/ImageToolbox",
+      "id": 51452356,
+      "name": "ignite",
+      "fullName": "infinitered/ignite",
       "owner": {
-        "login": "T8RIN",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/52178347?v=4"
+        "login": "infinitered",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/3902527?v=4"
       },
-      "description": "🖼️ Image Toolbox is a powerful app for advanced image manipulation. It offers dozens of features, from basic tools like crop and draw to filters, OCR, and a wide range of image processing options",
+      "description": "Infinite Red's battle-tested React Native project boilerplate, along with a CLI, component/model generators, and more! 9 years of continuous development and counting.",
       "defaultBranch": "master",
-      "htmlUrl": "https://github.com/T8RIN/ImageToolbox",
-      "stargazersCount": 16183,
-      "forksCount": 719,
-      "language": "Kotlin",
+      "htmlUrl": "https://github.com/infinitered/ignite",
+      "stargazersCount": 19963,
+      "forksCount": 1538,
+      "language": "TypeScript",
       "topics": [
-        "ai",
-        "android",
-        "background-removal",
-        "crop",
-        "edit-photo",
-        "exif",
-        "f-droid",
-        "filter-image",
-        "image-manipulation",
-        "jetpack-compose",
-        "jxl",
-        "kotlin",
-        "material-you",
-        "ocr-recognition",
-        "pdf",
-        "photo-collage",
-        "photo-editor",
-        "psd",
-        "qrcode-scanner",
-        "upscaling"
+        "boilerplate",
+        "cli",
+        "expo",
+        "generator",
+        "mst",
+        "react-native",
+        "react-native-generator"
       ],
-      "releasesUrl": "https://api.github.com/repos/T8RIN/ImageToolbox/releases{/id}",
-      "updatedAt": "2026-12-21T10:56:08Z",
-      "createdAt": "2022-04-06T20:06:28Z",
-      "pushedAt": "2026-12-21T09:27:31Z",
-      "downloadCount": 712393,
-      "openIssuesCount": 0,
+      "releasesUrl": "https://api.github.com/repos/infinitered/ignite/releases{/id}",
+      "updatedAt": "2026-12-30T09:54:25Z",
+      "createdAt": "2016-02-10T16:06:07Z",
+      "pushedAt": "2026-11-11T23:07:46Z",
+      "downloadCount": 367,
+      "openIssuesCount": 44,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "4.2.0",
-          "publishedAt": "2026-09-04T20:59:32Z"
+          "tag": "v11.2.1",
+          "publishedAt": "2025-10-06T10:07:26Z"
         }
       },
       "androidApk": {
-        "tag": "4.2.0",
-        "fileName": "image-toolbox-4.2.0-foss-universal.apk",
-        "apkUrl": "https://github.com/T8RIN/ImageToolbox/releases/download/4.2.0/image-toolbox-4.2.0-foss-universal.apk",
-        "size": 226172367,
-        "publishedAt": "2026-09-04T20:59:32Z"
+        "tag": "v11.2.1",
+        "fileName": "ignite-11.2.1-android-device-build.apk",
+        "apkUrl": "https://github.com/infinitered/ignite/releases/download/v11.2.1/ignite-11.2.1-android-device-build.apk",
+        "size": 206594112,
+        "publishedAt": "2025-10-06T10:07:26Z"
       },
-      "latestReleaseDate": "2026-09-04T20:59:32Z",
-      "releaseRecency": 107,
-      "releaseRecencyText": "Released 107 days ago",
-      "popularityScore": 17621,
-      "iconUrl": "https://raw.githubusercontent.com/T8RIN/ImageToolbox/master/fastlane/metadata/android/en-US/images/icon.png",
+      "latestReleaseDate": "2025-10-06T10:07:26Z",
+      "releaseRecency": 450,
+      "releaseRecencyText": "Released 450 days ago",
+      "popularityScore": 23039,
+      "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
         "verified": null,
@@ -2519,370 +3593,6 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": "exceeds_size_cap",
-        "checkedAt": null
-      },
-      "categories": [
-        "ai-chat",
-        "draw",
-        "gallery",
-        "graphics",
-        "theming",
-        "tools",
-        "trending"
-      ]
-    },
-    {
-      "id": 19082715,
-      "name": "GmsCore",
-      "fullName": "microg/GmsCore",
-      "owner": {
-        "login": "microg",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/2758598?v=4"
-      },
-      "description": "Free implementation of Play Services",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/microg/GmsCore",
-      "stargazersCount": 15835,
-      "forksCount": 3481,
-      "language": "Java",
-      "topics": [
-        "android",
-        "auth",
-        "cloud-messaging",
-        "firebase",
-        "geolocation",
-        "google",
-        "google-cloud-messaging",
-        "java",
-        "kotlin",
-        "kotlin-android",
-        "maps",
-        "microg",
-        "mobile",
-        "push-notifications"
-      ],
-      "releasesUrl": "https://api.github.com/repos/microg/GmsCore/releases{/id}",
-      "updatedAt": "2026-12-21T11:11:01Z",
-      "createdAt": "2014-04-23T19:28:47Z",
-      "pushedAt": "2026-12-18T20:34:47Z",
-      "downloadCount": 10129083,
-      "openIssuesCount": 1554,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.3.18.252432",
-          "publishedAt": "2026-11-12T13:54:29Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.3.18.252432",
-        "fileName": "com.android.vending-84022636-hw.apk",
-        "apkUrl": "https://github.com/microg/GmsCore/releases/download/v0.3.18.252432/com.android.vending-84022636-hw.apk",
-        "size": 4214195,
-        "publishedAt": "2026-11-12T13:54:29Z"
-      },
-      "latestReleaseDate": "2026-11-12T13:54:29Z",
-      "releaseRecency": 38,
-      "releaseRecencyText": "Released 38 days ago",
-      "popularityScore": 22797,
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v1",
-          "v2+"
-        ],
-        "sha256": "290a86f23e51cd9dabc3dd23270fa3251434b890c5a11825c728bf21abfe7969",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-21T09:08:49Z"
-      },
-      "categories": [
-        "navigation",
-        "trending",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 135088590,
-      "name": "MaterialFiles",
-      "fullName": "zhanghai/MaterialFiles",
-      "owner": {
-        "login": "zhanghai",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/4469895?v=4"
-      },
-      "description": "Material Design file manager for Android",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/zhanghai/MaterialFiles",
-      "stargazersCount": 9842,
-      "forksCount": 826,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-application",
-        "file-manager",
-        "kotlin",
-        "kotlin-android",
-        "material-design"
-      ],
-      "releasesUrl": "https://api.github.com/repos/zhanghai/MaterialFiles/releases{/id}",
-      "updatedAt": "2026-12-21T11:25:37Z",
-      "createdAt": "2018-05-27T23:22:03Z",
-      "pushedAt": "2026-10-15T07:33:48Z",
-      "downloadCount": 416242,
-      "openIssuesCount": 639,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.7.5",
-          "publishedAt": "2026-09-20T06:28:21Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.7.5",
-        "fileName": "app-release-universal.apk",
-        "apkUrl": "https://github.com/zhanghai/MaterialFiles/releases/download/v1.7.5/app-release-universal.apk",
-        "size": 13747821,
-        "publishedAt": "2026-09-20T06:28:21Z"
-      },
-      "latestReleaseDate": "2026-09-20T06:28:21Z",
-      "releaseRecency": 92,
-      "releaseRecencyText": "Released 92 days ago",
-      "popularityScore": 11494,
-      "iconUrl": "https://raw.githubusercontent.com/zhanghai/MaterialFiles/master/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "file-transfer",
-        "productivity",
-        "trending"
-      ]
-    },
-    {
-      "id": 254202848,
-      "name": "florisboard",
-      "fullName": "florisboard/florisboard",
-      "owner": {
-        "login": "florisboard",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/63373248?v=4"
-      },
-      "description": "An open-source keyboard for Android which respects your privacy. Currently in beta.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/florisboard/florisboard",
-      "stargazersCount": 8864,
-      "forksCount": 800,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "input-method",
-        "keyboard",
-        "kotlin",
-        "kotlin-android"
-      ],
-      "releasesUrl": "https://api.github.com/repos/florisboard/florisboard/releases{/id}",
-      "updatedAt": "2026-12-21T10:29:23Z",
-      "createdAt": "2020-04-08T21:18:23Z",
-      "pushedAt": "2026-12-21T04:59:24Z",
-      "downloadCount": 308940,
-      "openIssuesCount": 482,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.5.2",
-          "publishedAt": "2025-11-28T15:17:55Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.5.2",
-        "fileName": "florisboard-0.5.2-preview.apk",
-        "apkUrl": "https://github.com/florisboard/florisboard/releases/download/v0.5.2/florisboard-0.5.2-preview.apk",
-        "size": 14753694,
-        "publishedAt": "2025-11-28T15:17:55Z"
-      },
-      "latestReleaseDate": "2025-11-28T15:17:55Z",
-      "releaseRecency": 387,
-      "releaseRecencyText": "Released 387 days ago",
-      "popularityScore": 10464,
-      "iconUrl": "https://raw.githubusercontent.com/florisboard/florisboard/main/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "keyboard-ime",
-        "security",
-        "trending"
-      ]
-    },
-    {
-      "id": 510342492,
-      "name": "client",
-      "fullName": "Droid-ify/client",
-      "owner": {
-        "login": "Droid-ify",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/123971387?v=4"
-      },
-      "description": "Clutterfree F-Droid client, [mirror] https://codeberg.org/droidify/client",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Droid-ify/client",
-      "stargazersCount": 7941,
-      "forksCount": 249,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-application",
-        "fdroid",
-        "kotlin",
-        "kotlin-android",
-        "kotlin-flow"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Droid-ify/client/releases{/id}",
-      "updatedAt": "2026-12-21T06:32:19Z",
-      "createdAt": "2022-07-04T12:03:15Z",
-      "pushedAt": "2026-11-22T06:06:12Z",
-      "downloadCount": 903840,
-      "openIssuesCount": 222,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.7.8",
-          "publishedAt": "2026-09-12T18:59:36Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.7.8",
-        "fileName": "app-release.apk",
-        "apkUrl": "https://github.com/Droid-ify/client/releases/download/v0.7.8/app-release.apk",
-        "size": 5997579,
-        "publishedAt": "2026-09-12T18:59:36Z"
-      },
-      "latestReleaseDate": "2026-09-12T18:59:36Z",
-      "releaseRecency": 99,
-      "releaseRecencyText": "Released 99 days ago",
-      "popularityScore": 8439,
-      "iconUrl": "https://raw.githubusercontent.com/Droid-ify/client/main/metadata/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v1",
-          "v2+"
-        ],
-        "sha256": "3e7934ff9b811c2f77794793381241095a02bac2d163bf922cb5a5a0ed25ca82",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-27T08:45:09Z"
-      },
-      "categories": [
-        "app-store-updater",
-        "trending"
-      ]
-    },
-    {
-      "id": 293227683,
-      "name": "ComposeCookBook",
-      "fullName": "Gurupreet/ComposeCookBook",
-      "owner": {
-        "login": "Gurupreet",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/4903762?v=4"
-      },
-      "description": "A Collection on all Jetpack compose UI elements, Layouts, Widgets and Demo screens to see it's potential",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/Gurupreet/ComposeCookBook",
-      "stargazersCount": 6900,
-      "forksCount": 852,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-ui",
-        "compose",
-        "declarative-ui",
-        "jetpack",
-        "jetpack-compose",
-        "jetpackcompose",
-        "kotlin",
-        "kotlin-android"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Gurupreet/ComposeCookBook/releases{/id}",
-      "updatedAt": "2026-12-20T14:22:04Z",
-      "createdAt": "2020-09-06T07:41:44Z",
-      "pushedAt": "2026-12-12T00:02:29Z",
-      "downloadCount": 2688,
-      "openIssuesCount": 38,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "2.0.0",
-          "publishedAt": "2026-09-15T22:32:41Z"
-        }
-      },
-      "androidApk": {
-        "tag": "2.0.0",
-        "fileName": "app-debug.apk",
-        "apkUrl": "https://github.com/Gurupreet/ComposeCookBook/releases/download/2.0.0/app-debug.apk",
-        "size": 44301607,
-        "publishedAt": "2026-09-15T22:32:41Z"
-      },
-      "latestReleaseDate": "2026-09-15T22:32:41Z",
-      "releaseRecency": 96,
-      "releaseRecencyText": "Released 96 days ago",
-      "popularityScore": 8604,
-      "iconUrl": "https://raw.githubusercontent.com/Gurupreet/ComposeCookBook/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
         "checkedAt": null
       },
       "categories": [

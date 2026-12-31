@@ -4,8 +4,8 @@
   "name": "eBook Reader",
   "stringKey": "cat_name_ebook_reader",
   "platform": "android",
-  "lastUpdated": "2026-12-30T09:09:42.571070Z",
-  "totalCount": 88,
+  "lastUpdated": "2026-12-31T09:08:50.198325Z",
+  "totalCount": 46,
   "repositories": [
     {
       "id": 871781831,
@@ -18,8 +18,8 @@
       "description": "Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an intuitive interface to elevate your reading experience.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/readest/readest",
-      "stargazersCount": 27935,
-      "forksCount": 2140,
+      "stargazersCount": 27983,
+      "forksCount": 2148,
       "language": "TypeScript",
       "topics": [
         "calibre",
@@ -44,49 +44,45 @@
         "webdav"
       ],
       "releasesUrl": "https://api.github.com/repos/readest/readest/releases{/id}",
-      "updatedAt": "2026-12-30T08:44:23Z",
+      "updatedAt": "2026-12-31T09:02:58Z",
       "createdAt": "2024-10-12T23:16:55Z",
-      "pushedAt": "2026-12-30T09:10:28Z",
-      "downloadCount": 2312685,
-      "openIssuesCount": 101,
+      "pushedAt": "2026-12-31T06:23:50Z",
+      "downloadCount": 2324827,
+      "openIssuesCount": 88,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.12.26",
-          "publishedAt": "2026-11-26T18:33:38Z"
+          "tag": "v0.12.36",
+          "publishedAt": "2026-12-30T20:36:51Z"
         }
       },
       "androidApk": {
-        "tag": "v0.12.26",
-        "fileName": "Readest_0.12.26_arm64.apk",
-        "apkUrl": "https://github.com/readest/readest/releases/download/v0.12.26/Readest_0.12.26_arm64.apk",
-        "size": 58217484,
-        "publishedAt": "2026-11-26T18:33:38Z"
+        "tag": "v0.12.36",
+        "fileName": "Readest_0.12.36_arm64.apk",
+        "apkUrl": "https://github.com/readest/readest/releases/download/v0.12.36/Readest_0.12.36_arm64.apk",
+        "size": 76891759,
+        "publishedAt": "2026-12-30T20:36:51Z"
       },
-      "latestReleaseDate": "2026-11-26T18:33:38Z",
-      "releaseRecency": 33,
-      "releaseRecencyText": "Released 33 days ago",
-      "trendingScore": 701.46,
+      "latestReleaseDate": "2026-12-30T20:36:51Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 701.79,
       "iconUrl": "https://raw.githubusercontent.com/readest/readest/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v2+"
-        ],
-        "sha256": "0f96183468d4704b4598e71e1d51944c6baf027b822669da89b38f7f788dc458",
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
         "adModules": [],
-        "analyticsModules": [
-          "Sentry"
-        ],
+        "analyticsModules": [],
         "paymentModules": [],
-        "trackerCount": 1,
+        "trackerCount": 0,
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": "2026-12-21T08:52:01Z"
+        "checkedAt": null
       },
       "categories": [
         "cloud-storage",
@@ -107,8 +103,8 @@
       "description": "Free and open source manga reader for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/mihonapp/mihon",
-      "stargazersCount": 26643,
-      "forksCount": 2080,
+      "stargazersCount": 26686,
+      "forksCount": 2088,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -122,11 +118,11 @@
         "tachiyomi-alternative"
       ],
       "releasesUrl": "https://api.github.com/repos/mihonapp/mihon/releases{/id}",
-      "updatedAt": "2026-12-30T08:49:21Z",
+      "updatedAt": "2026-12-31T08:43:04Z",
       "createdAt": "2024-01-15T20:03:57Z",
-      "pushedAt": "2026-12-28T19:52:06Z",
-      "downloadCount": 24814552,
-      "openIssuesCount": 788,
+      "pushedAt": "2026-12-31T06:52:28Z",
+      "downloadCount": 24835988,
+      "openIssuesCount": 792,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -143,9 +139,9 @@
         "publishedAt": "2026-10-25T21:53:00Z"
       },
       "latestReleaseDate": "2026-10-25T21:53:00Z",
-      "releaseRecency": 65,
-      "releaseRecencyText": "Released 65 days ago",
-      "trendingScore": 565.85,
+      "releaseRecency": 66,
+      "releaseRecencyText": "Released 66 days ago",
+      "trendingScore": 566.19,
       "iconUrl": "https://raw.githubusercontent.com/mihonapp/mihon/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -179,7 +175,7 @@
       "description": "Featuring powerful AI capabilities and supporting various e-book formats, it makes reading smarter and more focused. ",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/Anxcye/anx-reader",
-      "stargazersCount": 9557,
+      "stargazersCount": 9558,
       "forksCount": 719,
       "language": "Dart",
       "topics": [
@@ -188,11 +184,11 @@
         "flutter"
       ],
       "releasesUrl": "https://api.github.com/repos/Anxcye/anx-reader/releases{/id}",
-      "updatedAt": "2026-12-30T07:53:10Z",
+      "updatedAt": "2026-12-31T08:59:51Z",
       "createdAt": "2024-03-28T11:28:52Z",
       "pushedAt": "2026-12-29T01:25:15Z",
-      "downloadCount": 348435,
-      "openIssuesCount": 100,
+      "downloadCount": 349932,
+      "openIssuesCount": 103,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -209,9 +205,9 @@
         "publishedAt": "2026-03-19T07:40:40Z"
       },
       "latestReleaseDate": "2026-03-19T07:40:40Z",
-      "releaseRecency": 286,
-      "releaseRecencyText": "Released 286 days ago",
-      "trendingScore": 197.0,
+      "releaseRecency": 287,
+      "releaseRecencyText": "Released 287 days ago",
+      "trendingScore": 196.83,
       "iconUrl": "https://raw.githubusercontent.com/Anxcye/anx-reader/develop/android/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
@@ -246,7 +242,7 @@
       "description": "Free and open source manga reader for Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Jays2Kings/tachiyomiJ2K",
-      "stargazersCount": 5437,
+      "stargazersCount": 5438,
       "forksCount": 288,
       "language": "Kotlin",
       "topics": [
@@ -257,10 +253,10 @@
         "manga"
       ],
       "releasesUrl": "https://api.github.com/repos/Jays2Kings/tachiyomiJ2K/releases{/id}",
-      "updatedAt": "2026-12-29T06:11:02Z",
+      "updatedAt": "2026-12-31T00:15:42Z",
       "createdAt": "2019-03-16T00:28:24Z",
       "pushedAt": "2026-12-29T02:52:06Z",
-      "downloadCount": 4478068,
+      "downloadCount": 4480297,
       "openIssuesCount": 519,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -278,9 +274,9 @@
         "publishedAt": "2026-08-15T21:15:55Z"
       },
       "latestReleaseDate": "2026-08-15T21:15:55Z",
-      "releaseRecency": 136,
-      "releaseRecencyText": "Released 136 days ago",
-      "trendingScore": 110.21,
+      "releaseRecency": 137,
+      "releaseRecencyText": "Released 137 days ago",
+      "trendingScore": 110.2,
       "iconUrl": "https://raw.githubusercontent.com/Jays2Kings/tachiyomiJ2K/master/app/src/main/ic_launcher-web.png",
       "apkSecurity": {
         "status": "pending",
@@ -314,8 +310,8 @@
       "description": "Free and open source manga reader for Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/komikku-app/komikku",
-      "stargazersCount": 5246,
-      "forksCount": 396,
+      "stargazersCount": 5251,
+      "forksCount": 397,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -335,11 +331,11 @@
         "tachiyomisy"
       ],
       "releasesUrl": "https://api.github.com/repos/komikku-app/komikku/releases{/id}",
-      "updatedAt": "2026-12-30T08:29:08Z",
+      "updatedAt": "2026-12-31T06:28:59Z",
       "createdAt": "2024-01-14T16:25:54Z",
       "pushedAt": "2026-12-28T06:14:01Z",
-      "downloadCount": 1822585,
-      "openIssuesCount": 518,
+      "downloadCount": 1839653,
+      "openIssuesCount": 520,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -356,8 +352,8 @@
         "publishedAt": "2026-12-28T07:55:29Z"
       },
       "latestReleaseDate": "2026-12-28T07:55:29Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
       "trendingScore": 169.15,
       "iconUrl": null,
       "apkSecurity": {
@@ -392,8 +388,8 @@
       "description": "Free and open-source PDF editor for Windows, Linux and Android with its own PDF 2.0 engine. View, annotate, OCR, edit text, redact, sign, fill forms, compare, merge, split and export to Word, Excel and PowerPoint. Reads EPUB and DjVu. No account, no subscription.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/SteveTheKiller/KillerPDF",
-      "stargazersCount": 4810,
-      "forksCount": 384,
+      "stargazersCount": 4824,
+      "forksCount": 385,
       "language": "C#",
       "topics": [
         "android",
@@ -418,11 +414,11 @@
         "wpf"
       ],
       "releasesUrl": "https://api.github.com/repos/SteveTheKiller/KillerPDF/releases{/id}",
-      "updatedAt": "2026-12-30T09:08:42Z",
+      "updatedAt": "2026-12-31T08:27:08Z",
       "createdAt": "2026-04-16T01:44:04Z",
       "pushedAt": "2026-12-29T03:46:27Z",
-      "downloadCount": 336030,
-      "openIssuesCount": 28,
+      "downloadCount": 339329,
+      "openIssuesCount": 26,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -439,9 +435,9 @@
         "publishedAt": "2026-12-29T03:42:03Z"
       },
       "latestReleaseDate": "2026-12-29T03:42:03Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 402.87,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 402.51,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -475,7 +471,7 @@
       "description": "拷贝漫画的第三方APP，仅提供基础功能，更多丰富功能请移步官方版本",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/fumiama/copymanga",
-      "stargazersCount": 4464,
+      "stargazersCount": 4467,
       "forksCount": 114,
       "language": "Kotlin",
       "topics": [
@@ -495,10 +491,10 @@
         "material-ui"
       ],
       "releasesUrl": "https://api.github.com/repos/fumiama/copymanga/releases{/id}",
-      "updatedAt": "2026-12-29T17:47:16Z",
+      "updatedAt": "2026-12-31T05:20:39Z",
       "createdAt": "2020-10-12T10:43:58Z",
       "pushedAt": "2026-07-15T13:08:54Z",
-      "downloadCount": 281899,
+      "downloadCount": 282249,
       "openIssuesCount": 50,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -516,9 +512,9 @@
         "publishedAt": "2026-07-15T13:08:54Z"
       },
       "latestReleaseDate": "2026-07-15T13:08:54Z",
-      "releaseRecency": 167,
-      "releaseRecencyText": "Released 167 days ago",
-      "trendingScore": 97.35,
+      "releaseRecency": 168,
+      "releaseRecencyText": "Released 168 days ago",
+      "trendingScore": 97.36,
       "iconUrl": "https://raw.githubusercontent.com/fumiama/copymanga/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "verified",
@@ -555,7 +551,7 @@
       "description": "Free and open source manga reader for Android",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/jobobby04/TachiyomiSY",
-      "stargazersCount": 4252,
+      "stargazersCount": 4251,
       "forksCount": 274,
       "language": "Kotlin",
       "topics": [
@@ -567,10 +563,10 @@
         "tachiyomi"
       ],
       "releasesUrl": "https://api.github.com/repos/jobobby04/TachiyomiSY/releases{/id}",
-      "updatedAt": "2026-12-30T05:44:08Z",
+      "updatedAt": "2026-12-31T05:53:11Z",
       "createdAt": "2020-03-30T04:00:35Z",
       "pushedAt": "2026-12-20T04:58:20Z",
-      "downloadCount": 1706309,
+      "downloadCount": 1706975,
       "openIssuesCount": 273,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -588,9 +584,9 @@
         "publishedAt": "2026-07-13T19:57:09Z"
       },
       "latestReleaseDate": "2026-07-13T19:57:09Z",
-      "releaseRecency": 169,
-      "releaseRecencyText": "Released 169 days ago",
-      "trendingScore": 128.48,
+      "releaseRecency": 170,
+      "releaseRecencyText": "Released 170 days ago",
+      "trendingScore": 128.46,
       "iconUrl": "https://raw.githubusercontent.com/jobobby04/TachiyomiSY/master/app/src/main/ic_launcher-web.png",
       "apkSecurity": {
         "status": "pending",
@@ -624,8 +620,8 @@
       "description": "🍅 番茄小说下载器 | 支持Windows/macOS/Linux/android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/POf-L/Fanqie-novel-Downloader",
-      "stargazersCount": 4129,
-      "forksCount": 574,
+      "stargazersCount": 4154,
+      "forksCount": 577,
       "language": "Python",
       "topics": [
         "android",
@@ -648,11 +644,11 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/POf-L/Fanqie-novel-Downloader/releases{/id}",
-      "updatedAt": "2026-12-30T08:46:35Z",
+      "updatedAt": "2026-12-31T08:01:34Z",
       "createdAt": "2025-03-22T01:18:48Z",
-      "pushedAt": "2026-12-30T07:46:20Z",
-      "downloadCount": 805026,
-      "openIssuesCount": 1,
+      "pushedAt": "2026-12-30T14:42:13Z",
+      "downloadCount": 823375,
+      "openIssuesCount": 4,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -669,9 +665,9 @@
         "publishedAt": "2026-12-30T07:46:20Z"
       },
       "latestReleaseDate": "2026-12-30T07:46:20Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 157.44,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 158.01,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -692,8 +688,7 @@
         "ebook-reader",
         "file-transfer",
         "reading",
-        "trending",
-        "new-releases"
+        "trending"
       ]
     },
     {
@@ -707,8 +702,8 @@
       "description": "A free Wenku8 and local-book reader for Android, iOS and HarmonyOS, with offline reading, text-to-speech, reading reports, widgets and S3 sync.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/mikufoxxx/Wenku8_Flutter",
-      "stargazersCount": 3388,
-      "forksCount": 176,
+      "stargazersCount": 3395,
+      "forksCount": 175,
       "language": "Dart",
       "topics": [
         "android",
@@ -719,11 +714,11 @@
         "wenku8"
       ],
       "releasesUrl": "https://api.github.com/repos/mikufoxxx/Wenku8_Flutter/releases{/id}",
-      "updatedAt": "2026-12-30T03:24:39Z",
+      "updatedAt": "2026-12-31T04:55:57Z",
       "createdAt": "2026-09-28T06:52:21Z",
       "pushedAt": "2026-12-24T10:06:01Z",
-      "downloadCount": 346760,
-      "openIssuesCount": 65,
+      "downloadCount": 349774,
+      "openIssuesCount": 66,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -740,9 +735,9 @@
         "publishedAt": "2026-12-24T10:06:01Z"
       },
       "latestReleaseDate": "2026-12-24T10:06:01Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 773.6,
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 767.34,
       "iconUrl": "https://raw.githubusercontent.com/mikufoxxx/Wenku8_Flutter/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -777,7 +772,7 @@
       "description": "VeneraNext 是一个跨平台漫画阅读器，支持本地漫画、WebDAV 漫画源、第三方网络漫画源，支持 Android、iOS、Windows、鸿蒙、Linux、macOS 平台。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/CyrilPeng/Venera-Next",
-      "stargazersCount": 3136,
+      "stargazersCount": 3159,
       "forksCount": 99,
       "language": "Dart",
       "topics": [
@@ -790,10 +785,10 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/CyrilPeng/Venera-Next/releases{/id}",
-      "updatedAt": "2026-12-30T08:51:41Z",
+      "updatedAt": "2026-12-31T08:59:51Z",
       "createdAt": "2026-06-01T07:42:59Z",
       "pushedAt": "2026-12-29T12:53:42Z",
-      "downloadCount": 145498,
+      "downloadCount": 146643,
       "openIssuesCount": 21,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -811,9 +806,9 @@
         "publishedAt": "2026-12-22T12:14:47Z"
       },
       "latestReleaseDate": "2026-12-22T12:14:47Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
-      "trendingScore": 305.85,
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
+      "trendingScore": 306.62,
       "iconUrl": "https://raw.githubusercontent.com/CyrilPeng/Venera-Next/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -833,8 +828,7 @@
       "categories": [
         "cloud-storage",
         "ebook-reader",
-        "trending",
-        "new-releases"
+        "trending"
       ]
     },
     {
@@ -848,8 +842,8 @@
       "description": "AI-powered cross-platform e-book reader with semantic search, RAG chat, local vector store, notes, TTS, and WebDAV sync.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/codedogQBY/ReadAny",
-      "stargazersCount": 3122,
-      "forksCount": 279,
+      "stargazersCount": 3126,
+      "forksCount": 281,
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -874,11 +868,11 @@
         "vector-search"
       ],
       "releasesUrl": "https://api.github.com/repos/codedogQBY/ReadAny/releases{/id}",
-      "updatedAt": "2026-12-30T03:12:19Z",
+      "updatedAt": "2026-12-31T00:02:30Z",
       "createdAt": "2026-02-25T16:59:27Z",
-      "pushedAt": "2026-12-30T03:26:35Z",
-      "downloadCount": 108953,
-      "openIssuesCount": 407,
+      "pushedAt": "2026-12-31T03:38:23Z",
+      "downloadCount": 109344,
+      "openIssuesCount": 390,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -895,9 +889,9 @@
         "publishedAt": "2026-11-29T11:16:30Z"
       },
       "latestReleaseDate": "2026-11-29T11:16:30Z",
-      "releaseRecency": 30,
-      "releaseRecencyText": "Released 30 days ago",
-      "trendingScore": 213.39,
+      "releaseRecency": 31,
+      "releaseRecencyText": "Released 31 days ago",
+      "trendingScore": 212.99,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -958,10 +952,10 @@
         "tachiyomi-app"
       ],
       "releasesUrl": "https://api.github.com/repos/nekomangaorg/Neko/releases{/id}",
-      "updatedAt": "2026-12-29T09:55:00Z",
+      "updatedAt": "2026-12-30T17:37:48Z",
       "createdAt": "2019-04-22T09:06:52Z",
-      "pushedAt": "2026-12-30T06:15:01Z",
-      "downloadCount": 2612984,
+      "pushedAt": "2026-12-31T03:25:18Z",
+      "downloadCount": 2615625,
       "openIssuesCount": 74,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -979,8 +973,8 @@
         "publishedAt": "2026-12-28T18:15:25Z"
       },
       "latestReleaseDate": "2026-12-28T18:15:25Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
       "trendingScore": 92.16,
       "iconUrl": "https://raw.githubusercontent.com/nekomangaorg/Neko/main/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
@@ -1035,10 +1029,10 @@
         "zlibrary"
       ],
       "releasesUrl": "https://api.github.com/repos/dstark5/Openlib/releases{/id}",
-      "updatedAt": "2026-12-30T08:38:46Z",
+      "updatedAt": "2026-12-31T05:05:14Z",
       "createdAt": "2023-08-10T11:41:25Z",
       "pushedAt": "2026-01-18T12:54:54Z",
-      "downloadCount": 67831,
+      "downloadCount": 67864,
       "openIssuesCount": 87,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1056,9 +1050,9 @@
         "publishedAt": "2026-01-18T12:54:57Z"
       },
       "latestReleaseDate": "2026-01-18T12:54:57Z",
-      "releaseRecency": 345,
-      "releaseRecencyText": "Released 345 days ago",
-      "trendingScore": 58.63,
+      "releaseRecency": 346,
+      "releaseRecencyText": "Released 346 days ago",
+      "trendingScore": 58.6,
       "iconUrl": "https://raw.githubusercontent.com/dstark5/Openlib/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1092,7 +1086,7 @@
       "description": "一款基于Compose的多数据源轻小说阅读器。支持epub导出，自定义背景样式，本地书架和更新提醒等功能。",
       "defaultBranch": "dev/1.3",
       "htmlUrl": "https://github.com/dmzz-yyhyy/LightNovelReader",
-      "stargazersCount": 2438,
+      "stargazersCount": 2440,
       "forksCount": 85,
       "language": "Kotlin",
       "topics": [
@@ -1114,10 +1108,10 @@
         "reader"
       ],
       "releasesUrl": "https://api.github.com/repos/dmzz-yyhyy/LightNovelReader/releases{/id}",
-      "updatedAt": "2026-12-30T08:33:07Z",
+      "updatedAt": "2026-12-31T03:50:03Z",
       "createdAt": "2023-05-08T11:56:49Z",
       "pushedAt": "2026-12-29T11:36:17Z",
-      "downloadCount": 105966,
+      "downloadCount": 106288,
       "openIssuesCount": 38,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1135,9 +1129,9 @@
         "publishedAt": "2026-10-16T18:46:59Z"
       },
       "latestReleaseDate": "2026-10-16T18:46:59Z",
-      "releaseRecency": 74,
-      "releaseRecencyText": "Released 74 days ago",
-      "trendingScore": 115.63,
+      "releaseRecency": 75,
+      "releaseRecencyText": "Released 75 days ago",
+      "trendingScore": 115.64,
       "iconUrl": "https://raw.githubusercontent.com/dmzz-yyhyy/LightNovelReader/dev/1.3/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -1171,8 +1165,8 @@
       "description": "「什锦铺」免费开源的内容聚合客户端：小说、短剧、漫剧、听书、漫画一站搞定 | Flutter UI + Rust 核心 | Android / Windows / Linux | 无广告",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/ch6vip/novel-sound",
-      "stargazersCount": 2311,
-      "forksCount": 346,
+      "stargazersCount": 2330,
+      "forksCount": 347,
       "language": "Dart",
       "topics": [
         "android",
@@ -1188,30 +1182,30 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/ch6vip/novel-sound/releases{/id}",
-      "updatedAt": "2026-12-30T08:23:14Z",
+      "updatedAt": "2026-12-31T09:09:42Z",
       "createdAt": "2026-09-01T18:58:43Z",
-      "pushedAt": "2026-12-30T08:51:47Z",
-      "downloadCount": 63424,
-      "openIssuesCount": 57,
+      "pushedAt": "2026-12-31T07:56:47Z",
+      "downloadCount": 64327,
+      "openIssuesCount": 37,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.0.208",
-          "publishedAt": "2026-12-23T13:17:21Z"
+          "tag": "v1.0.209",
+          "publishedAt": "2026-12-31T08:30:29Z"
         }
       },
       "androidApk": {
-        "tag": "v1.0.208",
+        "tag": "v1.0.209",
         "fileName": "app-arm64-v8a-release.apk",
-        "apkUrl": "https://github.com/ch6vip/novel-sound/releases/download/v1.0.208/app-arm64-v8a-release.apk",
-        "size": 37474562,
-        "publishedAt": "2026-12-23T13:17:21Z"
+        "apkUrl": "https://github.com/ch6vip/novel-sound/releases/download/v1.0.209/app-arm64-v8a-release.apk",
+        "size": 44850329,
+        "publishedAt": "2026-12-31T08:30:29Z"
       },
-      "latestReleaseDate": "2026-12-23T13:17:21Z",
-      "releaseRecency": 6,
-      "releaseRecencyText": "Released 6 days ago",
-      "trendingScore": 409.4,
+      "latestReleaseDate": "2026-12-31T08:30:29Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 409.33,
       "iconUrl": "https://raw.githubusercontent.com/ch6vip/novel-sound/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -1254,7 +1248,7 @@
       "updatedAt": "2026-12-28T09:46:08Z",
       "createdAt": "2024-01-06T03:09:17Z",
       "pushedAt": "2026-12-14T20:46:46Z",
-      "downloadCount": 741569,
+      "downloadCount": 742133,
       "openIssuesCount": 298,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1272,9 +1266,9 @@
         "publishedAt": "2026-09-23T12:45:49Z"
       },
       "latestReleaseDate": "2026-09-23T12:45:49Z",
-      "releaseRecency": 97,
-      "releaseRecencyText": "Released 97 days ago",
-      "trendingScore": 55.68,
+      "releaseRecency": 98,
+      "releaseRecencyText": "Released 98 days ago",
+      "trendingScore": 55.65,
       "iconUrl": "https://raw.githubusercontent.com/null2264/yokai/master/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
@@ -1308,7 +1302,7 @@
       "description": "无需 ROOT 的开源 Android 屏幕实时翻译工具，适合游戏、视觉小说和漫画。支持端侧与云端 OCR、离线 LLM、多种翻译服务和文字朗读（TTS），译文可直接显示在画面上。Open-source no-root Android real-time screen translator for games, visual novels, and manga. Supports on-device and cloud OCR, offline LLMs, multiple translation services, on-screen translations, and text-to-speech (TTS).",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ciddwd/overlay-translator",
-      "stargazersCount": 1727,
+      "stargazersCount": 1731,
       "forksCount": 105,
       "language": "Kotlin",
       "topics": [
@@ -1334,10 +1328,10 @@
         "visual-novel"
       ],
       "releasesUrl": "https://api.github.com/repos/ciddwd/overlay-translator/releases{/id}",
-      "updatedAt": "2026-12-30T08:54:23Z",
+      "updatedAt": "2026-12-31T06:50:39Z",
       "createdAt": "2026-06-22T10:58:05Z",
-      "pushedAt": "2026-11-30T15:22:41Z",
-      "downloadCount": 66061,
+      "pushedAt": "2026-12-31T08:29:44Z",
+      "downloadCount": 66899,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1355,9 +1349,9 @@
         "publishedAt": "2026-10-24T16:33:17Z"
       },
       "latestReleaseDate": "2026-10-24T16:33:17Z",
-      "releaseRecency": 66,
-      "releaseRecencyText": "Released 66 days ago",
-      "trendingScore": 253.79,
+      "releaseRecency": 67,
+      "releaseRecencyText": "Released 67 days ago",
+      "trendingScore": 253.26,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -1397,7 +1391,7 @@
       "description": "Real-time translation and language learning Android app for games, visual novels, manga, and any other screen text. 屏幕翻译 游戏翻译",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/dominostars/playtranslate",
-      "stargazersCount": 1583,
+      "stargazersCount": 1584,
       "forksCount": 94,
       "language": "Kotlin",
       "topics": [
@@ -1423,11 +1417,11 @@
         "yomitan"
       ],
       "releasesUrl": "https://api.github.com/repos/dominostars/playtranslate/releases{/id}",
-      "updatedAt": "2026-12-30T03:57:30Z",
+      "updatedAt": "2026-12-31T06:32:12Z",
       "createdAt": "2026-03-10T06:06:37Z",
       "pushedAt": "2026-12-23T02:54:47Z",
-      "downloadCount": 140530,
-      "openIssuesCount": 13,
+      "downloadCount": 141416,
+      "openIssuesCount": 14,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1444,9 +1438,9 @@
         "publishedAt": "2026-12-16T16:06:20Z"
       },
       "latestReleaseDate": "2026-12-16T16:06:20Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago",
-      "trendingScore": 167.32,
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 167.03,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -1485,7 +1479,7 @@
       "description": "基于 Venera 增强的跨平台漫画阅读器，支持 AI 翻译、鸿蒙系统及更多功能。 | An enhanced, cross-platform comic reader based on Venera, featuring AI translation, HarmonyOS support, and more.",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/Kyosee/VeneraX",
-      "stargazersCount": 1558,
+      "stargazersCount": 1578,
       "forksCount": 58,
       "language": "Dart",
       "topics": [
@@ -1501,11 +1495,11 @@
         "webdav"
       ],
       "releasesUrl": "https://api.github.com/repos/Kyosee/VeneraX/releases{/id}",
-      "updatedAt": "2026-12-30T07:05:14Z",
+      "updatedAt": "2026-12-31T07:54:06Z",
       "createdAt": "2026-05-11T02:07:56Z",
-      "pushedAt": "2026-12-29T12:30:55Z",
-      "downloadCount": 372373,
-      "openIssuesCount": 28,
+      "pushedAt": "2026-12-31T04:29:25Z",
+      "downloadCount": 380266,
+      "openIssuesCount": 25,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1522,9 +1516,9 @@
         "publishedAt": "2026-12-27T01:38:12Z"
       },
       "latestReleaseDate": "2026-12-27T01:38:12Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "trendingScore": 150.73,
+      "releaseRecency": 4,
+      "releaseRecencyText": "Released 4 days ago",
+      "trendingScore": 151.87,
       "iconUrl": "https://raw.githubusercontent.com/Kyosee/VeneraX/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -1546,8 +1540,7 @@
         "cloud-storage",
         "ebook-reader",
         "reading",
-        "trending",
-        "new-releases"
+        "trending"
       ]
     },
     {
@@ -1561,7 +1554,7 @@
       "description": "An android app to download & read ebooks from Project Gutenberg, built with  Jetpack Compose.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Pool-Of-Tears/Myne",
-      "stargazersCount": 1557,
+      "stargazersCount": 1558,
       "forksCount": 103,
       "language": "Kotlin",
       "topics": [
@@ -1583,10 +1576,10 @@
         "ui-design"
       ],
       "releasesUrl": "https://api.github.com/repos/Pool-Of-Tears/Myne/releases{/id}",
-      "updatedAt": "2026-12-28T06:21:15Z",
+      "updatedAt": "2026-12-31T04:42:23Z",
       "createdAt": "2022-11-21T08:21:51Z",
       "pushedAt": "2026-12-29T07:59:44Z",
-      "downloadCount": 49847,
+      "downloadCount": 50205,
       "openIssuesCount": 10,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1604,8 +1597,8 @@
         "publishedAt": "2026-12-18T08:33:50Z"
       },
       "latestReleaseDate": "2026-12-18T08:33:50Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago",
+      "releaseRecency": 13,
+      "releaseRecencyText": "Released 13 days ago",
       "trendingScore": 129.76,
       "iconUrl": "https://raw.githubusercontent.com/Pool-Of-Tears/Myne/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
@@ -1629,8 +1622,7 @@
       "categories": [
         "ebook-reader",
         "reading",
-        "trending",
-        "new-releases"
+        "trending"
       ]
     },
     {
@@ -1644,7 +1636,7 @@
       "description": "An Open Source app for Tracking Multi Service (AL, MAL, SIMKL)",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/RyanYuuki/AnymeX",
-      "stargazersCount": 1375,
+      "stargazersCount": 1378,
       "forksCount": 128,
       "language": "Dart",
       "topics": [
@@ -1658,10 +1650,10 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/RyanYuuki/AnymeX/releases{/id}",
-      "updatedAt": "2026-12-29T23:33:45Z",
+      "updatedAt": "2026-12-31T05:05:15Z",
       "createdAt": "2024-08-06T18:12:09Z",
       "pushedAt": "2026-12-27T17:25:36Z",
-      "downloadCount": 434618,
+      "downloadCount": 435698,
       "openIssuesCount": 76,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1679,10 +1671,10 @@
         "publishedAt": "2026-12-27T17:20:52Z"
       },
       "latestReleaseDate": "2026-12-27T17:20:52Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 48.43,
-      "iconUrl": null,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 48.46,
+      "iconUrl": "https://raw.githubusercontent.com/RyanYuuki/AnymeX/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -1704,8 +1696,7 @@
         "online-media-player",
         "reading",
         "streaming-app",
-        "trending",
-        "new-releases"
+        "trending"
       ]
     },
     {
@@ -1719,8 +1710,8 @@
       "description": "Free open-source PDF editor and reader for Android. Edit PDF, Word, Excel and PowerPoint (docx, xlsx, pptx) offline. Sign, annotate, scan and take notes in a fluid liquid-glass UI. No ads, no account, no internet. Formerly ClearPDF.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/ArtefactApp/Artefact",
-      "stargazersCount": 1197,
-      "forksCount": 126,
+      "stargazersCount": 1209,
+      "forksCount": 130,
       "language": "Rust",
       "topics": [
         "android",
@@ -1745,11 +1736,11 @@
         "xlsx"
       ],
       "releasesUrl": "https://api.github.com/repos/ArtefactApp/Artefact/releases{/id}",
-      "updatedAt": "2026-12-30T06:13:33Z",
+      "updatedAt": "2026-12-31T03:51:32Z",
       "createdAt": "2026-02-10T18:28:19Z",
-      "pushedAt": "2026-12-30T08:49:41Z",
-      "downloadCount": 71970,
-      "openIssuesCount": 52,
+      "pushedAt": "2026-12-30T17:51:46Z",
+      "downloadCount": 73425,
+      "openIssuesCount": 53,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -1766,9 +1757,9 @@
         "publishedAt": "2026-12-18T14:46:24Z"
       },
       "latestReleaseDate": "2026-12-18T14:46:24Z",
-      "releaseRecency": 11,
-      "releaseRecencyText": "Released 11 days ago",
-      "trendingScore": 143.35,
+      "releaseRecency": 12,
+      "releaseRecencyText": "Released 12 days ago",
+      "trendingScore": 143.86,
       "iconUrl": "https://raw.githubusercontent.com/ArtefactApp/Artefact/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -1791,8 +1782,7 @@
         "note",
         "reading",
         "productivity",
-        "trending",
-        "new-releases"
+        "trending"
       ]
     },
     {
@@ -1806,7 +1796,7 @@
       "description": "go-novel-dl 是 Go 语言开发的多源小说下载器，支持 CLI 与 Web 界面，可跨站点并发搜索、一键下载并导出，已适配 ESJZone、SFACG、刺猬猫、若初文学等多个书源。novel-dl交流群：1094455212",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/guohuiyuan/go-novel-dl",
-      "stargazersCount": 972,
+      "stargazersCount": 984,
       "forksCount": 68,
       "language": "Go",
       "topics": [
@@ -1832,10 +1822,10 @@
         "web-scraping"
       ],
       "releasesUrl": "https://api.github.com/repos/guohuiyuan/go-novel-dl/releases{/id}",
-      "updatedAt": "2026-12-30T07:39:47Z",
+      "updatedAt": "2026-12-31T08:57:34Z",
       "createdAt": "2026-03-19T04:27:59Z",
       "pushedAt": "2026-12-25T16:49:41Z",
-      "downloadCount": 38862,
+      "downloadCount": 39305,
       "openIssuesCount": 17,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -1853,9 +1843,9 @@
         "publishedAt": "2026-12-19T10:54:18Z"
       },
       "latestReleaseDate": "2026-12-19T10:54:18Z",
-      "releaseRecency": 10,
-      "releaseRecencyText": "Released 10 days ago",
-      "trendingScore": 88.97,
+      "releaseRecency": 11,
+      "releaseRecencyText": "Released 11 days ago",
+      "trendingScore": 89.57,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -1890,8 +1880,8 @@
       "description": "An open-source, cross-platform ebook and PDF reader.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/sobranie2406/modureader",
-      "stargazersCount": 780,
-      "forksCount": 78,
+      "stargazersCount": 806,
+      "forksCount": 81,
       "language": "Dart",
       "topics": [
         "ai",
@@ -1905,30 +1895,30 @@
         "webdav"
       ],
       "releasesUrl": "https://api.github.com/repos/sobranie2406/modureader/releases{/id}",
-      "updatedAt": "2026-12-30T01:46:56Z",
+      "updatedAt": "2026-12-31T06:38:51Z",
       "createdAt": "2026-09-05T04:46:01Z",
-      "pushedAt": "2026-12-29T13:21:02Z",
-      "downloadCount": 22569,
-      "openIssuesCount": 6,
+      "pushedAt": "2026-12-31T01:46:59Z",
+      "downloadCount": 23204,
+      "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v1.3.18",
-          "publishedAt": "2026-12-26T01:15:58Z"
+          "tag": "v1.3.19",
+          "publishedAt": "2026-12-31T01:45:53Z"
         }
       },
       "androidApk": {
-        "tag": "v1.3.18",
-        "fileName": "Modu-1.3.18-android-arm64-v8a.apk",
-        "apkUrl": "https://github.com/sobranie2406/modureader/releases/download/v1.3.18/Modu-1.3.18-android-arm64-v8a.apk",
-        "size": 46814396,
-        "publishedAt": "2026-12-26T01:15:58Z"
+        "tag": "v1.3.19",
+        "fileName": "Modu-1.3.19-android-arm64-v8a.apk",
+        "apkUrl": "https://github.com/sobranie2406/modureader/releases/download/v1.3.19/Modu-1.3.19-android-arm64-v8a.apk",
+        "size": 46968496,
+        "publishedAt": "2026-12-31T01:45:53Z"
       },
-      "latestReleaseDate": "2026-12-26T01:15:58Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 151.48,
+      "latestReleaseDate": "2026-12-31T01:45:53Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 154.78,
       "iconUrl": "https://raw.githubusercontent.com/sobranie2406/modureader/main/android/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "pending",
@@ -1950,70 +1940,7 @@
         "cloud-storage",
         "ebook-reader",
         "reading",
-        "trending",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1084806728,
-      "name": "Kototoro",
-      "fullName": "Kototoro-app/Kototoro",
-      "owner": {
-        "login": "Kototoro-app",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/251934767?v=4"
-      },
-      "description": "Manga, Novel, and Video reader for Android",
-      "defaultBranch": "devel",
-      "htmlUrl": "https://github.com/Kototoro-app/Kototoro",
-      "stargazersCount": 778,
-      "forksCount": 75,
-      "language": "Kotlin",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/Kototoro-app/Kototoro/releases{/id}",
-      "updatedAt": "2026-12-22T03:02:18Z",
-      "createdAt": "2025-10-28T07:25:47Z",
-      "pushedAt": "2026-12-22T08:14:12Z",
-      "downloadCount": 205621,
-      "openIssuesCount": 15,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.7.4",
-          "publishedAt": "2026-12-20T05:33:41Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.7.4",
-        "fileName": "Kototoro-2.7.4-arm64-v8a-release.apk",
-        "apkUrl": "https://github.com/Kototoro-app/Kototoro/releases/download/v2.7.4/Kototoro-2.7.4-arm64-v8a-release.apk",
-        "size": 105979063,
-        "publishedAt": "2026-12-20T05:33:41Z"
-      },
-      "latestReleaseDate": "2026-12-20T05:33:41Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/Kototoro-app/Kototoro/devel/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "video-players",
-        "reading",
-        "new-releases"
+        "trending"
       ]
     },
     {
@@ -2027,8 +1954,8 @@
       "description": "Android 小说、漫画与电子书阅读器；支持 TXT、EPUB、CBZ、本地书架、多源搜索、下载与离线阅读。 Android novel, manga & ebook reader.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/roxycon-dev/Ciallo-Reader",
-      "stargazersCount": 717,
-      "forksCount": 25,
+      "stargazersCount": 724,
+      "forksCount": 26,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -2044,30 +1971,30 @@
         "offline-reading"
       ],
       "releasesUrl": "https://api.github.com/repos/roxycon-dev/Ciallo-Reader/releases{/id}",
-      "updatedAt": "2026-12-30T03:59:04Z",
+      "updatedAt": "2026-12-31T08:12:14Z",
       "createdAt": "2026-07-29T12:49:17Z",
-      "pushedAt": "2026-12-30T08:33:06Z",
-      "downloadCount": 46439,
+      "pushedAt": "2026-12-31T03:18:46Z",
+      "downloadCount": 48075,
       "openIssuesCount": 5,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v2.0.4",
-          "publishedAt": "2026-12-30T08:33:14Z"
+          "tag": "v2.0.8.1",
+          "publishedAt": "2026-12-31T03:18:57Z"
         }
       },
       "androidApk": {
-        "tag": "v2.0.4",
-        "fileName": "Ciallo-Reader-v2.0.4.apk",
-        "apkUrl": "https://github.com/roxycon-dev/Ciallo-Reader/releases/download/v2.0.4/Ciallo-Reader-v2.0.4.apk",
-        "size": 36839250,
-        "publishedAt": "2026-12-30T08:33:14Z"
+        "tag": "v2.0.8.1",
+        "fileName": "Ciallo-Reader-v2.0.8.1.apk",
+        "apkUrl": "https://github.com/roxycon-dev/Ciallo-Reader/releases/download/v2.0.8.1/Ciallo-Reader-v2.0.8.1.apk",
+        "size": 36973759,
+        "publishedAt": "2026-12-31T03:18:57Z"
       },
-      "latestReleaseDate": "2026-12-30T08:33:14Z",
+      "latestReleaseDate": "2026-12-31T03:18:57Z",
       "releaseRecency": 0,
       "releaseRecencyText": "Released today",
-      "trendingScore": 192.73,
+      "trendingScore": 193.03,
       "iconUrl": "https://raw.githubusercontent.com/roxycon-dev/Ciallo-Reader/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
       "apkSecurity": {
         "status": "pending",
@@ -2087,8 +2014,7 @@
       "categories": [
         "ebook-reader",
         "reading",
-        "trending",
-        "new-releases"
+        "trending"
       ]
     },
     {
@@ -2120,7 +2046,7 @@
       "updatedAt": "2026-12-26T16:58:11Z",
       "createdAt": "2025-10-07T05:56:59Z",
       "pushedAt": "2026-10-31T09:06:41Z",
-      "downloadCount": 3883,
+      "downloadCount": 3890,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2138,9 +2064,9 @@
         "publishedAt": "2026-10-21T15:40:09Z"
       },
       "latestReleaseDate": "2026-10-21T15:40:09Z",
-      "releaseRecency": 69,
-      "releaseRecencyText": "Released 69 days ago",
-      "trendingScore": 28.64,
+      "releaseRecency": 70,
+      "releaseRecencyText": "Released 70 days ago",
+      "trendingScore": 28.58,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -2174,7 +2100,7 @@
       "description": "安卓 AI 漫画翻译 · Android AI manga translator. Translate manga into a custom target language, including English, Português (Brasil), Русский, 简体中文, 繁體中文, and more.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/jedzqer/manga-translator-android",
-      "stargazersCount": 637,
+      "stargazersCount": 639,
       "forksCount": 33,
       "language": "Kotlin",
       "topics": [
@@ -2190,10 +2116,10 @@
         "webtoon"
       ],
       "releasesUrl": "https://api.github.com/repos/jedzqer/manga-translator-android/releases{/id}",
-      "updatedAt": "2026-12-30T01:14:02Z",
+      "updatedAt": "2026-12-31T04:04:42Z",
       "createdAt": "2025-12-11T10:56:58Z",
       "pushedAt": "2026-12-30T06:18:25Z",
-      "downloadCount": 33900,
+      "downloadCount": 34071,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2211,9 +2137,9 @@
         "publishedAt": "2026-12-30T06:18:25Z"
       },
       "latestReleaseDate": "2026-12-30T06:18:25Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 73.26,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 73.28,
       "iconUrl": "https://raw.githubusercontent.com/jedzqer/manga-translator-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -2249,7 +2175,7 @@
       "description": "A multiplatform tracking client based on Dantotsu",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/aayush2622/Dartotsu",
-      "stargazersCount": 614,
+      "stargazersCount": 615,
       "forksCount": 45,
       "language": "Dart",
       "topics": [
@@ -2269,10 +2195,10 @@
         "windows"
       ],
       "releasesUrl": "https://api.github.com/repos/aayush2622/Dartotsu/releases{/id}",
-      "updatedAt": "2026-12-29T23:22:02Z",
+      "updatedAt": "2026-12-30T20:56:11Z",
       "createdAt": "2024-07-24T19:42:49Z",
-      "pushedAt": "2026-12-28T19:48:29Z",
-      "downloadCount": 41785,
+      "pushedAt": "2026-12-30T16:46:32Z",
+      "downloadCount": 41920,
       "openIssuesCount": 16,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2290,10 +2216,10 @@
         "publishedAt": "2026-11-24T18:50:07Z"
       },
       "latestReleaseDate": "2026-11-24T18:50:07Z",
-      "releaseRecency": 35,
-      "releaseRecencyText": "Released 35 days ago",
-      "trendingScore": 41.83,
-      "iconUrl": null,
+      "releaseRecency": 36,
+      "releaseRecencyText": "Released 36 days ago",
+      "trendingScore": 41.84,
+      "iconUrl": "https://raw.githubusercontent.com/aayush2622/Dartotsu/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -2353,10 +2279,10 @@
         "yomitan"
       ],
       "releasesUrl": "https://api.github.com/repos/HuangAntimony/Hoshi-Reader-Android/releases{/id}",
-      "updatedAt": "2026-12-30T07:38:43Z",
+      "updatedAt": "2026-12-31T05:12:00Z",
       "createdAt": "2026-04-28T15:16:33Z",
       "pushedAt": "2026-12-21T15:53:22Z",
-      "downloadCount": 27162,
+      "downloadCount": 27281,
       "openIssuesCount": 18,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2374,9 +2300,9 @@
         "publishedAt": "2026-12-21T15:46:13Z"
       },
       "latestReleaseDate": "2026-12-21T15:46:13Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 86.78,
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 86.59,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -2414,7 +2340,7 @@
       "description": "基于 Kotlin、Jetpack Compose 与 Compose Miuix 的 JMComic 第三方 Android 客户端",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Sakura-TWT/JMComicX",
-      "stargazersCount": 515,
+      "stargazersCount": 518,
       "forksCount": 15,
       "language": "Kotlin",
       "topics": [
@@ -2427,10 +2353,10 @@
         "kotlin"
       ],
       "releasesUrl": "https://api.github.com/repos/Sakura-TWT/JMComicX/releases{/id}",
-      "updatedAt": "2026-12-29T13:24:56Z",
+      "updatedAt": "2026-12-31T06:05:18Z",
       "createdAt": "2026-05-26T10:39:28Z",
       "pushedAt": "2026-11-07T14:29:10Z",
-      "downloadCount": 111349,
+      "downloadCount": 111598,
       "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2448,16 +2374,18 @@
         "publishedAt": "2026-11-07T14:30:06Z"
       },
       "latestReleaseDate": "2026-11-07T14:30:06Z",
-      "releaseRecency": 52,
-      "releaseRecencyText": "Released 52 days ago",
-      "trendingScore": 116.47,
+      "releaseRecency": 53,
+      "releaseRecencyText": "Released 53 days ago",
+      "trendingScore": 116.52,
       "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "1b6c5c0528b13267f86703e58b3e9c3aba1b59e99e4ed844e0c3f67bb6b9df59",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -2465,83 +2393,11 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-31T09:23:07Z"
       },
       "categories": [
         "ebook-reader",
         "trending"
-      ]
-    },
-    {
-      "id": 1296204068,
-      "name": "origo-reader",
-      "fullName": "miloquinn/origo-reader",
-      "owner": {
-        "login": "miloquinn",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/283834917?v=4"
-      },
-      "description": "开元阅读 · Origo Reader — 自由开放的跨平台现代电子书阅读器（官方发行版与社区反馈）",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/miloquinn/origo-reader",
-      "stargazersCount": 303,
-      "forksCount": 31,
-      "language": "Dart",
-      "topics": [
-        "ai",
-        "cross-platform",
-        "ebook-reader",
-        "epub",
-        "flutter",
-        "open-reading",
-        "origo-reader",
-        "tts",
-        "txt"
-      ],
-      "releasesUrl": "https://api.github.com/repos/miloquinn/origo-reader/releases{/id}",
-      "updatedAt": "2026-12-21T15:20:47Z",
-      "createdAt": "2026-07-10T07:28:45Z",
-      "pushedAt": "2026-12-21T06:14:50Z",
-      "downloadCount": 26696,
-      "openIssuesCount": 13,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v3.3.4+261224109",
-          "publishedAt": "2026-12-21T06:14:50Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v3.3.4+261224109",
-        "fileName": "OrigoReader-Android-arm64-v8a-3.3.4.apk",
-        "apkUrl": "https://github.com/miloquinn/origo-reader/releases/download/v3.3.4%2B261224109/OrigoReader-Android-arm64-v8a-3.3.4.apk",
-        "size": 66152309,
-        "publishedAt": "2026-12-21T06:14:50Z"
-      },
-      "latestReleaseDate": "2026-12-21T06:14:50Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "iconUrl": "https://raw.githubusercontent.com/miloquinn/origo-reader/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ai-chat",
-        "ebook-reader",
-        "reading",
-        "new-releases"
       ]
     },
     {
@@ -2555,7 +2411,7 @@
       "description": "Mihon immersion fork with native dictionary lookup (Yomitan), Mokuro manga and anime support, Novel EPUB reader, and instant Anki card mining.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Chimahon/chimahon",
-      "stargazersCount": 296,
+      "stargazersCount": 298,
       "forksCount": 47,
       "language": "Kotlin",
       "topics": [
@@ -2577,11 +2433,11 @@
         "yomitan"
       ],
       "releasesUrl": "https://api.github.com/repos/Chimahon/chimahon/releases{/id}",
-      "updatedAt": "2026-12-30T05:29:10Z",
+      "updatedAt": "2026-12-31T06:11:25Z",
       "createdAt": "2026-03-27T13:58:01Z",
-      "pushedAt": "2026-12-29T22:32:38Z",
-      "downloadCount": 65435,
-      "openIssuesCount": 38,
+      "pushedAt": "2026-12-30T17:15:02Z",
+      "downloadCount": 65921,
+      "openIssuesCount": 41,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -2598,9 +2454,9 @@
         "publishedAt": "2026-12-27T21:18:11Z"
       },
       "latestReleaseDate": "2026-12-27T21:18:11Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 64.37,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 64.44,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -2628,84 +2484,6 @@
         "tools",
         "translation-dictionary",
         "trending"
-      ]
-    },
-    {
-      "id": 1315440714,
-      "name": "liseur",
-      "fullName": "chmouel/liseur",
-      "owner": {
-        "login": "chmouel",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/98980?v=4"
-      },
-      "description": "Open-source EPUB reader and remote library client for Android, with audiobooks and a Kindle-inspired reading experience",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/chmouel/liseur",
-      "stargazersCount": 290,
-      "forksCount": 31,
-      "language": "Kotlin",
-      "topics": [
-        "ai-assisted",
-        "android",
-        "calibre-web",
-        "ebook-reader",
-        "epub",
-        "epub-reader",
-        "f-droid",
-        "foss",
-        "jetpack-compose",
-        "kobo-sync",
-        "kotlin",
-        "llm",
-        "opds",
-        "readium"
-      ],
-      "releasesUrl": "https://api.github.com/repos/chmouel/liseur/releases{/id}",
-      "updatedAt": "2026-12-21T09:55:42Z",
-      "createdAt": "2026-07-28T21:22:53Z",
-      "pushedAt": "2026-12-22T04:42:42Z",
-      "downloadCount": 12971,
-      "openIssuesCount": 59,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.39.0",
-          "publishedAt": "2026-12-16T23:18:52Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.39.0",
-        "fileName": "liseur-v0.39.0.apk",
-        "apkUrl": "https://github.com/chmouel/liseur/releases/download/v0.39.0/liseur-v0.39.0.apk",
-        "size": 15942695,
-        "publishedAt": "2026-12-16T23:18:52Z"
-      },
-      "latestReleaseDate": "2026-12-16T23:18:52Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/chmouel/liseur/main/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ai-chat",
-        "ebook-reader",
-        "music-audio",
-        "reading",
-        "new-releases"
       ]
     },
     {
@@ -2748,7 +2526,7 @@
       "updatedAt": "2026-12-28T12:26:06Z",
       "createdAt": "2022-12-15T16:58:20Z",
       "pushedAt": "2026-11-15T12:40:32Z",
-      "downloadCount": 13022,
+      "downloadCount": 13026,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2766,10 +2544,10 @@
         "publishedAt": "2026-10-26T13:34:03Z"
       },
       "latestReleaseDate": "2026-10-26T13:34:03Z",
-      "releaseRecency": 64,
-      "releaseRecencyText": "Released 64 days ago",
-      "trendingScore": 38.72,
-      "iconUrl": null,
+      "releaseRecency": 65,
+      "releaseRecencyText": "Released 65 days ago",
+      "trendingScore": 38.71,
+      "iconUrl": "https://raw.githubusercontent.com/ranobe-org/ranobe/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -2804,7 +2582,7 @@
       "description": "Open-source media player and streaming hub: a Stremio & Kodi alternative and a Plex/Jellyfin/Emby client in one native app. Movies, TV, anime, live TV, YouTube, torrents, manga, music, podcasts and local AI. macOS, Linux, Windows, iOS & Android (preview).",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/OpalPlayer/OpalPlayer",
-      "stargazersCount": 242,
+      "stargazersCount": 243,
       "forksCount": 34,
       "language": "Zig",
       "topics": [
@@ -2830,10 +2608,10 @@
         "zig"
       ],
       "releasesUrl": "https://api.github.com/repos/OpalPlayer/OpalPlayer/releases{/id}",
-      "updatedAt": "2026-12-29T17:49:05Z",
+      "updatedAt": "2026-12-31T07:40:57Z",
       "createdAt": "2026-04-06T20:23:13Z",
       "pushedAt": "2026-12-28T20:22:36Z",
-      "downloadCount": 9536,
+      "downloadCount": 9637,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2851,8 +2629,8 @@
         "publishedAt": "2026-12-06T13:14:38Z"
       },
       "latestReleaseDate": "2026-12-06T13:14:38Z",
-      "releaseRecency": 23,
-      "releaseRecencyText": "Released 23 days ago",
+      "releaseRecency": 24,
+      "releaseRecencyText": "Released 24 days ago",
       "trendingScore": 23.13,
       "iconUrl": null,
       "apkSecurity": {
@@ -2895,7 +2673,7 @@
       "description": "An open-source local-first comic and novel reader for Windows, Linux, macOS, and Android. Supports EPUB / KEPUB, PDF, MOBI, AZW3 / KF8, CHM, CBZ / ZIP, TXT, and Markdown.",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/Leon-Ning-san/HomuraReader",
-      "stargazersCount": 239,
+      "stargazersCount": 241,
       "forksCount": 15,
       "language": "TypeScript",
       "topics": [
@@ -2921,10 +2699,10 @@
         "zip"
       ],
       "releasesUrl": "https://api.github.com/repos/Leon-Ning-san/HomuraReader/releases{/id}",
-      "updatedAt": "2026-12-30T06:56:59Z",
+      "updatedAt": "2026-12-31T07:57:18Z",
       "createdAt": "2026-10-21T15:18:29Z",
-      "pushedAt": "2026-12-29T11:27:11Z",
-      "downloadCount": 9136,
+      "pushedAt": "2026-12-31T02:09:43Z",
+      "downloadCount": 9264,
       "openIssuesCount": 14,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -2942,9 +2720,9 @@
         "publishedAt": "2026-12-27T15:11:40Z"
       },
       "latestReleaseDate": "2026-12-27T15:11:40Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 99.28,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 98.86,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -2965,8 +2743,7 @@
         "ebook-reader",
         "reading",
         "writing",
-        "trending",
-        "new-releases"
+        "trending"
       ]
     },
     {
@@ -2980,7 +2757,7 @@
       "description": "JM Comic Android 客户端，基于 Kotlin + Jetpack Compose + Chaquopy 开发，支持漫画浏览、搜索、收藏、下载与阅读。",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/1976764/jm-comic-android",
-      "stargazersCount": 196,
+      "stargazersCount": 199,
       "forksCount": 4,
       "language": "Kotlin",
       "topics": [
@@ -2997,10 +2774,10 @@
         "python"
       ],
       "releasesUrl": "https://api.github.com/repos/1976764/jm-comic-android/releases{/id}",
-      "updatedAt": "2026-12-28T11:23:04Z",
+      "updatedAt": "2026-12-31T07:26:50Z",
       "createdAt": "2026-08-16T08:42:37Z",
       "pushedAt": "2026-11-19T10:40:19Z",
-      "downloadCount": 10766,
+      "downloadCount": 10963,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3018,9 +2795,9 @@
         "publishedAt": "2026-11-19T10:40:19Z"
       },
       "latestReleaseDate": "2026-11-19T10:40:19Z",
-      "releaseRecency": 40,
-      "releaseRecencyText": "Released 40 days ago",
-      "trendingScore": 97.82,
+      "releaseRecency": 41,
+      "releaseRecencyText": "Released 41 days ago",
+      "trendingScore": 98.05,
       "iconUrl": "https://raw.githubusercontent.com/1976764/jm-comic-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
       "apkSecurity": {
         "status": "pending",
@@ -3041,161 +2818,6 @@
         "ebook-reader",
         "reading",
         "trending"
-      ]
-    },
-    {
-      "id": 1273907049,
-      "name": "Suwayomi-Tsumiru",
-      "fullName": "Suwayomi/Suwayomi-Tsumiru",
-      "owner": {
-        "login": "Suwayomi",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/81182076?v=4"
-      },
-      "description": "A manga and webtoon reader for your Suwayomi server",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Suwayomi/Suwayomi-Tsumiru",
-      "stargazersCount": 185,
-      "forksCount": 41,
-      "language": "Dart",
-      "topics": [
-        "android",
-        "comics",
-        "flutter",
-        "ios",
-        "linux",
-        "macos",
-        "manga",
-        "manga-reader",
-        "mangareader",
-        "manhwa",
-        "manhwa-reader",
-        "mihon",
-        "offline-reading",
-        "self-hosted",
-        "suwayomi",
-        "tachidesk",
-        "tachiyomi",
-        "tachiyomi-alternative",
-        "webtoon",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Suwayomi/Suwayomi-Tsumiru/releases{/id}",
-      "updatedAt": "2026-12-20T05:29:29Z",
-      "createdAt": "2026-06-19T01:57:00Z",
-      "pushedAt": "2026-12-22T08:36:19Z",
-      "downloadCount": 22902,
-      "openIssuesCount": 12,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.7.0",
-          "publishedAt": "2026-12-09T05:08:14Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.7.0",
-        "fileName": "tsumiru-v1.7.0-android-universal.apk",
-        "apkUrl": "https://github.com/Suwayomi/Suwayomi-Tsumiru/releases/download/v1.7.0/tsumiru-v1.7.0-android-universal.apk",
-        "size": 115845318,
-        "publishedAt": "2026-12-09T05:08:14Z"
-      },
-      "latestReleaseDate": "2026-12-09T05:08:14Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/Suwayomi/Suwayomi-Tsumiru/main/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "reading",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1290619933,
-      "name": "lagrange-reader",
-      "fullName": "van-geaux/lagrange-reader",
-      "owner": {
-        "login": "van-geaux",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/101698922?v=4"
-      },
-      "description": "Offline-first Android reader for self-hosted book servers. EPUB, PDF, comics, audiobooks, offline downloads, and reading progress sync.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/van-geaux/lagrange-reader",
-      "stargazersCount": 171,
-      "forksCount": 19,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "audiobook",
-        "bookorbit",
-        "comic",
-        "ebook",
-        "epub",
-        "kavita",
-        "komga",
-        "pdf",
-        "reader"
-      ],
-      "releasesUrl": "https://api.github.com/repos/van-geaux/lagrange-reader/releases{/id}",
-      "updatedAt": "2026-12-22T02:48:20Z",
-      "createdAt": "2026-07-06T05:14:30Z",
-      "pushedAt": "2026-12-22T04:23:12Z",
-      "downloadCount": 5400,
-      "openIssuesCount": 23,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.3.1",
-          "publishedAt": "2026-12-16T16:50:03Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.3.1",
-        "fileName": "Lagrange-2.3.1-arm.apk",
-        "apkUrl": "https://github.com/van-geaux/lagrange-reader/releases/download/v2.3.1/Lagrange-2.3.1-arm.apk",
-        "size": 16342620,
-        "publishedAt": "2026-12-16T16:50:03Z"
-      },
-      "latestReleaseDate": "2026-12-16T16:50:03Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "music-audio",
-        "reading",
-        "new-releases"
       ]
     },
     {
@@ -3229,8 +2851,8 @@
       "releasesUrl": "https://api.github.com/repos/itsmechinmoy/dantotsu-updater/releases{/id}",
       "updatedAt": "2026-12-27T18:57:29Z",
       "createdAt": "2025-06-10T04:06:56Z",
-      "pushedAt": "2026-12-29T23:01:33Z",
-      "downloadCount": 91658,
+      "pushedAt": "2026-12-30T13:37:04Z",
+      "downloadCount": 91797,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3248,9 +2870,9 @@
         "publishedAt": "2026-12-25T07:43:38Z"
       },
       "latestReleaseDate": "2026-12-25T07:43:38Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 39.95,
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 39.94,
       "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -3274,85 +2896,7 @@
         "online-media-player",
         "reading",
         "streaming-app",
-        "trending",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1298750764,
-      "name": "inkwell",
-      "fullName": "radiumCN/inkwell",
-      "owner": {
-        "login": "radiumCN",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/41409118?v=4"
-      },
-      "description": "克制、专注的 Android 小说阅读器：本地 txt/EPUB/MOBI 阅读 + 自定义/Legado 书源在线追更 + WebDAV 同步，Jetpack Compose 全自绘。",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/radiumCN/inkwell",
-      "stargazersCount": 140,
-      "forksCount": 8,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "ebook-reader",
-        "epub",
-        "jetpack-compose",
-        "kotlin",
-        "legado",
-        "material3",
-        "mobi",
-        "novel-reader",
-        "reading-app",
-        "txt",
-        "webdav"
-      ],
-      "releasesUrl": "https://api.github.com/repos/radiumCN/inkwell/releases{/id}",
-      "updatedAt": "2026-12-30T02:21:05Z",
-      "createdAt": "2026-07-13T01:28:34Z",
-      "pushedAt": "2026-12-30T02:10:35Z",
-      "downloadCount": 7239,
-      "openIssuesCount": 6,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.6.10",
-          "publishedAt": "2026-12-25T10:31:31Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.6.10",
-        "fileName": "inkwell-v0.6.10.apk",
-        "apkUrl": "https://github.com/radiumCN/inkwell/releases/download/v0.6.10/inkwell-v0.6.10.apk",
-        "size": 11187697,
-        "publishedAt": "2026-12-25T10:31:31Z"
-      },
-      "latestReleaseDate": "2026-12-25T10:31:31Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 115.47,
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "cloud-storage",
-        "ebook-reader",
-        "trending",
-        "new-releases"
+        "trending"
       ]
     },
     {
@@ -3366,7 +2910,7 @@
       "description": "Free and open source novel and manga reader for Android",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/tsundoku-otaku/tsundoku",
-      "stargazersCount": 140,
+      "stargazersCount": 142,
       "forksCount": 25,
       "language": "Kotlin",
       "topics": [
@@ -3387,30 +2931,30 @@
         "tsundoku"
       ],
       "releasesUrl": "https://api.github.com/repos/tsundoku-otaku/tsundoku/releases{/id}",
-      "updatedAt": "2026-12-28T19:31:46Z",
+      "updatedAt": "2026-12-31T04:43:03Z",
       "createdAt": "2025-12-05T20:14:14Z",
       "pushedAt": "2026-12-26T23:13:45Z",
-      "downloadCount": 15915,
-      "openIssuesCount": 14,
+      "downloadCount": 16207,
+      "openIssuesCount": 15,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v0.3.4",
-          "publishedAt": "2026-10-16T18:05:04Z"
+          "tag": "v0.4.0",
+          "publishedAt": "2026-12-31T03:01:53Z"
         }
       },
       "androidApk": {
-        "tag": "v0.3.4",
-        "fileName": "tsundoku-arm64-v8a-v0.3.4.apk",
-        "apkUrl": "https://github.com/tsundoku-otaku/tsundoku/releases/download/v0.3.4/tsundoku-arm64-v8a-v0.3.4.apk",
-        "size": 29513390,
-        "publishedAt": "2026-10-16T18:05:04Z"
+        "tag": "v0.4.0",
+        "fileName": "tsundoku-arm64-v8a-v0.4.0.apk",
+        "apkUrl": "https://github.com/tsundoku-otaku/tsundoku/releases/download/v0.4.0/tsundoku-arm64-v8a-v0.4.0.apk",
+        "size": 30686487,
+        "publishedAt": "2026-12-31T03:01:53Z"
       },
-      "latestReleaseDate": "2026-10-16T18:05:04Z",
-      "releaseRecency": 74,
-      "releaseRecencyText": "Released 74 days ago",
-      "trendingScore": 101.2,
+      "latestReleaseDate": "2026-12-31T03:01:53Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 101.28,
       "iconUrl": "https://raw.githubusercontent.com/tsundoku-otaku/tsundoku/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -3434,6 +2978,87 @@
       ]
     },
     {
+      "id": 1298750764,
+      "name": "inkwell",
+      "fullName": "radiumCN/inkwell",
+      "owner": {
+        "login": "radiumCN",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/41409118?v=4"
+      },
+      "description": "墨水 Inkwell 是免费无广告的安卓小说阅读器。想找能保留进度的 Legado 替代品？支持从「开源阅读」（Legado）迁移小说书架、分组和进度，导入部分文本来源。支持 TXT、EPUB、MOBI、AZW3 离线阅读、中文朗读与 WebDAV 同步。源码公开，采用 MITNC-1.1。",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/radiumCN/inkwell",
+      "stargazersCount": 140,
+      "forksCount": 8,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "android-app",
+        "azw3",
+        "ebook-reader",
+        "epub",
+        "epub-reader",
+        "jetpack-compose",
+        "kotlin",
+        "legado",
+        "legado-alternative",
+        "material3",
+        "mobi",
+        "novel-reader",
+        "offline-reader",
+        "reading-app",
+        "tts",
+        "txt",
+        "webdav"
+      ],
+      "releasesUrl": "https://api.github.com/repos/radiumCN/inkwell/releases{/id}",
+      "updatedAt": "2026-12-31T07:38:49Z",
+      "createdAt": "2026-07-13T01:28:34Z",
+      "pushedAt": "2026-12-31T08:41:20Z",
+      "downloadCount": 7309,
+      "openIssuesCount": 0,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v0.7.0",
+          "publishedAt": "2026-12-31T08:51:38Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v0.7.0",
+        "fileName": "inkwell-v0.7.0.apk",
+        "apkUrl": "https://github.com/radiumCN/inkwell/releases/download/v0.7.0/inkwell-v0.7.0.apk",
+        "size": 11829052,
+        "publishedAt": "2026-12-31T08:51:38Z"
+      },
+      "latestReleaseDate": "2026-12-31T08:51:38Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 107.37,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "cloud-storage",
+        "ebook-reader",
+        "trending"
+      ]
+    },
+    {
       "id": 1103493123,
       "name": "NoveLA",
       "fullName": "HnDK0/NoveLA",
@@ -3444,7 +3069,7 @@
       "description": "Free Android reader for web novels, light novels, ranobe, webtoons & EPUB, FB2. 25+ sources, built-in Google/Gemini translator, TTS, offline reading, Cloudflare bypass. Alternative to LNReader & NovelDokusha.",
       "defaultBranch": "default",
       "htmlUrl": "https://github.com/HnDK0/NoveLA",
-      "stargazersCount": 127,
+      "stargazersCount": 128,
       "forksCount": 19,
       "language": "Kotlin",
       "topics": [
@@ -3466,10 +3091,10 @@
         "webnovel"
       ],
       "releasesUrl": "https://api.github.com/repos/HnDK0/NoveLA/releases{/id}",
-      "updatedAt": "2026-12-26T22:00:46Z",
+      "updatedAt": "2026-12-30T10:34:02Z",
       "createdAt": "2025-11-25T00:15:24Z",
       "pushedAt": "2026-12-27T06:21:01Z",
-      "downloadCount": 5606,
+      "downloadCount": 5633,
       "openIssuesCount": 8,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3487,16 +3112,18 @@
         "publishedAt": "2026-09-24T21:25:07Z"
       },
       "latestReleaseDate": "2026-09-24T21:25:07Z",
-      "releaseRecency": 96,
-      "releaseRecencyText": "Released 96 days ago",
-      "trendingScore": 105.35,
+      "releaseRecency": 97,
+      "releaseRecencyText": "Released 97 days ago",
+      "trendingScore": 105.38,
       "iconUrl": "https://raw.githubusercontent.com/HnDK0/NoveLA/default/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "736d7fe4b9079643cb62bc0d8c4d5c12c5ad5c04fc6e9dafdcbc7506342f78b6",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -3504,7 +3131,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2026-12-31T09:23:06Z"
       },
       "categories": [
         "ai-chat",
@@ -3537,10 +3164,10 @@
         "vue"
       ],
       "releasesUrl": "https://api.github.com/repos/JUKOMU/JQ-Viewer/releases{/id}",
-      "updatedAt": "2026-12-30T08:13:55Z",
+      "updatedAt": "2026-12-31T07:45:26Z",
       "createdAt": "2026-05-22T13:54:32Z",
-      "pushedAt": "2026-12-29T22:01:01Z",
-      "downloadCount": 153355,
+      "pushedAt": "2026-12-30T21:48:25Z",
+      "downloadCount": 154813,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3558,9 +3185,9 @@
         "publishedAt": "2026-12-17T08:22:44Z"
       },
       "latestReleaseDate": "2026-12-17T08:22:44Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago",
-      "trendingScore": 75.49,
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
+      "trendingScore": 75.44,
       "iconUrl": "https://raw.githubusercontent.com/JUKOMU/JQ-Viewer/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -3579,84 +3206,7 @@
       },
       "categories": [
         "ebook-reader",
-        "trending",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1387399463,
-      "name": "sakura-read",
-      "fullName": "akira399/sakura-read",
-      "owner": {
-        "login": "akira399",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/315272894?v=4"
-      },
-      "description": "樱读 · Sakura Read — 二次元风格的 Android 小说阅读器（Flutter）｜TXT/EPUB 阅读 + 阅读3.0书源 + 看板娘桌宠",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/akira399/sakura-read",
-      "stargazersCount": 119,
-      "forksCount": 8,
-      "language": "Dart",
-      "topics": [
-        "android",
-        "anime",
-        "book-source",
-        "chinese",
-        "ebook-reader",
-        "epub",
-        "flutter",
-        "legado",
-        "novel-reader",
-        "open-source",
-        "tts",
-        "txt"
-      ],
-      "releasesUrl": "https://api.github.com/repos/akira399/sakura-read/releases{/id}",
-      "updatedAt": "2026-12-22T06:08:35Z",
-      "createdAt": "2026-09-25T11:55:24Z",
-      "pushedAt": "2026-12-21T13:38:37Z",
-      "downloadCount": 11015,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.5.1",
-          "publishedAt": "2026-12-21T13:31:29Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.5.1",
-        "fileName": "app-arm64-v8a-release.apk",
-        "apkUrl": "https://github.com/akira399/sakura-read/releases/download/v2.5.1/app-arm64-v8a-release.apk",
-        "size": 76872999,
-        "publishedAt": "2026-12-21T13:31:29Z"
-      },
-      "latestReleaseDate": "2026-12-21T13:31:29Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/akira399/sakura-read/main/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "video-players",
-        "online-media-player",
-        "streaming-app",
-        "new-releases"
+        "trending"
       ]
     },
     {
@@ -3698,8 +3248,8 @@
       "releasesUrl": "https://api.github.com/repos/itsmechinmoy/Dantotsu/releases{/id}",
       "updatedAt": "2026-12-27T19:35:51Z",
       "createdAt": "2025-08-07T14:53:33Z",
-      "pushedAt": "2026-12-30T06:47:39Z",
-      "downloadCount": 15141,
+      "pushedAt": "2026-12-30T12:14:13Z",
+      "downloadCount": 15226,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3717,9 +3267,9 @@
         "publishedAt": "2026-12-25T07:44:26Z"
       },
       "latestReleaseDate": "2026-12-25T07:44:26Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 68.64,
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 68.63,
       "iconUrl": "https://raw.githubusercontent.com/itsmechinmoy/Dantotsu/main/app/src/main/ic_launcher-playstore.png",
       "apkSecurity": {
         "status": "skipped_oversize",
@@ -3743,8 +3293,7 @@
         "online-media-player",
         "reading",
         "streaming-app",
-        "trending",
-        "new-releases"
+        "trending"
       ]
     },
     {
@@ -3775,30 +3324,30 @@
         "shikimori"
       ],
       "releasesUrl": "https://api.github.com/repos/pewaru-333/ShikiApp/releases{/id}",
-      "updatedAt": "2026-12-10T14:42:08Z",
+      "updatedAt": "2026-12-30T13:50:28Z",
       "createdAt": "2024-07-13T10:43:49Z",
-      "pushedAt": "2026-12-10T11:46:34Z",
-      "downloadCount": 20011,
+      "pushedAt": "2026-12-31T08:26:57Z",
+      "downloadCount": 20215,
       "openIssuesCount": 10,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "alpha-0.8.8",
-          "publishedAt": "2026-12-10T11:46:45Z"
+          "tag": "alpha-0.8.9",
+          "publishedAt": "2026-12-31T08:27:20Z"
         }
       },
       "androidApk": {
-        "tag": "alpha-0.8.8",
+        "tag": "alpha-0.8.9",
         "fileName": "ShikiApp.apk",
-        "apkUrl": "https://github.com/pewaru-333/ShikiApp/releases/download/alpha-0.8.8/ShikiApp.apk",
-        "size": 11439340,
-        "publishedAt": "2026-12-10T11:46:45Z"
+        "apkUrl": "https://github.com/pewaru-333/ShikiApp/releases/download/alpha-0.8.9/ShikiApp.apk",
+        "size": 11517391,
+        "publishedAt": "2026-12-31T08:27:20Z"
       },
-      "latestReleaseDate": "2026-12-10T11:46:45Z",
-      "releaseRecency": 19,
-      "releaseRecencyText": "Released 19 days ago",
-      "trendingScore": 80.77,
+      "latestReleaseDate": "2026-12-31T08:27:20Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 81.36,
       "iconUrl": "https://raw.githubusercontent.com/pewaru-333/ShikiApp/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -3855,7 +3404,7 @@
       "updatedAt": "2026-12-27T22:37:02Z",
       "createdAt": "2026-06-08T20:19:11Z",
       "pushedAt": "2026-09-19T17:08:40Z",
-      "downloadCount": 1840,
+      "downloadCount": 1848,
       "openIssuesCount": 3,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3873,10 +3422,10 @@
         "publishedAt": "2026-09-19T16:00:56Z"
       },
       "latestReleaseDate": "2026-09-19T16:00:56Z",
-      "releaseRecency": 101,
-      "releaseRecencyText": "Released 101 days ago",
-      "trendingScore": 29.02,
-      "iconUrl": null,
+      "releaseRecency": 102,
+      "releaseRecencyText": "Released 102 days ago",
+      "trendingScore": 28.98,
+      "iconUrl": "https://raw.githubusercontent.com/Star-Trowa/StarBookOrbit/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -3936,8 +3485,8 @@
       "releasesUrl": "https://api.github.com/repos/Lopution/Parfait/releases{/id}",
       "updatedAt": "2026-12-27T06:33:37Z",
       "createdAt": "2026-10-02T09:31:45Z",
-      "pushedAt": "2026-12-27T16:41:46Z",
-      "downloadCount": 90339,
+      "pushedAt": "2026-12-30T23:32:26Z",
+      "downloadCount": 91393,
       "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -3955,9 +3504,9 @@
         "publishedAt": "2026-12-03T07:48:35Z"
       },
       "latestReleaseDate": "2026-12-03T07:48:35Z",
-      "releaseRecency": 27,
-      "releaseRecencyText": "Released 27 days ago",
-      "trendingScore": 41.95,
+      "releaseRecency": 28,
+      "releaseRecencyText": "Released 28 days ago",
+      "trendingScore": 41.75,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -3980,215 +3529,6 @@
         "gallery",
         "reading",
         "trending"
-      ]
-    },
-    {
-      "id": 1313228153,
-      "name": "hyoukan",
-      "fullName": "PineappleTwilight/hyoukan",
-      "owner": {
-        "login": "PineappleTwilight",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/171878891?v=4"
-      },
-      "description": "Free and open source manga reader for Android. Formerly Houri.",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/PineappleTwilight/hyoukan",
-      "stargazersCount": 71,
-      "forksCount": 7,
-      "language": "Kotlin",
-      "topics": [
-        "manga",
-        "manga-downloader",
-        "manga-reader",
-        "manhua",
-        "manhua-downloader",
-        "manhua-reader",
-        "manhwa",
-        "manhwa-downloader",
-        "manhwa-reader",
-        "mihon",
-        "mihon-alternative",
-        "mihon-fork",
-        "webgpu"
-      ],
-      "releasesUrl": "https://api.github.com/repos/PineappleTwilight/hyoukan/releases{/id}",
-      "updatedAt": "2026-12-22T07:41:01Z",
-      "createdAt": "2026-07-26T23:07:07Z",
-      "pushedAt": "2026-12-22T06:00:15Z",
-      "downloadCount": 8421,
-      "openIssuesCount": 9,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.1.0",
-          "publishedAt": "2026-12-20T22:36:06Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.1.0",
-        "fileName": "Hyoukan-arm64-v8a-v2.1.0.apk",
-        "apkUrl": "https://github.com/PineappleTwilight/hyoukan/releases/download/v2.1.0/Hyoukan-arm64-v8a-v2.1.0.apk",
-        "size": 146665710,
-        "publishedAt": "2026-12-20T22:36:06Z"
-      },
-      "latestReleaseDate": "2026-12-20T22:36:06Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "reading",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1145423065,
-      "name": "Tsukimi",
-      "fullName": "salmanbappi/Tsukimi",
-      "owner": {
-        "login": "salmanbappi",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/71513810?v=4"
-      },
-      "description": "A high-performance, feature-rich manga reader for Android.",
-      "defaultBranch": "devel",
-      "htmlUrl": "https://github.com/salmanbappi/Tsukimi",
-      "stargazersCount": 49,
-      "forksCount": 1,
-      "language": "Kotlin",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/salmanbappi/Tsukimi/releases{/id}",
-      "updatedAt": "2026-11-22T22:59:27Z",
-      "createdAt": "2026-01-29T19:40:20Z",
-      "pushedAt": "2026-12-22T08:35:11Z",
-      "downloadCount": 4480,
-      "openIssuesCount": 2,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v3.0.125",
-          "publishedAt": "2026-12-22T08:19:16Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v3.0.125",
-        "fileName": "Tsukimi-v3.0.125-universal.apk",
-        "apkUrl": "https://github.com/salmanbappi/Tsukimi/releases/download/v3.0.125/Tsukimi-v3.0.125-universal.apk",
-        "size": 121518155,
-        "publishedAt": "2026-12-22T08:19:16Z"
-      },
-      "latestReleaseDate": "2026-12-22T08:19:16Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/salmanbappi/Tsukimi/devel/metadata/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "reading",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1224708413,
-      "name": "Night-Reader",
-      "fullName": "bennytsai1234/Night-Reader",
-      "owner": {
-        "login": "bennytsai1234",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/104442934?v=4"
-      },
-      "description": "夜讀 Night Reader：開源小說閱讀器，相容 Legado（閱讀）書源，支援 TXT、TTS 朗讀、離線下載，Android / iOS。夜读 · 小说阅读器 · 书源 · Open-source novel reader compatible with Legado book sources.",
-      "defaultBranch": "beta",
-      "htmlUrl": "https://github.com/bennytsai1234/Night-Reader",
-      "stargazersCount": 46,
-      "forksCount": 11,
-      "language": "Dart",
-      "topics": [
-        "android",
-        "book-source",
-        "chinese-novel",
-        "ebook-reader",
-        "flutter",
-        "ios",
-        "legado",
-        "novel-reader",
-        "reading-app",
-        "tts",
-        "txt-reader"
-      ],
-      "releasesUrl": "https://api.github.com/repos/bennytsai1234/Night-Reader/releases{/id}",
-      "updatedAt": "2026-12-18T01:42:22Z",
-      "createdAt": "2026-04-29T14:47:13Z",
-      "pushedAt": "2026-12-22T08:40:43Z",
-      "downloadCount": 4718,
-      "openIssuesCount": 5,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.4.5",
-          "publishedAt": "2026-12-18T14:08:21Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.4.5",
-        "fileName": "app-arm64-v8a-release.apk",
-        "apkUrl": "https://github.com/bennytsai1234/Night-Reader/releases/download/v0.4.5/app-arm64-v8a-release.apk",
-        "size": 39716444,
-        "publishedAt": "2026-12-18T14:08:21Z"
-      },
-      "latestReleaseDate": "2026-12-18T14:08:21Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "reading",
-        "new-releases"
       ]
     },
     {
@@ -4224,7 +3564,7 @@
       "updatedAt": "2026-12-28T11:55:49Z",
       "createdAt": "2026-11-26T16:07:44Z",
       "pushedAt": "2026-12-27T19:00:00Z",
-      "downloadCount": 862,
+      "downloadCount": 894,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -4242,9 +3582,9 @@
         "publishedAt": "2026-12-27T18:57:56Z"
       },
       "latestReleaseDate": "2026-12-27T18:57:56Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 90.85,
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
+      "trendingScore": 90.12,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -4267,2527 +3607,6 @@
         "tools",
         "translation-dictionary",
         "trending"
-      ]
-    },
-    {
-      "id": 1419133421,
-      "name": "fuwastream",
-      "fullName": "fuwanime/fuwastream",
-      "owner": {
-        "login": "fuwanime",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/342998691?v=4"
-      },
-      "description": "Nonton anime, baca manga & novel dalam satu aplikasi Android & Desktop yang rapi, cepat, dan tanpa iklan.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/fuwanime/fuwastream",
-      "stargazersCount": 35,
-      "forksCount": 14,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "anime",
-        "anime-app",
-        "anime-streaming",
-        "jetpack-compose",
-        "kotlin",
-        "lightnovel",
-        "lightnovels",
-        "manga",
-        "manhua",
-        "manhwa",
-        "otaku",
-        "wibu"
-      ],
-      "releasesUrl": "https://api.github.com/repos/fuwanime/fuwastream/releases{/id}",
-      "updatedAt": "2026-12-22T05:40:44Z",
-      "createdAt": "2026-10-14T14:28:38Z",
-      "pushedAt": "2026-12-22T06:09:08Z",
-      "downloadCount": 2880,
-      "openIssuesCount": 2,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v4.4.0",
-          "publishedAt": "2026-12-22T06:09:14Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v4.4.0",
-        "fileName": "FuwaStream-4.4.0.apk",
-        "apkUrl": "https://github.com/fuwanime/fuwastream/releases/download/v4.4.0/FuwaStream-4.4.0.apk",
-        "size": 13704675,
-        "publishedAt": "2026-12-22T06:09:14Z"
-      },
-      "latestReleaseDate": "2026-12-22T06:09:14Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/fuwanime/fuwastream/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "video-players",
-        "online-media-player",
-        "reading",
-        "streaming-app",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 442605331,
-      "name": "client",
-      "fullName": "PapyrusReader/client",
-      "owner": {
-        "login": "PapyrusReader",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/265133227?v=4"
-      },
-      "description": "A cross-platform book management system.",
-      "defaultBranch": "development",
-      "htmlUrl": "https://github.com/PapyrusReader/client",
-      "stargazersCount": 34,
-      "forksCount": 1,
-      "language": "Dart",
-      "topics": [
-        "android",
-        "book-management",
-        "book-tracker",
-        "cross-platform",
-        "dart",
-        "ebook-library",
-        "ebook-manager",
-        "ebook-reader",
-        "epub",
-        "fastapi",
-        "firebase-auth",
-        "flutter",
-        "library-management-system",
-        "linux",
-        "material-design",
-        "offline-first",
-        "python",
-        "reading-list",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/PapyrusReader/client/releases{/id}",
-      "updatedAt": "2026-12-17T12:43:13Z",
-      "createdAt": "2021-12-28T23:05:28Z",
-      "pushedAt": "2026-12-21T21:22:03Z",
-      "downloadCount": 1645,
-      "openIssuesCount": 71,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.7.2+16",
-          "publishedAt": "2026-12-18T00:51:10Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.7.2+16",
-        "fileName": "papyrus-v0.7.2+16-android-universal.apk",
-        "apkUrl": "https://github.com/PapyrusReader/client/releases/download/v0.7.2%2B16/papyrus-v0.7.2%2B16-android-universal.apk",
-        "size": 152836642,
-        "publishedAt": "2026-12-18T00:51:10Z"
-      },
-      "latestReleaseDate": "2026-12-18T00:51:10Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "reading",
-        "system",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1419058719,
-      "name": "usugami",
-      "fullName": "Nath-Goa/usugami",
-      "owner": {
-        "login": "Nath-Goa",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/279220685?v=4"
-      },
-      "description": "Free, ad-free PDF toolkit for Android, on Google Play and GitHub: scan documents, turn photos, Word, PowerPoint, Excel and EPUB files into PDFs, and read, annotate, merge, split, reorganize, sign, compress, redact and translate PDFs on your phone. No tracking, no account, no uploads. OCR in seven languages.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Nath-Goa/usugami",
-      "stargazersCount": 26,
-      "forksCount": 3,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "document-scanner",
-        "foss",
-        "ilovepdf-alternative",
-        "image-to-pdf",
-        "kotlin",
-        "no-ads",
-        "ocr",
-        "offline-first",
-        "pdf",
-        "pdf-compressor",
-        "pdf-converter",
-        "pdf-merger",
-        "pdf-splitter",
-        "pdf-tools",
-        "pdf-utilities",
-        "privacy",
-        "privacy-focused",
-        "word-to-pdf"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Nath-Goa/usugami/releases{/id}",
-      "updatedAt": "2026-12-19T09:49:32Z",
-      "createdAt": "2026-10-14T13:56:57Z",
-      "pushedAt": "2026-12-20T15:52:32Z",
-      "downloadCount": 1494,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v4.4.1",
-          "publishedAt": "2026-12-17T12:04:58Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v4.4.1",
-        "fileName": "Usugami-lite.apk",
-        "apkUrl": "https://github.com/Nath-Goa/usugami/releases/download/v4.4.1/Usugami-lite.apk",
-        "size": 5252015,
-        "publishedAt": "2026-12-17T12:04:58Z"
-      },
-      "latestReleaseDate": "2026-12-17T12:04:58Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/Nath-Goa/usugami/main/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v2+"
-        ],
-        "sha256": "607c05a2bbe7da487f8c547b1835f3d4831bbf33ea0af39d6941e97b99944c91",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-26T08:42:54Z"
-      },
-      "categories": [
-        "ebook-reader",
-        "gallery",
-        "security",
-        "tools",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1413959275,
-      "name": "sumizuri",
-      "fullName": "Sumizuri/sumizuri",
-      "owner": {
-        "login": "Sumizuri",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/371335008?v=4"
-      },
-      "description": "A media viewer for manga, comics, novels and video. It comes with no content.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Sumizuri/sumizuri",
-      "stargazersCount": 22,
-      "forksCount": 3,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-tv",
-        "comic-reader",
-        "compose-multiplatform",
-        "desktop",
-        "ios",
-        "kotlin-multiplatform",
-        "manga-reader",
-        "novel-reader",
-        "video-player"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Sumizuri/sumizuri/releases{/id}",
-      "updatedAt": "2026-12-21T18:25:43Z",
-      "createdAt": "2026-10-11T05:19:41Z",
-      "pushedAt": "2026-12-22T04:41:08Z",
-      "downloadCount": 1208,
-      "openIssuesCount": 1,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "0.5.7",
-          "publishedAt": "2026-12-22T00:20:51Z"
-        }
-      },
-      "androidApk": {
-        "tag": "0.5.7",
-        "fileName": "Sumizuri-TV-universal.apk",
-        "apkUrl": "https://github.com/Sumizuri/sumizuri/releases/download/0.5.7/Sumizuri-TV-universal.apk",
-        "size": 32846604,
-        "publishedAt": "2026-12-22T00:20:51Z"
-      },
-      "latestReleaseDate": "2026-12-22T00:20:51Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "multimedia",
-        "video-players",
-        "reading",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1151242427,
-      "name": "rayniyomi",
-      "fullName": "ryacub/rayniyomi",
-      "owner": {
-        "login": "ryacub",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/11938832?v=4"
-      },
-      "description": "Free and Open source  anime/manga/light novel reader. Based of aniyomi",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ryacub/rayniyomi",
-      "stargazersCount": 21,
-      "forksCount": 1,
-      "language": "Kotlin",
-      "topics": [],
-      "releasesUrl": "https://api.github.com/repos/ryacub/rayniyomi/releases{/id}",
-      "updatedAt": "2026-12-15T10:42:42Z",
-      "createdAt": "2026-02-06T08:16:09Z",
-      "pushedAt": "2026-12-22T07:02:44Z",
-      "downloadCount": 1514,
-      "openIssuesCount": 1,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "plugin-v0.3.0",
-          "publishedAt": "2026-12-18T10:20:13Z"
-        }
-      },
-      "androidApk": {
-        "tag": "plugin-v0.3.0",
-        "fileName": "lightnovel-plugin-plugin-v0.3.0.apk",
-        "apkUrl": "https://github.com/ryacub/rayniyomi/releases/download/plugin-v0.3.0/lightnovel-plugin-plugin-v0.3.0.apk",
-        "size": 10425032,
-        "publishedAt": "2026-12-18T10:20:13Z"
-      },
-      "latestReleaseDate": "2026-12-18T10:20:13Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/ryacub/rayniyomi/main/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "video-players",
-        "online-media-player",
-        "reading",
-        "streaming-app",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1253316904,
-      "name": "riffle",
-      "fullName": "pkmetski/riffle",
-      "owner": {
-        "login": "pkmetski",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/4114112?v=4"
-      },
-      "description": "Read and listen to your books on Android, from any of several supported sources.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/pkmetski/riffle",
-      "stargazersCount": 18,
-      "forksCount": 3,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "annotations",
-        "audiobook-player",
-        "audiobooks",
-        "audiobookshelf",
-        "audiobookshelf-app",
-        "cbz",
-        "cbz-archive",
-        "cbz-reader",
-        "ebook-reader",
-        "epub",
-        "epub3",
-        "foss",
-        "komga",
-        "pdf",
-        "project-gutenberg",
-        "reader",
-        "storyteller"
-      ],
-      "releasesUrl": "https://api.github.com/repos/pkmetski/riffle/releases{/id}",
-      "updatedAt": "2026-12-02T18:20:02Z",
-      "createdAt": "2026-05-29T10:45:19Z",
-      "pushedAt": "2026-12-22T08:40:41Z",
-      "downloadCount": 1394,
-      "openIssuesCount": 14,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.53.0",
-          "publishedAt": "2026-12-21T17:52:31Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.53.0",
-        "fileName": "riffle-2.53.0.apk",
-        "apkUrl": "https://github.com/pkmetski/riffle/releases/download/v2.53.0/riffle-2.53.0.apk",
-        "size": 35180783,
-        "publishedAt": "2026-12-21T17:52:31Z"
-      },
-      "latestReleaseDate": "2026-12-21T17:52:31Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/pkmetski/riffle/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "music-audio",
-        "reading",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1248223759,
-      "name": "MiruShin",
-      "fullName": "emp0ry/MiruShin",
-      "owner": {
-        "login": "emp0ry",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/64217088?v=4"
-      },
-      "description": "A New Way to Watch. A cross-platform media player, manga reader and personal library with AniList tracking, addons and Watch with Friends.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/emp0ry/MiruShin",
-      "stargazersCount": 15,
-      "forksCount": 2,
-      "language": "Dart",
-      "topics": [
-        "addons",
-        "android",
-        "anilist",
-        "anime",
-        "cross-platform",
-        "dart",
-        "desktop-app",
-        "flutter",
-        "ios",
-        "linux",
-        "macos",
-        "media-player",
-        "mobile-app",
-        "riverpod",
-        "tmdb",
-        "video-player",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/emp0ry/MiruShin/releases{/id}",
-      "updatedAt": "2026-12-18T22:51:42Z",
-      "createdAt": "2026-05-24T11:02:31Z",
-      "pushedAt": "2026-12-20T12:37:55Z",
-      "downloadCount": 18978,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v3.3.12",
-          "publishedAt": "2026-12-20T12:37:21Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v3.3.12",
-        "fileName": "MiruShin-android-v3.3.12.apk",
-        "apkUrl": "https://github.com/emp0ry/MiruShin/releases/download/v3.3.12/MiruShin-android-v3.3.12.apk",
-        "size": 261879091,
-        "publishedAt": "2026-12-20T12:37:21Z"
-      },
-      "latestReleaseDate": "2026-12-20T12:37:21Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "iconUrl": "https://raw.githubusercontent.com/emp0ry/MiruShin/main/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
-      "apkSecurity": {
-        "status": "skipped_oversize",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": "exceeds_size_cap",
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "multimedia",
-        "video-players",
-        "online-media-player",
-        "reading",
-        "streaming-app",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1335937795,
-      "name": "moyue",
-      "fullName": "ouyangyanhuo/moyue",
-      "owner": {
-        "login": "ouyangyanhuo",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/48152281?v=4"
-      },
-      "description": "一款面向手机阅读场景原生的 Markdown、HTML、TXT、EPUB 和 RSS 原生高性能解析阅读器。",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ouyangyanhuo/moyue",
-      "stargazersCount": 14,
-      "forksCount": 2,
-      "language": "Dart",
-      "topics": [
-        "atom-reader",
-        "flutter",
-        "html-reader",
-        "liquid-glass",
-        "markdown-editor",
-        "markdown-reader",
-        "rss-reader",
-        "txt-reader"
-      ],
-      "releasesUrl": "https://api.github.com/repos/ouyangyanhuo/moyue/releases{/id}",
-      "updatedAt": "2026-12-17T06:02:02Z",
-      "createdAt": "2026-08-16T13:01:10Z",
-      "pushedAt": "2026-12-22T07:30:32Z",
-      "downloadCount": 195,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.1.5",
-          "publishedAt": "2026-12-17T12:34:36Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.1.5",
-        "fileName": "moyue-application-1.1.5-universal.apk",
-        "apkUrl": "https://github.com/ouyangyanhuo/moyue/releases/download/v1.1.5/moyue-application-1.1.5-universal.apk",
-        "size": 94971094,
-        "publishedAt": "2026-12-17T12:34:36Z"
-      },
-      "latestReleaseDate": "2026-12-17T12:34:36Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/ouyangyanhuo/moyue/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "internet",
-        "news",
-        "text-editor",
-        "writing",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1359173830,
-      "name": "shiori-reader",
-      "fullName": "Memory1031/shiori-reader",
-      "owner": {
-        "login": "Memory1031",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/50623917?v=4"
-      },
-      "description": "开源跨平台轻小说阅读器（Android / iOS / Windows / macOS）。支持本地 EPUB / TXT、插图与注音排版、双页阅读、全文搜索及可选在线阅读。",
-      "defaultBranch": "develop",
-      "htmlUrl": "https://github.com/Memory1031/shiori-reader",
-      "stargazersCount": 14,
-      "forksCount": 2,
-      "language": "Dart",
-      "topics": [
-        "android",
-        "cross-platform",
-        "dart",
-        "desktop-app",
-        "ebook-reader",
-        "epub",
-        "epub-reader",
-        "epub3",
-        "flutter",
-        "ios",
-        "light-novel",
-        "light-novel-reader",
-        "macos",
-        "offline-reader",
-        "txt-reader",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Memory1031/shiori-reader/releases{/id}",
-      "updatedAt": "2026-12-15T16:23:46Z",
-      "createdAt": "2026-09-06T13:36:11Z",
-      "pushedAt": "2026-12-22T08:26:21Z",
-      "downloadCount": 1288,
-      "openIssuesCount": 1,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.4.7",
-          "publishedAt": "2026-12-10T08:20:11Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.4.7",
-        "fileName": "shiori-reader-v1.4.7-android.apk",
-        "apkUrl": "https://github.com/Memory1031/shiori-reader/releases/download/v1.4.7/shiori-reader-v1.4.7-android.apk",
-        "size": 80851108,
-        "publishedAt": "2026-12-10T08:20:11Z"
-      },
-      "latestReleaseDate": "2026-12-10T08:20:11Z",
-      "releaseRecency": 12,
-      "releaseRecencyText": "Released 12 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/Memory1031/shiori-reader/develop/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "reading",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1335833590,
-      "name": "Anirumy",
-      "fullName": "Zykrave/Anirumy",
-      "owner": {
-        "login": "Zykrave",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/233752477?v=4"
-      },
-      "description": "An unofficial AniList client for Android — track anime & manga, beautifully.",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/Zykrave/Anirumy",
-      "stargazersCount": 12,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "android-application",
-        "anime",
-        "jetpack-compose",
-        "kotlin",
-        "kotlin-android",
-        "manga",
-        "material3",
-        "material3-android"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Zykrave/Anirumy/releases{/id}",
-      "updatedAt": "2026-12-19T13:29:23Z",
-      "createdAt": "2026-08-16T10:50:32Z",
-      "pushedAt": "2026-12-13T16:31:06Z",
-      "downloadCount": 977,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.1.0",
-          "publishedAt": "2026-12-13T16:31:06Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.1.0",
-        "fileName": "anirumy-2.1.0-foss-universal-release.apk",
-        "apkUrl": "https://github.com/Zykrave/Anirumy/releases/download/v2.1.0/anirumy-2.1.0-foss-universal-release.apk",
-        "size": 8112852,
-        "publishedAt": "2026-12-13T16:31:06Z"
-      },
-      "latestReleaseDate": "2026-12-13T16:31:06Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/Zykrave/Anirumy/master/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "video-players",
-        "online-media-player",
-        "reading",
-        "streaming-app",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1359158075,
-      "name": "KuroX",
-      "fullName": "Zcross091/KuroX",
-      "owner": {
-        "login": "Zcross091",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/126247344?v=4"
-      },
-      "description": "KuroX is a Flutter app for discovering, tracking, and watching anime and manga.  Features  Sync with AniList and MyAnimeList, Offline access to saved content, In-app playback",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Zcross091/KuroX",
-      "stargazersCount": 11,
-      "forksCount": 1,
-      "language": "Dart",
-      "topics": [
-        "android-tv",
-        "anilist",
-        "anime",
-        "anime-app",
-        "anime-streaming",
-        "better-shonenx",
-        "cross-platform",
-        "desktop-anime",
-        "flutter",
-        "free-anime",
-        "kurox",
-        "manga",
-        "myanimelist",
-        "offline-downloads",
-        "open-source",
-        "shonenx",
-        "watch-anime"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Zcross091/KuroX/releases{/id}",
-      "updatedAt": "2026-12-20T20:44:40Z",
-      "createdAt": "2026-09-06T13:16:53Z",
-      "pushedAt": "2026-12-21T14:06:43Z",
-      "downloadCount": 3749,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v3.0.1",
-          "publishedAt": "2026-12-20T19:41:47Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v3.0.1",
-        "fileName": "KuroX-v3.0.1-android-universal.apk",
-        "apkUrl": "https://github.com/Zcross091/KuroX/releases/download/v3.0.1/KuroX-v3.0.1-android-universal.apk",
-        "size": 86927789,
-        "publishedAt": "2026-12-20T19:41:47Z"
-      },
-      "latestReleaseDate": "2026-12-20T19:41:47Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "iconUrl": "https://raw.githubusercontent.com/Zcross091/KuroX/main/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "video-players",
-        "online-media-player",
-        "reading",
-        "streaming-app",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1425856748,
-      "name": "Klover-Kavita-Android",
-      "fullName": "AnRomanianGuy/Klover-Kavita-Android",
-      "owner": {
-        "login": "AnRomanianGuy",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/135878659?v=4"
-      },
-      "description": "Native Android client for Kavita: read manga, comics, EPUB and PDF with offline downloads and real foldable support (two pages, book-style page flip). Jetpack Compose, Material 3 Expressive.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/AnRomanianGuy/Klover-Kavita-Android",
-      "stargazersCount": 11,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "cbz",
-        "comic-reader",
-        "ebook-reader",
-        "epub-reader",
-        "foldable",
-        "jetpack-compose",
-        "kavita",
-        "kavita-client",
-        "kotlin",
-        "manga-reader",
-        "material-design",
-        "material3",
-        "obtanium",
-        "pdf-reader",
-        "self-hosted",
-        "selfhosted",
-        "webtoon"
-      ],
-      "releasesUrl": "https://api.github.com/repos/AnRomanianGuy/Klover-Kavita-Android/releases{/id}",
-      "updatedAt": "2026-12-17T00:51:16Z",
-      "createdAt": "2026-10-19T16:00:40Z",
-      "pushedAt": "2026-12-19T14:49:51Z",
-      "downloadCount": 255,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.2",
-          "publishedAt": "2026-12-18T17:50:09Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.2",
-        "fileName": "Klover-1.2-fdroid.apk",
-        "apkUrl": "https://github.com/AnRomanianGuy/Klover-Kavita-Android/releases/download/v1.2/Klover-1.2-fdroid.apk",
-        "size": 7765049,
-        "publishedAt": "2026-12-18T17:50:09Z"
-      },
-      "latestReleaseDate": "2026-12-18T17:50:09Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "reading",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1334432275,
-      "name": "manga-extensoes",
-      "fullName": "ProjectNox-org/manga-extensoes",
-      "owner": {
-        "login": "ProjectNox-org",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/357670078?v=4"
-      },
-      "description": "Catálogo oficial e gratuito de extensões de mangá do Project Nox para Mihon e aplicativos compatíveis.",
-      "defaultBranch": "repo",
-      "htmlUrl": "https://github.com/ProjectNox-org/manga-extensoes",
-      "stargazersCount": 9,
-      "forksCount": 1,
-      "language": "HTML",
-      "topics": [
-        "android",
-        "extension-repository",
-        "manga",
-        "manga-extensions",
-        "mihon",
-        "project-nox",
-        "tachiyomi"
-      ],
-      "releasesUrl": "https://api.github.com/repos/ProjectNox-org/manga-extensoes/releases{/id}",
-      "updatedAt": "2026-12-18T05:03:40Z",
-      "createdAt": "2026-08-14T17:39:56Z",
-      "pushedAt": "2026-12-22T06:09:27Z",
-      "downloadCount": 655657,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "f58a8b6",
-          "publishedAt": "2026-12-22T06:09:25Z"
-        }
-      },
-      "androidApk": {
-        "tag": "f58a8b6",
-        "fileName": "tachiyomi-pt.projectnox-v1.6.6.apk",
-        "apkUrl": "https://github.com/ProjectNox-org/manga-extensoes/releases/download/f58a8b6/tachiyomi-pt.projectnox-v1.6.6.apk",
-        "size": 143223,
-        "publishedAt": "2026-12-22T06:09:25Z"
-      },
-      "latestReleaseDate": "2026-12-22T06:09:25Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v2+"
-        ],
-        "sha256": "37531ea2127e5c4dfe4502a40ce169e634088194f588292d2536169996f54551",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-22T08:53:35Z"
-      },
-      "categories": [
-        "ebook-reader",
-        "reading",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1257934252,
-      "name": "LibreCrate",
-      "fullName": "DavidNeurieder/LibreCrate",
-      "owner": {
-        "login": "DavidNeurieder",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/278371827?v=4"
-      },
-      "description": "Offline document vault. Keep PDFs, ebooks, pkpass files, comic archives, document images, and personal notes safe, viewable, organized, and searchable.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/DavidNeurieder/LibreCrate",
-      "stargazersCount": 9,
-      "forksCount": 0,
-      "language": "Rust",
-      "topics": [
-        "android-app",
-        "document",
-        "documents",
-        "ebook",
-        "ebook-reader",
-        "ebooks",
-        "notes",
-        "pdfs",
-        "privacy",
-        "vault",
-        "wallet"
-      ],
-      "releasesUrl": "https://api.github.com/repos/DavidNeurieder/LibreCrate/releases{/id}",
-      "updatedAt": "2026-11-25T21:59:08Z",
-      "createdAt": "2026-06-03T06:09:22Z",
-      "pushedAt": "2026-12-22T07:40:44Z",
-      "downloadCount": 364,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.7.0",
-          "publishedAt": "2026-12-20T20:48:20Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.7.0",
-        "fileName": "LibreCrate_v0.7.0.apk",
-        "apkUrl": "https://github.com/DavidNeurieder/LibreCrate/releases/download/v0.7.0/LibreCrate_v0.7.0.apk",
-        "size": 21652858,
-        "publishedAt": "2026-12-20T20:48:20Z"
-      },
-      "latestReleaseDate": "2026-12-20T20:48:20Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "iconUrl": "https://raw.githubusercontent.com/DavidNeurieder/LibreCrate/main/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "file-encryption",
-        "note",
-        "pass-wallet",
-        "security",
-        "wallet",
-        "productivity",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1257208471,
-      "name": "DocBox",
-      "fullName": "yuzlyn/DocBox",
-      "owner": {
-        "login": "yuzlyn",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/118119767?v=4"
-      },
-      "description": "Markdown notebook and ebook reader for Android: local-first, vertical (top-to-bottom) text, Material 3 Expressive. Plain .md files, no account, no INTERNET permission.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/yuzlyn/DocBox",
-      "stargazersCount": 7,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "apk",
-        "ebook-reader",
-        "epub",
-        "jetpack-compose",
-        "kotlin",
-        "local-first",
-        "markdown",
-        "markdown-editor",
-        "material-design",
-        "material3",
-        "note-taking",
-        "notes",
-        "offline",
-        "privacy",
-        "room",
-        "vertical-text"
-      ],
-      "releasesUrl": "https://api.github.com/repos/yuzlyn/DocBox/releases{/id}",
-      "updatedAt": "2026-12-22T04:23:09Z",
-      "createdAt": "2026-06-02T13:15:28Z",
-      "pushedAt": "2026-12-22T02:13:10Z",
-      "downloadCount": 254,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v2.4.10",
-          "publishedAt": "2026-12-22T02:19:50Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v2.4.10",
-        "fileName": "DocBox-2.4.10.apk",
-        "apkUrl": "https://github.com/yuzlyn/DocBox/releases/download/v2.4.10/DocBox-2.4.10.apk",
-        "size": 61448370,
-        "publishedAt": "2026-12-22T02:19:50Z"
-      },
-      "latestReleaseDate": "2026-12-22T02:19:50Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "internet",
-        "note",
-        "reading",
-        "security",
-        "text-editor",
-        "writing",
-        "productivity",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1425392893,
-      "name": "venera-v",
-      "fullName": "gallhall/venera-v",
-      "owner": {
-        "login": "gallhall",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/122195425?v=4"
-      },
-      "description": "venera-v：支持漫画和视频的开源阅读器，基于 venera，支持 Android、iOS、Windows、macOS、Linux。漫画源列表：github.com/gallhall/venerav-configs · 更新频道：t.me/VeneraV_Updates",
-      "defaultBranch": "master",
-      "htmlUrl": "https://github.com/gallhall/venera-v",
-      "stargazersCount": 6,
-      "forksCount": 0,
-      "language": "Dart",
-      "topics": [
-        "android",
-        "comic-reader",
-        "flutter",
-        "ios",
-        "linux",
-        "macos",
-        "manga-reader",
-        "venera",
-        "venera-v",
-        "video-player",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/gallhall/venera-v/releases{/id}",
-      "updatedAt": "2026-12-13T15:49:35Z",
-      "createdAt": "2026-10-19T09:33:52Z",
-      "pushedAt": "2026-12-22T08:14:29Z",
-      "downloadCount": 1312,
-      "openIssuesCount": 1,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v3.7.2",
-          "publishedAt": "2026-12-22T06:41:33Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v3.7.2",
-        "fileName": "venera-v-3.7.2-arm64-v8a.apk",
-        "apkUrl": "https://github.com/gallhall/venera-v/releases/download/v3.7.2/venera-v-3.7.2-arm64-v8a.apk",
-        "size": 31977605,
-        "publishedAt": "2026-12-22T06:41:33Z"
-      },
-      "latestReleaseDate": "2026-12-22T06:41:33Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/gallhall/venera-v/master/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "video-players",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1367173465,
-      "name": "animelab",
-      "fullName": "loeuf237/animelab",
-      "owner": {
-        "login": "loeuf237",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/123346481?v=4"
-      },
-      "description": "An app for manga and anime.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/loeuf237/animelab",
-      "stargazersCount": 6,
-      "forksCount": 4,
-      "language": "Python",
-      "topics": [
-        "android",
-        "anime",
-        "aniyomi",
-        "docker",
-        "fastapi",
-        "good-first-issue",
-        "help-wanted",
-        "kotlin",
-        "media-manager",
-        "python",
-        "seanime",
-        "self-hosted",
-        "subtitles",
-        "typescript",
-        "vue3",
-        "vuejs"
-      ],
-      "releasesUrl": "https://api.github.com/repos/loeuf237/animelab/releases{/id}",
-      "updatedAt": "2026-12-22T00:16:11Z",
-      "createdAt": "2026-09-12T10:04:24Z",
-      "pushedAt": "2026-12-22T08:00:27Z",
-      "downloadCount": 1148,
-      "openIssuesCount": 28,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.4.11",
-          "publishedAt": "2026-12-18T03:18:30Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.4.11",
-        "fileName": "AnimeLab-v0.4.11-Android-arm64.apk",
-        "apkUrl": "https://github.com/loeuf237/animelab/releases/download/v0.4.11/AnimeLab-v0.4.11-Android-arm64.apk",
-        "size": 56393504,
-        "publishedAt": "2026-12-18T03:18:30Z"
-      },
-      "latestReleaseDate": "2026-12-18T03:18:30Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/loeuf237/animelab/main/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "video-players",
-        "online-media-player",
-        "reading",
-        "streaming-app",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1346888675,
-      "name": "-legado-build",
-      "fullName": "Kdkdmwnwdkd/-legado-build",
-      "owner": {
-        "login": "Kdkdmwnwdkd",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/287519206?v=4"
-      },
-      "description": "书源自己配、AI 与听书按需开的 Android 阅读器。独立维护，不跟随上游。",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Kdkdmwnwdkd/-legado-build",
-      "stargazersCount": 5,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "ai",
-        "android",
-        "book-source",
-        "ebook-reader",
-        "epub",
-        "kotlin",
-        "legado",
-        "tts"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Kdkdmwnwdkd/-legado-build/releases{/id}",
-      "updatedAt": "2026-11-18T12:56:26Z",
-      "createdAt": "2026-08-26T04:14:33Z",
-      "pushedAt": "2026-12-22T07:36:55Z",
-      "downloadCount": 726,
-      "openIssuesCount": 1,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "shimmer-v3.26.12221226",
-          "publishedAt": "2026-12-22T04:49:46Z"
-        }
-      },
-      "androidApk": {
-        "tag": "shimmer-v3.26.12221226",
-        "fileName": "shimmer-arm64-v8a_app_3.26.12221226_29965220.apk",
-        "apkUrl": "https://github.com/Kdkdmwnwdkd/-legado-build/releases/download/shimmer-v3.26.12221226/shimmer-arm64-v8a_app_3.26.12221226_29965220.apk",
-        "size": 23484436,
-        "publishedAt": "2026-12-22T04:49:46Z"
-      },
-      "latestReleaseDate": "2026-12-22T04:49:46Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ai-chat",
-        "ebook-reader",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1345978532,
-      "name": "manga-image-translator-android",
-      "fullName": "Yuu18id/manga-image-translator-android",
-      "owner": {
-        "login": "Yuu18id",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/100572149?v=4"
-      },
-      "description": "Native Android app for AI manga translation powered by ONNX Runtime, with LLM-powered translation.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Yuu18id/manga-image-translator-android",
-      "stargazersCount": 5,
-      "forksCount": 1,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "anime",
-        "deep-learning",
-        "image-processing",
-        "inpainting",
-        "machine-translation",
-        "manga",
-        "manga-translator",
-        "manhua",
-        "manhwa",
-        "mobile-app",
-        "ocr",
-        "text-detection",
-        "translate",
-        "translation",
-        "translator-app"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Yuu18id/manga-image-translator-android/releases{/id}",
-      "updatedAt": "2026-12-18T04:04:06Z",
-      "createdAt": "2026-08-25T10:21:28Z",
-      "pushedAt": "2026-12-22T07:38:22Z",
-      "downloadCount": 195,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.2.4",
-          "publishedAt": "2026-12-21T04:45:59Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.2.4",
-        "fileName": "app-release.apk",
-        "apkUrl": "https://github.com/Yuu18id/manga-image-translator-android/releases/download/v1.2.4/app-release.apk",
-        "size": 579888562,
-        "publishedAt": "2026-12-21T04:45:59Z"
-      },
-      "latestReleaseDate": "2026-12-21T04:45:59Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "skipped_oversize",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": "exceeds_size_cap",
-        "checkedAt": null
-      },
-      "categories": [
-        "ai-chat",
-        "ebook-reader",
-        "video-players",
-        "online-media-player",
-        "reading",
-        "streaming-app",
-        "tools",
-        "translation-dictionary",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1330435178,
-      "name": "YomuDoom",
-      "fullName": "Marco-arch/YomuDoom",
-      "owner": {
-        "login": "Marco-arch",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/66580037?v=4"
-      },
-      "description": "Official repository of YomuDoom — Free and open-source Android reader based on Mihon, with consolidated search, recommendations, and Webtoon auto-scroll.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/Marco-arch/YomuDoom",
-      "stargazersCount": 4,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "comics",
-        "kotlin",
-        "manga",
-        "manga-reader",
-        "manhwa-reader",
-        "mihon",
-        "open-source",
-        "open-source-android",
-        "webtoon"
-      ],
-      "releasesUrl": "https://api.github.com/repos/Marco-arch/YomuDoom/releases{/id}",
-      "updatedAt": "2026-12-14T13:07:21Z",
-      "createdAt": "2026-08-11T02:54:36Z",
-      "pushedAt": "2026-12-22T05:40:04Z",
-      "downloadCount": 395,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.21.28",
-          "publishedAt": "2026-12-22T04:48:30Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.21.28",
-        "fileName": "YomuDoom-v0.21.28-universal.apk",
-        "apkUrl": "https://github.com/Marco-arch/YomuDoom/releases/download/v0.21.28/YomuDoom-v0.21.28-universal.apk",
-        "size": 109630136,
-        "publishedAt": "2026-12-22T04:48:30Z"
-      },
-      "latestReleaseDate": "2026-12-22T04:48:30Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "reading",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1460980715,
-      "name": "noahaven",
-      "fullName": "jiangyiUI/noahaven",
-      "owner": {
-        "login": "jiangyiUI",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/12592267?v=4"
-      },
-      "description": "基于nextplayer的视频、音乐、图片（漫画）、电子书四合一本地播放阅读器",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/jiangyiUI/noahaven",
-      "stargazersCount": 4,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "ebook-reader",
-        "manga-reader",
-        "music-player",
-        "picture-viewer",
-        "reader",
-        "video-player"
-      ],
-      "releasesUrl": "https://api.github.com/repos/jiangyiUI/noahaven/releases{/id}",
-      "updatedAt": "2026-12-18T12:48:33Z",
-      "createdAt": "2026-11-17T05:57:47Z",
-      "pushedAt": "2026-12-22T07:39:04Z",
-      "downloadCount": 566,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "0.29.6",
-          "publishedAt": "2026-12-18T14:47:32Z"
-        }
-      },
-      "androidApk": {
-        "tag": "0.29.6",
-        "fileName": "app-universal-release.apk",
-        "apkUrl": "https://github.com/jiangyiUI/noahaven/releases/download/0.29.6/app-universal-release.apk",
-        "size": 138607349,
-        "publishedAt": "2026-12-18T14:47:32Z"
-      },
-      "latestReleaseDate": "2026-12-18T14:47:32Z",
-      "releaseRecency": 3,
-      "releaseRecencyText": "Released 3 days ago",
-      "iconUrl": "https://raw.githubusercontent.com/jiangyiUI/noahaven/main/app/src/main/ic_launcher-playstore.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "local-media-player",
-        "video-players",
-        "reading",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1476581871,
-      "name": "Romi",
-      "fullName": "ljf615871722/Romi",
-      "owner": {
-        "login": "ljf615871722",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/67049188?v=4"
-      },
-      "description": "岚漫 — 基于 Mihon 的漫画阅读器 fork",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/ljf615871722/Romi",
-      "stargazersCount": 3,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "comics",
-        "manga",
-        "manga-reader-website",
-        "mihon"
-      ],
-      "releasesUrl": "https://api.github.com/repos/ljf615871722/Romi/releases{/id}",
-      "updatedAt": "2026-12-20T19:12:47Z",
-      "createdAt": "2026-11-29T12:10:34Z",
-      "pushedAt": "2026-12-22T08:15:43Z",
-      "downloadCount": 17,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.2.2",
-          "publishedAt": "2026-12-22T08:15:43Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.2.2",
-        "fileName": "romi-1.2.2-arm64-v8a.apk",
-        "apkUrl": "https://github.com/ljf615871722/Romi/releases/download/v1.2.2/romi-1.2.2-arm64-v8a.apk",
-        "size": 165634368,
-        "publishedAt": "2026-12-22T08:15:43Z"
-      },
-      "latestReleaseDate": "2026-12-22T08:15:43Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/ljf615871722/Romi/main/fastlane/metadata/android/en-US/images/icon.png",
-      "apkSecurity": {
-        "status": "skipped_oversize",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": "exceeds_size_cap",
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "reading",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1366967660,
-      "name": "lume",
-      "fullName": "TheMiracleOfKein/lume",
-      "owner": {
-        "login": "TheMiracleOfKein",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/69148068?v=4"
-      },
-      "description": "Android reader for manga, manhwa, webtoons and light/web novels: built-in sources, one title from many sources, exact resume, read aloud, chapter translation, trackers. Kotlin + Jetpack Compose.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/TheMiracleOfKein/lume",
-      "stargazersCount": 3,
-      "forksCount": 3,
-      "language": "HTML",
-      "topics": [
-        "android",
-        "android-app",
-        "comics",
-        "epub",
-        "kotlin",
-        "manga",
-        "manga-reader",
-        "manhwa",
-        "novel",
-        "open-source",
-        "ranobe",
-        "reader",
-        "reader-app",
-        "readers",
-        "webnovel",
-        "webtoon"
-      ],
-      "releasesUrl": "https://api.github.com/repos/TheMiracleOfKein/lume/releases{/id}",
-      "updatedAt": "2026-12-07T22:18:17Z",
-      "createdAt": "2026-09-12T05:11:00Z",
-      "pushedAt": "2026-12-21T12:43:48Z",
-      "downloadCount": 1146,
-      "openIssuesCount": 3,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.32.4",
-          "publishedAt": "2026-12-21T07:39:43Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.32.4",
-        "fileName": "lume-v1.32.4-full.apk",
-        "apkUrl": "https://github.com/TheMiracleOfKein/lume/releases/download/v1.32.4/lume-v1.32.4-full.apk",
-        "size": 7510875,
-        "publishedAt": "2026-12-21T07:39:43Z"
-      },
-      "latestReleaseDate": "2026-12-21T07:39:43Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "reading",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1450233463,
-      "name": "lucyapp",
-      "fullName": "yowayui/lucyapp",
-      "owner": {
-        "login": "yowayui",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/174028766?v=4"
-      },
-      "description": null,
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/yowayui/lucyapp",
-      "stargazersCount": 2,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android-app",
-        "comic",
-        "manga-reader"
-      ],
-      "releasesUrl": "https://api.github.com/repos/yowayui/lucyapp/releases{/id}",
-      "updatedAt": "2026-11-12T02:27:04Z",
-      "createdAt": "2026-11-08T11:50:08Z",
-      "pushedAt": "2026-12-22T03:29:38Z",
-      "downloadCount": 94,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v3.0.4",
-          "publishedAt": "2026-12-22T03:29:56Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v3.0.4",
-        "fileName": "lucy.apk",
-        "apkUrl": "https://github.com/yowayui/lucyapp/releases/download/v3.0.4/lucy.apk",
-        "size": 11067518,
-        "publishedAt": "2026-12-22T03:29:56Z"
-      },
-      "latestReleaseDate": "2026-12-22T03:29:56Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": "https://raw.githubusercontent.com/yowayui/lucyapp/main/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1502853364,
-      "name": "manga-reader",
-      "fullName": "aaa0820/manga-reader",
-      "owner": {
-        "login": "aaa0820",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/145411296?v=4"
-      },
-      "description": "轻量好看的开源安卓漫画+小说阅读器：漫画兼容Venera JS源、小说兼容Legado/阅读书源，本地CBZ/EPUB/PDF导入、追更下载、AI翻译，Tauri 2+Rust构建，不内置任何内容与源。",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/aaa0820/manga-reader",
-      "stargazersCount": 2,
-      "forksCount": 0,
-      "language": "Vue",
-      "topics": [
-        "ai-translation",
-        "android",
-        "android-app",
-        "book-source",
-        "comic",
-        "comic-reader",
-        "ebook-reader",
-        "epub-reader",
-        "legado",
-        "manga",
-        "manga-downloader",
-        "manga-reader",
-        "novel",
-        "novel-reader",
-        "open-source",
-        "rust",
-        "tauri",
-        "venera",
-        "vue3",
-        "webdav"
-      ],
-      "releasesUrl": "https://api.github.com/repos/aaa0820/manga-reader/releases{/id}",
-      "updatedAt": "2026-12-21T06:28:45Z",
-      "createdAt": "2026-12-19T04:35:55Z",
-      "pushedAt": "2026-12-22T02:28:47Z",
-      "downloadCount": 47,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "latest",
-          "publishedAt": "2026-12-22T02:28:48Z"
-        }
-      },
-      "androidApk": {
-        "tag": "latest",
-        "fileName": "manga-reader-arm64.apk",
-        "apkUrl": "https://github.com/aaa0820/manga-reader/releases/download/latest/manga-reader-arm64.apk",
-        "size": 12229319,
-        "publishedAt": "2026-12-22T02:28:48Z"
-      },
-      "latestReleaseDate": "2026-12-22T02:28:48Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ai-chat",
-        "cloud-storage",
-        "ebook-reader",
-        "reading",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1475190996,
-      "name": "LLD09025.github.io",
-      "fullName": "LLD09025/LLD09025.github.io",
-      "owner": {
-        "login": "LLD09025",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/362198165?v=4"
-      },
-      "description": "爱偷懒的端 · 16 岁高中生做的免费小软件合集：菜鸡耻辱（战国格斗）、墨匣（本地阅读器）、图匣（证件照/图片工具）、夏洛克、小鱼、DSH。安卓 APK + 网页工具，无广告、不注册、不收集数据。Free indie tools, no ads, no tracking.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/LLD09025/LLD09025.github.io",
-      "stargazersCount": 2,
-      "forksCount": 0,
-      "language": "HTML",
-      "topics": [
-        "android",
-        "android-app",
-        "apk",
-        "chinese",
-        "ebook-reader",
-        "free-software",
-        "github-pages",
-        "html5-game",
-        "image-editing",
-        "indie",
-        "no-tracking",
-        "offline-first",
-        "privacy",
-        "static-site",
-        "vanilla-js",
-        "web-tools"
-      ],
-      "releasesUrl": "https://api.github.com/repos/LLD09025/LLD09025.github.io/releases{/id}",
-      "updatedAt": "2026-12-09T02:23:21Z",
-      "createdAt": "2026-11-28T04:29:19Z",
-      "pushedAt": "2026-12-22T07:32:09Z",
-      "downloadCount": 446,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "apk-shapan-0.1.0-beta",
-          "publishedAt": "2026-12-20T07:49:33Z"
-        }
-      },
-      "androidApk": {
-        "tag": "apk-shapan-0.1.0-beta",
-        "fileName": "shapan-0.1.0-beta.apk",
-        "apkUrl": "https://github.com/LLD09025/LLD09025.github.io/releases/download/apk-shapan-0.1.0-beta/shapan-0.1.0-beta.apk",
-        "size": 4274477,
-        "publishedAt": "2026-12-20T07:49:33Z"
-      },
-      "latestReleaseDate": "2026-12-20T07:49:33Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v1",
-          "v2+"
-        ],
-        "sha256": "c169ec5c95b5e9c808f6e770ff9d699f0484651245e366453c8bf8d15da51021",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-25T09:04:41Z"
-      },
-      "categories": [
-        "ebook-reader",
-        "security",
-        "tools",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1495171401,
-      "name": "pagewave",
-      "fullName": "jetrocket1/pagewave",
-      "owner": {
-        "login": "jetrocket1",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/193353412?v=4"
-      },
-      "description": "Official Pagewave downloads, release notes and guides. Listen to audiobooks and read along on Windows, Android, Fire TV and iPhone with Pi Companion.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/jetrocket1/pagewave",
-      "stargazersCount": 1,
-      "forksCount": 0,
-      "language": null,
-      "topics": [
-        "android",
-        "audiobook-player",
-        "audiobooks",
-        "audiobookshelf",
-        "csharp",
-        "epub",
-        "epub-reader",
-        "fire-os",
-        "fire-tv",
-        "google-drive",
-        "java",
-        "jellyfin",
-        "media-player",
-        "offline-first",
-        "read-along",
-        "webview2",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/jetrocket1/pagewave/releases{/id}",
-      "updatedAt": "2026-12-19T12:13:14Z",
-      "createdAt": "2026-12-13T15:18:20Z",
-      "pushedAt": "2026-12-22T08:12:50Z",
-      "downloadCount": 1384,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v18.1.0",
-          "publishedAt": "2026-12-22T08:13:40Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v18.1.0",
-        "fileName": "Pagewave-18.1.0-Android.apk",
-        "apkUrl": "https://github.com/jetrocket1/pagewave/releases/download/v18.1.0/Pagewave-18.1.0-Android.apk",
-        "size": 386681,
-        "publishedAt": "2026-12-22T08:13:40Z"
-      },
-      "latestReleaseDate": "2026-12-22T08:13:40Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v1",
-          "v2+"
-        ],
-        "sha256": "b3ecd327ff3217c9abda648f392065d54eae1ef8a4d80fab5d78e1eb7009ea04",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-22T08:53:35Z"
-      },
-      "categories": [
-        "cloud-storage",
-        "ebook-reader",
-        "multimedia",
-        "music-audio",
-        "note",
-        "online-media-player",
-        "reading",
-        "productivity",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1486978491,
-      "name": "pdf-epub",
-      "fullName": "dmgtools/pdf-epub",
-      "owner": {
-        "login": "dmgtools",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/356959579?v=4"
-      },
-      "description": "Conversor PDF a EPUB (pdf->epub): Windows, Linux y Android. Sin conexión, en Rust.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/dmgtools/pdf-epub",
-      "stargazersCount": 1,
-      "forksCount": 0,
-      "language": "Rust",
-      "topics": [
-        "android",
-        "converter",
-        "ebook",
-        "epub",
-        "linux",
-        "ocr",
-        "offline",
-        "pdf",
-        "pdf-to-epub",
-        "rust",
-        "slint",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/dmgtools/pdf-epub/releases{/id}",
-      "updatedAt": "2026-12-22T07:34:57Z",
-      "createdAt": "2026-12-07T11:55:29Z",
-      "pushedAt": "2026-12-22T07:45:11Z",
-      "downloadCount": 551,
-      "openIssuesCount": 1,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.0.5",
-          "publishedAt": "2026-12-22T07:57:03Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.0.5",
-        "fileName": "pdf-epub-1.0.5-android-arm64.apk",
-        "apkUrl": "https://github.com/dmgtools/pdf-epub/releases/download/v1.0.5/pdf-epub-1.0.5-android-arm64.apk",
-        "size": 65538834,
-        "publishedAt": "2026-12-22T07:57:03Z"
-      },
-      "latestReleaseDate": "2026-12-22T07:57:03Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "tools",
-        "unit-converter",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1503251812,
-      "name": "onebook",
-      "fullName": "123onegit/onebook",
-      "owner": {
-        "login": "123onegit",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/371063955?v=4"
-      },
-      "description": "一款现代化电子书阅读器",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/123onegit/onebook",
-      "stargazersCount": 1,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "book-source",
-        "ebook-reader",
-        "legado",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/123onegit/onebook/releases{/id}",
-      "updatedAt": "2026-12-20T06:09:26Z",
-      "createdAt": "2026-12-19T12:56:52Z",
-      "pushedAt": "2026-12-21T14:04:40Z",
-      "downloadCount": 25,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.2.0",
-          "publishedAt": "2026-12-21T14:05:01Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.2.0",
-        "fileName": "onebook-0.2.0.apk",
-        "apkUrl": "https://github.com/123onegit/onebook/releases/download/v0.2.0/onebook-0.2.0.apk",
-        "size": 9670292,
-        "publishedAt": "2026-12-21T14:05:01Z"
-      },
-      "latestReleaseDate": "2026-12-21T14:05:01Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1503567111,
-      "name": "LiteOffice",
-      "fullName": "wang01116/LiteOffice",
-      "owner": {
-        "login": "wang01116",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/185876409?v=4"
-      },
-      "description": null,
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/wang01116/LiteOffice",
-      "stargazersCount": 1,
-      "forksCount": 0,
-      "language": "HTML",
-      "topics": [
-        "android",
-        "android-app",
-        "android-application",
-        "epub-reader",
-        "office",
-        "pdf",
-        "pdf-reader",
-        "pdf-viewer"
-      ],
-      "releasesUrl": "https://api.github.com/repos/wang01116/LiteOffice/releases{/id}",
-      "updatedAt": "2026-12-21T09:04:58Z",
-      "createdAt": "2026-12-19T18:25:05Z",
-      "pushedAt": "2026-12-21T10:14:19Z",
-      "downloadCount": 16,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.3.8",
-          "publishedAt": "2026-12-21T10:13:15Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.3.8",
-        "fileName": "app-release.apk",
-        "apkUrl": "https://github.com/wang01116/LiteOffice/releases/download/v0.3.8/app-release.apk",
-        "size": 1153495,
-        "publishedAt": "2026-12-21T10:13:15Z"
-      },
-      "latestReleaseDate": "2026-12-21T10:13:15Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "verified",
-        "verified": true,
-        "signed": true,
-        "signatureSchemes": [
-          "v2+"
-        ],
-        "sha256": "76845663918cd5290e8ee35a4e6d96b473375351ed37a75319deb8de1b7aa2de",
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": "2026-12-22T08:53:36Z"
-      },
-      "categories": [
-        "ebook-reader",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1498772148,
-      "name": "Telos",
-      "fullName": "x9code/Telos",
-      "owner": {
-        "login": "x9code",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/160145679?v=4"
-      },
-      "description": "An offline philosophy app for Android. Read classic texts, explore 14 courses, and reflect on daily questions in a private, encrypted journal.",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/x9code/Telos",
-      "stargazersCount": 1,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "android",
-        "android-app",
-        "android-widget",
-        "ebook-reader",
-        "education",
-        "ethics",
-        "jetpack-compose",
-        "journaling",
-        "kotlin",
-        "offline-first",
-        "philosophy",
-        "philosophy-of-mind",
-        "privacy-first",
-        "project-gutenberg",
-        "self-reflection",
-        "stoicism"
-      ],
-      "releasesUrl": "https://api.github.com/repos/x9code/Telos/releases{/id}",
-      "updatedAt": "2026-12-20T06:28:19Z",
-      "createdAt": "2026-12-16T05:34:49Z",
-      "pushedAt": "2026-12-21T09:23:14Z",
-      "downloadCount": 24,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.5.0",
-          "publishedAt": "2026-12-21T09:27:57Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.5.0",
-        "fileName": "Telos.apk",
-        "apkUrl": "https://github.com/x9code/Telos/releases/download/v0.5.0/Telos.apk",
-        "size": 24172610,
-        "publishedAt": "2026-12-21T09:27:57Z"
-      },
-      "latestReleaseDate": "2026-12-21T09:27:57Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "habit-tracker",
-        "science-education",
-        "writing",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1499286843,
-      "name": "litejm",
-      "fullName": "user33885/litejm",
-      "owner": {
-        "login": "user33885",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/143415598?v=4"
-      },
-      "description": "Lightweight, serverless third-party JM comic reader built with Flutter (Android / Windows / Web).",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/user33885/litejm",
-      "stargazersCount": 1,
-      "forksCount": 0,
-      "language": "Dart",
-      "topics": [
-        "android",
-        "comic-reader",
-        "cross-platform",
-        "dart",
-        "flutter",
-        "windows"
-      ],
-      "releasesUrl": "https://api.github.com/repos/user33885/litejm/releases{/id}",
-      "updatedAt": "2026-12-22T07:39:52Z",
-      "createdAt": "2026-12-16T13:36:37Z",
-      "pushedAt": "2026-12-22T08:39:03Z",
-      "downloadCount": 4,
-      "openIssuesCount": 0,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v1.0.0",
-          "publishedAt": "2026-12-20T16:18:38Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v1.0.0",
-        "fileName": "LiteJM-v1.0.0-android.apk",
-        "apkUrl": "https://github.com/user33885/litejm/releases/download/v1.0.0/LiteJM-v1.0.0-android.apk",
-        "size": 59062073,
-        "publishedAt": "2026-12-20T16:18:38Z"
-      },
-      "latestReleaseDate": "2026-12-20T16:18:38Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "iconUrl": "https://raw.githubusercontent.com/user33885/litejm/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ebook-reader",
-        "reading",
-        "new-releases"
-      ]
-    },
-    {
-      "id": 1499344260,
-      "name": "NoctraReader",
-      "fullName": "TRMNL/NoctraReader",
-      "owner": {
-        "login": "TRMNL",
-        "avatarUrl": "https://avatars.githubusercontent.com/u/53715423?v=4"
-      },
-      "description": "Noctra is a manga reading app powered by kotlin, rust, c++ and C. Its a personal project to test AI on how well it can perform and I just want a manga app",
-      "defaultBranch": "main",
-      "htmlUrl": "https://github.com/TRMNL/NoctraReader",
-      "stargazersCount": 1,
-      "forksCount": 0,
-      "language": "Kotlin",
-      "topics": [
-        "cpp",
-        "kotlin-android",
-        "manga",
-        "manga-downloader",
-        "manga-reader",
-        "manhwa",
-        "reading",
-        "reading-tracker",
-        "rust-lang"
-      ],
-      "releasesUrl": "https://api.github.com/repos/TRMNL/NoctraReader/releases{/id}",
-      "updatedAt": "2026-12-20T08:44:57Z",
-      "createdAt": "2026-12-16T14:21:38Z",
-      "pushedAt": "2026-12-22T02:36:36Z",
-      "downloadCount": 91,
-      "openIssuesCount": 3,
-      "archived": false,
-      "hasInstallersAndroid": true,
-      "platformReleases": {
-        "android": {
-          "tag": "v0.4.1",
-          "publishedAt": "2026-12-17T22:15:55Z"
-        }
-      },
-      "androidApk": {
-        "tag": "v0.4.1",
-        "fileName": "noctra-0.4.1-universal.apk",
-        "apkUrl": "https://github.com/TRMNL/NoctraReader/releases/download/v0.4.1/noctra-0.4.1-universal.apk",
-        "size": 51038599,
-        "publishedAt": "2026-12-17T22:15:55Z"
-      },
-      "latestReleaseDate": "2026-12-17T22:15:55Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "iconUrl": null,
-      "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
-        "paymentModules": [],
-        "trackerCount": 0,
-        "vtDetected": null,
-        "vtPermalink": null,
-        "reason": null,
-        "checkedAt": null
-      },
-      "categories": [
-        "ai-chat",
-        "ebook-reader",
-        "reading",
-        "new-releases"
       ]
     }
   ]

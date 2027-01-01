@@ -4,7 +4,7 @@
   "name": "Inventory",
   "stringKey": "cat_name_inventory",
   "platform": "android",
-  "lastUpdated": "2026-12-31T09:08:50.198325Z",
+  "lastUpdated": "2027-01-01T09:31:24.264405Z",
   "totalCount": 11,
   "repositories": [
     {
@@ -15,7 +15,7 @@
         "login": "patzly",
         "avatarUrl": "https://avatars.githubusercontent.com/u/33599892?v=4"
       },
-      "description": "No longer developed – switch to the new Grocy app for Android, Wear OS and web",
+      "description": "No longer developed – switch to the new Grocy app for Android, Wear OS and web: grocy-kmp",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/patzly/grocy-android",
       "stargazersCount": 1222,
@@ -32,10 +32,10 @@
         "material-components"
       ],
       "releasesUrl": "https://api.github.com/repos/patzly/grocy-android/releases{/id}",
-      "updatedAt": "2026-12-29T13:17:53Z",
+      "updatedAt": "2027-01-01T01:50:21Z",
       "createdAt": "2020-04-06T20:01:15Z",
       "pushedAt": "2026-12-20T07:45:56Z",
-      "downloadCount": 13698,
+      "downloadCount": 13727,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -53,9 +53,9 @@
         "publishedAt": "2026-01-02T16:24:11Z"
       },
       "latestReleaseDate": "2026-01-02T16:24:11Z",
-      "releaseRecency": 362,
-      "releaseRecencyText": "Released 362 days ago",
-      "trendingScore": 69.94,
+      "releaseRecency": 363,
+      "releaseRecencyText": "Released 363 days ago",
+      "trendingScore": 69.93,
       "iconUrl": "https://raw.githubusercontent.com/patzly/grocy-android/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -97,7 +97,7 @@
       "updatedAt": "2026-12-30T13:07:38Z",
       "createdAt": "2026-07-26T10:33:34Z",
       "pushedAt": "2026-08-19T15:06:11Z",
-      "downloadCount": 114994,
+      "downloadCount": 115315,
       "openIssuesCount": 15,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -115,9 +115,9 @@
         "publishedAt": "2026-08-19T15:06:11Z"
       },
       "latestReleaseDate": "2026-08-19T15:06:11Z",
-      "releaseRecency": 133,
-      "releaseRecencyText": "Released 133 days ago",
-      "trendingScore": 27.9,
+      "releaseRecency": 134,
+      "releaseRecencyText": "Released 134 days ago",
+      "trendingScore": 27.72,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -162,7 +162,7 @@
       "updatedAt": "2026-12-17T23:33:50Z",
       "createdAt": "2017-06-22T11:16:58Z",
       "pushedAt": "2026-12-18T08:23:54Z",
-      "downloadCount": 6182,
+      "downloadCount": 6221,
       "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -180,24 +180,32 @@
         "publishedAt": "2026-12-18T09:05:17Z"
       },
       "latestReleaseDate": "2026-12-18T09:05:17Z",
-      "releaseRecency": 13,
-      "releaseRecencyText": "Released 13 days ago",
+      "releaseRecency": 14,
+      "releaseRecencyText": "Released 14 days ago",
       "trendingScore": 40.38,
-      "iconUrl": "https://raw.githubusercontent.com/glpi-project/android-inventory-agent/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
-        "adModules": [],
-        "analyticsModules": [],
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v1",
+          "v2+"
+        ],
+        "sha256": "90b93b0bd78b6d34ba2383065b7a8cfe823f50a8f0ea6cf628092af6e00da1e6",
+        "adModules": [
+          "Google AdMob"
+        ],
+        "analyticsModules": [
+          "Firebase Analytics",
+          "Firebase Crashlytics"
+        ],
         "paymentModules": [],
-        "trackerCount": 0,
+        "trackerCount": 3,
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2027-01-01T09:43:58Z"
       },
       "categories": [
         "inventory",
@@ -245,10 +253,10 @@
         "publishedAt": "2024-08-27T14:41:50Z"
       },
       "latestReleaseDate": "2024-08-27T14:41:50Z",
-      "releaseRecency": 855,
-      "releaseRecencyText": "Released 855 days ago",
+      "releaseRecency": 856,
+      "releaseRecencyText": "Released 856 days ago",
       "trendingScore": 40.17,
-      "iconUrl": "https://raw.githubusercontent.com/Forceu/barcodebuddy-android/master/fastlane/metadata/android/en-US/images/icon.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -295,7 +303,7 @@
       "updatedAt": "2026-11-06T02:29:12Z",
       "createdAt": "2014-02-11T23:16:45Z",
       "pushedAt": "2026-12-11T12:47:45Z",
-      "downloadCount": 112,
+      "downloadCount": 113,
       "openIssuesCount": 173,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -313,8 +321,8 @@
         "publishedAt": "2023-08-30T14:54:25Z"
       },
       "latestReleaseDate": "2023-08-30T14:54:25Z",
-      "releaseRecency": 1218,
-      "releaseRecencyText": "Released 1218 days ago",
+      "releaseRecency": 1219,
+      "releaseRecencyText": "Released 1219 days ago",
       "trendingScore": 35.06,
       "iconUrl": null,
       "apkSecurity": {
@@ -458,7 +466,7 @@
       "updatedAt": "2026-12-30T04:56:02Z",
       "createdAt": "2026-10-20T15:30:31Z",
       "pushedAt": "2026-12-28T14:44:49Z",
-      "downloadCount": 82,
+      "downloadCount": 87,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -476,9 +484,9 @@
         "publishedAt": "2026-12-23T01:56:24Z"
       },
       "latestReleaseDate": "2026-12-23T01:56:24Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
-      "trendingScore": 23.38,
+      "releaseRecency": 9,
+      "releaseRecencyText": "Released 9 days ago",
+      "trendingScore": 23.33,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -545,8 +553,8 @@
       "releasesUrl": "https://api.github.com/repos/AnabasaSoft/MantPro/releases{/id}",
       "updatedAt": "2026-12-30T10:54:44Z",
       "createdAt": "2026-01-30T05:54:29Z",
-      "pushedAt": "2026-12-30T17:30:15Z",
-      "downloadCount": 5339,
+      "pushedAt": "2026-12-31T12:50:34Z",
+      "downloadCount": 5371,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -564,9 +572,9 @@
         "publishedAt": "2026-12-29T16:51:31Z"
       },
       "latestReleaseDate": "2026-12-29T16:51:31Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 20.66,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 20.65,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -611,8 +619,8 @@
       "releasesUrl": "https://api.github.com/repos/sabourinj/basil-android/releases{/id}",
       "updatedAt": "2026-12-21T17:01:12Z",
       "createdAt": "2026-02-27T23:54:23Z",
-      "pushedAt": "2026-12-30T02:33:14Z",
-      "downloadCount": 98,
+      "pushedAt": "2027-01-01T04:13:24Z",
+      "downloadCount": 99,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -630,10 +638,10 @@
         "publishedAt": "2026-12-24T04:10:28Z"
       },
       "latestReleaseDate": "2026-12-24T04:10:28Z",
-      "releaseRecency": 7,
-      "releaseRecencyText": "Released 7 days ago",
+      "releaseRecency": 8,
+      "releaseRecencyText": "Released 8 days ago",
       "trendingScore": 25.49,
-      "iconUrl": "https://raw.githubusercontent.com/sabourinj/basil-android/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.webp",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -700,9 +708,9 @@
         "publishedAt": "2026-10-20T02:08:09Z"
       },
       "latestReleaseDate": "2026-10-20T02:08:09Z",
-      "releaseRecency": 72,
-      "releaseRecencyText": "Released 72 days ago",
-      "trendingScore": 62.0,
+      "releaseRecency": 73,
+      "releaseRecencyText": "Released 73 days ago",
+      "trendingScore": 61.99,
       "iconUrl": "https://raw.githubusercontent.com/exquisiteskink/Stillroom/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
       "apkSecurity": {
         "status": "pending",
@@ -752,8 +760,8 @@
       "updatedAt": "2026-12-29T22:56:24Z",
       "createdAt": "2026-12-02T14:53:06Z",
       "pushedAt": "2026-12-29T23:36:38Z",
-      "downloadCount": 170,
-      "openIssuesCount": 1,
+      "downloadCount": 173,
+      "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -770,9 +778,9 @@
         "publishedAt": "2026-12-29T23:36:39Z"
       },
       "latestReleaseDate": "2026-12-29T23:36:39Z",
-      "releaseRecency": 1,
-      "releaseRecencyText": "Released yesterday",
-      "trendingScore": 70.29,
+      "releaseRecency": 2,
+      "releaseRecencyText": "Released 2 days ago",
+      "trendingScore": 70.14,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",

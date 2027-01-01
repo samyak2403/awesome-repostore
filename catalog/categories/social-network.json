@@ -4,7 +4,7 @@
   "name": "Social Network",
   "stringKey": "cat_name_social_network",
   "platform": "android",
-  "lastUpdated": "2026-12-31T09:08:50.198325Z",
+  "lastUpdated": "2027-01-01T09:31:24.264405Z",
   "totalCount": 9,
   "repositories": [
     {
@@ -18,8 +18,8 @@
       "description": "Android feed reader app",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/spacecowboy/Feeder",
-      "stargazersCount": 3211,
-      "forksCount": 254,
+      "stargazersCount": 3212,
+      "forksCount": 255,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -31,10 +31,10 @@
         "rss"
       ],
       "releasesUrl": "https://api.github.com/repos/spacecowboy/Feeder/releases{/id}",
-      "updatedAt": "2026-12-30T12:49:47Z",
+      "updatedAt": "2027-01-01T07:40:34Z",
       "createdAt": "2014-08-28T12:50:32Z",
       "pushedAt": "2026-12-30T07:12:41Z",
-      "downloadCount": 219947,
+      "downloadCount": 220099,
       "openIssuesCount": 271,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -52,8 +52,8 @@
         "publishedAt": "2026-11-22T21:12:10Z"
       },
       "latestReleaseDate": "2026-11-22T21:12:10Z",
-      "releaseRecency": 38,
-      "releaseRecencyText": "Released 38 days ago",
+      "releaseRecency": 39,
+      "releaseRecencyText": "Released 39 days ago",
       "trendingScore": 113.25,
       "iconUrl": "https://raw.githubusercontent.com/spacecowboy/Feeder/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
@@ -111,7 +111,7 @@
       "updatedAt": "2026-12-27T16:22:48Z",
       "createdAt": "2023-06-12T02:02:54Z",
       "pushedAt": "2026-12-14T07:35:10Z",
-      "downloadCount": 103579,
+      "downloadCount": 104190,
       "openIssuesCount": 261,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -129,16 +129,18 @@
         "publishedAt": "2026-09-13T05:07:24Z"
       },
       "latestReleaseDate": "2026-09-13T05:07:24Z",
-      "releaseRecency": 109,
-      "releaseRecencyText": "Released 109 days ago",
-      "trendingScore": 28.49,
-      "iconUrl": "https://raw.githubusercontent.com/aeharding/voyager/main/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.webp",
+      "releaseRecency": 110,
+      "releaseRecencyText": "Released 110 days ago",
+      "trendingScore": 28.47,
+      "iconUrl": null,
       "apkSecurity": {
-        "status": "pending",
-        "verified": null,
-        "signed": null,
-        "signatureSchemes": [],
-        "sha256": null,
+        "status": "verified",
+        "verified": true,
+        "signed": true,
+        "signatureSchemes": [
+          "v2+"
+        ],
+        "sha256": "69cf7480531be4ee4b7397cbb93c56a5548a7a338264df9efee752ccc1e707bd",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -146,7 +148,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": null
+        "checkedAt": "2027-01-01T09:43:57Z"
       },
       "categories": [
         "forum",
@@ -165,7 +167,7 @@
       "description": "A mobile Bitcoin wallet fit for the gods. ⚡️ Est. 563345",
       "defaultBranch": "master",
       "htmlUrl": "https://github.com/ZeusLN/zeus",
-      "stargazersCount": 1417,
+      "stargazersCount": 1418,
       "forksCount": 278,
       "language": "TypeScript",
       "topics": [
@@ -189,11 +191,11 @@
         "typescript"
       ],
       "releasesUrl": "https://api.github.com/repos/ZeusLN/zeus/releases{/id}",
-      "updatedAt": "2026-12-29T22:26:59Z",
+      "updatedAt": "2026-12-31T20:10:34Z",
       "createdAt": "2019-02-16T20:58:09Z",
-      "pushedAt": "2026-12-31T08:36:13Z",
-      "downloadCount": 120550,
-      "openIssuesCount": 642,
+      "pushedAt": "2027-01-01T06:36:11Z",
+      "downloadCount": 122082,
+      "openIssuesCount": 641,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -210,10 +212,10 @@
         "publishedAt": "2026-12-21T15:18:52Z"
       },
       "latestReleaseDate": "2026-12-21T15:18:52Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
       "trendingScore": 21.86,
-      "iconUrl": "https://raw.githubusercontent.com/ZeusLN/zeus/master/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "iconUrl": null,
       "apkSecurity": {
         "status": "skipped_oversize",
         "verified": null,
@@ -247,7 +249,7 @@
       "description": "A native Android app for Lemmy",
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/LemmyNet/jerboa",
-      "stargazersCount": 1347,
+      "stargazersCount": 1349,
       "forksCount": 175,
       "language": "Kotlin",
       "topics": [
@@ -259,11 +261,11 @@
         "mobile-app"
       ],
       "releasesUrl": "https://api.github.com/repos/LemmyNet/jerboa/releases{/id}",
-      "updatedAt": "2026-12-25T20:04:11Z",
+      "updatedAt": "2026-12-31T23:53:06Z",
       "createdAt": "2022-01-01T22:35:56Z",
-      "pushedAt": "2026-12-31T01:01:14Z",
-      "downloadCount": 52768,
-      "openIssuesCount": 175,
+      "pushedAt": "2027-01-01T05:01:37Z",
+      "downloadCount": 53010,
+      "openIssuesCount": 176,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
@@ -280,10 +282,10 @@
         "publishedAt": "2026-07-21T13:03:06Z"
       },
       "latestReleaseDate": "2026-07-21T13:03:06Z",
-      "releaseRecency": 162,
-      "releaseRecencyText": "Released 162 days ago",
-      "trendingScore": 54.77,
-      "iconUrl": "https://raw.githubusercontent.com/LemmyNet/jerboa/main/fastlane/metadata/android/en-US/images/icon.png",
+      "releaseRecency": 163,
+      "releaseRecencyText": "Released 163 days ago",
+      "trendingScore": 54.78,
+      "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
         "verified": true,
@@ -319,7 +321,7 @@
       "description": "An open-source cross-platform Lemmy & PieFed client for iOS and Android",
       "defaultBranch": "develop",
       "htmlUrl": "https://github.com/thunder-app/thunder",
-      "stargazersCount": 1035,
+      "stargazersCount": 1034,
       "forksCount": 78,
       "language": "Dart",
       "topics": [
@@ -334,10 +336,10 @@
         "threadiverse"
       ],
       "releasesUrl": "https://api.github.com/repos/thunder-app/thunder/releases{/id}",
-      "updatedAt": "2026-12-28T22:00:25Z",
+      "updatedAt": "2027-01-01T07:56:54Z",
       "createdAt": "2023-06-11T16:03:16Z",
       "pushedAt": "2026-12-28T12:11:25Z",
-      "downloadCount": 67633,
+      "downloadCount": 67756,
       "openIssuesCount": 257,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -355,10 +357,10 @@
         "publishedAt": "2026-12-25T20:32:11Z"
       },
       "latestReleaseDate": "2026-12-25T20:32:11Z",
-      "releaseRecency": 5,
-      "releaseRecencyText": "Released 5 days ago",
-      "trendingScore": 46.95,
-      "iconUrl": "https://raw.githubusercontent.com/thunder-app/thunder/develop/fastlane/metadata/android/en-US/images/icon.png",
+      "releaseRecency": 6,
+      "releaseRecencyText": "Released 6 days ago",
+      "trendingScore": 46.92,
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -408,8 +410,8 @@
       "releasesUrl": "https://api.github.com/repos/ghostbyte-dev/pixelix/releases{/id}",
       "updatedAt": "2026-12-24T17:46:40Z",
       "createdAt": "2023-12-11T13:15:49Z",
-      "pushedAt": "2026-12-31T07:36:40Z",
-      "downloadCount": 13791,
+      "pushedAt": "2026-12-31T14:20:38Z",
+      "downloadCount": 13817,
       "openIssuesCount": 39,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -427,9 +429,9 @@
         "publishedAt": "2026-12-26T21:52:14Z"
       },
       "latestReleaseDate": "2026-12-26T21:52:14Z",
-      "releaseRecency": 4,
-      "releaseRecencyText": "Released 4 days ago",
-      "trendingScore": 79.71,
+      "releaseRecency": 5,
+      "releaseRecencyText": "Released 5 days ago",
+      "trendingScore": 79.7,
       "iconUrl": "https://raw.githubusercontent.com/ghostbyte-dev/pixelix/dev/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -478,10 +480,10 @@
         "social-media"
       ],
       "releasesUrl": "https://api.github.com/repos/pachli/pachli-android/releases{/id}",
-      "updatedAt": "2026-12-26T01:19:00Z",
+      "updatedAt": "2026-12-31T20:01:02Z",
       "createdAt": "2023-09-03T10:44:58Z",
-      "pushedAt": "2026-12-30T10:34:58Z",
-      "downloadCount": 11824,
+      "pushedAt": "2026-12-31T20:27:34Z",
+      "downloadCount": 11918,
       "openIssuesCount": 212,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -499,9 +501,9 @@
         "publishedAt": "2026-12-30T11:10:08Z"
       },
       "latestReleaseDate": "2026-12-30T11:10:08Z",
-      "releaseRecency": 0,
-      "releaseRecencyText": "Released today",
-      "trendingScore": 98.5,
+      "releaseRecency": 1,
+      "releaseRecencyText": "Released yesterday",
+      "trendingScore": 98.49,
       "iconUrl": "https://raw.githubusercontent.com/pachli/pachli-android/main/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
         "status": "pending",
@@ -543,7 +545,7 @@
       "updatedAt": "2026-12-30T02:38:43Z",
       "createdAt": "2023-07-10T04:33:23Z",
       "pushedAt": "2026-12-28T10:56:57Z",
-      "downloadCount": 41455,
+      "downloadCount": 42037,
       "openIssuesCount": 6,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -561,8 +563,8 @@
         "publishedAt": "2026-12-28T10:56:57Z"
       },
       "latestReleaseDate": "2026-12-28T10:56:57Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
       "trendingScore": 28.26,
       "iconUrl": null,
       "apkSecurity": {
@@ -621,7 +623,7 @@
       "updatedAt": "2026-12-22T14:37:26Z",
       "createdAt": "2024-08-04T21:23:55Z",
       "pushedAt": "2026-12-26T16:18:55Z",
-      "downloadCount": 5521,
+      "downloadCount": 5531,
       "openIssuesCount": 32,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -639,8 +641,8 @@
         "publishedAt": "2026-12-16T22:20:15Z"
       },
       "latestReleaseDate": "2026-12-16T22:20:15Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago",
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
       "trendingScore": 70.76,
       "iconUrl": "https://raw.githubusercontent.com/LiveFastEatTrashRaccoon/RaccoonForFriendica/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {

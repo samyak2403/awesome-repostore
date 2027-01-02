@@ -4,8 +4,8 @@
   "name": "Inventory",
   "stringKey": "cat_name_inventory",
   "platform": "android",
-  "lastUpdated": "2027-01-01T09:31:24.264405Z",
-  "totalCount": 11,
+  "lastUpdated": "2027-01-02T08:56:16.870543Z",
+  "totalCount": 12,
   "repositories": [
     {
       "id": 253602846,
@@ -35,7 +35,7 @@
       "updatedAt": "2027-01-01T01:50:21Z",
       "createdAt": "2020-04-06T20:01:15Z",
       "pushedAt": "2026-12-20T07:45:56Z",
-      "downloadCount": 13727,
+      "downloadCount": 13751,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -53,8 +53,8 @@
         "publishedAt": "2026-01-02T16:24:11Z"
       },
       "latestReleaseDate": "2026-01-02T16:24:11Z",
-      "releaseRecency": 363,
-      "releaseRecencyText": "Released 363 days ago",
+      "releaseRecency": 364,
+      "releaseRecencyText": "Released 364 days ago",
       "trendingScore": 69.93,
       "iconUrl": "https://raw.githubusercontent.com/patzly/grocy-android/master/fastlane/metadata/android/en-US/images/icon.png",
       "apkSecurity": {
@@ -89,15 +89,15 @@
       "description": "Minish Cap dual-screen mod for the AYN Thor — bottom-screen map, quest status and touch inventory, all decoded from the ROM at runtime",
       "defaultBranch": "dual-screen-native",
       "htmlUrl": "https://github.com/samyost1/tmc-android",
-      "stargazersCount": 219,
-      "forksCount": 18,
+      "stargazersCount": 217,
+      "forksCount": 17,
       "language": "C",
       "topics": [],
       "releasesUrl": "https://api.github.com/repos/samyost1/tmc-android/releases{/id}",
-      "updatedAt": "2026-12-30T13:07:38Z",
+      "updatedAt": "2027-01-02T06:59:56Z",
       "createdAt": "2026-07-26T10:33:34Z",
       "pushedAt": "2026-08-19T15:06:11Z",
-      "downloadCount": 115315,
+      "downloadCount": 115661,
       "openIssuesCount": 15,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -115,9 +115,9 @@
         "publishedAt": "2026-08-19T15:06:11Z"
       },
       "latestReleaseDate": "2026-08-19T15:06:11Z",
-      "releaseRecency": 134,
-      "releaseRecencyText": "Released 134 days ago",
-      "trendingScore": 27.72,
+      "releaseRecency": 135,
+      "releaseRecencyText": "Released 135 days ago",
+      "trendingScore": 27.3,
       "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
@@ -162,7 +162,7 @@
       "updatedAt": "2026-12-17T23:33:50Z",
       "createdAt": "2017-06-22T11:16:58Z",
       "pushedAt": "2026-12-18T08:23:54Z",
-      "downloadCount": 6221,
+      "downloadCount": 6232,
       "openIssuesCount": 7,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -180,8 +180,8 @@
         "publishedAt": "2026-12-18T09:05:17Z"
       },
       "latestReleaseDate": "2026-12-18T09:05:17Z",
-      "releaseRecency": 14,
-      "releaseRecencyText": "Released 14 days ago",
+      "releaseRecency": 15,
+      "releaseRecencyText": "Released 15 days ago",
       "trendingScore": 40.38,
       "iconUrl": null,
       "apkSecurity": {
@@ -235,7 +235,7 @@
       "updatedAt": "2026-11-09T00:18:52Z",
       "createdAt": "2020-04-09T08:55:42Z",
       "pushedAt": "2026-09-14T20:05:18Z",
-      "downloadCount": 710,
+      "downloadCount": 713,
       "openIssuesCount": 13,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -253,8 +253,8 @@
         "publishedAt": "2024-08-27T14:41:50Z"
       },
       "latestReleaseDate": "2024-08-27T14:41:50Z",
-      "releaseRecency": 856,
-      "releaseRecencyText": "Released 856 days ago",
+      "releaseRecency": 857,
+      "releaseRecencyText": "Released 857 days ago",
       "trendingScore": 40.17,
       "iconUrl": null,
       "apkSecurity": {
@@ -277,6 +277,80 @@
       "categories": [
         "inventory",
         "tools",
+        "trending"
+      ]
+    },
+    {
+      "id": 1400405221,
+      "name": "grocy-kmp",
+      "fullName": "patzly/grocy-kmp",
+      "owner": {
+        "login": "patzly",
+        "avatarUrl": "https://avatars.githubusercontent.com/u/33599892?v=4"
+      },
+      "description": "Unofficial client for Grocy, the self-hosted groceries and household management server. Kotlin Multiplatform with Compose and Material 3 Expressive for Android phones, tablets, Wear OS and the web.",
+      "defaultBranch": "main",
+      "htmlUrl": "https://github.com/patzly/grocy-kmp",
+      "stargazersCount": 24,
+      "forksCount": 0,
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "compose-multiplatform",
+        "groceries",
+        "grocy",
+        "household-management",
+        "kotlin-multiplatform",
+        "kotlin-wasm",
+        "material3",
+        "material3-expressive",
+        "self-hosted",
+        "wear-os"
+      ],
+      "releasesUrl": "https://api.github.com/repos/patzly/grocy-kmp/releases{/id}",
+      "updatedAt": "2027-01-01T23:16:18Z",
+      "createdAt": "2026-10-01T16:52:30Z",
+      "pushedAt": "2027-01-02T08:58:36Z",
+      "downloadCount": 207,
+      "openIssuesCount": 2,
+      "archived": false,
+      "hasInstallersAndroid": true,
+      "platformReleases": {
+        "android": {
+          "tag": "v1.0.0",
+          "publishedAt": "2027-01-01T22:48:39Z"
+        }
+      },
+      "androidApk": {
+        "tag": "v1.0.0",
+        "fileName": "Grocy-foss-v1.0.0.apk",
+        "apkUrl": "https://github.com/patzly/grocy-kmp/releases/download/v1.0.0/Grocy-foss-v1.0.0.apk",
+        "size": 13906601,
+        "publishedAt": "2027-01-01T22:48:39Z"
+      },
+      "latestReleaseDate": "2027-01-01T22:48:39Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 63.22,
+      "iconUrl": null,
+      "apkSecurity": {
+        "status": "pending",
+        "verified": null,
+        "signed": null,
+        "signatureSchemes": [],
+        "sha256": null,
+        "adModules": [],
+        "analyticsModules": [],
+        "paymentModules": [],
+        "trackerCount": 0,
+        "vtDetected": null,
+        "vtPermalink": null,
+        "reason": null,
+        "checkedAt": null
+      },
+      "categories": [
+        "inventory",
+        "shopping-list",
         "trending"
       ]
     },
@@ -321,8 +395,8 @@
         "publishedAt": "2023-08-30T14:54:25Z"
       },
       "latestReleaseDate": "2023-08-30T14:54:25Z",
-      "releaseRecency": 1219,
-      "releaseRecencyText": "Released 1219 days ago",
+      "releaseRecency": 1220,
+      "releaseRecencyText": "Released 1220 days ago",
       "trendingScore": 35.06,
       "iconUrl": null,
       "apkSecurity": {
@@ -466,7 +540,7 @@
       "updatedAt": "2026-12-30T04:56:02Z",
       "createdAt": "2026-10-20T15:30:31Z",
       "pushedAt": "2026-12-28T14:44:49Z",
-      "downloadCount": 87,
+      "downloadCount": 89,
       "openIssuesCount": 2,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -484,9 +558,9 @@
         "publishedAt": "2026-12-23T01:56:24Z"
       },
       "latestReleaseDate": "2026-12-23T01:56:24Z",
-      "releaseRecency": 9,
-      "releaseRecencyText": "Released 9 days ago",
-      "trendingScore": 23.33,
+      "releaseRecency": 10,
+      "releaseRecencyText": "Released 10 days ago",
+      "trendingScore": 23.29,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -554,7 +628,7 @@
       "updatedAt": "2026-12-30T10:54:44Z",
       "createdAt": "2026-01-30T05:54:29Z",
       "pushedAt": "2026-12-31T12:50:34Z",
-      "downloadCount": 5371,
+      "downloadCount": 5385,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -572,8 +646,8 @@
         "publishedAt": "2026-12-29T16:51:31Z"
       },
       "latestReleaseDate": "2026-12-29T16:51:31Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
+      "releaseRecency": 3,
+      "releaseRecencyText": "Released 3 days ago",
       "trendingScore": 20.65,
       "iconUrl": null,
       "apkSecurity": {
@@ -619,27 +693,27 @@
       "releasesUrl": "https://api.github.com/repos/sabourinj/basil-android/releases{/id}",
       "updatedAt": "2026-12-21T17:01:12Z",
       "createdAt": "2026-02-27T23:54:23Z",
-      "pushedAt": "2027-01-01T04:13:24Z",
-      "downloadCount": 99,
+      "pushedAt": "2027-01-02T06:17:16Z",
+      "downloadCount": 101,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v3.10.0",
-          "publishedAt": "2026-12-24T04:10:28Z"
+          "tag": "v3.12.0",
+          "publishedAt": "2027-01-02T02:26:53Z"
         }
       },
       "androidApk": {
-        "tag": "v3.10.0",
+        "tag": "v3.12.0",
         "fileName": "basil-release.apk",
-        "apkUrl": "https://github.com/sabourinj/basil-android/releases/download/v3.10.0/basil-release.apk",
-        "size": 87601159,
-        "publishedAt": "2026-12-24T04:10:28Z"
+        "apkUrl": "https://github.com/sabourinj/basil-android/releases/download/v3.12.0/basil-release.apk",
+        "size": 88963212,
+        "publishedAt": "2027-01-02T02:26:53Z"
       },
-      "latestReleaseDate": "2026-12-24T04:10:28Z",
-      "releaseRecency": 8,
-      "releaseRecencyText": "Released 8 days ago",
+      "latestReleaseDate": "2027-01-02T02:26:53Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
       "trendingScore": 25.49,
       "iconUrl": null,
       "apkSecurity": {
@@ -690,7 +764,7 @@
       "updatedAt": "2026-11-01T03:40:49Z",
       "createdAt": "2026-10-08T02:57:39Z",
       "pushedAt": "2026-10-20T02:08:03Z",
-      "downloadCount": 146,
+      "downloadCount": 147,
       "openIssuesCount": 0,
       "archived": false,
       "hasInstallersAndroid": true,
@@ -708,10 +782,10 @@
         "publishedAt": "2026-10-20T02:08:09Z"
       },
       "latestReleaseDate": "2026-10-20T02:08:09Z",
-      "releaseRecency": 73,
-      "releaseRecencyText": "Released 73 days ago",
-      "trendingScore": 61.99,
-      "iconUrl": "https://raw.githubusercontent.com/exquisiteskink/Stillroom/main/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+      "releaseRecency": 74,
+      "releaseRecencyText": "Released 74 days ago",
+      "trendingScore": 61.98,
+      "iconUrl": null,
       "apkSecurity": {
         "status": "pending",
         "verified": null,
@@ -744,7 +818,7 @@
       "defaultBranch": "main",
       "htmlUrl": "https://github.com/xSoniak/homebox-android-client",
       "stargazersCount": 6,
-      "forksCount": 1,
+      "forksCount": 2,
       "language": "Kotlin",
       "topics": [
         "android",
@@ -759,28 +833,28 @@
       "releasesUrl": "https://api.github.com/repos/xSoniak/homebox-android-client/releases{/id}",
       "updatedAt": "2026-12-29T22:56:24Z",
       "createdAt": "2026-12-02T14:53:06Z",
-      "pushedAt": "2026-12-29T23:36:38Z",
-      "downloadCount": 173,
-      "openIssuesCount": 2,
+      "pushedAt": "2027-01-01T21:55:28Z",
+      "downloadCount": 240,
+      "openIssuesCount": 1,
       "archived": false,
       "hasInstallersAndroid": true,
       "platformReleases": {
         "android": {
-          "tag": "v26.1.10",
-          "publishedAt": "2026-12-29T23:36:39Z"
+          "tag": "v27.1.1",
+          "publishedAt": "2027-01-01T21:55:28Z"
         }
       },
       "androidApk": {
-        "tag": "v26.1.10",
-        "fileName": "HomeBox-26.1.10-arm64.apk",
-        "apkUrl": "https://github.com/xSoniak/homebox-android-client/releases/download/v26.1.10/HomeBox-26.1.10-arm64.apk",
-        "size": 4791355,
-        "publishedAt": "2026-12-29T23:36:39Z"
+        "tag": "v27.1.1",
+        "fileName": "HomeBox-27.1.1-arm64.apk",
+        "apkUrl": "https://github.com/xSoniak/homebox-android-client/releases/download/v27.1.1/HomeBox-27.1.1-arm64.apk",
+        "size": 5090527,
+        "publishedAt": "2027-01-01T21:55:28Z"
       },
-      "latestReleaseDate": "2026-12-29T23:36:39Z",
-      "releaseRecency": 2,
-      "releaseRecencyText": "Released 2 days ago",
-      "trendingScore": 70.14,
+      "latestReleaseDate": "2027-01-01T21:55:28Z",
+      "releaseRecency": 0,
+      "releaseRecencyText": "Released today",
+      "trendingScore": 70.0,
       "iconUrl": null,
       "apkSecurity": {
         "status": "verified",
@@ -789,7 +863,7 @@
         "signatureSchemes": [
           "v2+"
         ],
-        "sha256": "b7448b8124273a8c9389ce4dc85bf10a95fa988dda2d2fa8f96847bb18cbb9ac",
+        "sha256": "25f0937dc4796ee7ee6172ea7f8695f6c3fa41ced47f8ad81b7e1f5dad722f42",
         "adModules": [],
         "analyticsModules": [],
         "paymentModules": [],
@@ -797,7 +871,7 @@
         "vtDetected": null,
         "vtPermalink": null,
         "reason": null,
-        "checkedAt": "2026-12-30T09:22:34Z"
+        "checkedAt": "2027-01-02T09:08:42Z"
       },
       "categories": [
         "inventory",
